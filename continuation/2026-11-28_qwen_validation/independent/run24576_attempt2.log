@@ -1,0 +1,20 @@
+{"phase": "building Gram", "monotonic": 11786.650210663, "VmHWM": "49952 kB", "VmRSS": "49952 kB", "N": 24576}
+{"phase": "FFT Gram", "N": 24576, "q": 3072, "seconds": 4.001646340000661}
+{"phase": "FFT Gram", "N": 24576, "q": 6144, "seconds": 13.793250229999103}
+{"phase": "FFT Gram", "N": 24576, "q": 9216, "seconds": 30.531435811999472}
+{"phase": "FFT Gram", "N": 24576, "q": 12288, "seconds": 54.99423716700039}
+{"phase": "FFT Gram", "N": 24576, "q": 15360, "seconds": 88.16029136399993}
+{"phase": "FFT Gram", "N": 24576, "q": 18432, "seconds": 128.6581043419992}
+{"phase": "FFT Gram", "N": 24576, "q": 21504, "seconds": 178.04611902800025}
+{"phase": "FFT Gram", "N": 24576, "q": 24576, "seconds": 238.56490531599957}
+{"phase": "Gram built; writing checkpoint", "monotonic": 12035.172970216, "VmHWM": "4953168 kB", "VmRSS": "4857764 kB", "N": 24576}
+{"phase": "Gram available", "monotonic": 12036.690719919, "VmHWM": "4953168 kB", "VmRSS": "4857768 kB", "N": 24576, "checkpoint_mode": "created"}
+{"phase": "cross vector complete", "monotonic": 12047.042252934, "VmHWM": "4953168 kB", "VmRSS": "4858080 kB", "seconds": 10.349286909999137}
+{"phase": "starting dpotrf", "monotonic": 12047.055017548, "VmHWM": "4953168 kB", "VmRSS": "4858444 kB", "blas_threads": 4}
+Fatal Python error: Segmentation fault
+
+Current thread 0x00007f73f4275740 (most recent call first):
+  File "/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/continuation/2026-11-28_qwen_validation/independent/checkpointed_solver.py", line 63 in main
+  File "/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/continuation/2026-11-28_qwen_validation/independent/checkpointed_solver.py", line 111 in <module>
+
+Extension modules: numpy._core._multiarray_umath, numpy.linalg._umath_linalg, _cyutility, scipy._cyutility, scipy._lib._ccallback_c, scipy.linalg._fblas, scipy.linalg._flapack, scipy.linalg.cython_lapack, numpy.random._common, numpy.random.bit_generator, numpy.random._bounded_integers, numpy.random._pcg64, numpy.random._mt19937, numpy.random._generator, numpy.random._philox, numpy.random._sfc64, numpy.random.mtrand, charset_normalizer.md, charset_normalizer.cd, scipy.linalg._cythonized_array_utils, scipy.linalg._solve_toeplitz, scipy.linalg._batched_linalg, scipy.linalg._decomp_lu_cython, scipy.linalg._matfuncs_schur_sqrtm, scipy.linalg._matfuncs_expm, scipy.linalg._linalg_pythran, scipy.linalg.cython_blas, scipy.linalg._decomp_update, scipy._lib._uarray._uarray, scipy.special._ufuncs_cxx, scipy.special._ellip_harm_2, scipy.special._special_ufuncs, scipy.special._gufuncs, scipy.special._ufuncs, scipy.special._specfun, scipy.special._comb (total: 36)

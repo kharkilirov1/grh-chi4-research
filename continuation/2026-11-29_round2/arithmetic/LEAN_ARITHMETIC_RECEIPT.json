@@ -1,0 +1,134 @@
+{
+  "status": "PASSED",
+  "assertion_status": "доказано",
+  "grh_proved": false,
+  "theorems": [
+    "GRHChi4.Round2.chiFour_mul",
+    "GRHChi4.Round2.chiThree_mul",
+    "GRHChi4.Round2.chiFour_isMultiplicative",
+    "GRHChi4.Round2.chiThree_isMultiplicative",
+    "GRHChi4.Round2.chiTwelve_isMultiplicative",
+    "GRHChi4.Round2.chiTwelve_residue_formula",
+    "GRHChi4.Round2.quotientCoefficient_isMultiplicative",
+    "GRHChi4.Round2.quotientCoefficient_squarefree",
+    "GRHChi4.Round2.arithmeticCoefficient_isMultiplicative",
+    "GRHChi4.Round2.arithmeticCoefficient_squarefree",
+    "GRHChi4.Round2.moebius_twentyFive",
+    "GRHChi4.Round2.arithmeticCoefficient_twentyFive",
+    "GRHChi4.Round2.arithmeticCoefficient_twentyFive_ne_unrestricted_product"
+  ],
+  "theorem_count": 13,
+  "checks": {
+    "version": {
+      "command": [
+        "/workspace/scratch/bb8c6d6944ab/.tools/lean-4.19.0-linux/bin/lean",
+        "--version"
+      ],
+      "returncode": 0,
+      "log": "lean_version.log",
+      "observed_peak_rss_kb": 84,
+      "memory_limit_exceeded": false
+    },
+    "build": {
+      "command": [
+        "/workspace/scratch/bb8c6d6944ab/.tools/lean-4.19.0-linux/bin/lean",
+        "-j",
+        "1",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        "ArithmeticConvolution.olean",
+        "ArithmeticConvolution.lean"
+      ],
+      "returncode": 0,
+      "log": "lean_build.log",
+      "observed_peak_rss_kb": 1507828,
+      "memory_limit_exceeded": false
+    },
+    "axioms": {
+      "command": [
+        "/workspace/scratch/bb8c6d6944ab/.tools/lean-4.19.0-linux/bin/lean",
+        "-j",
+        "1",
+        "AuditArithmetic.lean"
+      ],
+      "returncode": 0,
+      "log": "lean_axioms.log",
+      "observed_peak_rss_kb": 1431680,
+      "memory_limit_exceeded": false
+    }
+  },
+  "source_sha256": {
+    "ArithmeticConvolution.lean": "cd4eb236c355fd324dae48c4a0a29b759b584fc3741197109c3c309642cf8449",
+    "AuditArithmetic.lean": "45ca8cc81c23b4a1bcaa51fdfd580c8fe9a547ec52035b68aa1fcff62e47a6a1"
+  },
+  "completed_utc": "2026-11-28T19:25:59.880057+00:00",
+  "maximum_child_peak_rss_kb": 1518468,
+  "axiom_dependencies": {
+    "GRHChi4.Round2.chiFour_mul": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHChi4.Round2.chiThree_mul": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHChi4.Round2.chiFour_isMultiplicative": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHChi4.Round2.chiThree_isMultiplicative": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHChi4.Round2.chiTwelve_isMultiplicative": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHChi4.Round2.chiTwelve_residue_formula": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHChi4.Round2.quotientCoefficient_isMultiplicative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHChi4.Round2.quotientCoefficient_squarefree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHChi4.Round2.arithmeticCoefficient_isMultiplicative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHChi4.Round2.arithmeticCoefficient_squarefree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHChi4.Round2.moebius_twentyFive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHChi4.Round2.arithmeticCoefficient_twentyFive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHChi4.Round2.arithmeticCoefficient_twentyFive_ne_unrestricted_product": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "forbidden_axioms": {}
+}

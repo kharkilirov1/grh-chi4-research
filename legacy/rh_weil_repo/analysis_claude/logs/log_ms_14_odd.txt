@@ -1,0 +1,10 @@
+c=14 kind=odd T_c=21.991 bands (in T_c): [0.375, 0.5, 0.625, 0.75, 0.875, 1.0, 1.125, 1.25, 1.5]
+  band 1.25T..1.5T: p=1 #low=8 tau=0.4982 eps=0.05977  s<=0.558
+  band 1.12T..1.25T: p=1 #low=7 tau=0.6125 eps=0.1828  s<=0.5245
+  band 1.0T..1.12T: p=1 #low=6 tau=0.5824 eps=0.134  s<=0.4394
+  band 0.875T..1.0T: p=1 #low=5 tau=0.1449 eps=0.1578  s<=0.2215
+  band 0.75T..0.875T: p=1 #low=4 tau=0.48 eps=0.06886  s<=0.1752
+  band 0.625T..0.75T: p=1 #low=3 tau=0.01586 eps=0.0583  s<=0.06108
+  band 0.5T..0.625T: p=1 #low=2 tau=0.1904 eps=0.02298  s<=0.03461
+  band 0.375T..0.5T: p=2 #low=1 tau=0.01635 eps=0.007574  s<=0.00814
+  RESULT c=14 odd: Gamma >= 23.71 = 1.078 T_c   (zeros only; GRH)

@@ -1,0 +1,18 @@
+COMMAND ['init']
+Initialized empty Git repository in C:/Users/Kharki/Desktop/GRH_Chi4_Research/continuation/2026-11-28/pc_dependencies/staging/Qq/.git/
+
+COMMAND ['remote', 'add', 'origin', 'https://github.com/leanprover-community/quote4']
+
+COMMAND ['fetch', '--depth=1', '--no-tags', 'origin', 'fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02']
+From https://github.com/leanprover-community/quote4
+ * branch            fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02 -> FETCH_HEAD
+
+COMMAND ['checkout', '--detach', 'fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02']
+HEAD is now at fa4f7f1 chore: bump toolchain to v4.19.0 (#79)
+
+COMMAND ['rev-parse', 'HEAD']
+fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02
+
+COMMAND ['rev-parse', '--is-shallow-repository']
+true
+

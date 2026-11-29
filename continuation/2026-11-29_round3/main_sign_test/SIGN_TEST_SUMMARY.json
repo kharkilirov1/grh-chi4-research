@@ -1,0 +1,392 @@
+{
+  "grh_proved": false,
+  "status": "вычислено",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "results": [
+    {
+      "status": "вычислено; diagnostic floating projections, explicit analytic pairing tail",
+      "grh_proved": false,
+      "k": 3,
+      "N": 24,
+      "next_N": 48,
+      "input_sha256": {
+        "level_k03_N24.json": "90156aa0b9a6904b81f697677f6f7adc1feda89ef7babcd115c24578f161891d",
+        "level_k04_N48.json": "9ff3855ccba1d39a9b29170d34bd23e8a87008e4dd1ff12934daf2277d4bc6f7"
+      },
+      "delta_drop": "5.558860419848056055696e-03",
+      "target_mean_from_coefficients": "5.558860419848056028591e-03",
+      "max_structural_zero_raw": "2.012565786313205521119e-17",
+      "window": {
+        "range": [
+          6.0,
+          96
+        ],
+        "odd_squarefree_count": 37,
+        "nonnegative_count": 19,
+        "negative_count": 18,
+        "nonnegative_fraction": 0.5135135135135135,
+        "total_absolute_mass": "4.778813689746238075465e-02",
+        "negative_absolute_mass": "2.204255154862801110744e-02",
+        "negative_absolute_mass_fraction": 0.46125572118293867,
+        "minimum_nonzero_absolute_pairing": "1.889029302251601054375e-04",
+        "strongest_negative_d": 19,
+        "strongest_negative_signed_pairing": "-3.488418696480799524749e-03"
+      },
+      "truncations": [
+        {
+          "D": 24,
+          "sum_mu_chi4_e": "1.152030081078185294802e-02",
+          "delta_drop_minus_sum": "-5.961440390933796892321e-03",
+          "residual_fraction_of_delta_drop": -1.072421313125316
+        },
+        {
+          "D": 96,
+          "sum_mu_chi4_e": "5.595870064851661002797e-03",
+          "delta_drop_minus_sum": "-3.700964500360494710161e-05",
+          "residual_fraction_of_delta_drop": -0.006657775552604459
+        },
+        {
+          "D": 384,
+          "sum_mu_chi4_e": "5.436335938750409608473e-03",
+          "delta_drop_minus_sum": "1.225244810976464472231e-04",
+          "residual_fraction_of_delta_drop": 0.02204129476972827
+        }
+      ],
+      "method": {
+        "seconds": 0.08193909800002075,
+        "T": 3072,
+        "order": 16,
+        "max_analytic_series_remainder": "9.415153933906466754802e-22"
+      },
+      "independent_truncation_check": {
+        "T_factor": 32,
+        "order": 12,
+        "max_difference": "2.615688033702522671126e-17",
+        "analytic_remainder_bound": "1.203069373082551188108e-14",
+        "window_sign_disagreements": 0
+      },
+      "elapsed_seconds": 0.14084803900004772
+    },
+    {
+      "status": "вычислено; diagnostic floating projections, explicit analytic pairing tail",
+      "grh_proved": false,
+      "k": 4,
+      "N": 48,
+      "next_N": 96,
+      "input_sha256": {
+        "level_k04_N48.json": "9ff3855ccba1d39a9b29170d34bd23e8a87008e4dd1ff12934daf2277d4bc6f7",
+        "level_k05_N96.json": "9e57244dda5b07ab7063783330230315d8a49c50b58ca94df48d43d0b1b6685e"
+      },
+      "delta_drop": "3.261113518142279570251e-03",
+      "target_mean_from_coefficients": "3.261113518142279610909e-03",
+      "max_structural_zero_raw": "4.954171632711223393091e-17",
+      "window": {
+        "range": [
+          12.0,
+          192
+        ],
+        "odd_squarefree_count": 72,
+        "nonnegative_count": 28,
+        "negative_count": 44,
+        "nonnegative_fraction": 0.3888888888888889,
+        "total_absolute_mass": "2.163920796794022971183e-02",
+        "negative_absolute_mass": "1.145051792762172935436e-02",
+        "negative_absolute_mass_fraction": 0.5291560552764385,
+        "minimum_nonzero_absolute_pairing": "8.937020160119832235673e-06",
+        "strongest_negative_d": 59,
+        "strongest_negative_signed_pairing": "-6.827452929638485367241e-04"
+      },
+      "truncations": [
+        {
+          "D": 48,
+          "sum_mu_chi4_e": "7.309323304895114141322e-03",
+          "delta_drop_minus_sum": "-4.048209786752834571070e-03",
+          "residual_fraction_of_delta_drop": -1.241358132500377
+        },
+        {
+          "D": 192,
+          "sum_mu_chi4_e": "3.591640075784465933107e-03",
+          "delta_drop_minus_sum": "-3.305265576421863628557e-04",
+          "residual_fraction_of_delta_drop": -0.10135389516599029
+        },
+        {
+          "D": 768,
+          "sum_mu_chi4_e": "3.164980137497371692971e-03",
+          "delta_drop_minus_sum": "9.613338064490787728019e-05",
+          "residual_fraction_of_delta_drop": 0.029478698030625763
+        }
+      ],
+      "method": {
+        "seconds": 0.22551168799986954,
+        "T": 6144,
+        "order": 16,
+        "max_analytic_series_remainder": "3.563024943822556985342e-22"
+      },
+      "independent_truncation_check": {
+        "T_factor": 32,
+        "order": 12,
+        "max_difference": "5.017611421297661633556e-18",
+        "analytic_remainder_bound": "4.550981429750928078473e-15",
+        "window_sign_disagreements": 0
+      },
+      "elapsed_seconds": 0.35981530199978806
+    },
+    {
+      "status": "вычислено; diagnostic floating projections, explicit analytic pairing tail",
+      "grh_proved": false,
+      "k": 5,
+      "N": 96,
+      "next_N": 192,
+      "input_sha256": {
+        "level_k05_N96.json": "9e57244dda5b07ab7063783330230315d8a49c50b58ca94df48d43d0b1b6685e",
+        "level_k06_N192.json": "683d1749f749d080288165440eb635a1efe7cf322c25539286403f915b05f684"
+      },
+      "delta_drop": "4.899634087483380499514e-03",
+      "target_mean_from_coefficients": "4.899634087483380465633e-03",
+      "max_structural_zero_raw": "2.516733904964480071094e-17",
+      "window": {
+        "range": [
+          24.0,
+          384
+        ],
+        "odd_squarefree_count": 144,
+        "nonnegative_count": 72,
+        "negative_count": 72,
+        "nonnegative_fraction": 0.5,
+        "total_absolute_mass": "7.810177618988699067327e-02",
+        "negative_absolute_mass": "3.808474498504579551709e-02",
+        "negative_absolute_mass_fraction": 0.48762969093623765,
+        "minimum_nonzero_absolute_pairing": "7.908380206509297250777e-05",
+        "strongest_negative_d": 61,
+        "strongest_negative_signed_pairing": "-1.366085935493692899119e-03"
+      },
+      "truncations": [
+        {
+          "D": 96,
+          "sum_mu_chi4_e": "1.529773138038483120520e-02",
+          "delta_drop_minus_sum": "-1.039809729290145070568e-02",
+          "residual_fraction_of_delta_drop": -2.122219150908526
+        },
+        {
+          "D": 384,
+          "sum_mu_chi4_e": "7.928661608934413098516e-03",
+          "delta_drop_minus_sum": "-3.029027521451032599002e-03",
+          "residual_fraction_of_delta_drop": -0.6182150477704029
+        },
+        {
+          "D": 1536,
+          "sum_mu_chi4_e": "5.196782517135587456796e-03",
+          "delta_drop_minus_sum": "-2.971484296522069572820e-04",
+          "residual_fraction_of_delta_drop": -0.06064706554542577
+        }
+      ],
+      "method": {
+        "seconds": 0.4819891849999749,
+        "T": 12288,
+        "order": 16,
+        "max_analytic_series_remainder": "2.069350076242041074258e-21"
+      },
+      "independent_truncation_check": {
+        "T_factor": 32,
+        "order": 12,
+        "max_difference": "1.420586749108768880381e-17",
+        "analytic_remainder_bound": "2.643906882367091264805e-14",
+        "window_sign_disagreements": 0
+      },
+      "elapsed_seconds": 0.8425636920001125
+    },
+    {
+      "status": "вычислено; diagnostic floating projections, explicit analytic pairing tail",
+      "grh_proved": false,
+      "k": 6,
+      "N": 192,
+      "next_N": 384,
+      "input_sha256": {
+        "level_k06_N192.json": "683d1749f749d080288165440eb635a1efe7cf322c25539286403f915b05f684",
+        "level_k07_N384.json": "8a6c48b42fd713ccf6377ee34d2ee91ebec477d15a5ee0e033b00841fac64fb7"
+      },
+      "delta_drop": "2.760144302857763030749e-03",
+      "target_mean_from_coefficients": "2.760144302857763121382e-03",
+      "max_structural_zero_raw": "1.450383847176371797336e-17",
+      "window": {
+        "range": [
+          48.0,
+          768
+        ],
+        "odd_squarefree_count": 293,
+        "nonnegative_count": 144,
+        "negative_count": 149,
+        "nonnegative_fraction": 0.49146757679180886,
+        "total_absolute_mass": "8.561908298156133882793e-02",
+        "negative_absolute_mass": "4.317282609920358966437e-02",
+        "negative_absolute_mass_fraction": 0.5042430331623752,
+        "minimum_nonzero_absolute_pairing": "1.899337222055907886288e-06",
+        "strongest_negative_d": 73,
+        "strongest_negative_signed_pairing": "-8.928232326664129883884e-04"
+      },
+      "truncations": [
+        {
+          "D": 192,
+          "sum_mu_chi4_e": "6.341925043278392309344e-03",
+          "delta_drop_minus_sum": "-3.581780740420629278595e-03",
+          "residual_fraction_of_delta_drop": -1.2976787977035007
+        },
+        {
+          "D": 768,
+          "sum_mu_chi4_e": "2.537710208226336500935e-03",
+          "delta_drop_minus_sum": "2.224340946314265298144e-04",
+          "residual_fraction_of_delta_drop": 0.0805878498457945
+        },
+        {
+          "D": 3072,
+          "sum_mu_chi4_e": "3.065480517394336269425e-03",
+          "delta_drop_minus_sum": "-3.053362145365732386757e-04",
+          "residual_fraction_of_delta_drop": -0.11062327944971505
+        }
+      ],
+      "method": {
+        "seconds": 1.5975762960001703,
+        "T": 24576,
+        "order": 16,
+        "max_analytic_series_remainder": "2.672369362759994854547e-21"
+      },
+      "independent_truncation_check": {
+        "T_factor": 32,
+        "order": 12,
+        "max_difference": "9.618932618799436347345e-18",
+        "analytic_remainder_bound": "3.413633699405228178014e-14",
+        "window_sign_disagreements": 0
+      },
+      "elapsed_seconds": 2.670141152000042
+    },
+    {
+      "status": "вычислено; diagnostic floating projections, explicit analytic pairing tail",
+      "grh_proved": false,
+      "k": 7,
+      "N": 384,
+      "next_N": 768,
+      "input_sha256": {
+        "level_k07_N384.json": "8a6c48b42fd713ccf6377ee34d2ee91ebec477d15a5ee0e033b00841fac64fb7",
+        "level_k08_N768.json": "8b2f0a25ab808692f46277d7034b4664fad10bf222c86005977a04ebbeb00867"
+      },
+      "delta_drop": "2.426276104032798106545e-03",
+      "target_mean_from_coefficients": "2.426276104032798262399e-03",
+      "max_structural_zero_raw": "3.556424804509475631193e-17",
+      "window": {
+        "range": [
+          96.0,
+          1536
+        ],
+        "odd_squarefree_count": 584,
+        "nonnegative_count": 264,
+        "negative_count": 320,
+        "nonnegative_fraction": 0.4520547945205479,
+        "total_absolute_mass": "3.350616101700035748522e-02",
+        "negative_absolute_mass": "1.746391122241890298446e-02",
+        "negative_absolute_mass_fraction": 0.5212149256239192,
+        "minimum_nonzero_absolute_pairing": "9.468339680413251814990e-08",
+        "strongest_negative_d": 107,
+        "strongest_negative_signed_pairing": "-6.580708180643465360441e-04"
+      },
+      "truncations": [
+        {
+          "D": 384,
+          "sum_mu_chi4_e": "5.183830712310496439024e-03",
+          "delta_drop_minus_sum": "-2.757554608277698332479e-03",
+          "residual_fraction_of_delta_drop": -1.1365378423726265
+        },
+        {
+          "D": 1536,
+          "sum_mu_chi4_e": "2.744615843617078669619e-03",
+          "delta_drop_minus_sum": "-3.183397395842805630733e-04",
+          "residual_fraction_of_delta_drop": -0.13120507557040065
+        },
+        {
+          "D": 6144,
+          "sum_mu_chi4_e": "2.566832856829510395399e-03",
+          "delta_drop_minus_sum": "-1.405567527967122888532e-04",
+          "residual_fraction_of_delta_drop": -0.05793106257077998
+        }
+      ],
+      "method": {
+        "seconds": 5.246239123999885,
+        "T": 49152,
+        "order": 16,
+        "max_analytic_series_remainder": "3.991991440391945272807e-22"
+      },
+      "independent_truncation_check": {
+        "T_factor": 32,
+        "order": 12,
+        "max_difference": "1.315587750873737759444e-18",
+        "analytic_remainder_bound": "5.099886578554166621846e-15",
+        "window_sign_disagreements": 0
+      },
+      "elapsed_seconds": 8.722581228000081
+    },
+    {
+      "status": "вычислено; diagnostic floating projections, explicit analytic pairing tail",
+      "grh_proved": false,
+      "k": 8,
+      "N": 768,
+      "next_N": 1536,
+      "input_sha256": {
+        "level_k08_N768.json": "8b2f0a25ab808692f46277d7034b4664fad10bf222c86005977a04ebbeb00867",
+        "level_k09_N1536.json": "82af72d88473d87c3200723e684548a4bac08b03d22348edfbb35ae273fea7b7"
+      },
+      "delta_drop": "3.075223499956956452542e-03",
+      "target_mean_from_coefficients": "3.075223499956955940934e-03",
+      "max_structural_zero_raw": "2.816763082250357035350e-17",
+      "window": {
+        "range": [
+          192.0,
+          3072
+        ],
+        "odd_squarefree_count": 1168,
+        "nonnegative_count": 588,
+        "negative_count": 580,
+        "nonnegative_fraction": 0.5034246575342466,
+        "total_absolute_mass": "2.345331573516588293590e-01",
+        "negative_absolute_mass": "1.173529895614711913862e-01",
+        "negative_absolute_mass_fraction": 0.5003684378218309,
+        "minimum_nonzero_absolute_pairing": "1.262756933740262000485e-06",
+        "strongest_negative_d": 511,
+        "strongest_negative_signed_pairing": "-5.124611786022123351530e-04"
+      },
+      "truncations": [
+        {
+          "D": 768,
+          "sum_mu_chi4_e": "1.096523450760101183130e-02",
+          "delta_drop_minus_sum": "-7.890011007644055378757e-03",
+          "residual_fraction_of_delta_drop": -2.5656707578341837
+        },
+        {
+          "D": 3072,
+          "sum_mu_chi4_e": "3.647817073183515324186e-03",
+          "delta_drop_minus_sum": "-5.725935732265588716438e-04",
+          "residual_fraction_of_delta_drop": -0.1861957588560875
+        },
+        {
+          "D": 12288,
+          "sum_mu_chi4_e": "3.307128514177082611177e-03",
+          "delta_drop_minus_sum": "-2.319050142201261586354e-04",
+          "residual_fraction_of_delta_drop": -0.07541078371161385
+        }
+      ],
+      "method": {
+        "seconds": 17.4213416340001,
+        "T": 98304,
+        "order": 16,
+        "max_analytic_series_remainder": "7.346150914574076999371e-21"
+      },
+      "independent_truncation_check": {
+        "T_factor": 32,
+        "order": 12,
+        "max_difference": "6.786659583972969164364e-18",
+        "analytic_remainder_bound": "9.385014383765264409658e-14",
+        "window_sign_disagreements": 0
+      },
+      "elapsed_seconds": 29.958620410999856
+    }
+  ]
+}

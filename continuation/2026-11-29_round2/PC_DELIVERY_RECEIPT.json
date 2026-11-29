@@ -1,0 +1,12 @@
+{
+  "assertion_status": "вычислено",
+  "grh_proved": false,
+  "status": "PASSED",
+  "archive": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\continuation\\2026-11-29_round2\\GRH_Chi4_Round2_2026-11-29.zip",
+  "bytes": 5563572,
+  "sha256": "483efa39f803c8ecd7d0ca7dedc61e09d48e5e76f2ae34295f9fe421802914e6",
+  "payload_files_verified": 168,
+  "original_files_checked": 2770,
+  "source_integrity": "PASSED",
+  "delivered_at_utc": "2026-11-28T19:42:24.791400+00:00"
+}

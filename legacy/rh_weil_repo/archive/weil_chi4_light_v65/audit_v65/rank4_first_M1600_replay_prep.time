@@ -1,0 +1,23 @@
+	Command being timed: "timeout 125 python audit_v65/rank4_moments_preopt.py --c 27.7 --sector odd --M 1600 --Z 6400 --tau 3.46e-30 --reuse audit_v65/rank4_27.7_odd_M1600_Z6400_moments.input --KT 48 --L 40 --J 64"
+	User time (seconds): 45.94
+	System time (seconds): 0.31
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:46.14
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 123780
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 33778
+	Voluntary context switches: 16
+	Involuntary context switches: 750
+	Swaps: 0
+	File system inputs: 24
+	File system outputs: 10632
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

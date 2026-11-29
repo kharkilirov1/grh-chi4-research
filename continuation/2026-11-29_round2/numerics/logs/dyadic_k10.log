@@ -1,0 +1,10 @@
+{"phase": "begin", "family": "dyadic", "k": 10, "N": 3072}
+{"phase": "FFT Gram", "N": 3072, "q": 384, "seconds": 0.1287512799990509}
+{"phase": "FFT Gram", "N": 3072, "q": 768, "seconds": 0.31160969299889985}
+{"phase": "FFT Gram", "N": 3072, "q": 1152, "seconds": 0.5856967620002251}
+{"phase": "FFT Gram", "N": 3072, "q": 1536, "seconds": 1.0374759419992188}
+{"phase": "FFT Gram", "N": 3072, "q": 1920, "seconds": 1.6540479209998011}
+{"phase": "FFT Gram", "N": 3072, "q": 2304, "seconds": 2.2566582029994606}
+{"phase": "FFT Gram", "N": 3072, "q": 2688, "seconds": 3.045515333000367}
+{"phase": "FFT Gram", "N": 3072, "q": 3072, "seconds": 3.857546747000015}
+{"phase": "saved", "file": "dyadic/level_k10_N3072.json", "delta": "0.018453975771654244041", "epsilon": "0.052801275734866328108", "eta": "0.021010868646614286402", "seconds": 4.674930548000702}

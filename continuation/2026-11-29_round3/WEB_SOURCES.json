@@ -1,0 +1,10 @@
+{
+  "grh_proved": false,
+  "sources": [
+    {"url":"https://people.mpim-bonn.mpg.de/zagier/files/preprints/Cotangents4arXiv.pdf", "retrieval_ref":"turn807467427view0", "scope":"Lewis–Zagier §2: complete Gram integral and finite cotangent identities; §3 Mellin model"},
+    {"url":"https://personal.math.ubc.ca/~bennett/BeMaObRe-MathComp-2021.pdf", "retrieval_ref":"turn791544176view0", "scope":"BMOR Corollary 1.2 zero count; Lemma 5.6(5.3) Rademacher L-value bound"},
+    {"url":"https://dlmf.nist.gov/25.15", "retrieval_ref":"turn791544176view2", "scope":"Dirichlet L functions, Hurwitz representation and functional equation"},
+    {"url":"https://flintlib.org/doc/acb_dirichlet/index.html", "retrieval_ref":"turn791544176view1", "scope":"Arb/Acb rigorous evaluation of Dirichlet L functions and Hardy Z"},
+    {"url":"https://dms.umontreal.ca/~koukoulo/documents/publications/primes.pdf", "retrieval_ref":"turn883545942search0", "scope":"Koukoulopoulos, Lemma 11.4(a,b), printed p.114: local zero count and logarithmic derivative"}
+  ]
+}

@@ -1,0 +1,11 @@
+# Original binary archives and replay data are carried by the outer tar archive.
+/archive/*.tar.gz
+/archive/surfaced_files/
+/audit_v62/*.input
+/audit_v62/*.input.gz
+/audit_v64/*.input
+/audit_v64/*.input.gz
+/audit_v65/*.input
+/audit_v65/*.input.gz
+__pycache__/
+*.pyc

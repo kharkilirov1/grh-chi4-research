@@ -1,0 +1,30 @@
+# Reproducible runtimes and dependency caches
+.lake/
+.tools/
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+*.pyc
+*.pyo
+*.partial
+pip-*/
+
+# Fresh verification output; historical receipts remain tracked
+verification/latest/
+verification/latest_*/
+verification/ci/
+verification/work/
+
+# Local credentials and temporary transfer payloads
+.env
+.env.*
+!.env.example
+CONTEXT_SEARCH.json
+TEMP_CONTEXT.*
+TEMP_BASELINE.b64
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+desktop.ini

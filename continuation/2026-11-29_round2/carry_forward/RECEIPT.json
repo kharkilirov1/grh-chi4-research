@@ -1,0 +1,47 @@
+{
+  "assertion_status": "вычислено",
+  "grh_proved": false,
+  "task": 5,
+  "status": "ALREADY_COMPLETED_PREVIOUS_ROUND",
+  "copies": [
+    {
+      "source": "continuation/2026-11-28_qwen_validation/independent/comparison.json",
+      "copy": "carry_forward/independent/comparison.json",
+      "bytes": 10089,
+      "sha256": "cfddad5eddcd7720ff9b0f37f58ac84777da5bf5c838448e7ce137b4c34c2551"
+    },
+    {
+      "source": "continuation/2026-11-28_qwen_validation/independent/RESULTS.md",
+      "copy": "carry_forward/independent/RESULTS.md",
+      "bytes": 6777,
+      "sha256": "a21e28074fd2b1f5ab8e50cac607bd2aec0a897172f50e3cc6f0c4ff3ae0347c"
+    },
+    {
+      "source": "continuation/2026-11-28_qwen_validation/audit/UNIFORM_GRID_DISCRETIZATION_AUDIT.json",
+      "copy": "carry_forward/audit/UNIFORM_GRID_DISCRETIZATION_AUDIT.json",
+      "bytes": 60129,
+      "sha256": "7dd842a47fd9cb247e4d15ae13f095c72f06d498b8224275271ad64efff92ad3"
+    },
+    {
+      "source": "continuation/2026-11-28_qwen_validation/audit/UNIFORM_GRID_DISCRETIZATION_AUDIT.md",
+      "copy": "carry_forward/audit/UNIFORM_GRID_DISCRETIZATION_AUDIT.md",
+      "bytes": 73230,
+      "sha256": "ce8ced52cf80eb568a909bd5182b47911e268697949da3c109a7342ed6a7b7fd"
+    },
+    {
+      "source": "continuation/2026-11-28_qwen_validation/audit/UNIFORM_GRID_NUMERIC_CHECKS.json",
+      "copy": "carry_forward/audit/UNIFORM_GRID_NUMERIC_CHECKS.json",
+      "bytes": 4677,
+      "sha256": "88647a0fba487c1ba11e1096bdf07518f6e40d45fb80385afdd098c3519b8b6d"
+    }
+  ],
+  "source_high_k13_sha256": "9176ac03575d3876a92a92dd14d4c42456cc118327b3c5dfe2a1feff72653cdd",
+  "audit_counts": {
+    "верен": 50,
+    "пробел": 13,
+    "ошибка": 15
+  },
+  "maximum_absolute_state_difference": 3.048724e-15,
+  "maximum_absolute_gamma_difference": 4.097126438728884e-14,
+  "scope": "Existing completed independent computations and step-by-step audit are carried forward without changing the original files."
+}

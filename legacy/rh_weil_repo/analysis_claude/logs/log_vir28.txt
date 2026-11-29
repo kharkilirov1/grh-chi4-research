@@ -1,0 +1,10 @@
+c=28 v0 (even ground): I_arch=0.65450347  2*sum c_n log n g'(log n)=0.65450347  I_arch-PV=1.46e-31  (f(a)^2=4.25e-33)
+     prime echo terms: n=3:0.796  n=5:-0.153  n=7:0.0125  n=9:-0.000324  n=11:2.37e-5  n=13:-6.29e-7  n=17:-1.52e-10  n=19:1.21e-12  n=23:8.83e-18  n=25:-1.68e-21  n=27:1.16e-26
+     R=1: m(R)=0.6929  virial bound mass(>R) <= |PV|/m(R) = 0.9445   actual mass(>R)=0.5694
+     R=2: m(R)=0.9864  virial bound mass(>R) <= |PV|/m(R) = 0.6635   actual mass(>R)=0.2498
+     R=3: m(R)=1.007  virial bound mass(>R) <= |PV|/m(R) = 0.6498   actual mass(>R)=0.07795
+c=28 u0 (odd ground): I_arch=0.95655366  2*sum c_n log n g'(log n)=0.95655366  I_arch-PV=1.28e-27  (f(a)^2=4.16e-29)
+     prime echo terms: n=3:-0.225  n=5:1.54  n=7:-0.381  n=9:0.021  n=11:-0.00278  n=13:0.000122  n=17:6.97e-8  n=19:-8.26e-10  n=23:-1.36e-14  n=25:4.08e-18  n=27:-5.1e-23
+     R=1: m(R)=0.6929  virial bound mass(>R) <= |PV|/m(R) = 1.38   actual mass(>R)=0.9529
+     R=2: m(R)=0.9864  virial bound mass(>R) <= |PV|/m(R) = 0.9698   actual mass(>R)=0.7104
+     R=3: m(R)=1.007  virial bound mass(>R) <= |PV|/m(R) = 0.9497   actual mass(>R)=0.3577

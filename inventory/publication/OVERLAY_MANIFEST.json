@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "timestamp_utc": "2026-11-29T06:01:08.441322+00:00",
+  "grh_proved": false,
+  "scope": "Publication documentation and verification tooling; no historical source changes",
+  "payload_sha256": "4e037101d8958f79c6a0d54f5c2600b5b450ed1309c800dcb544049cbf7990e9",
+  "files": [
+    {
+      "path": ".editorconfig",
+      "bytes": 198,
+      "sha256": "87f2976a675ed1dea1af7c2b8b48a1934c067921721b0c4bdf52cfe81730b3d3",
+      "previous_sha256": null
+    },
+    {
+      "path": ".gitattributes",
+      "bytes": 321,
+      "sha256": "38a70e81b2741e7218c01601b4aeeaffceaeb1c8b891e01f75fcf927eb8529d2",
+      "previous_sha256": "616f5977ce04351bd9b04c4af1b2b7db9d0fc0efe2edfad139d3319919eedd14"
+    },
+    {
+      "path": ".github/CODEOWNERS",
+      "bytes": 71,
+      "sha256": "d4c859e08e8ffea77e11ab87e0b2ac36685867bb32d0d2aab1dc5f2115fc4752",
+      "previous_sha256": null
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "bytes": 517,
+      "sha256": "a4b5816f6d0da7c7d27ac8bb272247b2729be649788ece832c669a77d0e49945",
+      "previous_sha256": null
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/incorrect_claim.yml",
+      "bytes": 1205,
+      "sha256": "e4a35d6309dcac49e07891bf6a4b2d6b7b6f8e68684a39e008b70214ebb7b66b",
+      "previous_sha256": null
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/research_task.yml",
+      "bytes": 1866,
+      "sha256": "f768de13f1fa63b4770b9311ae10c59be782e3c3e4dea6513447d35f9fe2821d",
+      "previous_sha256": null
+    },
+    {
+      "path": ".github/dependabot.yml",
+      "bytes": 201,
+      "sha256": "a4256cbeb27127a5b2488851984ad77038bdf0b74576e4efc58fa818ebdfb3aa",
+      "previous_sha256": null
+    },
+    {
+      "path": ".github/pull_request_template.md",
+      "bytes": 904,
+      "sha256": "7dbc12c07c173fd14ccdaa215dc912e5ce46770855d7a470af84259e7fb0ae93",
+      "previous_sha256": null
+    },
+    {
+      "path": ".github/workflows/verify.yml",
+      "bytes": 5571,
+      "sha256": "b21240ce998ba9cb78901f54e8b034f9a58bb1750d64f744164d7f1e67344ff2",
+      "previous_sha256": null
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 477,
+      "sha256": "56c02f65c728330d594d2ee849497aac6bbb24c3ba7fab23b8a4a4f233fdde75",
+      "previous_sha256": "3af3621f1d69a07b8593092992dca3adb3e4ecf2c36cbeddf8c81c7f21792137"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 1194,
+      "sha256": "c3fd327982a2a4b27b8d699eb4137f5912d4498aa716c06023a4ee40646fc966",
+      "previous_sha256": null
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 874,
+      "sha256": "4701055684d12286633acaccd04ae1ef3250b04f82e55898255a55e5d8ffddc7",
+      "previous_sha256": null
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 5756,
+      "sha256": "731812ac369db0bab839d5977787de35ca94a387a3c08d68541f1c903cba362d",
+      "previous_sha256": null
+    },
+    {
+      "path": "README.en.md",
+      "bytes": 5102,
+      "sha256": "4aa8f4d8361cfb062c13902305b9ab96a18eae224bafc46306c7af5d7401dff0",
+      "previous_sha256": null
+    },
+    {
+      "path": "README.md",
+      "bytes": 9636,
+      "sha256": "4b9b50de5148538e5333db72a006f2f6e02a19b5ba278fb60fb077bc74baea9c",
+      "previous_sha256": "7f22c5af35a9678be9c577e87ed644a4a7d52c85ff576c90061475bbee005c5f"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 10239,
+      "sha256": "ed46d385d91a2c7e80bcef638af2d4d976b4860a7f584afdf646af6197952268",
+      "previous_sha256": "edf3df96c88776195a3121b0fc3d45e48a45071937cf65625ac91de6ab304981"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 3210,
+      "sha256": "d36ca528b04a9d013cbc3b541309c99d59e01f30087ec24b016a1a3d8cad0679",
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/PUBLISHING.md",
+      "bytes": 3312,
+      "sha256": "aa20b11e2d502002a84314e85c51ee897d94bd058a4cea59b42a21edb4feb211",
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/RESEARCH_STATUS.md",
+      "bytes": 12258,
+      "sha256": "19ac8de6c842df254eaa636753fe88200570d209fe6601408950c3a5001d8f8b",
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/ROADMAP.md",
+      "bytes": 7602,
+      "sha256": "8d2a70c74f5928ae8436988e532bc4c4a9833a6b3113e99096b125a9df89b1ff",
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/assets/research-banner.svg",
+      "bytes": 1939,
+      "sha256": "3dd2e55b7d529c91aff76ff42b750701b000e2cec634cc32c10a6f248e39dccb",
+      "previous_sha256": null
+    },
+    {
+      "path": "licenses/Apache-2.0-grh-lean.txt",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "previous_sha256": null
+    },
+    {
+      "path": "licenses/NOTICE-grh-compact.txt",
+      "bytes": 1393,
+      "sha256": "146f6416635b279d0d75ca9c74d54d43b7d96aa296a6c803463294e5d7868a67",
+      "previous_sha256": null
+    },
+    {
+      "path": "licenses/NOTICE-grh.txt",
+      "bytes": 1200,
+      "sha256": "addbc1704aa68328c99cae493118f6f18d8f3b83af8facdb9f150dce81e1a65c",
+      "previous_sha256": null
+    },
+    {
+      "path": "licenses/grh-lean-provenance.json",
+      "bytes": 1938,
+      "sha256": "756d4cc3493635e279e5a3cfbae386b9e152b1465331e2547bbce3c354d54470",
+      "previous_sha256": null
+    },
+    {
+      "path": "scripts/audit_publication.py",
+      "bytes": 6631,
+      "sha256": "086d3c0457a1889fd6318d35a1dee5518069a51eeda0fe0b650ad0e13309f90f",
+      "previous_sha256": "086d3c0457a1889fd6318d35a1dee5518069a51eeda0fe0b650ad0e13309f90f"
+    },
+    {
+      "path": "scripts/verify_continuation.py",
+      "bytes": 13548,
+      "sha256": "5d27d559f30ba461dfc5728eb6ae799e4d818aa3e3fe9e098739a1382dc3b515",
+      "previous_sha256": "5d27d559f30ba461dfc5728eb6ae799e4d818aa3e3fe9e098739a1382dc3b515"
+    }
+  ]
+}

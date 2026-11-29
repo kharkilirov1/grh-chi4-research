@@ -1,0 +1,15 @@
+{
+  "status": "PASSED",
+  "grh_proved": false,
+  "formal_status": "18 theorems compiled and separately audited on Windows Lean 4.19.0",
+  "blocking_loss": "PROVED for actual nested orthogonal projections, with all zero cases",
+  "step_bound_limit": "PROVED with delta_infinity retained",
+  "abstract_step_bound_implies_delta_le_epsilon_over_kappa_squared": "REFUTED by a nondegenerate scalar counterexample; genuine Hilbert realization proved in the mathematical note",
+  "hilbert_realization_formalized": false,
+  "concrete_chi4_chi12_implication_refuted": false,
+  "mellin_zero_inclusion": "Paper argument only, conditional on actual epsilon convergence; no exclusion of common off-critical zeros",
+  "original_sources_modified": false,
+  "original_audit_or_registry_modified": false,
+  "receipt": "receipt.json",
+  "mathematical_audit": "MATHEMATICAL_AUDIT_RU.md"
+}

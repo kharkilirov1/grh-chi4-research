@@ -1,0 +1,118 @@
+{
+  "status": "PASSED",
+  "grh_proved": false,
+  "checked_at_utc": "2026-11-28T19:28:46.347057+00:00",
+  "lean_version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "mathlib_revision": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "dependency_project": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\lean",
+  "lean_bin": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\.tools\\lean-4.19.0-windows\\bin",
+  "source_sha256": "dbdbf9478d04aea78d87275fc4d53b890ad747bb44c0ddbd758db843a8df1852",
+  "audit_sha256": "77d8300d6baad42309f70aef38fb12c9d5654a170df1acf1441a3a38c6a68310",
+  "compile_command": [
+    "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\.tools\\lean-4.19.0-windows\\bin\\lean.exe",
+    "--root=C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\continuation\\2026-11-29_round2\\lean_geometry",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "-o",
+    "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\continuation\\2026-11-29_round2\\lean_geometry\\BlockProjectionGeometry.olean",
+    "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\continuation\\2026-11-29_round2\\lean_geometry\\BlockProjectionGeometry.lean"
+  ],
+  "compile_returncode": 0,
+  "audit_command": [
+    "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\.tools\\lean-4.19.0-windows\\bin\\lean.exe",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\continuation\\2026-11-29_round2\\lean_geometry\\AuditGeometry.lean"
+  ],
+  "audit_returncode": 0,
+  "exported_theorems": [
+    "GRHChi4.Round2.projection_pairing_sq_le_drop",
+    "GRHChi4.Round2.projection_drop_of_star",
+    "GRHChi4.Round2.nested_projection_drop_of_star",
+    "GRHChi4.Round2.target_pairing_eq_residual_pairing",
+    "GRHChi4.Round2.nested_projection_drop_of_target_star",
+    "GRHChi4.Round2.projection_energy_antitone",
+    "GRHChi4.Round2.coefficient_le_log_drop",
+    "GRHChi4.Round2.block_sum_le_log_terminal",
+    "GRHChi4.Round2.block_sum_le_log_positive_lower",
+    "GRHChi4.Round2.block_coefficients_summable_and_tsum_le",
+    "GRHChi4.Round2.block_coefficients_summable_of_positive_limit",
+    "GRHChi4.Round2.nested_projection_block_log_budget",
+    "GRHChi4.Round2.nested_projection_target_block_budget_of_positive_limit",
+    "GRHChi4.Round2.zero_direction_counterexample",
+    "GRHChi4.Round2.real_log_zero_denominator"
+  ],
+  "axiom_audit": [
+    [
+      "GRHChi4.Round2.projection_pairing_sq_le_drop",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round2.projection_drop_of_star",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round2.nested_projection_drop_of_star",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round2.target_pairing_eq_residual_pairing",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round2.nested_projection_drop_of_target_star",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round2.projection_energy_antitone",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round2.coefficient_le_log_drop",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round2.block_sum_le_log_terminal",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round2.block_sum_le_log_positive_lower",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round2.block_coefficients_summable_and_tsum_le",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round2.block_coefficients_summable_of_positive_limit",
+      "propext,\n Classical.choice,\n Quot.sound"
+    ],
+    [
+      "GRHChi4.Round2.nested_projection_block_log_budget",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round2.nested_projection_target_block_budget_of_positive_limit",
+      "propext,\n Classical.choice,\n Quot.sound"
+    ],
+    [
+      "GRHChi4.Round2.zero_direction_counterexample",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round2.real_log_zero_denominator",
+      "propext, Classical.choice, Quot.sound"
+    ]
+  ],
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "readonly_import_sha256": {
+    "RelativeGain": "3afc4bab159141b27daa9938bacea1a0139e9cab255cf5005c5e2550eb3638f4",
+    "ProjectionGain": "7b25991c4b1d6626af3a384394b5d7a7591e12c7aa682c7be4d1d68778ccb62a",
+    "NestedProjection": "0a0ecf87cba478f8d9076f3723a78080da1a00e0371f11b865706b1b3630e2a4"
+  },
+  "scope": "Conditional real Hilbert projection blocks with exact target pairing and positive-floor/positive-limit logarithmic budgets; no arithmetic star bound or GRH proof"
+}

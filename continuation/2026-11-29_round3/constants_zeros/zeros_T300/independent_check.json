@@ -1,0 +1,20 @@
+{
+  "status": "PASSED",
+  "grh_proved": false,
+  "height": 300,
+  "bits": 160,
+  "contour_segments": 3743,
+  "independent_contour_segments_after_refinement": 3755,
+  "mirrored_left_via_functional_equation": false,
+  "positive_zero_count": 203,
+  "winding": "[203.00000000000000000000000000000000000000000 +/- 3.56e-42]",
+  "functional_equation_shortcut_winding": "[203.0000000000000000000000000000000000000000000 +/- 8.96e-44]",
+  "direct_and_shortcut_crosscheck_applicable": true,
+  "direct_and_shortcut_count_agree": true,
+  "minimum_image_modulus_lower_rational": "933289379048657375054583702643808283867240857599/374144419156711147060143317175368453031918731001856",
+  "finite_B1H_recomputed": "[0.16353982611238798793966 +/- 6.33e-24]",
+  "scope": "Stored segments tile the certified oriented rectangle sides; each image excludes zero; the left side, if omitted, is transferred by the functional equation with analytic log-Gamma; winding gives count; all stored disjoint rational brackets have opposite Hardy-Z signs. Same Arb backend, separate verification code.",
+  "analytic_bottom_edge_premise": "beta(s)>0 for real -1<s<infinity, proved in the accompanying report by paired series and the functional equation.",
+  "source_sha256": "1ff89f546d13ca4c7e76148fae41fc0da188674cdd76f93efc383cf72d4e46d6",
+  "elapsed_seconds": 3.829809839000063
+}

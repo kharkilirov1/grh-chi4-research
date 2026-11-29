@@ -1,0 +1,29 @@
+make: Entering directory '/mnt/data/weil_chi4_project/cert_engine'
+gcc -O3 -Wall -Wextra -Wno-unused-result -o displacement_iv displacement_iv.c -lgmp
+In file included from displacement_iv.c:13:
+rank4_far.h: In function 'moment_row':
+rank4_far.h:29:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   29 |   if(iv_div_pos_b(&fac,&rpow,&den,prec,&sc))exit(2);idiv(&fac,Z);idiv(&fac,2UL*K+1);
+      |   ^~
+rank4_far.h:29:53: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   29 |   if(iv_div_pos_b(&fac,&rpow,&den,prec,&sc))exit(2);idiv(&fac,Z);idiv(&fac,2UL*K+1);
+      |                                                     ^~~~
+rank4_far.h:37:2: warning: this 'for' clause does not guard... [-Wmisleading-indentation]
+   37 |  for(int i=0;i<6;i++)iv_clear(poly+i);for(size_t i=0;i<sizeof(vv)/sizeof(vv[0]);i++)iv_clear(vv[i]);
+      |  ^~~
+rank4_far.h:37:39: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'for'
+   37 |  for(int i=0;i<6;i++)iv_clear(poly+i);for(size_t i=0;i<sizeof(vv)/sizeof(vv[0]);i++)iv_clear(vv[i]);
+      |                                       ^~~
+displacement_iv.c: In function 'main':
+displacement_iv.c:182:4: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  182 |    if(R)free_iv(mom,4*(size_t)R);iv_clear(&us);iv_clear(&vs);
+      |    ^~
+displacement_iv.c:182:34: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  182 |    if(R)free_iv(mom,4*(size_t)R);iv_clear(&us);iv_clear(&vs);
+      |                                  ^~~~~~~~
+In file included from displacement_iv.c:8:
+residual_iv.c: At top level:
+residual_iv.c:32:12: warning: 'residual_original_main' defined but not used [-Wunused-function]
+   32 | static int residual_original_main(int argc,char **argv){
+      |            ^~~~~~~~~~~~~~~~~~~~~~
+make: Leaving directory '/mnt/data/weil_chi4_project/cert_engine'

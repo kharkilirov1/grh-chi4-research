@@ -1,0 +1,7 @@
+{
+  "all_checks_passed": true,
+  "exact_cells": 120,
+  "J_upper": "[0.09612495588082523632287842448805734757415795842 +/- 7.05e-48]",
+  "D_upper": "[0.1748993596312345079161175857236585275313120157 +/- 4.30e-47]",
+  "output": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\verification\\qwen_validation_20261128_windows\\numerical_work\\spectral\\verified_push.json"
+}

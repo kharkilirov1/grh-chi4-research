@@ -1,0 +1,18 @@
+COMMAND ['init']
+Initialized empty Git repository in C:/Users/Kharki/Desktop/GRH_Chi4_Research/continuation/2026-11-28/pc_dependencies/staging/aesop/.git/
+
+COMMAND ['remote', 'add', 'origin', 'https://github.com/leanprover-community/aesop']
+
+COMMAND ['fetch', '--depth=1', '--no-tags', 'origin', '5d50b08dedd7d69b3d9b3176e0d58a23af228884']
+From https://github.com/leanprover-community/aesop
+ * branch            5d50b08dedd7d69b3d9b3176e0d58a23af228884 -> FETCH_HEAD
+
+COMMAND ['checkout', '--detach', '5d50b08dedd7d69b3d9b3176e0d58a23af228884']
+HEAD is now at 5d50b08 chore: bump toolchain to v4.19.0 (#217)
+
+COMMAND ['rev-parse', 'HEAD']
+5d50b08dedd7d69b3d9b3176e0d58a23af228884
+
+COMMAND ['rev-parse', '--is-shallow-repository']
+true
+

@@ -1,0 +1,143 @@
+{
+  "status": "PASSED",
+  "assertion_status": "доказано",
+  "grh_proved": false,
+  "platform": "linux",
+  "checked_at_utc": "2026-11-28T19:28:26.283330+00:00",
+  "lean_version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "mathlib_revision": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "dependency_project": "/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/lean",
+  "lean_bin": "/workspace/scratch/bb8c6d6944ab/.tools/lean-4.19.0-linux/bin",
+  "source_sha256": {
+    "ArithmeticConvolution.lean": "cd4eb236c355fd324dae48c4a0a29b759b584fc3741197109c3c309642cf8449",
+    "AuditArithmetic.lean": "45ca8cc81c23b4a1bcaa51fdfd580c8fe9a547ec52035b68aa1fcff62e47a6a1"
+  },
+  "readonly_mathlib_arithmetic_source_sha256": "37b28177238257b094e50e8deb17e3583df63a2122421caa853f68e399588e78",
+  "checker_sha256": "49ccdde03ee4cf95511e4bfe9cf239f5a001068f78ff2c4bc3f7dd4025c8692e",
+  "source_unchanged_during_check": true,
+  "source_forbidden_matches": {
+    "\\bsorry\\b": [],
+    "\\badmit\\b": [],
+    "\\bnative_decide\\b": [],
+    "^\\s*axiom\\s": []
+  },
+  "checks": {
+    "build": {
+      "command": [
+        "/workspace/scratch/bb8c6d6944ab/.tools/lean-4.19.0-linux/bin/lean",
+        "--root=/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/continuation/2026-11-29_round2/arithmetic",
+        "-j",
+        "1",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        "/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/continuation/2026-11-29_round2/arithmetic/verification/linux/ArithmeticConvolution.olean",
+        "/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/continuation/2026-11-29_round2/arithmetic/ArithmeticConvolution.lean"
+      ],
+      "returncode": 0,
+      "log": "lean_build.log",
+      "observed_peak_rss_kb": 1504332,
+      "linux_rss_monitor_limit_mib": 2048,
+      "memory_limit_exceeded": false
+    },
+    "axioms": {
+      "command": [
+        "/workspace/scratch/bb8c6d6944ab/.tools/lean-4.19.0-linux/bin/lean",
+        "--root=/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/continuation/2026-11-29_round2/arithmetic",
+        "-j",
+        "1",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/continuation/2026-11-29_round2/arithmetic/AuditArithmetic.lean"
+      ],
+      "returncode": 0,
+      "log": "lean_axioms.log",
+      "observed_peak_rss_kb": 1434476,
+      "linux_rss_monitor_limit_mib": 2048,
+      "memory_limit_exceeded": false
+    }
+  },
+  "exported_theorems": [
+    "GRHChi4.Round2.chiFour_mul",
+    "GRHChi4.Round2.chiThree_mul",
+    "GRHChi4.Round2.chiFour_isMultiplicative",
+    "GRHChi4.Round2.chiThree_isMultiplicative",
+    "GRHChi4.Round2.chiTwelve_isMultiplicative",
+    "GRHChi4.Round2.chiTwelve_residue_formula",
+    "GRHChi4.Round2.quotientCoefficient_isMultiplicative",
+    "GRHChi4.Round2.quotientCoefficient_squarefree",
+    "GRHChi4.Round2.arithmeticCoefficient_isMultiplicative",
+    "GRHChi4.Round2.arithmeticCoefficient_squarefree",
+    "GRHChi4.Round2.moebius_twentyFive",
+    "GRHChi4.Round2.arithmeticCoefficient_twentyFive",
+    "GRHChi4.Round2.arithmeticCoefficient_twentyFive_ne_unrestricted_product"
+  ],
+  "theorem_count": 13,
+  "axiom_dependencies": {
+    "GRHChi4.Round2.chiFour_mul": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHChi4.Round2.chiThree_mul": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHChi4.Round2.chiFour_isMultiplicative": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHChi4.Round2.chiThree_isMultiplicative": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHChi4.Round2.chiTwelve_isMultiplicative": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHChi4.Round2.chiTwelve_residue_formula": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHChi4.Round2.quotientCoefficient_isMultiplicative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHChi4.Round2.quotientCoefficient_squarefree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHChi4.Round2.arithmeticCoefficient_isMultiplicative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHChi4.Round2.arithmeticCoefficient_squarefree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHChi4.Round2.moebius_twentyFive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHChi4.Round2.arithmeticCoefficient_twentyFive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHChi4.Round2.arithmeticCoefficient_twentyFive_ne_unrestricted_product": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "scope": "Concrete integer characters chi4, chi3, chi12; actual Dirichlet convolution; multiplicativity; squarefree product formula; exact a(25)=2 and failure of unrestricted formula. No analytic convergence, projector estimate, or GRH proof."
+}

@@ -1,0 +1,3 @@
+COMMAND ['C:\\Program Files\\Git\\mingw64\\bin\\git.exe', '-c', 'core.autocrlf=false', 'fetch', '--depth=1', 'origin', 'tag', 'v0.0.57']
+From https://github.com/leanprover-community/ProofWidgets4
+ * [new tag]         v0.0.57    -> v0.0.57

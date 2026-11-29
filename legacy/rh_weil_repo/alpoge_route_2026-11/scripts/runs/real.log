@@ -1,0 +1,6 @@
+[c=14] integer-interval components ready in 36.0s
+[c=14] integer prefix Gram ready in 49.1s
+[c=14] tail bound ready in 52.9s, running flat-int LDL...
+c=14 odd lower lambda0=0.0000000000012: negative=0, positive=180
+c=14 odd lower lambda1=0.000001: negative=1, positive=179
+[c=14] PASS in 55.22s (DIGITS=120)

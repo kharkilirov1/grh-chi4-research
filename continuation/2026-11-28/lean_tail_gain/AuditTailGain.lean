@@ -1,0 +1,12 @@
+import GRHChi4.TailGain
+
+#check GRHChi4.inner_sq_eq_capturedGain_mul_norm_sq
+#print axioms GRHChi4.inner_sq_eq_capturedGain_mul_norm_sq
+#check GRHChi4.finite_relativeGain_inner_sum_bound
+#print axioms GRHChi4.finite_relativeGain_inner_sum_bound
+#check GRHChi4.nested_projection_energy_antitone
+#print axioms GRHChi4.nested_projection_energy_antitone
+#check GRHChi4.nested_projection_tail_gain_bound
+#print axioms GRHChi4.nested_projection_tail_gain_bound
+#check GRHChi4.nested_projection_tail_gain_bound_between
+#print axioms GRHChi4.nested_projection_tail_gain_bound_between

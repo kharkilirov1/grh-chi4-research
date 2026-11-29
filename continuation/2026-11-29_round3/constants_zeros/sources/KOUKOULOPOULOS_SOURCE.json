@@ -1,0 +1,12 @@
+{
+  "url": "https://dms.umontreal.ca/~koukoulo/documents/publications/primes.pdf",
+  "author": "Dimitris Koukoulopoulos",
+  "title": "The Distribution of Prime Numbers",
+  "statement": "Lemma 11.4(a,b)",
+  "printed_page": 114,
+  "pdf_pages": [
+    125
+  ],
+  "pdf_sha256": "1445e107bba9c89db6529aeb4bca3ecf01170fc2854a675f5ca6f288c77ea0a8",
+  "use": "Local zero count and local logarithmic derivative formula; no GRH assumption."
+}

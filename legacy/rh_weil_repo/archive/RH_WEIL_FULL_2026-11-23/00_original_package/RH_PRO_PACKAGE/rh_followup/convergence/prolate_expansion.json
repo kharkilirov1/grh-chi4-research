@@ -1,0 +1,51 @@
+{
+  "operator": "H_eta=-d_y^2+4*y^2+eta*d_y(y^2*d_y)",
+  "eta": "q/(pi*c)",
+  "polynomials": [
+    {
+      "0": "1"
+    },
+    {
+      "2": "5/8",
+      "4": "-1/4"
+    },
+    {
+      "2": "5/64",
+      "4": "59/128",
+      "6": "-9/32",
+      "8": "1/32"
+    },
+    {
+      "2": "35/512",
+      "4": "49/512",
+      "6": "357/1024",
+      "8": "-139/512",
+      "10": "13/256",
+      "12": "-1/384"
+    }
+  ],
+  "energies": [
+    "6",
+    "-7/4",
+    "-15/32",
+    "-105/256"
+  ],
+  "formal_log_mellin_nonconstant": [
+    {
+      "2": "1/16"
+    },
+    {
+      "2": "7/256"
+    },
+    {
+      "2": "151/6144",
+      "4": "1/3072"
+    }
+  ],
+  "polynomial_residuals_exactly_zero": [
+    true,
+    true,
+    true
+  ],
+  "scope": "Formal local quasimode expansion; no remainder bound, boundary analysis, or identification with the Weil minimizer is asserted."
+}

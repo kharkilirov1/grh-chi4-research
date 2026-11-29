@@ -1,0 +1,6 @@
+c=14 N=40: R0>0:True R1>0:True  theta_signed=0.004168  theta_abs=0.004169  #neg R_n=5/21  min R_n/R_1=-243.0
+c=14 N=60: R0>0:True R1>0:True  theta_signed=0.002243  theta_abs=0.002245  #neg R_n=10/31  min R_n/R_1=-359.0
+c=14 N=80: R0>0:True R1>0:True  theta_signed=0.002423  theta_abs=0.002427  #neg R_n=13/41  min R_n/R_1=-318.0
+c=14 N=120: R0>0:True R1>0:True  theta_signed=0.002386  theta_abs=0.00239  #neg R_n=19/61  min R_n/R_1=-398.0
+c=14 N=160: R0>0:True R1>0:True  theta_signed=0.002415  theta_abs=0.002416  #neg R_n=23/81  min R_n/R_1=-203.0
+c=14 N=200: R0>0:True R1>0:True  theta_signed=0.002386  theta_abs=0.00239  #neg R_n=27/101  min R_n/R_1=-583.0

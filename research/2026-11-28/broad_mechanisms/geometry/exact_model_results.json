@@ -1,0 +1,150 @@
+{
+  "status": "all exact identities verified; no GRH claim",
+  "skew_model": {
+    "scalar_pencil_determinant": "0",
+    "tensor_witness_determinant": "4",
+    "tensor_witness_rank": 6,
+    "kappa": 3,
+    "elementary_capacity_lower_bound": "4/27",
+    "exact_capacity": 8,
+    "trace_T_at_identity": "6",
+    "lambda_min_from_witness": "4/243",
+    "lambda_min_from_exact_capacity": "8/9",
+    "exact_lambda_min_T_at_identity": 2,
+    "kraus_ranks": [
+      2,
+      2,
+      2
+    ],
+    "sum_image_rank": 3,
+    "tensor_witness": [
+      [
+        "0",
+        "0",
+        "0",
+        "-1",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "-1"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "-1"
+      ],
+      [
+        "-1",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0"
+      ],
+      [
+        "-1",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0"
+      ]
+    ]
+  },
+  "same_moment_common_kernel_model": {
+    "T_at_identity": [
+      [
+        "2",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "2",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "2"
+      ]
+    ],
+    "kraus_ranks": [
+      2,
+      2,
+      2
+    ],
+    "sum_image_rank": 3,
+    "capacity": 0,
+    "degenerating_determinant": "8*t**3"
+  },
+  "arithmetic_theta_model": {
+    "indefinite_pairing_at_1_3": [
+      [
+        "0",
+        "2*log(3)"
+      ],
+      [
+        "2*log(3)",
+        "0"
+      ]
+    ],
+    "pairing_determinant": "-4*log(3)**2",
+    "positive_repair_congruence_checked_to": 16,
+    "coefficient_identity_checked_to": 64
+  },
+  "commuting_and_phase_models": {
+    "distribution_cases_including_jumps": 11592,
+    "mobius_complement_cases": 63,
+    "commuting_blowup_determinant": "-125",
+    "compression_commutator_Frobenius_squared": "2/27"
+  },
+  "number_field_capacity_model": {
+    "field": "Q(sqrt(2))",
+    "integer_restriction_determinant": "-1",
+    "capacities": [
+      "(-1 + sqrt(2))**2",
+      "(1 + sqrt(2))**2"
+    ],
+    "capacity_product": "1"
+  },
+  "local_clearing_gluing_model": {
+    "global_clearer": [
+      [
+        "2",
+        "0"
+      ],
+      [
+        "0",
+        "3"
+      ]
+    ],
+    "local_budget": "log(2)+log(3)=log(6)",
+    "capacity_lower_bound": "1/36",
+    "exact_capacity": "1/9",
+    "anisotropy_clearer_det": "1",
+    "anisotropy_clearer_norm": "8",
+    "anisotropy_capacity": "4",
+    "anisotropy_frame_eigenvalues": [
+      "1/32",
+      "128"
+    ]
+  }
+}

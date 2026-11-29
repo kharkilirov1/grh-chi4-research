@@ -1,0 +1,22 @@
+import GRHChi4.NestedProjection
+
+#check GRHChi4.projectionResidual_sq_le
+#print axioms GRHChi4.projectionResidual_sq_le
+#check GRHChi4.projectionIncrement_mem
+#print axioms GRHChi4.projectionIncrement_mem
+#check GRHChi4.projectionIncrement_mem_orthogonal
+#print axioms GRHChi4.projectionIncrement_mem_orthogonal
+#check GRHChi4.projectionResidual_energy_difference
+#print axioms GRHChi4.projectionResidual_energy_difference
+#check GRHChi4.projectionIncrement_inner_swap
+#print axioms GRHChi4.projectionIncrement_inner_swap
+#check GRHChi4.projectionResidual_inner_difference
+#print axioms GRHChi4.projectionResidual_inner_difference
+#check GRHChi4.relativeGain_nested_projection_formula
+#print axioms GRHChi4.relativeGain_nested_projection_formula
+#check GRHChi4.nested_projection_admissible
+#print axioms GRHChi4.nested_projection_admissible
+#check GRHChi4.nested_projection_energy_step
+#print axioms GRHChi4.nested_projection_energy_step
+#check GRHChi4.nested_residuals_vanish_of_gain_unbounded
+#print axioms GRHChi4.nested_residuals_vanish_of_gain_unbounded

@@ -1,0 +1,346 @@
+{
+  "first_fork_closed": false,
+  "fully_closed": 0,
+  "expected_forks": 15,
+  "rows": [
+    {
+      "from": "25.21",
+      "to": "27.7",
+      "sectors": {
+        "even": {
+          "status": "PASS",
+          "N_cert": 133,
+          "mu_num": 1000278,
+          "mu_den": 1000000,
+          "attempts": [
+            {
+              "file": "residual_27.7_even_K128_opt.json",
+              "status": "FAIL"
+            },
+            {
+              "file": "residual_27.7_even_K512_corr.json",
+              "status": "PASS"
+            },
+            {
+              "file": "residual_27.7_even_K32.json",
+              "status": "FAIL"
+            }
+          ],
+          "selected": "residual_27.7_even_K512_corr.json"
+        },
+        "odd": {
+          "status": "FAIL",
+          "N_cert": 629,
+          "mu_num": 1000811,
+          "mu_den": 1000000,
+          "attempts": [
+            {
+              "file": "residual_27.7_odd_K256_corr.json",
+              "status": "FAIL"
+            },
+            {
+              "file": "residual_27.7_odd_K32.json",
+              "status": "FAIL"
+            }
+          ],
+          "selected": "residual_27.7_odd_K32.json"
+        }
+      },
+      "status": "FAIL"
+    },
+    {
+      "from": "27.7",
+      "to": "28.0",
+      "sectors": {
+        "even": {
+          "status": "NOT_RUN_DEPENDENCY",
+          "N_cert": 138,
+          "mu_num": 1003309,
+          "mu_den": 1000000,
+          "attempts": []
+        },
+        "odd": {
+          "status": "NOT_RUN_DEPENDENCY",
+          "N_cert": 651,
+          "mu_num": 1000737,
+          "mu_den": 1000000,
+          "attempts": []
+        }
+      },
+      "status": "NOT_RUN"
+    },
+    {
+      "from": "28.0",
+      "to": "30.3",
+      "sectors": {
+        "even": {
+          "status": "NOT_RUN_DEPENDENCY",
+          "N_cert": 180,
+          "mu_num": 1002371,
+          "mu_den": 1000000,
+          "attempts": []
+        },
+        "odd": {
+          "status": "NOT_RUN_DEPENDENCY",
+          "N_cert": 853,
+          "mu_num": 1000784,
+          "mu_den": 1000000,
+          "attempts": []
+        }
+      },
+      "status": "NOT_RUN"
+    },
+    {
+      "from": "30.3",
+      "to": "32.6",
+      "sectors": {
+        "even": {
+          "status": "NOT_RUN_DEPENDENCY",
+          "N_cert": 238,
+          "mu_num": 1000377,
+          "mu_den": 1000000,
+          "attempts": []
+        },
+        "odd": {
+          "status": "NOT_RUN_BUDGET",
+          "N_cert": 1133,
+          "mu_num": 1000353,
+          "mu_den": 1000000,
+          "attempts": []
+        }
+      },
+      "status": "NOT_RUN"
+    },
+    {
+      "from": "32.6",
+      "to": "35.0",
+      "sectors": {
+        "even": {
+          "status": "NOT_RUN_DEPENDENCY",
+          "N_cert": 308,
+          "mu_num": 1001109,
+          "mu_den": 1000000,
+          "attempts": []
+        },
+        "odd": {
+          "status": "NOT_RUN_BUDGET",
+          "N_cert": 1468,
+          "mu_num": 1000120,
+          "mu_den": 1000000,
+          "attempts": []
+        }
+      },
+      "status": "NOT_RUN"
+    },
+    {
+      "from": "35.0",
+      "to": "37.3",
+      "sectors": {
+        "even": {
+          "status": "NOT_RUN_DEPENDENCY",
+          "N_cert": 386,
+          "mu_num": 1000693,
+          "mu_den": 1000000,
+          "attempts": []
+        },
+        "odd": {
+          "status": "NOT_RUN_BUDGET",
+          "N_cert": 1844,
+          "mu_num": 1000478,
+          "mu_den": 1000000,
+          "attempts": []
+        }
+      },
+      "status": "NOT_RUN"
+    },
+    {
+      "from": "37.3",
+      "to": "39.6",
+      "sectors": {
+        "even": {
+          "status": "NOT_RUN_DEPENDENCY",
+          "N_cert": 484,
+          "mu_num": 1000825,
+          "mu_den": 1000000,
+          "attempts": []
+        },
+        "odd": {
+          "status": "NOT_RUN_BUDGET",
+          "N_cert": 2314,
+          "mu_num": 1000147,
+          "mu_den": 1000000,
+          "attempts": []
+        }
+      },
+      "status": "NOT_RUN"
+    },
+    {
+      "from": "39.6",
+      "to": "42.0",
+      "sectors": {
+        "even": {
+          "status": "NOT_RUN_DEPENDENCY",
+          "N_cert": 607,
+          "mu_num": 1001357,
+          "mu_den": 1000000,
+          "attempts": []
+        },
+        "odd": {
+          "status": "NOT_RUN_BUDGET",
+          "N_cert": 2904,
+          "mu_num": 1000320,
+          "mu_den": 1000000,
+          "attempts": []
+        }
+      },
+      "status": "NOT_RUN"
+    },
+    {
+      "from": "42.0",
+      "to": "44.7",
+      "sectors": {
+        "even": {
+          "status": "NOT_RUN_DEPENDENCY",
+          "N_cert": 791,
+          "mu_num": 1000375,
+          "mu_den": 1000000,
+          "attempts": []
+        },
+        "odd": {
+          "status": "NOT_RUN_BUDGET",
+          "N_cert": 3791,
+          "mu_num": 1000144,
+          "mu_den": 1000000,
+          "attempts": []
+        }
+      },
+      "status": "NOT_RUN"
+    },
+    {
+      "from": "44.7",
+      "to": "47.4",
+      "sectors": {
+        "even": {
+          "status": "NOT_RUN_BUDGET",
+          "N_cert": 1012,
+          "mu_num": 1000209,
+          "mu_den": 1000000,
+          "attempts": []
+        },
+        "odd": {
+          "status": "NOT_RUN_BUDGET",
+          "N_cert": 4854,
+          "mu_num": 1000055,
+          "mu_den": 1000000,
+          "attempts": []
+        }
+      },
+      "status": "NOT_RUN"
+    },
+    {
+      "from": "47.4",
+      "to": "50.1",
+      "sectors": {
+        "even": {
+          "status": "NOT_RUN_BUDGET",
+          "N_cert": 1301,
+          "mu_num": 1000239,
+          "mu_den": 1000000,
+          "attempts": []
+        },
+        "odd": {
+          "status": "NOT_RUN_BUDGET",
+          "N_cert": 6244,
+          "mu_num": 1000119,
+          "mu_den": 1000000,
+          "attempts": []
+        }
+      },
+      "status": "NOT_RUN"
+    },
+    {
+      "from": "50.1",
+      "to": "52.8",
+      "sectors": {
+        "even": {
+          "status": "NOT_RUN_BUDGET",
+          "N_cert": 1638,
+          "mu_num": 1000419,
+          "mu_den": 1000000,
+          "attempts": []
+        },
+        "odd": {
+          "status": "NOT_RUN_BUDGET",
+          "N_cert": 7863,
+          "mu_num": 1000080,
+          "mu_den": 1000000,
+          "attempts": []
+        }
+      },
+      "status": "NOT_RUN"
+    },
+    {
+      "from": "52.8",
+      "to": "55.5",
+      "sectors": {
+        "even": {
+          "status": "NOT_RUN_BUDGET",
+          "N_cert": 2068,
+          "mu_num": 1000361,
+          "mu_den": 1000000,
+          "attempts": []
+        },
+        "odd": {
+          "status": "NOT_RUN_BUDGET",
+          "N_cert": 9931,
+          "mu_num": 1000062,
+          "mu_den": 1000000,
+          "attempts": []
+        }
+      },
+      "status": "NOT_RUN"
+    },
+    {
+      "from": "55.5",
+      "to": "58.2",
+      "sectors": {
+        "even": {
+          "status": "NOT_RUN_BUDGET",
+          "N_cert": 2553,
+          "mu_num": 1000001,
+          "mu_den": 1000000,
+          "attempts": []
+        },
+        "odd": {
+          "status": "NOT_RUN_BUDGET",
+          "N_cert": 12267,
+          "mu_num": 1000013,
+          "mu_den": 1000000,
+          "attempts": []
+        }
+      },
+      "status": "NOT_RUN"
+    },
+    {
+      "from": "58.2",
+      "to": "61.0",
+      "sectors": {
+        "even": {
+          "status": "NOT_RUN_BUDGET",
+          "N_cert": 3169,
+          "mu_num": 1000277,
+          "mu_den": 1000000,
+          "attempts": []
+        },
+        "odd": {
+          "status": "NOT_RUN_BUDGET",
+          "N_cert": 15226,
+          "mu_num": 1000019,
+          "mu_den": 1000000,
+          "attempts": []
+        }
+      },
+      "status": "NOT_RUN"
+    }
+  ]
+}

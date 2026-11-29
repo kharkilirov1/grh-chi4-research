@@ -1,0 +1,138 @@
+name: Verify research artifacts
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      zero_certificates:
+        description: Recheck the stored finite zero certificates at T=300 and T=3000
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+env:
+  PYTHONUTF8: '1'
+  PYTHONDONTWRITEBYTECODE: '1'
+  LEAN_NUM_THREADS: '2'
+  MATHLIB_CACHE_DIR: ${{ github.workspace }}/.tools/mathlib-cache
+
+jobs:
+  sources:
+    name: Source integrity and ticket checks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Check the imported corpus, core sources and ticket registry
+        run: python scripts/verify_project.py --source-only --output verification/ci/sources
+      - name: Check continuation source declarations and audit coverage
+        run: python scripts/verify_continuation.py --source-only --output verification/ci/continuation_sources
+      - name: Inspect publication payload and bundled history
+        run: python scripts/audit_publication.py --output verification/ci/publication.json
+      - name: Preserve source-check receipts
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: source-checks-${{ github.run_id }}
+          path: verification/ci/
+          retention-days: 14
+
+  proofs:
+    name: Lean builds, axiom audits and finite models
+    needs: sources
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-verification.txt
+      - name: Restore the pinned Lean and Mathlib dependencies
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            .tools/lean-4.19.0-linux
+            lean/.lake/packages
+          key: ${{ runner.os }}-lean-4.19.0-${{ hashFiles('lean/lake-manifest.json') }}-v1
+      - name: Install archive support
+        run: |
+          if ! command -v zstd >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y zstd
+          fi
+      - name: Prepare the pinned runtime and Python packages
+        run: |
+          python scripts/bootstrap.py --setup
+          echo "$GITHUB_WORKSPACE/.tools/lean-4.19.0-linux/bin" >> "$GITHUB_PATH"
+      - name: Build and audit the core, then run the five finite controls
+        run: .venv/bin/python scripts/verify_project.py --output verification/ci/core
+      - name: Build and audit the isolated round-2 and round-3 modules
+        run: .venv/bin/python scripts/verify_continuation.py --fetch-cache --output verification/ci/continuation
+      - name: Preserve proof and finite-model receipts
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: proof-and-model-checks-${{ github.run_id }}
+          path: verification/ci/
+          retention-days: 30
+
+  zero-certificates:
+    name: Optional finite zero-certificate recheck
+    if: github.event_name == 'workflow_dispatch' && inputs.zero_certificates
+    needs: sources
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-verification.txt
+      - name: Install the pinned numerical packages
+        run: python -m pip install --disable-pip-version-check -r requirements-verification.txt
+      - name: Copy finite certificates to an isolated work directory
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import shutil
+          source = Path('continuation/2026-11-29_round3/constants_zeros')
+          target = Path('verification/ci/zero_certificates')
+          shutil.copytree(source, target, ignore=shutil.ignore_patterns('__pycache__', '*.pyc'))
+          PY
+      - name: Independently recheck the recorded contours and root brackets
+        working-directory: verification/ci/zero_certificates
+        run: |
+          python check_zero_certificate.py --height 300
+          python check_zero_certificate.py --height 3000
+      - name: Preserve the finite-certificate recheck
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: finite-zero-certificate-checks-${{ github.run_id }}
+          path: verification/ci/zero_certificates/
+          retention-days: 30
+
+# A successful workflow verifies only its named sources, conditional Lean
+# statements and finite computations. It never changes mathematical tickets
+# and is not a proof of GRH or of the open chi12 gain-divergence statement.

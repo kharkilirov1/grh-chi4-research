@@ -1,0 +1,19 @@
+c=14  T_c=21.991  (eps: zeros up to 320)
+  Y0=0.5T Y1=1.0T p=0: #low=2 #buf=4 tau=  0.2719 eps=    0.2703 M= 0.9467  need tau,eps << gamma1/Y0=0.548
+  Y0=0.5T Y1=1.0T p=1: #low=2 #buf=4 tau=  0.1914 eps=   0.01357 M=  1.064  need tau,eps << gamma1/Y0=0.548
+  Y0=0.5T Y1=1.0T p=2: #low=2 #buf=4 tau=  0.3452 eps=  0.004084 M=  1.121  need tau,eps << gamma1/Y0=0.548
+  Y0=0.5T Y1=1.0T p=3: #low=2 #buf=4 tau=  0.4685 eps= 0.0005176 M=  1.151  need tau,eps << gamma1/Y0=0.548
+  Y0=0.5T Y1=1.0T p=4: #low=2 #buf=4 tau=  0.5716 eps= 0.0006128 M=  1.169  need tau,eps << gamma1/Y0=0.548
+  Y0=0.5T Y1=1.0T p=6: #low=2 #buf=4 tau=  0.7429 eps= 0.0001371 M=  1.264  need tau,eps << gamma1/Y0=0.548
+  Y0=0.5T Y1=1.5T p=0: #low=2 #buf=9 tau=  0.3175 eps=    0.2144 M= 0.9467  need tau,eps << gamma1/Y0=0.548
+  Y0=0.5T Y1=1.5T p=1: #low=2 #buf=9 tau=  0.1916 eps=  0.008741 M=  1.064  need tau,eps << gamma1/Y0=0.548
+  Y0=0.5T Y1=1.5T p=2: #low=2 #buf=9 tau=  0.3453 eps= 0.0006828 M=  1.121  need tau,eps << gamma1/Y0=0.548
+  Y0=0.5T Y1=1.5T p=3: #low=2 #buf=9 tau=  0.4685 eps= 0.0001524 M=  1.151  need tau,eps << gamma1/Y0=0.548
+  Y0=0.5T Y1=1.5T p=4: #low=2 #buf=9 tau=  0.5716 eps=  1.893e-5 M=  1.169  need tau,eps << gamma1/Y0=0.548
+  Y0=0.5T Y1=1.5T p=6: #low=2 #buf=9 tau=  0.7429 eps=  4.015e-6 M=  1.264  need tau,eps << gamma1/Y0=0.548
+  Y0=1.0T Y1=1.5T p=0: #low=6 #buf=5 tau=  0.4362 eps=    0.2703 M=  1.147  need tau,eps << gamma1/Y0=0.274
+  Y0=1.0T Y1=1.5T p=1: #low=6 #buf=5 tau=  0.5955 eps=    0.0199 M=  1.159  need tau,eps << gamma1/Y0=0.274
+  Y0=1.0T Y1=1.5T p=2: #low=6 #buf=5 tau=   0.883 eps=   0.01138 M=  1.229  need tau,eps << gamma1/Y0=0.274
+  Y0=1.0T Y1=1.5T p=3: #low=6 #buf=5 tau=   1.195 eps=  0.002694 M=  1.417  need tau,eps << gamma1/Y0=0.274
+  Y0=1.0T Y1=1.5T p=4: #low=6 #buf=5 tau=   1.566 eps=  0.003943 M=  1.713  need tau,eps << gamma1/Y0=0.274
+  Y0=1.0T Y1=1.5T p=6: #low=6 #buf=5 tau=   2.544 eps=  0.002154 M=  2.627  need tau,eps << gamma1/Y0=0.274

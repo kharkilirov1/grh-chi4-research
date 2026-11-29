@@ -1,0 +1,2 @@
+chi4 sigma=1.25: B=5.92759 X(sigma)=589.44 Lip=31.163
+chi4 sigma=1.25: min S on [0,589.5] = 0.23249778 at x=0.0; S(0)=0.23249778; certified lower bound = 0.0794105 (h=0.00982)  [covers |x|>=X by trivial bound]

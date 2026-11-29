@@ -1,0 +1,18 @@
+COMMAND ['init']
+Initialized empty Git repository in C:/Users/Kharki/Desktop/GRH_Chi4_Research/continuation/2026-11-28/pc_dependencies/staging/plausible/.git/
+
+COMMAND ['remote', 'add', 'origin', 'https://github.com/leanprover-community/plausible']
+
+COMMAND ['fetch', '--depth=1', '--no-tags', 'origin', '77e08eddc486491d7b9e470926b3dbe50319451a']
+From https://github.com/leanprover-community/plausible
+ * branch            77e08eddc486491d7b9e470926b3dbe50319451a -> FETCH_HEAD
+
+COMMAND ['checkout', '--detach', '77e08eddc486491d7b9e470926b3dbe50319451a']
+HEAD is now at 77e08ed Merge pull request #22 from leanprover-community/bump_to_v4.19.0
+
+COMMAND ['rev-parse', 'HEAD']
+77e08eddc486491d7b9e470926b3dbe50319451a
+
+COMMAND ['rev-parse', '--is-shallow-repository']
+true
+

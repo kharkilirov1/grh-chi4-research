@@ -1,0 +1,52 @@
+[
+  {
+    "c": "61.0",
+    "sector": "full-even",
+    "N": 3169,
+    "K": 32,
+    "Z": 6402,
+    "KT": 64,
+    "P": 700,
+    "dps": 180,
+    "mu_num": 1000277,
+    "mu_den": 1000000,
+    "tau": "[0.0, 0.0]",
+    "far_model": "diagonal_CS",
+    "X_shape": [
+      32,
+      3170
+    ],
+    "status": "NOT_RUN_BUDGET",
+    "reason": "dense prefix 3169 exceeds configured cap 1000",
+    "matrix_struct_bytes_only": 321564800,
+    "E_struct_bytes_only": 327955520,
+    "peak_struct_bytes_A_plus_E_only": 649520320,
+    "peak_estimate_700bit_endpoints_bytes": 4221882080,
+    "estimate_note": "Structure-only sizes exact for 64-bit GMP ABI (32 bytes per pair); 208 bytes/entry is indicative, excludes scratch/extra capacity and varies with coefficient size."
+  },
+  {
+    "c": "61.0",
+    "sector": "odd-zero",
+    "N": 15226,
+    "K": 32,
+    "Z": 30516,
+    "KT": 64,
+    "P": 700,
+    "dps": 180,
+    "mu_num": 1000019,
+    "mu_den": 1000000,
+    "tau": "[0.0, 0.0]",
+    "far_model": "diagonal_CS",
+    "X_shape": [
+      32,
+      15226
+    ],
+    "status": "NOT_RUN_BUDGET",
+    "reason": "dense prefix 15226 exceeds configured cap 1000",
+    "matrix_struct_bytes_only": 7418594432,
+    "E_struct_bytes_only": 7449777280,
+    "peak_struct_bytes_A_plus_E_only": 14868371712,
+    "peak_estimate_700bit_endpoints_bytes": 96644416128,
+    "estimate_note": "Structure-only sizes exact for 64-bit GMP ABI (32 bytes per pair); 208 bytes/entry is indicative, excludes scratch/extra capacity and varies with coefficient size."
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "status": "\u0432\u044b\u0447\u0438\u0441\u043b\u0435\u043d\u043e",
+  "grh_proved": false,
+  "levels": [
+    {
+      "N": 3072,
+      "absolute_differences": {
+        "delta": "1.193E-18",
+        "epsilon": "4.34E-19",
+        "eta": "2.17E-19"
+      }
+    },
+    {
+      "N": 6144,
+      "absolute_differences": {
+        "delta": "2.17E-19",
+        "epsilon": "8.12E-19",
+        "eta": "5.4E-20"
+      }
+    },
+    {
+      "N": 12288,
+      "absolute_differences": {
+        "delta": "1.192E-18",
+        "epsilon": "5.4E-20",
+        "eta": "3.80E-19"
+      }
+    },
+    {
+      "N": 24576,
+      "absolute_differences": {
+        "delta": "1.08E-19",
+        "epsilon": "1.14E-18",
+        "eta": "1.464E-18"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+c=42 N=200 build 65s eig 40s
+  lam0e=6.7499292e-52  lam0o=1.1013445e-47  lam1e=7.6569589e-44  lam2e=5.01571e-37  min>0: True
+  lam0o/lam0e=16316.39 (/c^2=9.2497)  lam1e/lam0e=1.134376e+8 (/T^4=5.988)  lam1e/lam0o=6952.37
+  176c^2e^(-pi c)/sqrt(log c) / lam0e = 0.118197
+  m0=0.6184527 m1=0.4513247  geo-mean law: [l0+(m0/m1)sqrt(l0 l1)]/lam0o = 0.89454417
+  (v1(a)/v0(a))^2 / (lam1/lam0) = 0.408796   (v2/v0)^2/(l2/l0) = 0.968993
+  kappa_J=0.3458612  rho_e/lam0e=1.995049  Gamma_eff/T_c=2.330854  Gamma^2*kappa_J=8178.439
+c=42 N=240 build 115s eig 77s
+  lam0e=8.2516943e-53  lam0o=2.084619e-48  lam1e=2.400783e-44  lam2e=2.77122e-37  min>0: True
+  lam0o/lam0e=25262.92 (/c^2=14.321)  lam1e/lam0e=2.909443e+8 (/T^4=15.358)  lam1e/lam0o=11516.7
+  176c^2e^(-pi c)/sqrt(log c) / lam0e = 0.966854
+  m0=0.6183987 m1=0.4513221  geo-mean law: [l0+(m0/m1)sqrt(l0 l1)]/lam0o = 0.92517071
+  (v1(a)/v0(a))^2 / (lam1/lam0) = 0.828886   (v2/v0)^2/(l2/l0) = 0.945815
+  kappa_J=0.3457683  rho_e/lam0e=2.168583  Gamma_eff/T_c=2.782223  Gamma^2*kappa_J=11649.51
+c=42 N=280 build 194s eig 115s
+  lam0e=7.0511724e-53  lam0o=1.8003874e-48  lam1e=2.1422782e-44  lam2e=2.6949e-37  min>0: True
+  lam0o/lam0e=25533.16 (/c^2=14.475)  lam1e/lam0e=3.038187e+8 (/T^4=16.038)  lam1e/lam0o=11899.0
+  176c^2e^(-pi c)/sqrt(log c) / lam0e = 1.13147
+  m0=0.618396 m1=0.4513251  geo-mean law: [l0+(m0/m1)sqrt(l0 l1)]/lam0o = 0.93540152
+  (v1(a)/v0(a))^2 / (lam1/lam0) = 0.850865   (v2/v0)^2/(l2/l0) = 0.795259
+  kappa_J=0.3457645  rho_e/lam0e=2.142935  Gamma_eff/T_c=2.813769  Gamma^2*kappa_J=11915.05
+c=42 N=320 build 290s eig 185s
+  lam0e=6.8013937e-53  lam0o=1.7314907e-48  lam1e=2.0438506e-44  lam2e=2.61293e-37  min>0: True
+  lam0o/lam0e=25457.88 (/c^2=14.432)  lam1e/lam0e=3.005047e+8 (/T^4=15.863)  lam1e/lam0o=11804.0
+  176c^2e^(-pi c)/sqrt(log c) / lam0e = 1.17302
+  m0=0.618396 m1=0.4513249  geo-mean law: [l0+(m0/m1)sqrt(l0 l1)]/lam0o = 0.93303724
+  (v1(a)/v0(a))^2 / (lam1/lam0) = 0.837867   (v2/v0)^2/(l2/l0) = 0.77951
+  kappa_J=0.3457639  rho_e/lam0e=2.14911  Gamma_eff/T_c=2.805581  Gamma^2*kappa_J=11845.78

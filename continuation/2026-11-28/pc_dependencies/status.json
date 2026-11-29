@@ -1,0 +1,83 @@
+{
+  "updated_utc": "2026-11-28T16:20:11.056601+00:00",
+  "manifest_sha256": "e9b47cf13749d94646d6c55fd59563d1b329f93cd0a9934654e7b675f7e98e90",
+  "packages": [
+    {
+      "name": "LeanSearchClient",
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "revision": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+      "head": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+      "shallow": "true",
+      "status": "published",
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\lean\\.lake\\packages\\LeanSearchClient"
+    },
+    {
+      "name": "plausible",
+      "url": "https://github.com/leanprover-community/plausible",
+      "revision": "77e08eddc486491d7b9e470926b3dbe50319451a",
+      "head": "77e08eddc486491d7b9e470926b3dbe50319451a",
+      "shallow": "true",
+      "status": "published",
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\lean\\.lake\\packages\\plausible"
+    },
+    {
+      "name": "importGraph",
+      "url": "https://github.com/leanprover-community/import-graph",
+      "revision": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+      "head": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+      "shallow": "true",
+      "status": "published",
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\lean\\.lake\\packages\\importGraph"
+    },
+    {
+      "name": "proofwidgets",
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "revision": "c4919189477c3221e6a204008998b0d724f49904",
+      "head": "c4919189477c3221e6a204008998b0d724f49904",
+      "shallow": "true",
+      "status": "published",
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\lean\\.lake\\packages\\proofwidgets"
+    },
+    {
+      "name": "Qq",
+      "url": "https://github.com/leanprover-community/quote4",
+      "revision": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+      "head": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+      "shallow": "true",
+      "status": "published",
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\lean\\.lake\\packages\\Qq"
+    },
+    {
+      "name": "aesop",
+      "url": "https://github.com/leanprover-community/aesop",
+      "revision": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+      "head": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+      "shallow": "true",
+      "status": "published",
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\lean\\.lake\\packages\\aesop"
+    },
+    {
+      "name": "Cli",
+      "url": "https://github.com/leanprover/lean4-cli",
+      "revision": "02dbd02bc00ec4916e99b04b2245b30200e200d0",
+      "head": "02dbd02bc00ec4916e99b04b2245b30200e200d0",
+      "shallow": "true",
+      "status": "published",
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\lean\\.lake\\packages\\Cli"
+    },
+    {
+      "name": "batteries",
+      "url": "https://github.com/leanprover-community/batteries",
+      "revision": "f5d04a9c4973d401c8c92500711518f7c656f034",
+      "head": "f5d04a9c4973d401c8c92500711518f7c656f034",
+      "shallow": "true",
+      "status": "published",
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\lean\\.lake\\packages\\batteries"
+    },
+    {
+      "name": "mathlib",
+      "status": "error",
+      "error": "Command '['C:\\\\Program Files\\\\Git\\\\cmd\\\\git.EXE', '-c', 'core.autocrlf=false', 'fetch', '--depth=1', '--no-tags', 'origin', 'c44e0c8ee63ca166450922a373c7409c5d26b00b']' timed out after 300 seconds"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+c=28 Nm=201: mu0=4.80217e-30 mu1=6.09186e-23 mu1/mu0=1.269e+7  kappa_o(true, Nm)=0.341979
+  trial = Galerkin u0 on degree<=41: Q(t)/mu0=1.37071e+11  ||u0-t||<=147.0  kappa_t=0.358894  => kappa_o >= 24125.9
+  trial = Galerkin u0 on degree<=81: Q(t)/mu0=5715.51  ||u0-t||<=0.03  kappa_t=0.344214  => kappa_o >= 0.30787
+  trial = Galerkin u0 on degree<=121: Q(t)/mu0=1.33326  ||u0-t||<=0.000229  kappa_t=0.341994  => kappa_o >= 0.34171

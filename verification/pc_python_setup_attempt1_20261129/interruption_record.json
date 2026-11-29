@@ -1,0 +1,9 @@
+{
+  "status": "INTERRUPTED",
+  "reason": "Observed CPU busy loop without I/O progress; stopped only task-owned installer tree 23120 after a separate HTTPS-verified legacy-certs probe passed.",
+  "stopped_utc": "2026-11-28T16:47:37.730125+00:00",
+  "probe_exit_code": 0,
+  "probe_elapsed_seconds": 7.062,
+  "probe_wheel_bytes": 536198,
+  "precise_original_call_stack": "not obtained"
+}

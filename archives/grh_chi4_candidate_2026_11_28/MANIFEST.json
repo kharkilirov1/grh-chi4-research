@@ -1,0 +1,217 @@
+{
+  "date": "2026-11-28",
+  "scope": "GRH(chi4) theta-candidate analysis; no GRH proof",
+  "original_archive_sha256": "496ef73b63adb33e202fcdeb1b386e97ebb5ba8de81a3f0786de5924f22c602c",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 25630,
+      "sha256": "c4487aa7932b403079cf36001f0682bb04b90bdd2ebdf97c1327b9c27b3c1359"
+    },
+    {
+      "path": "theta/fixed_codimension_obstruction.md",
+      "bytes": 6536,
+      "sha256": "cb70ff6c3b9e96418aedacd68f4f2e68deb9d6bca28a7ad0b2bd2247310ef96b"
+    },
+    {
+      "path": "theta_groundstate/COUNTING_BRIDGE.md",
+      "bytes": 9726,
+      "sha256": "21fa62552db2ea25bbf281606223355d0ca095640ac247b2efea1dc734653866"
+    },
+    {
+      "path": "theta_groundstate/DH_POSITIVE_THETA_COUNTERCONTROL.md",
+      "bytes": 19383,
+      "sha256": "911196d1e2e7c75c0758191cc9d59050ac7c06921a5d23ae9e6dc24e9d30673e"
+    },
+    {
+      "path": "theta_groundstate/DH_QUOTIENT_WITNESS.md",
+      "bytes": 12386,
+      "sha256": "905c021c80d6a4b1971979787f0b773de866563c549796dd187bdc995d99b86e"
+    },
+    {
+      "path": "theta_groundstate/GROUND_STATE_IDENTITY.md",
+      "bytes": 16890,
+      "sha256": "7a801db4742f7a0212d14a87e262af4266cb7e2f547b314f94164975b7d73b7f"
+    },
+    {
+      "path": "theta_groundstate/NEGATIVE_THREE_PROOF.md",
+      "bytes": 10173,
+      "sha256": "3d5f49d12ca37a3e6271c3b23f39ff22b17f7a3e4bb3f2366a4087b48d53d1ed"
+    },
+    {
+      "path": "theta_groundstate/dh_positive_kernel.py",
+      "bytes": 1746,
+      "sha256": "b59f52d4fd8bc168a673222db31056638d6c928ec93cad533b798aa01ca82484"
+    },
+    {
+      "path": "theta_groundstate/dh_positive_kernel_results.json",
+      "bytes": 750,
+      "sha256": "1e28e3bc877c154446551a27ab76e6013bf8fdf07e0895db971c14df0f8b640b"
+    },
+    {
+      "path": "theta_groundstate/ground_energy_control.jsonl",
+      "bytes": 4799,
+      "sha256": "5a31992a075740e57461938abfe88147d48714ea18e28f70be818668508e4bbe"
+    },
+    {
+      "path": "theta_groundstate/ground_energy_control.py",
+      "bytes": 3010,
+      "sha256": "edacf543292122cd44cc9420d8db6ce61a5df24fd21f1187f7add7415d08a3b7"
+    },
+    {
+      "path": "theta_groundstate/negative_three_bounds.json",
+      "bytes": 1691,
+      "sha256": "9716a12c05ae12dbfb5fe8c02baa227fda4d762bc31eca054237b8951ca8ccf1"
+    },
+    {
+      "path": "theta_groundstate/negative_three_bounds_root.json",
+      "bytes": 1691,
+      "sha256": "9716a12c05ae12dbfb5fe8c02baa227fda4d762bc31eca054237b8951ca8ccf1"
+    },
+    {
+      "path": "theta_groundstate/single_prime_obstruction.log",
+      "bytes": 677,
+      "sha256": "68610d12236b2e08b991583c1e7ff53e185a1f8655df1d9998b11d791921ab3b"
+    },
+    {
+      "path": "theta_groundstate/single_prime_obstruction.py",
+      "bytes": 3394,
+      "sha256": "9fe18155352afc8d6ab11b24eff34cc36ea7d687347905a6533f52109e36e40f"
+    },
+    {
+      "path": "theta_groundstate/verify_negative_three.py",
+      "bytes": 4100,
+      "sha256": "b938e6ab33d964bff195e31249d3e8201b4b6f516d6d9635cc0fdc940a0f99b2"
+    },
+    {
+      "path": "appendix/interlacing/REPORT.md",
+      "bytes": 6693,
+      "sha256": "4fb3e1dbd1c7d3584692129d631fb57ce58f644de35c70a0a5b84412a4419335"
+    },
+    {
+      "path": "appendix/interlacing/check_interlacing_controls.py",
+      "bytes": 6978,
+      "sha256": "a68feb1d40e8561a61aa7cc3c807e31c0623f2462dcb0626abd277f5d2fb6f04"
+    },
+    {
+      "path": "appendix/interlacing/results.json",
+      "bytes": 2382,
+      "sha256": "6389048a30d42c42a313728d5c88335bd3226ac501990a5dc00cfd9c4d23c88a"
+    },
+    {
+      "path": "appendix/defect/PROOF_inverse_compression.md",
+      "bytes": 12738,
+      "sha256": "76a7ff6c21b37aa703cb60a67ad8b557107af8bb456805fbbf8eeb14c3355719"
+    },
+    {
+      "path": "appendix/defect/cert7_inverse_compression.patch",
+      "bytes": 8949,
+      "sha256": "6537b8cba916ea2d3db0afb3b747dabd83bb1a1e824b4eb07f0c8477caf704ea"
+    },
+    {
+      "path": "appendix/defect/engine/apply_patch.py",
+      "bytes": 433,
+      "sha256": "97eaea105ca94da7c1954b532036b364a3524820c8814caf1d48a71bdec28145"
+    },
+    {
+      "path": "appendix/defect/engine/cert5.py",
+      "bytes": 20692,
+      "sha256": "d7c404a7fac873b7c62029e4c9981df3e7077ef1b46e34ecee016e3f0c909e1c"
+    },
+    {
+      "path": "appendix/defect/engine/cert6.patch",
+      "bytes": 5777,
+      "sha256": "7489ffcbaf03349cfc80428fa2ac0d0c6ac735ed112d41c83d279fd230a340ee"
+    },
+    {
+      "path": "appendix/defect/engine/cert6.py",
+      "bytes": 23720,
+      "sha256": "60ad4c4a0a838f0cfb92de86bf1bc6317ce214a81f20799a1bea8725e1dac3ef"
+    },
+    {
+      "path": "appendix/defect/engine/cert7.py",
+      "bytes": 35368,
+      "sha256": "eb06f17f563407a0cbba3c44cc35b928882eabadeae705416a80d78f6caf5783"
+    },
+    {
+      "path": "appendix/defect/engine/chain_run.py",
+      "bytes": 6994,
+      "sha256": "71dcd874984c38f6556291db5136742d398a21796443f530c5cb0eef5ceb2912"
+    },
+    {
+      "path": "appendix/defect/engine/chain_run2.py",
+      "bytes": 7848,
+      "sha256": "6416e98a0cb0f6dfdb320fe873fbb7ca8d099a0a4030e17787fa51d2075e45e3"
+    },
+    {
+      "path": "appendix/defect/engine/postcheck_cert6.py",
+      "bytes": 1572,
+      "sha256": "85fa30043b7543dea475bfeca5ea53706e2e50074f6e9c24f26b9fe92b1e7ca3"
+    },
+    {
+      "path": "appendix/defect/engine/refresh_up.py",
+      "bytes": 2218,
+      "sha256": "5babd5c3a6495122a6baefd78f477dcc360fd0d7919fe70ff8cab279d374285e"
+    },
+    {
+      "path": "appendix/defect/engine/stage4/certify_continuum.py",
+      "bytes": 1324,
+      "sha256": "297bd52077449c11c7de6289eb0478ae82d88324c6831cb9f8628add4d5ea8fc"
+    },
+    {
+      "path": "appendix/defect/engine/stage4/prime_step_bound.py",
+      "bytes": 1142,
+      "sha256": "a03fec2356152a2d25c17967af823f2148850212d0adde75e10132b0c371120b"
+    },
+    {
+      "path": "appendix/defect/exact_control.log",
+      "bytes": 911,
+      "sha256": "91875fa7d74bacab758aab23e822b3d7f5063565cc7d609acbed9a98a5aee01c"
+    },
+    {
+      "path": "appendix/defect/exact_control.py",
+      "bytes": 2903,
+      "sha256": "3fca66ad13f866f2fc4e743e47667a8f2b53a08245a6fcd05f635e4b521419ee"
+    },
+    {
+      "path": "appendix/defect/real_c10_constrained.json",
+      "bytes": 564,
+      "sha256": "a54bd79d3263d432a884424f0028fc3d98ad15ad0708da20f7abf60267df64e4"
+    },
+    {
+      "path": "appendix/defect/real_c10_euclidean.json",
+      "bytes": 562,
+      "sha256": "dea0dc8c492c420b7a550fee4985c225529530fed33d6946a228554f0038e2e6"
+    },
+    {
+      "path": "appendix/defect/real_c10_euclidean.log",
+      "bytes": 855,
+      "sha256": "dbaca5e652f4be9fcb7c9c01eb00551bbe4f80962ed3d3babf6541b763edecca"
+    },
+    {
+      "path": "appendix/defect/real_c31_25_comparison.json",
+      "bytes": 705,
+      "sha256": "2f9f724fa9b9bd4dd2f53489324607ed162b93b0a28feab4f1b2c6fafd9f3221"
+    },
+    {
+      "path": "appendix/defect/real_c31_25_comparison_d80.log",
+      "bytes": 1511,
+      "sha256": "20d2a1ae3de03629d5b8e6ca557c1db61ad7fb27b9ca6b5440a984a5372de6b2"
+    },
+    {
+      "path": "appendix/defect/requirements.txt",
+      "bytes": 74,
+      "sha256": "838700417661d28028c1bd758d302733329a74e4be2375b75855138136c9d224"
+    },
+    {
+      "path": "appendix/tail_bound_probe.py",
+      "bytes": 1687,
+      "sha256": "0939adad7f9c7c683e9e339d6030772792d9ae6e63018022ad00fb12126f5d3d"
+    },
+    {
+      "path": "appendix/tail_bound_probe.json",
+      "bytes": 1807,
+      "sha256": "29605cb4ba34797dc1757178279fdfb4e3bb69d61555cd6e9bd3a5d0ebaccf75"
+    }
+  ]
+}

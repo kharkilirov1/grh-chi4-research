@@ -1,0 +1,294 @@
+{
+  "status": "PASS_COND_GRH",
+  "layer": "Layer 2 (Conditional on GRH(chi_4))",
+  "assumptions": [
+    "GRH(chi_4)",
+    "zero_list_complete_up_to_T400_for_L(s,chi_4)_289_positive_zeros",
+    "explicit_counting_tail_bound_N(T,chi_4)_for_T_ge_400"
+  ],
+  "theorem": "Opus Theorem 3 (with conjugation symmetry => unique zero in Rouche disk is strictly REAL) + RH_PRO_PACKAGE certified continuum inputs + RH_SWARM_CERTIFICATES global odd-sector proof",
+  "arithmetic": "mpmath.iv (60 dps outward interval arithmetic) for w_hat'(gamma_k), derivative transfer, Theorem 3 inversion, and Rouche margin; 60-dps Hardy Z_{chi_4} sign-change brackets for gamma_k",
+  "zero_provenance": {
+    "source_file": "chi4_zeros_T400.json (289 positive zeros up to T=400, refined to 60 dps via Hardy Z_{chi_4} sign change on [gamma_k - 1e-35, gamma_k + 1e-35])",
+    "delta_k_margin": "1e-6 subtracted from nearest neighbor distance among all 578 zeros in [-400, 400]",
+    "sigma_k_tail_bound": "Conservative tail 0.02 added to sum_{|gamma|<=400} (|gamma - gamma_k| - 1e-6)^(-2), exceeding 2x the Riemann-von Mangoldt integral int_{400}^inf (log(4t)/pi)/(t - gamma_k)^2 dt < 0.007 for gamma_k <= 25",
+    "completeness_note": "Formal Turing/argument-principle completeness certificate for T<=400 is tracked in assumptions until wired in"
+  },
+  "cases": {
+    "c10": {
+      "c": 10,
+      "M": 40,
+      "trial_vector_source": "vecs['w'] from continuum_q4_c10_M40_Z320_J24_p85_vectors.json (exact cosine trial vector matching continuum_distance_upper, NOT prolate_coeff)",
+      "certificate_sha256": "027fddb88848d8c2eb2d88bdf19ca11b3870b1a3795c1edf346c63aaeb3dd066",
+      "vectors_sha256": "f9c5656a6b8a5e0d9e1494ecd310457077e2ea00231b37cfc66e59626631d1cd",
+      "lambda0_upper": "3.86703060198791385e-10",
+      "lower_lambda0_from_cert": "0.0000000002",
+      "lower_lambda1_from_cert": "0.00009",
+      "delta_c_upper": "0.00203690321817",
+      "derivative_transfer_error_upper": "0.00205448655912",
+      "zeros": [
+        {
+          "k": 1,
+          "gamma_k_interval": [
+            "6.0209489046975966549025115216120858589",
+            "6.0209489046975966549025115216120858789"
+          ],
+          "gamma_k_sign_change_verified": true,
+          "w_hat_prime_abs_interval": [
+            "0.0744144118556",
+            "0.0744144118556"
+          ],
+          "d_k_lower": "0.0723599252965",
+          "delta_k_lower": "4.222820399",
+          "sigma_k_upper": "0.4308534422",
+          "certified": true,
+          "eps_upper": "9.96793096361e-9",
+          "rouche_eta": 0.0001,
+          "M2_upper": "0.89948577",
+          "rouche_lhs_upper": "8.536207811e-15",
+          "rouche_rhs_lower": "9.967930964e-13",
+          "rouche_margin_ratio": "116.77236",
+          "certified_real_zero_radius_upper": "1.37768629747e-7",
+          "certified_real_zero_interval_widened": [
+            "6.020948766928966907777762",
+            "6.020949042466226402027261"
+          ]
+        },
+        {
+          "k": 2,
+          "gamma_k_interval": [
+            "10.243770304166554552137757479109959015",
+            "10.243770304166554552137757479109959035"
+          ],
+          "gamma_k_sign_change_verified": true,
+          "w_hat_prime_abs_interval": [
+            "0.00771271239738",
+            "0.00771271239738"
+          ],
+          "d_k_lower": "0.00565822583826",
+          "delta_k_lower": "2.744326708",
+          "sigma_k_upper": "0.5735942353",
+          "certified": true,
+          "eps_upper": "1.36450694892e-7",
+          "rouche_eta": 0.01,
+          "M2_upper": "0.8995108507",
+          "rouche_lhs_upper": "2.668149173e-10",
+          "rouche_rhs_lower": "1.364506949e-9",
+          "rouche_margin_ratio": "5.114058",
+          "certified_real_zero_radius_upper": "2.43566103193e-5",
+          "certified_real_zero_interval_widened": [
+            "10.2437459475562352425833",
+            "10.24379466077687386169221"
+          ]
+        },
+        {
+          "k": 3,
+          "gamma_k_interval": [
+            "12.988098012312422507453109789562993755",
+            "12.988098012312422507453109789562993775"
+          ],
+          "gamma_k_sign_change_verified": true,
+          "w_hat_prime_abs_interval": [
+            "0.0019357106043",
+            "0.0019357106043"
+          ],
+          "d_k_lower": "-0.000118775954812",
+          "delta_k_lower": "2.744326708",
+          "sigma_k_upper": "0.6239594705",
+          "certified": false
+        },
+        {
+          "k": 4,
+          "gamma_k_interval": [
+            "16.342607104587222194976861483456149929",
+            "16.342607104587222194976861483456149949"
+          ],
+          "gamma_k_sign_change_verified": true,
+          "w_hat_prime_abs_interval": [
+            "0.000353844119987",
+            "0.000353844119987"
+          ],
+          "d_k_lower": "-0.00170064243913",
+          "delta_k_lower": "1.949385092",
+          "sigma_k_upper": "0.740613589",
+          "certified": false
+        },
+        {
+          "k": 5,
+          "gamma_k_interval": [
+            "18.291993196123534838526004277590699418",
+            "18.291993196123534838526004277590699438"
+          ],
+          "gamma_k_sign_change_verified": true,
+          "w_hat_prime_abs_interval": [
+            "0.000158138863713",
+            "0.000158138863713"
+          ],
+          "d_k_lower": "-0.0018963476954",
+          "delta_k_lower": "1.949385092",
+          "sigma_k_upper": "0.7600997882",
+          "certified": false
+        },
+        {
+          "k": 6,
+          "gamma_k_interval": [
+            "21.450611343983460497200948386292239979",
+            "21.450611343983460497200948386292239999"
+          ],
+          "gamma_k_sign_change_verified": true,
+          "w_hat_prime_abs_interval": [
+            "4.98331582807e-5",
+            "4.98331582807e-5"
+          ],
+          "d_k_lower": "-0.00200465340084",
+          "delta_k_lower": "1.827764176",
+          "sigma_k_upper": "0.8036087682",
+          "certified": false
+        }
+      ]
+    },
+    "c14": {
+      "c": 14,
+      "M": 120,
+      "trial_vector_source": "vecs['w'] from continuum_q4_c14_M120_Z960_J28_p95_vectors.json (exact cosine trial vector matching continuum_distance_upper, NOT prolate_coeff)",
+      "certificate_sha256": "5439d59e40a25ebcda16d5faa5206f4cc24ccf6fea77dce6d3dba88ea6941903",
+      "vectors_sha256": "7c94e19be0295b04110d9ba7353eca41b15e4d9dfc5a94c774536099cdb50be8",
+      "lambda0_upper": "2.09922863773883076e-15",
+      "lower_lambda0_from_cert": "0.0000000000000012",
+      "lower_lambda1_from_cert": "0.000000003",
+      "delta_c_upper": "0.000774264927514",
+      "derivative_transfer_error_upper": "0.000958235378554",
+      "zeros": [
+        {
+          "k": 1,
+          "gamma_k_interval": [
+            "6.0209489046975966549025115216120858589",
+            "6.0209489046975966549025115216120858789"
+          ],
+          "gamma_k_sign_change_verified": true,
+          "w_hat_prime_abs_interval": [
+            "0.0683629356461",
+            "0.0683629356461"
+          ],
+          "d_k_lower": "0.0674047002676",
+          "delta_k_lower": "4.222820399",
+          "sigma_k_upper": "0.4308534422",
+          "certified": true,
+          "eps_upper": "6.54921295177e-14",
+          "rouche_eta": 0.0001,
+          "M2_upper": "1.264960803",
+          "rouche_lhs_upper": "5.972164857e-25",
+          "rouche_rhs_lower": "6.549212952e-18",
+          "rouche_margin_ratio": "10966229.0",
+          "certified_real_zero_radius_upper": "9.71722720681e-13",
+          "certified_real_zero_interval_widened": [
+            "6.020948904696624932181831",
+            "6.020948904698568377623192"
+          ]
+        },
+        {
+          "k": 2,
+          "gamma_k_interval": [
+            "10.243770304166554552137757479109959015",
+            "10.243770304166554552137757479109959035"
+          ],
+          "gamma_k_sign_change_verified": true,
+          "w_hat_prime_abs_interval": [
+            "0.00591538980404",
+            "0.00591538980404"
+          ],
+          "d_k_lower": "0.00495715442548",
+          "delta_k_lower": "2.744326708",
+          "sigma_k_upper": "0.5735942353",
+          "certified": true,
+          "eps_upper": "9.44557930927e-13",
+          "rouche_eta": 0.0001,
+          "M2_upper": "1.264960803",
+          "rouche_lhs_upper": "2.296816125e-20",
+          "rouche_rhs_lower": "9.445579309e-17",
+          "rouche_margin_ratio": "4112.4665",
+          "certified_real_zero_radius_upper": "1.90563437335e-10",
+          "certified_real_zero_interval_widened": [
+            "10.24377030397599111480294",
+            "10.24377030435711798947257"
+          ]
+        },
+        {
+          "k": 3,
+          "gamma_k_interval": [
+            "12.988098012312422507453109789562993755",
+            "12.988098012312422507453109789562993775"
+          ],
+          "gamma_k_sign_change_verified": true,
+          "w_hat_prime_abs_interval": [
+            "0.00124732574986",
+            "0.00124732574986"
+          ],
+          "d_k_lower": "0.000289090371303",
+          "delta_k_lower": "2.744326708",
+          "sigma_k_upper": "0.6239594705",
+          "certified": true,
+          "eps_upper": "1.61982488764e-11",
+          "rouche_eta": 0.001,
+          "M2_upper": "1.264960897",
+          "rouche_lhs_upper": "1.989684151e-15",
+          "rouche_rhs_lower": "1.619824888e-14",
+          "rouche_margin_ratio": "8.1411157",
+          "certified_real_zero_radius_upper": "5.60878145203e-8",
+          "certified_real_zero_interval_widened": [
+            "12.98809795622460798710337",
+            "12.98809806840023702780285"
+          ]
+        },
+        {
+          "k": 4,
+          "gamma_k_interval": [
+            "16.342607104587222194976861483456149929",
+            "16.342607104587222194976861483456149949"
+          ],
+          "gamma_k_sign_change_verified": true,
+          "w_hat_prime_abs_interval": [
+            "0.000171692155061",
+            "0.000171692155061"
+          ],
+          "d_k_lower": "-0.000786543223493",
+          "delta_k_lower": "1.949385092",
+          "sigma_k_upper": "0.740613589",
+          "certified": false
+        },
+        {
+          "k": 5,
+          "gamma_k_interval": [
+            "18.291993196123534838526004277590699418",
+            "18.291993196123534838526004277590699438"
+          ],
+          "gamma_k_sign_change_verified": true,
+          "w_hat_prime_abs_interval": [
+            "6.23454483059e-5",
+            "6.23454483059e-5"
+          ],
+          "d_k_lower": "-0.000895889930248",
+          "delta_k_lower": "1.949385092",
+          "sigma_k_upper": "0.7600997882",
+          "certified": false
+        },
+        {
+          "k": 6,
+          "gamma_k_interval": [
+            "21.450611343983460497200948386292239979",
+            "21.450611343983460497200948386292239999"
+          ],
+          "gamma_k_sign_change_verified": true,
+          "w_hat_prime_abs_interval": [
+            "1.28159637618e-5",
+            "1.28159637618e-5"
+          ],
+          "d_k_lower": "-0.000945419414792",
+          "delta_k_lower": "1.827764176",
+          "sigma_k_upper": "0.8036087682",
+          "certified": false
+        }
+      ]
+    }
+  }
+}

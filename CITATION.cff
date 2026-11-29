@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: >-
+  Cite this research repository together with the commit and the specific
+  report or certificate used. The project does not claim a proof of GRH.
+title: "GRH(χ₄): Research and Reproducible Verification"
+type: software
+authors:
+  - name: "Lirov Kharki"
+repository-code: "https://github.com/kharkilirov1/grh-chi4-research"
+url: "https://github.com/kharkilirov1/grh-chi4-research"
+abstract: >-
+  A research collection for GRH of the Dirichlet character chi4, containing
+  arithmetic candidates, numerical experiments, interval certificates,
+  Lean proofs of conditional lemmas, and audits of proposed arguments.
+  The concrete arithmetic divergence input remains open.
+keywords:
+  - number theory
+  - generalized Riemann hypothesis
+  - Dirichlet L-functions
+  - Lean
+  - formal verification
+  - interval arithmetic
+  - reproducible research

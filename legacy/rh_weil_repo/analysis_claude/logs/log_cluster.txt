@@ -1,0 +1,10 @@
+c=28 p=2 low = zeros <= 27.49 (8), buffer to 38.48; pi/a=1.886
+  no fake zero:                tau=0.2439 eps=0.002168 M=1.134
+  deep (2nd low zero)          eta=0.3   (a*eta=0.5): tau=   0.2441 eps=  0.006564 M=5.8
+  deep (2nd low zero)          eta=0.1   (a*eta=0.17): tau=   0.2447 eps=   0.01866 M=16.86
+  deep (2nd low zero)          eta=0.03  (a*eta=0.05): tau=    0.251 eps=   0.06147 M=55.7
+  deep (2nd low zero)          eta=0.01  (a*eta=0.017): tau=   0.4183 eps=    0.1839 M=166.7
+  at band edge (last low zero) eta=0.3   (a*eta=0.5): tau=    6.363 eps=    0.0847 M=6.803
+  at band edge (last low zero) eta=0.1   (a*eta=0.17): tau=     18.8 eps=    0.2205 M=19.33
+  at band edge (last low zero) eta=0.03  (a*eta=0.05): tau=    62.52 eps=    0.6992 M=63.45
+  at band edge (last low zero) eta=0.01  (a*eta=0.017): tau=    187.5 eps=     2.068 M=189.6

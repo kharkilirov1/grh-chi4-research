@@ -1,0 +1,14 @@
+{"phase": "begin", "family": "dyadic", "k": 11, "N": 6144}
+{"phase": "FFT Gram", "N": 6144, "q": 768, "seconds": 0.3582698540012643}
+{"phase": "FFT Gram", "N": 6144, "q": 1536, "seconds": 1.037303075001546}
+{"phase": "FFT Gram", "N": 6144, "q": 2304, "seconds": 2.1121001910014456}
+{"phase": "FFT Gram", "N": 6144, "q": 3072, "seconds": 3.5511748980006814}
+{"phase": "FFT Gram", "N": 6144, "q": 3840, "seconds": 5.38167476000126}
+{"phase": "FFT Gram", "N": 6144, "q": 4608, "seconds": 7.634063582001545}
+{"phase": "FFT Gram", "N": 6144, "q": 5376, "seconds": 10.609911756000656}
+{"phase": "FFT Gram", "N": 6144, "q": 6144, "seconds": 13.871779365001203}
+{"phase": "factor", "done": 512, "N": 6144}
+{"phase": "factor", "done": 2560, "N": 6144}
+{"phase": "factor", "done": 4608, "N": 6144}
+{"phase": "factor", "done": 6144, "N": 6144}
+{"phase": "saved", "file": "dyadic/level_k11_N6144.json", "delta": "0.017385476597724248645", "epsilon": "0.048968738511902424302", "eta": "0.01958421490649868516", "seconds": 16.79369065100036}

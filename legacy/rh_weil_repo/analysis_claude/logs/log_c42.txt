@@ -1,0 +1,5 @@
+c=42 Nm=321 (617s)  lam0e=6.801394e-53 lam0o=1.730689e-48 (sub 1.731491e-48) nu0=1.333537e-44 lam1e=2.043851e-44
+ step1 even->odd: lam0o/lam0e=25457.88 = Gam^2*kap*(rho/lam0e) = 34259.7*0.345764*2.14911
+        Gam_o/T_c=2.80558  bound Gam^2*kap=11845.78  (Gam^2*kap-1)/c^2=6.71473
+ step2 odd->even_perp: nu0/lam0o=7701.668 = 31378.3*0.120186*2.04221   Gam_s/T_c=2.68501  bound Gam^2*kap=3771.234
+ Cauchy: lam1e/nu0=1.53265 (>=1)   lam1e/lam0o=11804.0   kap thresholds 1/gamma1^2=0.02758

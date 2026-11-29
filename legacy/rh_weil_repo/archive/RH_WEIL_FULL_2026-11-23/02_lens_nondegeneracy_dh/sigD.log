@@ -1,0 +1,5 @@
+DH c=36.0 sigma=0.502: even0=0.0008288 odd0=0.0009967 even1=0.00146
+DH c=36.0 sigma=0.505: even0=0.00207 odd0=0.002489 even1=0.0036
+DH c=36.0 sigma=0.51: even0=0.004139 odd0=0.00497 even1=0.00716
+DH c=36.0 sigma=0.52: even0=0.008274 odd0=0.009919 even1=0.0142
+DH c=36.0 sigma=0.55: even0=0.02067 odd0=0.0247 even1=0.0353

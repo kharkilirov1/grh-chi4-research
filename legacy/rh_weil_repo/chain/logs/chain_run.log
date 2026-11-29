@@ -1,0 +1,59 @@
+02:45:50 C:\Users\Kharki\projects\rh-weil-chain\.venv\Scripts\python.exe -I cert6.py --sector odd --c 2819/100 --M 2950 --K 11800 --Z 47200 --J 40 --Z2 1000000 --tails echo2 --s0 2.5285e-30 --dps 85 --step 9 --chunk 300 --lower-only --threads 16 --procs 16 --out chain_odd_c2819_100.json
+odd FAIL at c2=28.19: lower_model=2.40207e-30 pivots=1
+05:06:25 C:\Users\Kharki\projects\rh-weil-chain\.venv\Scripts\python.exe -I cert6.py --sector odd --c 704/25 --M 2900 --K 11600 --Z 46400 --J 40 --Z2 1000000 --tails echo2 --s0 2.5285e-30 --dps 85 --step 9 --chunk 300 --lower-only --threads 16 --procs 16 --out chain_odd_c704_25.json
+07:13:35 C:\Users\Kharki\projects\rh-weil-chain\.venv\Scripts\python.exe -I cert6.py --sector even --c 704/25 --M 300 --K 2400 --Z 9600 --J 40 --Z2 1000000 --tails echo2 --s0 1e-80 --t1 2.5285e-29 --dps 90 --step 9 --chunk 300 --threads 16 --procs 16 --out chain_even_c704_25.json
+07:31:31 BRACKET PASS {"c1": 25.21, "c2": 28.16, "c2_frac": "704/25", "UP_even_c1": "2.528212773361281e-30", "s0_odd": "2.5285e-30", "t1_even": "2.5285e-29", "odd_file": "chain_odd_c704_25.json", "even_file": "chain_even_c704_25.json", "odd_lower_model": "not computed (lower-only)", "check": true}
+DONE {
+ "brackets": [
+  {
+   "c1": 16.68,
+   "c2": 19.47,
+   "c2_frac": "1947/100",
+   "UP_even_c1": "5.002236423423035e-19",
+   "s0_odd": "5.0028e-19",
+   "t1_even": "5.0028e-18",
+   "odd_file": "chain_odd_c1947_100.json",
+   "even_file": "chain_even_c1947_100.json",
+   "odd_lower_model": "5.28570110210e-19",
+   "check": true
+  },
+  {
+   "c1": 19.47,
+   "c2": 22.29,
+   "c2_frac": "2229/100",
+   "UP_even_c1": "1.0682556336033795e-22",
+   "s0_odd": "1.0684e-22",
+   "t1_even": "1.0684e-21",
+   "odd_file": "chain_odd_c2229_100.json",
+   "even_file": "chain_even_c2229_100.json",
+   "odd_lower_model": "1.16078625713e-22",
+   "check": true
+  },
+  {
+   "c1": 22.29,
+   "c2": 25.21,
+   "c2_frac": "2521/100",
+   "UP_even_c1": "1.913391671041105e-26",
+   "s0_odd": "1.9136e-26",
+   "t1_even": "1.9136e-25",
+   "odd_file": "chain_odd_c2521_100.json",
+   "even_file": "chain_even_c2521_100.json",
+   "odd_lower_model": "1.96724412820e-26",
+   "check": true
+  },
+  {
+   "c1": 25.21,
+   "c2": 28.16,
+   "c2_frac": "704/25",
+   "UP_even_c1": "2.528212773361281e-30",
+   "s0_odd": "2.5285e-30",
+   "t1_even": "2.5285e-29",
+   "odd_file": "chain_odd_c704_25.json",
+   "even_file": "chain_even_c704_25.json",
+   "odd_lower_model": "not computed (lower-only)",
+   "check": true
+  }
+ ],
+ "c1": 28.16,
+ "up": 3.980735409898153e-34
+}

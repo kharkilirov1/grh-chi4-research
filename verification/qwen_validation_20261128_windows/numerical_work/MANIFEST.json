@@ -1,0 +1,121 @@
+{
+  "date": "2026-11-28",
+  "status": "Independent GRH proof not completed; exact finite constructions and tested limits",
+  "files": [
+    {
+      "path": "CONSTRUCTIVE_STEP_CLEARING.md",
+      "bytes": 12091,
+      "sha256": "cb5dd2eca33b8d9d4780c53e2e12acb0e55b7cd53324ceb50264111d562d2306"
+    },
+    {
+      "path": "README_RU.md",
+      "bytes": 13842,
+      "sha256": "985e9b8710d26edf3e63dd8c8649862b2159aa8a29e227230e2135181091ca50"
+    },
+    {
+      "path": "arithmetic/ACTUAL_LIFT_MAPS.md",
+      "bytes": 11996,
+      "sha256": "5a70928e950c1a2585c18a72ed1ac8808b8aa4dc7d8fd0bd4a0d15d63a190f55"
+    },
+    {
+      "path": "arithmetic/PHASE_BRIDGE.md",
+      "bytes": 15502,
+      "sha256": "bd2b6542b0915adcc6615fccadabc3d61512536751057e54d79e4953d0e4de21"
+    },
+    {
+      "path": "arithmetic/finite_group_rank_model.py",
+      "bytes": 2156,
+      "sha256": "ce75751e12a60dd494345209af7bbd85f1008dd99f4b34d598beb43560712b8a"
+    },
+    {
+      "path": "arithmetic/finite_group_rank_results.json",
+      "bytes": 2036,
+      "sha256": "71842447737105a0c1286ad105ad1aa9b92bb756d1f52b9fffda1a289d5e98b7"
+    },
+    {
+      "path": "arithmetic/phase_bridge.py",
+      "bytes": 8385,
+      "sha256": "6afaf811e65a7c4c971b7ab167e67208e2ecae42d2e1bd16d24931a795923f47"
+    },
+    {
+      "path": "arithmetic/phase_bridge_results.json",
+      "bytes": 11512,
+      "sha256": "7e937aa300f084ea7fcf35547d6f3c889367a85149357b0394516b8e243c12f1"
+    },
+    {
+      "path": "arithmetic/source_provenance.json",
+      "bytes": 2414,
+      "sha256": "3b3550bcc1d555d7753a01f88c0a37257d46dde3aa5e39fe541487b52bf2c6f0"
+    },
+    {
+      "path": "constructive_clearing_results.json",
+      "bytes": 6926,
+      "sha256": "f2a8bb43c1ef09e111f4444f9d2fd6ab3cf652f58887716fabaad85645834ea2"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 75,
+      "sha256": "269c884a05623bf9a53a0cff6072be708f98bb4c50b0e853c9e10df676e1a61d"
+    },
+    {
+      "path": "spectral/ENTROPY_AND_LEAKAGE.md",
+      "bytes": 10791,
+      "sha256": "dca8d88c8a4bc1b1b2f79e4e2d4c3438d9cfe125ccbb59fe27665ad8d8fb84af"
+    },
+    {
+      "path": "spectral/STEP_LEAKAGE_EXPANSION.md",
+      "bytes": 6755,
+      "sha256": "8dddf55e4bd87be78863fbc7521f4a39ff1b339899686742713bde0e0d617ecd"
+    },
+    {
+      "path": "spectral/STEP_PROJECTION_PRICE.md",
+      "bytes": 11266,
+      "sha256": "9abba0204253ffa3e3e1a313c03de3b95cf8fa6ce2455796f8b7ca18f18f1de8"
+    },
+    {
+      "path": "spectral/verified_push.json",
+      "bytes": 1512,
+      "sha256": "c8a358747aa55221ffc4259190c965be10520c76cfc6a87ad07f876d58ad3e0d"
+    },
+    {
+      "path": "spectral/verify_push.py",
+      "bytes": 4552,
+      "sha256": "04bebd0fa0d135d0c3448f69abe47f67a7a473db83f99754510db83418b2e92b"
+    },
+    {
+      "path": "theta/BESSEL_PICK_AUDIT.md",
+      "bytes": 21491,
+      "sha256": "80a62e6cea3c46edb174c10ea24faf540c81ecdd06d6173f4d0301f60397fb71"
+    },
+    {
+      "path": "theta/moment_bernstein_diagnostic.json",
+      "bytes": 4847,
+      "sha256": "75705b0205c211517b59e19fd191148a7cdd566b40c8f1a8ecb27d1a1731d6cc"
+    },
+    {
+      "path": "theta/pick_failure_intervals.json",
+      "bytes": 4544,
+      "sha256": "23be1b68fe9f56dd0a7b80acc0b04ddaac0c4524f3c0d41aad5ac02d2ad1d09d"
+    },
+    {
+      "path": "theta/pick_probe.py",
+      "bytes": 1664,
+      "sha256": "3d3dc2391ac0258b0668056fbc1ffc04447e357f243b05d7f54fdb368fed8b60"
+    },
+    {
+      "path": "theta/pick_probe_results.json",
+      "bytes": 21793,
+      "sha256": "3be50db39d1650e118584472d2f7b13361ca653ee366880842d8fdae769983a0"
+    },
+    {
+      "path": "theta/verify_pick_failure.py",
+      "bytes": 6304,
+      "sha256": "c4e47c17eaf783f8dafc813f7b5c4c91098dd6fac80497dd8cc7b688d153ae0e"
+    },
+    {
+      "path": "verify_constructive_clearing.py",
+      "bytes": 3285,
+      "sha256": "3bc934f83b30d15a2199c859225050e6266201f3a71e1d32196105d1d022bb0a"
+    }
+  ]
+}

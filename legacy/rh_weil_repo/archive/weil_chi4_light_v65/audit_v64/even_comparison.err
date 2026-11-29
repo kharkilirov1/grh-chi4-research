@@ -1,0 +1,15 @@
+generators 0/645
+generators 100/645
+generators 200/645
+generators 300/645
+generators 400/645
+generators 500/645
+generators 600/645
+initialized d=645 pairs=146
+ldl 1/645 pivot_width_bits=117
+ldl 101/645 pivot_width_bits=190
+ldl 201/645 pivot_width_bits=248
+ldl 301/645 pivot_width_bits=308
+ldl 401/645 pivot_width_bits=382
+ldl 501/645 pivot_width_bits=489
+ldl 601/645 pivot_width_bits=659

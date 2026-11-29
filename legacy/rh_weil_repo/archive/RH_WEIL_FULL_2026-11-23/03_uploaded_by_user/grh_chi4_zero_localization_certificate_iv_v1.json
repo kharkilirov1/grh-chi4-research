@@ -1,0 +1,203 @@
+{
+  "theorem": "Conditional (GRH for L(s, chi_4)) Zero Localization of Global Weil Minimizer v_c via Opus Theorem 3",
+  "arithmetic": "mpmath.iv (60 dps outward interval arithmetic) + certified continuum inputs from RH_PRO_PACKAGE + global odd-sector proof from RH_SWARM_CERTIFICATES",
+  "cases": {
+    "c10": {
+      "c": 10,
+      "M": 40,
+      "lambda0_upper": "3.86703060198791385e-10",
+      "delta_c_upper": "0.00203690321817",
+      "derivative_transfer_error_upper": "0.00205448655912",
+      "zeros": [
+        {
+          "k": 1,
+          "gamma_k": "6.020948904697596654902512",
+          "w_hat_prime_abs_interval": [
+            "0.0744144118556",
+            "0.0744144118556"
+          ],
+          "d_k_lower": "0.0723599252965",
+          "delta_k_lower": "4.222820399",
+          "sigma_k_upper": "0.4308534422",
+          "certified": true,
+          "eps_upper": "9.96793096361e-9",
+          "rouche_eta": 0.0001,
+          "certified_real_zero_radius_upper": "1.37768629747e-7",
+          "certified_real_zero_interval": [
+            "6.0209487669289669078",
+            "6.020949042466226402"
+          ]
+        },
+        {
+          "k": 2,
+          "gamma_k": "10.24377030416655455213776",
+          "w_hat_prime_abs_interval": [
+            "0.00771271239738",
+            "0.00771271239738"
+          ],
+          "d_k_lower": "0.00565822583826",
+          "delta_k_lower": "2.744326708",
+          "sigma_k_upper": "0.5735942353",
+          "certified": true,
+          "eps_upper": "1.36450694892e-7",
+          "rouche_eta": 0.01,
+          "certified_real_zero_radius_upper": "2.43566103193e-5",
+          "certified_real_zero_interval": [
+            "10.243745947556235243",
+            "10.243794660776873862"
+          ]
+        },
+        {
+          "k": 3,
+          "gamma_k": "12.98809801231242250745311",
+          "w_hat_prime_abs_interval": [
+            "0.0019357106043",
+            "0.0019357106043"
+          ],
+          "d_k_lower": "-0.000118775954812",
+          "delta_k_lower": "2.744326708",
+          "sigma_k_upper": "0.6239594705",
+          "certified": false
+        },
+        {
+          "k": 4,
+          "gamma_k": "16.34260710458722219497686",
+          "w_hat_prime_abs_interval": [
+            "0.000353844119987",
+            "0.000353844119987"
+          ],
+          "d_k_lower": "-0.00170064243913",
+          "delta_k_lower": "1.949385092",
+          "sigma_k_upper": "0.740613589",
+          "certified": false
+        },
+        {
+          "k": 5,
+          "gamma_k": "18.291993196123534838526",
+          "w_hat_prime_abs_interval": [
+            "0.000158138863713",
+            "0.000158138863713"
+          ],
+          "d_k_lower": "-0.0018963476954",
+          "delta_k_lower": "1.949385092",
+          "sigma_k_upper": "0.7600997882",
+          "certified": false
+        },
+        {
+          "k": 6,
+          "gamma_k": "21.45061134398346049720095",
+          "w_hat_prime_abs_interval": [
+            "4.98331582807e-5",
+            "4.98331582807e-5"
+          ],
+          "d_k_lower": "-0.00200465340084",
+          "delta_k_lower": "1.827764176",
+          "sigma_k_upper": "0.8036087682",
+          "certified": false
+        }
+      ]
+    },
+    "c14": {
+      "c": 14,
+      "M": 120,
+      "lambda0_upper": "2.09922863773883076e-15",
+      "delta_c_upper": "0.000774264927514",
+      "derivative_transfer_error_upper": "0.000958235378554",
+      "zeros": [
+        {
+          "k": 1,
+          "gamma_k": "6.020948904697596654902512",
+          "w_hat_prime_abs_interval": [
+            "0.0683629356461",
+            "0.0683629356461"
+          ],
+          "d_k_lower": "0.0674047002676",
+          "delta_k_lower": "4.222820399",
+          "sigma_k_upper": "0.4308534422",
+          "certified": true,
+          "eps_upper": "6.54921295177e-14",
+          "rouche_eta": 0.0001,
+          "certified_real_zero_radius_upper": "9.71722720681e-13",
+          "certified_real_zero_interval": [
+            "6.0209489046966249322",
+            "6.0209489046985683776"
+          ]
+        },
+        {
+          "k": 2,
+          "gamma_k": "10.24377030416655455213776",
+          "w_hat_prime_abs_interval": [
+            "0.00591538980404",
+            "0.00591538980404"
+          ],
+          "d_k_lower": "0.00495715442548",
+          "delta_k_lower": "2.744326708",
+          "sigma_k_upper": "0.5735942353",
+          "certified": true,
+          "eps_upper": "9.44557930927e-13",
+          "rouche_eta": 0.0001,
+          "certified_real_zero_radius_upper": "1.90563437335e-10",
+          "certified_real_zero_interval": [
+            "10.243770303975991115",
+            "10.243770304357117989"
+          ]
+        },
+        {
+          "k": 3,
+          "gamma_k": "12.98809801231242250745311",
+          "w_hat_prime_abs_interval": [
+            "0.00124732574986",
+            "0.00124732574986"
+          ],
+          "d_k_lower": "0.000289090371303",
+          "delta_k_lower": "2.744326708",
+          "sigma_k_upper": "0.6239594705",
+          "certified": true,
+          "eps_upper": "1.61982488764e-11",
+          "rouche_eta": 0.001,
+          "certified_real_zero_radius_upper": "5.60878145203e-8",
+          "certified_real_zero_interval": [
+            "12.988097956224607987",
+            "12.988098068400237028"
+          ]
+        },
+        {
+          "k": 4,
+          "gamma_k": "16.34260710458722219497686",
+          "w_hat_prime_abs_interval": [
+            "0.000171692155061",
+            "0.000171692155061"
+          ],
+          "d_k_lower": "-0.000786543223493",
+          "delta_k_lower": "1.949385092",
+          "sigma_k_upper": "0.740613589",
+          "certified": false
+        },
+        {
+          "k": 5,
+          "gamma_k": "18.291993196123534838526",
+          "w_hat_prime_abs_interval": [
+            "6.23454483059e-5",
+            "6.23454483059e-5"
+          ],
+          "d_k_lower": "-0.000895889930248",
+          "delta_k_lower": "1.949385092",
+          "sigma_k_upper": "0.7600997882",
+          "certified": false
+        },
+        {
+          "k": 6,
+          "gamma_k": "21.45061134398346049720095",
+          "w_hat_prime_abs_interval": [
+            "1.28159637618e-5",
+            "1.28159637618e-5"
+          ],
+          "d_k_lower": "-0.000945419414792",
+          "delta_k_lower": "1.827764176",
+          "sigma_k_upper": "0.8036087682",
+          "certified": false
+        }
+      ]
+    }
+  }
+}

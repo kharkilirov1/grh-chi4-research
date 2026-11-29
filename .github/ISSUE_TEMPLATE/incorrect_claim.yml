@@ -1,0 +1,37 @@
+name: Incorrect claim / Ошибка в утверждении
+description: Report a mathematical gap, numerical inconsistency or overstated verification status.
+title: '[Audit] '
+body:
+  - type: input
+    id: source
+    attributes:
+      label: File, commit and statement
+      description: Link the exact source and identify the claim being challenged.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and evidence
+      description: Supply the missing assumption, incorrect transition, counterexample or reproduction.
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Affected layer
+      options:
+        - Mathematical statement or proof
+        - Lean declaration or axiom audit
+        - Numerical calculation or interval enclosure
+        - Reproduction or source integrity
+        - Documentation or status label
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and possible correction
+      description: Distinguish failure of a specific mechanism from failure of the main conjecture.
+    validations:
+      required: true

@@ -1,0 +1,21 @@
+{
+  "status": "finite diagnostic controls; not an interval enclosure",
+  "N_storage": 48,
+  "in_place_pointer_unchanged": true,
+  "strict_upper_triangle_bitwise_unchanged": true,
+  "saved_diagonal_matches_original": true,
+  "max_abs_Cholesky_reconstruction_error": 3.3306690738754696e-16,
+  "max_abs_original_upper_longdouble_matvec_error": 0.0,
+  "N_mixed_integral_control": 6,
+  "mpmath_decimal_digits": 60,
+  "max_abs_jump_vs_full_interval_mpmath_error": "0.000000000000000000249787631836915634354716286221181426962913761990062940619624",
+  "chi12_squared_norm_full_period_sum": "0.906899682117108925297039128821077866142033124046370287784942",
+  "chi12_squared_norm_closed_form_error": "0.0",
+  "chi12_mean_full_period_sum": "0.760345996300946347531094254880405824201627730947176427020571",
+  "chi12_mean_closed_form_error": "7.7787690973264271339300800672251553007378152109014589163764e-62",
+  "source_sha256": {
+    "validate_controls.py": "7ab6f4c7c31a9a388d057c185596322a6034ea74f11dae4fcdddc62f0e0188d7",
+    "fft_gram_solver.py": "0e48cf747c502aac631bc137cab2a0b2c59bf794c4d2ccbddd15f4911d258ede",
+    "independent_kernels.cpp": "f1e98154ed2cfa1a30d21b836794af5e4a227d7648b91020f0d0da953d42364f"
+  }
+}

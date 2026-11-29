@@ -1,0 +1,6 @@
+COMMAND ['lake', 'env', '.lake/packages/mathlib/.lake/build/bin/cache', 'get', 'Mathlib.NumberTheory.ArithmeticFunction']
+Attempting to download 13 file(s)
+Downloaded: 1 file(s) [attempted 1/13 = 7%]Downloaded: 2 file(s) [attempted 2/13 = 15%]Downloaded: 3 file(s) [attempted 3/13 = 23%]Downloaded: 6 file(s) [attempted 6/13 = 46%]Downloaded: 10 file(s) [attempted 10/13 = 76%]Downloaded: 13 file(s) [attempted 13/13 = 100%] (100% success)
+Decompressing 1018 file(s)
+Unpacked in 61 ms
+Completed successfully!

@@ -1,0 +1,13 @@
+{
+  "status": "failed native run; no N24576 result",
+  "exit_code": 139,
+  "signal": "SIGSEGV",
+  "localized_call": "scipy.linalg.lapack.dpotrf",
+  "underlying_cause": "unresolved",
+  "phase_log": "run24576_attempt2.log",
+  "source_sha256": "08f9b86c2c0524471315df65694e7ec632025618a68dffe5219947d1e2396a05",
+  "source_snapshot": "checkpointed_solver_attempt2.py",
+  "VmRSS_kib_before_dpotrf": 4858444,
+  "VmHWM_kib_before_dpotrf": 4953168,
+  "checkpoint_bytes": 4831838336
+}

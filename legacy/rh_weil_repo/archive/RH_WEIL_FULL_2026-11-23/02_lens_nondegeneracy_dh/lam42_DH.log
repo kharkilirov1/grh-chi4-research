@@ -1,0 +1,4 @@
+DH c=42.0 sigma=1.0: even0=0.2037 odd0=0.2339 even1=0.305
+DH c=42.0 sigma=1.1: even0=0.2437 odd0=0.2786 even1=0.36
+DH c=42.0 sigma=1.25: even0=0.3031 odd0=0.3443 even1=0.437
+DH c=42.0 sigma=1.5: even0=0.4 odd0=0.4496 even1=0.557

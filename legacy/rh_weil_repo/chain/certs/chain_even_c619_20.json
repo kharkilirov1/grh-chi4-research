@@ -1,0 +1,38 @@
+{
+  "kind": "chi4",
+  "sector": "even",
+  "c": "619/20",
+  "M": 300,
+  "K": 2400,
+  "Z": 9600,
+  "J": 40,
+  "tails": "echo2",
+  "r": 306,
+  "dps": 94,
+  "step": 9,
+  "theta_L": "2.9",
+  "B_upper": "1101649155434760716229726095441/250000000000000000000000000000",
+  "beta": "[1.4535560 +/- 8.44e-9]",
+  "betaZ": "[4.9160684 +/- 1.95e-8]",
+  "eta": "[1.2784e-66 +/- 3.60e-71]",
+  "engine": "cert6",
+  "leaf": 256,
+  "threads": 16,
+  "lower_model_lowest": [
+    "5.01589825143e-38",
+    "3.8094858e-30"
+  ],
+  "galerkin_lowest": [
+    "5.05846887832e-38",
+    "3.8320253e-30"
+  ],
+  "trial_energy": "[8.53103256947611e-35 +/- 2.86e-50]",
+  "trial_energy_upper": "8.53103256947611e-35",
+  "negative_pivots_at_s0": 0,
+  "s0": "1e-80",
+  "negative_pivots_at_t1": 1,
+  "t1": "3.9812e-33",
+  "exactly_one_below_t1": true,
+  "status": "PASS",
+  "seconds": 1415.7
+}

@@ -1,0 +1,16 @@
+{
+  "scope": "Imported corpus paths and the five named verification entry points",
+  "case_or_unicode_normalization_collisions": [],
+  "windows_invalid_paths": [],
+  "longest_imported_relative_path_characters": 168,
+  "verification_scripts_use_relative_or_file_relative_paths": true,
+  "verification_scripts": [
+    "research/2026-11-28/push/verify_constructive_clearing.py",
+    "research/2026-11-28/push/spectral/verify_push.py",
+    "research/2026-11-28/push/arithmetic/finite_group_rank_model.py",
+    "research/2026-11-28/push/arithmetic/phase_bridge.py",
+    "research/2026-11-28/push/theta/verify_pick_failure.py"
+  ],
+  "windows_execution_performed": false,
+  "notice": "Path/import inspection only. Python package availability and actual Windows execution must be checked separately. Historical files outside these entry points are preserved without claiming Windows compatibility."
+}

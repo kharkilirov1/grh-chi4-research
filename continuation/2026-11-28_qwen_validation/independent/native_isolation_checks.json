@@ -1,0 +1,12 @@
+{
+  "N": 24576,
+  "cross_vector_alone_exit_code": 0,
+  "cross_vector_alone_seconds": 10.988436576000822,
+  "all_finite": true,
+  "minimum": "-0.039619245339394120064",
+  "maximum": "0.6548260703175005967",
+  "numpy_and_ctypes_longdouble_bytes": 16,
+  "C_argument_n": "int64_t",
+  "phase_markers_and_faulthandler": "checkpointed_solver.py",
+  "binary_rebuild_receipt": "binary_rebuild_check.json"
+}

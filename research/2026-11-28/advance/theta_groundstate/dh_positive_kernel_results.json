@@ -1,0 +1,17 @@
+{
+  "kappa": "0.28407904384041229602829183239312616909108808844573758275916266616",
+  "positive_lower_factor": "0.57550130392098991273723204648211996124655545046585643909094661924",
+  "sine_transform_max_error": "2.1084395886461e-81",
+  "functional_equation_errors": [
+    "2.98178386170767e-81",
+    "1.57148112924023e-83",
+    "1.86739215222812e-108"
+  ],
+  "off_line_zero_numeric": {
+    "real": "0.80851718245663738555335196060684412785067026830501657287757530092",
+    "imag": "85.699348485377592171929267708941729037987829423407576673627567742"
+  },
+  "root_residual": "2.27829527832895e-80",
+  "zero_label": "high_precision_numerical_not_interval_certified",
+  "kernel_positive_all_real": "analytic proof via theta tail bound and inversion"
+}

@@ -1,0 +1,10 @@
+L(1,chi4) = 0.785398006439  pi/4 = 0.785398163397
+sigma=1 x=0: route1=nan  route2(zeros)=0.15557098  diff=nan
+sigma=1 x=10: route1=3.5244106  route2(zeros)=3.5244136  diff=-3.0e-6
+sigma=1 x=50: route1=3.9908038  route2(zeros)=3.990807  diff=-3.14e-6
+sigma=1 x=150: route1=5.028231  route2(zeros)=5.0282356  diff=-4.63e-6
+sigma=1.5 x=0: route1=0.3084303  route2(zeros)=0.3084363  diff=-5.99e-6
+sigma=1.5 x=10: route1=2.4495456  route2(zeros)=2.4495516  diff=-6.01e-6
+sigma=1.5 x=50: route1=3.5132309  route2(zeros)=3.5132371  diff=-6.28e-6
+sigma=1.5 x=150: route1=4.8145862  route2(zeros)=4.8145955  diff=-9.25e-6
+min S_1 on [0,XMAX]: 0.15694727 at x = 0.5

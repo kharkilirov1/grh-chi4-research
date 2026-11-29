@@ -1,0 +1,24 @@
+{
+  "status": "PASSED",
+  "started_utc": "2026-11-28T16:45:59.358087+00:00",
+  "method": "safe manual extraction of exact official upstream release, then native Lake",
+  "manifest_sha256": "e9b47cf13749d94646d6c55fd59563d1b329f93cd0a9934654e7b675f7e98e90",
+  "archive_sha256": "fc6fa33a1272b7e2ec38a2b6427ea7645557e79a9338828ace91bf7403449f8e",
+  "head": "c4919189477c3221e6a204008998b0d724f49904",
+  "tag_commit": "c4919189477c3221e6a204008998b0d724f49904",
+  "archive_trace_sha256_before": "d1ce90a296758bf410c38940e77e384a01c36b604a1b638bf7fd1d2c360881da",
+  "preserved_previous_build": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\.tools\\proofwidgets_build_before_manual_install_20261129",
+  "verified_regular_files": 272,
+  "verified_js_files": 19,
+  "manual_trace_edits": false,
+  "command": [
+    "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\.tools\\lean-4.19.0-windows\\bin\\lake.exe",
+    "-v",
+    "build",
+    "proofwidgets:release"
+  ],
+  "exit_code": 0,
+  "archive_trace_sha256_after": "d1ce90a296758bf410c38940e77e384a01c36b604a1b638bf7fd1d2c360881da",
+  "tracked_diff_empty": true,
+  "finished_utc": "2026-11-28T16:46:09.130203+00:00"
+}

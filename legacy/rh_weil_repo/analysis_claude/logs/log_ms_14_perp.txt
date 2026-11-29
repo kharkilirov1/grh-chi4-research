@@ -1,0 +1,10 @@
+c=14 kind=perp T_c=21.991 bands (in T_c): [0.375, 0.5, 0.625, 0.75, 0.875, 1.0, 1.125, 1.25, 1.5]
+  band 1.25T..1.5T: p=1 #low=8 tau=0.5078 eps=0.07001  s<=0.5778
+  band 1.12T..1.25T: p=1 #low=7 tau=0.6206 eps=0.1893  s<=0.5479
+  band 1.0T..1.12T: p=1 #low=6 tau=0.587 eps=0.1379  s<=0.4595
+  band 0.875T..1.0T: p=1 #low=5 tau=0.1504 eps=0.158  s<=0.2271
+  band 0.75T..0.875T: p=1 #low=4 tau=0.4804 eps=0.07265  s<=0.1818
+  band 0.625T..0.75T: p=1 #low=3 tau=0.01728 eps=0.04786  s<=0.051
+  band 0.5T..0.625T: p=1 #low=2 tau=0.1801 eps=0.02135  s<=0.03053
+  band 0.375T..0.5T: p=2 #low=1 tau=0.01486 eps=0.006142  s<=0.006596
+  RESULT c=14 perp: Gamma >= 23.511 = 1.069 T_c   (zeros only; GRH)

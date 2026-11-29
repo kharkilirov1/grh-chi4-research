@@ -1,0 +1,74 @@
+# GRH(χ₄): research and reproducible verification
+
+![GRH chi4 research](docs/assets/research-banner.svg)
+
+![Research status: open](https://img.shields.io/badge/GRH(%CF%87%E2%82%84)-open-8b5cf6)
+![Lean 4.19.0](https://img.shields.io/badge/Lean-4.19.0-2563eb)
+[![Verification](https://github.com/kharkilirov1/grh-chi4-research/actions/workflows/verify.yml/badge.svg)](https://github.com/kharkilirov1/grh-chi4-research/actions/workflows/verify.yml)
+
+Arithmetic candidates, numerical experiments, interval certificates, and Lean lemmas for GRH of the Dirichlet character χ₄.
+
+**This repository does not prove GRH(χ₄).** It records a concrete open arithmetic candidate, checked conditional reductions, finite computations, and audits of unsuccessful arguments. Most research notes are in Russian.
+
+[Русский](README.md) · [Current status](docs/RESEARCH_STATUS.md) · [Exact obligations](docs/MISSING_LINK_SPEC.md) · [Roadmap](docs/ROADMAP.md) · [Formal boundary](docs/FORMAL_BOUNDARY.md)
+
+## The open candidate
+
+Let $P_k$ project onto the χ₄ dilation space at $N_k=3\cdot2^k$, let $q_k=(I-P_k)1$, and set $h_k=(P_{k+1}-P_k)H_{12}$. The proposed sufficient arithmetic input is
+
+$$
+\sum_{k\ge0}\frac{|\langle q_k,h_k\rangle|^2}
+{\|q_k\|_2^2\,\|h_k\|_2^2}=\infty,
+$$
+
+with zero contribution from a zero direction. The divergence implies vanishing residual energy; the known Lewis–Zagier criterion then supplies the GRH endpoint. **The concrete divergence remains open.** Its converse for this fixed seed has not been established. The concrete $L^2$ model and the literature endpoint are not yet fully formalized in this project.
+
+See [GRH-003](tickets/GRH-003.md), [GRH-017](tickets/GRH-017.md), and [GRH-005](tickets/GRH-005.md).
+
+## Snapshot: 29 November 2026
+
+- A [rigorous negative sign counterexample](continuation/2026-11-29_round3/main_sign_test/INTERVAL_COUNTEREXAMPLE.json) rejects a specific proposed sign argument.
+- [Certified intervals](continuation/2026-11-29_round3/constants_zeros/CONSTANTS_ZEROS_REPORT_RU.md) separate the specified all-zero sums $B_{1H}^{all}$ and $\kappa B_{11}^{all}$. Critical-line-only sums and squared-multiplicity weights have a different scope.
+- [Round 3](continuation/2026-11-29_round3/lean_audit/README.md) checks blocking loss and a counterexample to a geometric implication that omitted the limiting residual.
+- The [saved numerical grids](continuation/2026-11-29_round2/ROUND2_REPORT_RU.md) reach $N=24576$ for ratio 2 and $N=19683$ for ratio 3. This snapshot has no completed $N=59049$ result.
+- Recorded formal runs cover **42 core declarations**, **28 round-2 declarations**, and **18 round-3 declarations** as separate suites. They do not establish the open arithmetic input.
+
+## Reproduce
+
+Requires Git and Python 3.11+. If `python` selects an older interpreter, use the appropriate version; on Windows, for example, `py -3.12`. The formal environment is pinned to Lean 4.19.0 and an exact Mathlib revision.
+
+```bash
+git clone https://github.com/kharkilirov1/grh-chi4-research.git
+cd grh-chi4-research
+
+# Source checks only: no Lean compilation is claimed.
+python scripts/verify_project.py --source-only
+python scripts/verify_continuation.py --source-only
+
+# Prepare dependencies, build the core, audit axioms, and run five controls.
+python scripts/bootstrap.py --setup --verify
+
+# Compile and audit the separate continuation suites.
+python scripts/verify_continuation.py --fetch-cache
+```
+
+On Windows, `VERIFY.cmd` runs the core setup and verification. Linux portable setup needs `tar` and `zstd`. The first setup downloads dependencies; subsequent runs can reuse local caches. Continuation verification can omit `--fetch-cache` when its dependencies are ready.
+
+New output goes to `verification/latest/` and `verification/latest_continuation/`. Large matrix experiments and zero certification are separate runs. Read the individual experiment reports before launching them.
+
+## Repository map
+
+| Location | Contents |
+|---|---|
+| [docs/](docs/), [tickets/](tickets/) | Definitions, proof obligations, status policy, and open tasks |
+| [lean/](lean/) | Core Lean source and axiom audit |
+| [continuation/](continuation/) | Later research rounds and their evidence |
+| [verification/](verification/) | Saved build and verification records |
+| [research/](research/), [legacy/](legacy/) | Historical research snapshots |
+| [sources/](sources/), [archives/](archives/), [inventory/](inventory/) | Provenance, preserved history, and integrity manifests |
+
+Historical claims retain their original wording. Consult the current status and later audits before relying on them. Imported external Lean snippets are references and are not automatically part of the formal build.
+
+Follow [CONTRIBUTING.md](CONTRIBUTING.md) and [AGENTS.md](AGENTS.md). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for imported material; public availability does not establish a uniform license for the entire collection.
+
+Citation metadata is in [CITATION.cff](CITATION.cff). Cite the relevant evidence file and commit when reporting a numerical result.

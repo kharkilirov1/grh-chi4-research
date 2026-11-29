@@ -1,0 +1,60 @@
+{
+  "assertion_status": "вычислено",
+  "grh_proved": false,
+  "results": [
+    {
+      "control": "tail",
+      "decision": "REJECT",
+      "real": "TRUE",
+      "twins": [
+        {
+          "lambda": "0.3",
+          "truth": "TRUE"
+        },
+        {
+          "lambda": "0.5",
+          "truth": "TRUE"
+        },
+        {
+          "lambda": "0.7",
+          "truth": "TRUE"
+        },
+        {
+          "lambda": "0.9",
+          "truth": "TRUE"
+        }
+      ],
+      "grh_proved": false,
+      "implementation_sha256": "e224b8cbf6fde403debc0ad2423adfd81687b3f7b2490f905b2bdc565f8e8763",
+      "input_sha256": "9176ac03575d3876a92a92dd14d4c42456cc118327b3c5dfe2a1feff72653cdd",
+      "result_sha256": "6036aca07faf15845019bcef8bbd08d99a62d3212d0c171120cfdb8a97ce8fcd"
+    },
+    {
+      "control": "normalization",
+      "decision": "SURVIVES_FINITE_FILTER",
+      "real": "TRUE",
+      "twins": [
+        {
+          "lambda": "0.3",
+          "truth": "FALSE"
+        },
+        {
+          "lambda": "0.5",
+          "truth": "FALSE"
+        },
+        {
+          "lambda": "0.7",
+          "truth": "FALSE"
+        },
+        {
+          "lambda": "0.9",
+          "truth": "FALSE"
+        }
+      ],
+      "grh_proved": false,
+      "implementation_sha256": "e224b8cbf6fde403debc0ad2423adfd81687b3f7b2490f905b2bdc565f8e8763",
+      "input_sha256": "9176ac03575d3876a92a92dd14d4c42456cc118327b3c5dfe2a1feff72653cdd",
+      "result_sha256": "5f481d863d0ddd9e3d39f9aa3b9f709722a031a75174429b7fd81273da0a6c6d"
+    }
+  ]
+}

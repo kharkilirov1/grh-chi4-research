@@ -1,0 +1,48 @@
+{
+  "N": 96,
+  "status": "diagnostic finite full Gram; not an interval certificate",
+  "grh_proved": false,
+  "delta": 0.03352985586287483,
+  "epsilon": 0.09774768348043764,
+  "eta": 0.03984480083195372,
+  "extended_strings": {
+    "delta": "0.033529855862874831168",
+    "epsilon": "0.097747683480437636374",
+    "eta": "0.039844800831953719987"
+  },
+  "cos2_q_r": 0.48440114412693197,
+  "generator": {
+    "seconds": 0.06392115600101533,
+    "max_diagonal_error_before_exact_replacement": 1.1102230246251565e-16,
+    "max_fft_imaginary_part": 2.537984042606807e-17,
+    "matrix_bytes": 73728
+  },
+  "cross_seconds": 0.000833195999803138,
+  "cholesky_seconds": 0.011101165000582114,
+  "total_seconds": 0.07764237700030208,
+  "residual_checks": [
+    {
+      "iteration": 0,
+      "max_abs_residual": 3.3198270521506146e-16
+    },
+    {
+      "iteration": 1,
+      "max_abs_residual": 1.1011428314305904e-19
+    },
+    {
+      "iteration": 2,
+      "max_abs_residual": 1.3552527156068805e-19
+    }
+  ],
+  "mixed_rhs_reciprocity_error": 0.0,
+  "min_N_pivot_sq_jge2": 1.301290284568573,
+  "in_place_factor_pointer_verified": true,
+  "workers": 2,
+  "blas_threads": 4,
+  "peak_parent_rss_kib": 50876,
+  "longdouble_mantissa_bits": 63,
+  "source_sha256": {
+    "fft_gram_solver.py": "743888fa09bbba9f74a18ab5699a8aa7e68a69a811179901069d2522071c8254",
+    "independent_kernels.cpp": "f1e98154ed2cfa1a30d21b836794af5e4a227d7648b91020f0d0da953d42364f"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-28",
+  "scope": "independent GRH chi4 mechanism research; no proof claim",
+  "files": [
+    {
+      "path": "LZ_MARKED_RESIDUAL.md",
+      "size": 11226,
+      "sha256": "c9493769315f416a2d29192ae0bc966058027bd67915227a0c946ecd993f221f"
+    },
+    {
+      "path": "README_RU.md",
+      "size": 27568,
+      "sha256": "29202f3942790ac00bcbe5743ff30c2e4c32fe26b3606f4da02e8d5d50088452"
+    },
+    {
+      "path": "geometry/ARITHMETIC_THETA_DEGREES.md",
+      "size": 7205,
+      "sha256": "70ee493ebd92b69f32c97817b5447bc50ac2aa21c9e076f2a4afc36a28782a92"
+    },
+    {
+      "path": "geometry/COMMUTATIVE_MOBIUS_AND_NUMBERFIELD.md",
+      "size": 25205,
+      "sha256": "a41ed7c56d4d274c8c2d6dd227f2e049102f52c37115ec81d2c4daa9df2bd6be"
+    },
+    {
+      "path": "geometry/OPERATOR_CAPACITY_FILLING.md",
+      "size": 24338,
+      "sha256": "ea0198ab4d5aa230de3c4d9f72326acfe66c2baa2439ec9b441711d727cbbc18"
+    },
+    {
+      "path": "geometry/exact_model_results.json",
+      "size": 2678,
+      "sha256": "40c1b33b09195e0c3cf0340ffa51f7ac9d284ccc41360aa4481c1e797bb23f3c"
+    },
+    {
+      "path": "geometry/verify_capacity_and_theta.py",
+      "size": 8882,
+      "sha256": "c89c830c1e6ec0df4a04e68e56b57a7d3119d4a35c5d3d7f6c59a76cd5f88f2a"
+    },
+    {
+      "path": "lz_marked_gain_results.json",
+      "size": 5111,
+      "sha256": "37cccba72f424a2e4afce21ef04d5eda467eedf33fa09ae13a03492ce536553b"
+    },
+    {
+      "path": "requirements.txt",
+      "size": 28,
+      "sha256": "96464f405b58137236b9c10c698be08a780ff7d062dd918ac40c0460f1b0831f"
+    },
+    {
+      "path": "spectral/FINITE_SHIFT_CONTROLS.md",
+      "size": 7870,
+      "sha256": "1ee9fbf20db402292214fe7a615e6639378ef4c104e76b12ac95d58b54eebdd8"
+    },
+    {
+      "path": "spectral/HARDY_FIRST_ORDER_DEFECT.md",
+      "size": 14447,
+      "sha256": "1a8489c3b05f6028e6d2270e4730fd9e5001b2ab7df906013622e051b10cac70"
+    },
+    {
+      "path": "spectral/LZ_INNER_FACTOR_BRIDGE.md",
+      "size": 13661,
+      "sha256": "00a22614530d4da0b62aef8e640ce503cdedccdda0ae98072203a81e923209c8"
+    },
+    {
+      "path": "spectral/exact_controls.json",
+      "size": 2421,
+      "sha256": "85b7f7d1e14b0d400a1392e6431bddac69c5758fb2b10b135321e5582fea190c"
+    },
+    {
+      "path": "spectral/exact_controls.py",
+      "size": 4473,
+      "sha256": "5abe5da82a311a12ac89c5c267ba5beb83ae8e8d23aa9cfe092271e6b02091fe"
+    },
+    {
+      "path": "theta/THETA_TURAN_AUDIT.md",
+      "size": 20040,
+      "sha256": "907671231e47e8fb4a98782ab1cb335c8b22e3655caf45804235fa052b214b8f"
+    },
+    {
+      "path": "theta/theta_jet_intervals.json",
+      "size": 2775,
+      "sha256": "ef3621113d2b00eca57946ad31d7fbcfb18f6ecd9f781bcdf54e2fe9f23a8523"
+    },
+    {
+      "path": "theta/verify_theta_jet.py",
+      "size": 4293,
+      "sha256": "0d4b236e70f9d64bb3dafdf024f3388e71f78afa6e48a5b88276bbd19c84a68a"
+    },
+    {
+      "path": "verify_lz_marked_gain.py",
+      "size": 3642,
+      "sha256": "9a1056d72a9a3da2c331695084f57d65f8116f58e9917b195f01e0fef58d5509"
+    }
+  ]
+}

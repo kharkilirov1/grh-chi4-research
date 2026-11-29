@@ -1,0 +1,100 @@
+{
+  "arithmetic": "exact rational arithmetic in Q(sqrt(2))",
+  "gamma": 2,
+  "initial_bad_zero_height": "(2/5) + (0)*sqrt(2)",
+  "all_zero_heights_less_than_one_half": true,
+  "number_of_nonnegative_heights": 5,
+  "even_polynomial_degree": 20,
+  "height_set": [
+    "(0) + (0)*sqrt(2)",
+    "(-1/5) + (1/5)*sqrt(2)",
+    "(2/5) + (-1/5)*sqrt(2)",
+    "(1/5) + (0)*sqrt(2)",
+    "(2/5) + (0)*sqrt(2)"
+  ],
+  "closure_edges": [
+    {
+      "from": "(2/5) + (0)*sqrt(2)",
+      "shift": 1,
+      "to": "(1/5) + (0)*sqrt(2)"
+    },
+    {
+      "from": "(2/5) + (0)*sqrt(2)",
+      "shift": 2,
+      "to": "(2/5) + (-1/5)*sqrt(2)"
+    },
+    {
+      "from": "(1/5) + (0)*sqrt(2)",
+      "shift": 1,
+      "to": "(0) + (0)*sqrt(2)"
+    },
+    {
+      "from": "(1/5) + (0)*sqrt(2)",
+      "shift": 2,
+      "to": "(-1/5) + (1/5)*sqrt(2)"
+    },
+    {
+      "from": "(2/5) + (-1/5)*sqrt(2)",
+      "shift": 1,
+      "to": "(-1/5) + (1/5)*sqrt(2)"
+    }
+  ],
+  "finite_shift_checks": [
+    {
+      "omega": "(1/10) + (0)*sqrt(2)",
+      "cancelled_roots_per_center": 6,
+      "remaining_upper_poles": 0,
+      "remaining_boundary_poles": 0,
+      "inner_degree_per_center": 4,
+      "inner_zero_heights": [
+        {
+          "height": "(1/10) + (0)*sqrt(2)",
+          "multiplicity": 1
+        },
+        {
+          "height": "(-1/10) + (1/5)*sqrt(2)",
+          "multiplicity": 1
+        },
+        {
+          "height": "(1/2) + (-1/5)*sqrt(2)",
+          "multiplicity": 1
+        },
+        {
+          "height": "(1/2) + (0)*sqrt(2)",
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "omega": "(0) + (1/10)*sqrt(2)",
+      "cancelled_roots_per_center": 4,
+      "remaining_upper_poles": 0,
+      "remaining_boundary_poles": 0,
+      "inner_degree_per_center": 6,
+      "inner_zero_heights": [
+        {
+          "height": "(-2/5) + (3/10)*sqrt(2)",
+          "multiplicity": 1
+        },
+        {
+          "height": "(0) + (1/10)*sqrt(2)",
+          "multiplicity": 2
+        },
+        {
+          "height": "(-1/5) + (3/10)*sqrt(2)",
+          "multiplicity": 1
+        },
+        {
+          "height": "(1/5) + (1/10)*sqrt(2)",
+          "multiplicity": 1
+        },
+        {
+          "height": "(2/5) + (1/10)*sqrt(2)",
+          "multiplicity": 1
+        }
+      ]
+    }
+  ],
+  "one_shift_example_verified": true,
+  "rank_one_defect_formula": "omega/delta for H(z)=z^2+delta^2, 0<omega<delta"
+}

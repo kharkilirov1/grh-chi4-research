@@ -1,0 +1,25 @@
+{
+  "started_utc": "2026-11-28T16:47:40.127319+00:00",
+  "status": "FAILED",
+  "steps": [
+    {
+      "command": [
+        "C:\\Users\\Kharki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "scripts/bootstrap.py",
+        "--setup"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\.venv\\Scripts\\python.exe",
+        "scripts/verify_project.py",
+        "--output",
+        "verification/pc_windows_20261129"
+      ],
+      "exit_code": 1
+    }
+  ],
+  "error": "RuntimeError('Command failed with exit 1')",
+  "finished_utc": "2026-11-28T17:03:37.238312+00:00"
+}

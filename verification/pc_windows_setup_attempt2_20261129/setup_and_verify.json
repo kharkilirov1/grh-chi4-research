@@ -1,0 +1,16 @@
+{
+  "started_utc": "2026-11-28T16:33:21.598329+00:00",
+  "status": "FAILED",
+  "steps": [
+    {
+      "command": [
+        "C:\\Users\\Kharki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "scripts/bootstrap.py",
+        "--setup"
+      ],
+      "exit_code": 1
+    }
+  ],
+  "error": "RuntimeError('Command failed with exit 1')",
+  "finished_utc": "2026-11-28T16:34:17.828139+00:00"
+}

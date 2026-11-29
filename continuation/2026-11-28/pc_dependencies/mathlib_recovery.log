@@ -1,0 +1,5 @@
+COMMAND ['fetch', '--depth=1', '--no-tags', 'origin', 'c44e0c8ee63ca166450922a373c7409c5d26b00b']
+From https://github.com/leanprover-community/mathlib4
+ * branch            c44e0c8ee63ca166450922a373c7409c5d26b00b -> FETCH_HEAD
+COMMAND ['checkout', '--detach', 'c44e0c8ee63ca166450922a373c7409c5d26b00b']
+HEAD is now at c44e0c8 chore: bump toolchain to v4.19.0 (#24519)

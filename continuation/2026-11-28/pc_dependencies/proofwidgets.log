@@ -1,0 +1,18 @@
+COMMAND ['init']
+Initialized empty Git repository in C:/Users/Kharki/Desktop/GRH_Chi4_Research/continuation/2026-11-28/pc_dependencies/staging/proofwidgets/.git/
+
+COMMAND ['remote', 'add', 'origin', 'https://github.com/leanprover-community/ProofWidgets4']
+
+COMMAND ['fetch', '--depth=1', '--no-tags', 'origin', 'c4919189477c3221e6a204008998b0d724f49904']
+From https://github.com/leanprover-community/ProofWidgets4
+ * branch            c4919189477c3221e6a204008998b0d724f49904 -> FETCH_HEAD
+
+COMMAND ['checkout', '--detach', 'c4919189477c3221e6a204008998b0d724f49904']
+HEAD is now at c491918 Merge pull request #116 from leanprover-community/bump_to_v4.19.0
+
+COMMAND ['rev-parse', 'HEAD']
+c4919189477c3221e6a204008998b0d724f49904
+
+COMMAND ['rev-parse', '--is-shallow-repository']
+true
+

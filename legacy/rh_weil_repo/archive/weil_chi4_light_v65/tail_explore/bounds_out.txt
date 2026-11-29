@@ -1,0 +1,102 @@
+
+====================================================================
+c = 28.0 (a=1.66610, sup|S|<=7.2253, obs max|S|=6.2927, sum_theta=9.7051)
+====================================================================
+Candidate (b) SPLIT:
+  Hankel_bound (analytic 2*sup|S|) = 14.4506, DivDiff_sym = 9.7051, Sum = 24.1556
+  Obs 2*max|S| = 12.5854, Sum_obs = 22.2905
+  inf_{n>60000?} Q_nn(60000)=11.5614 | max D(1..60000)=11.5614
+  Smallest N (<=60000) with bound >= 0.5: analytic N=-1, obs_S N=-1
+
+Candidate (a) CRUDE Schur test (truncated row sums up to n_max=60000):
+  N=  500: inf Q_nn=3.487 | max_row(od=24.098, ev=22.324) | min(Q_nn-row): od=-17.356, ev=-12.701
+  N= 1000: inf Q_nn=4.299 | max_row(od=22.176, ev=23.137) | min(Q_nn-row): od=-10.437, ev=-11.398
+  N= 2000: inf Q_nn=5.027 | max_row(od=23.648, ev=24.064) | min(Q_nn-row): od=-11.935, ev=-12.402
+  N= 5000: inf Q_nn=5.955 | max_row(od=19.478, ev=20.021) | min(Q_nn-row): od=-9.644, ev=-9.040
+  N=10000: inf Q_nn=6.165 | max_row(od=29.555, ev=30.048) | min(Q_nn-row): od=-19.731, ev=-20.224
+  N=20000: inf Q_nn=6.916 | max_row(od=22.013, ev=23.121) | min(Q_nn-row): od=-10.559, ev=-11.241
+  N=30000: inf Q_nn=7.422 | max_row(od=21.804, ev=22.565) | min(Q_nn-row): od=-9.924, ev=-10.685
+  N=40000: inf Q_nn=7.504 | max_row(od=26.400, ev=26.126) | min(Q_nn-row): od=-16.576, ev=-16.303
+  N=50000: inf Q_nn=7.611 | max_row(od=20.581, ev=20.701) | min(Q_nn-row): od=-8.701, ev=-8.821
+
+Candidate (c) DISCRETE IMS (ratio=1.25):
+  N0= 200: worst_win_eig(od=2.4598 @251, ev=2.4668 @251) | max_E_schur(od=15.1196, ev=7.3853 @n=226) | net_lb(od=-12.6598, ev=-4.9185)
+  N0= 400: worst_win_eig(od=3.0467 @627, ev=3.0460 @627) | max_E_schur(od=13.7919, ev=7.1416 @n=1224) | net_lb(od=-10.7451, ev=-4.0956)
+  N0= 600: worst_win_eig(od=3.0458 @601, ev=3.0453 @601) | max_E_schur(od=11.0855, ev=7.0560 @n=611) | net_lb(od=-8.0398, ev=-4.0106)
+  N0=1000: worst_win_eig(od=3.7684 @1251, ev=3.7673 @1251) | max_E_schur(od=10.1949, ev=5.4396 @n=1955) | net_lb(od=-6.4266, ev=-1  N0=1500: worst_win_eig(od=4.1571 @1501, ev=4.1584 @1501) | max_E_schur(od=10.0626, ev=5.3804 @n=1688) | net_lb(od=-5.9055, ev=-1.2219)
+
+Candidate (c) DISCRETE IMS (ratio=1.50):
+  N0= 200: worst_win_eig(od=2.4491 @201, ev=2.4496 @201) | max_E_schur(od=13.5005, ev=6.1973 @n=251) | net_lb(od=-11.0514, ev=-3.7476)
+  N0= 400: worst_win_eig(od=3.0423 @401, ev=3.0437 @401) | max_E_schur(od=7.9821, ev=5.2645 @n=401) | net_lb(od=-4.9398, ev=-2.2208)
+  N0= 600: worst_win_eig(od=3.0454 @601, ev=3.0447 @601) | max_E_schur(od=10.3897, ev=4.0362 @n=611) | net_lb(od=-7.3444, ev=-0.9916)
+  N0=1000: worst_win_eig(od=3.7651 @1001, ev=3.7638 @1001) | max_E_schur(od=9.4645, ev=5.2836 @n=3378) | net_lb(od=-5.6994, ev=-1.5198)
+  N0=1500: worst_win_eig(od=4.1575 @1501, ev=4.1587 @1501) | max_E_schur(od=8.6242, ev=3.9042 @n=2262) | net_lb(od=-4.4668, ev=0.2545)
+
+======
+====================================================================
+c = 45.0 (a=1.90333, sup|S|<=10.2145, obs max|S|=7.2675, sum_theta=14.4432)
+====================================================================
+Candidate (b) SPLIT:
+  Hankel_bound (analytic 2*sup|S|) = 20.4290, DivDiff_sym = 14.4432, Sum = 34.8722
+  Obs 2*max|S| = 14.5350, Sum_obs = 28.9782
+  inf_{n>60000?} Q_nn(60000)=13.1881 | max D(1..60000)=13.1881
+  Smallest N (<=60000) with bound >= 0.5: analytic N=-1, obs_S N=-1
+
+Candidate (a) CRUDE Schur test (truncated row sums up to n_max=60000):
+  N=  500: inf Q_nn=2.927 | max_row(od=27.685, ev=29.120) | min(Q_nn-row): od=-18.793, ev=-17.131
+  N= 1000: inf Q_nn=3.226 | max_row(od=25.517, ev=26.969) | min(Q_nn-row): od=-17.632, ev=-19.083
+  N= 2000: inf Q_nn=3.664 | max_row(od=23.950, ev=24.430) | min(Q_nn-row): od=-12.614, ev=-13.095
+  N= 5000: inf Q_nn=4.642 | max_row(od=27.669, ev=26.901) | min(Q_nn-row): od=-18.441, ev=-17.673
+  N=10000: inf Q_nn=5.013 | max_row(od=33.583, ev=35.123) | min(Q_nn-row): od=-21.207, ev=-22.747
+  N=20000: inf Q_nn=5.960 | max_row(od=25.054, ev=25.820) | min(Q_nn-row): od=-13.726, ev=-14.492
+  N=30000: inf Q_nn=6.053 | max_row(od=27.029, ev=26.863) | min(Q_nn-row): od=-14.302, ev=-14.137
+  N=40000: inf Q_nn=6.413 | max_row(od=31.709, ev=31.530) | min(Q_nn-row): od=-19.333, ev=-19.154
+  N=50000: inf Q_nn=6.526 | max_row(od=18.947, ev=18.974) | min(Q_nn-row): od=-7.412, ev=-7.439
+
+Candidate (c) DISCRETE IMS (ratio=1.25):
+  N0= 200: worst_win_eig(od=1.6518 @314, ev=1.6547 @314) | max_E_schur(od=11.8536, ev=8.1771 @n=968) | net_lb(od=-10.2018, ev=-6.5224)
+  N0= 400: worst_win_eig(od=2.2564 @401, ev=2.2568 @401) | max_E_schur(od=15.5732, ev=7.4760 @n=637) | net_lb(od=-13.3168, ev=-5.2192)
+  N0= 600: worst_win_eig(od=2.4075 @601, ev=2.4095 @601) | max_E_schur(od=10.9163, ev=6.7501 @n=949) | net_lb(od=-8.5087, ev=-4.3406)
+  N0=1000: worst_win_eig(od=2.9161 @1001, ev=2.9177 @1001) | max_E_schur(od=14.9514, ev=7.8834 @n=1011) | net_lb(od=-12.0353, ev=-4.9657)
+  N0=1500: worst_win_eig(od=3.0347 @1501, ev=3.0348 @1501) | max_E_schur(od=7.3860, ev=4.8683 @n=2345) | net_lb(od=-4.3513, ev=-1.8335)
+
+Candidate (c) DISCRETE IMS (ratio=1.50):
+  N0= 200: worst_win_eig(od=1.6475 @201, ev=1.6511 @302) | max_E_schur(od=10.4622, ev=5.8109 @n=848) | net_lb(od=-8.8147, ev=-4.1597)
+  N0= 400: worst_win_eig(od=2.2539 @401, ev=2.2537 @401) | max_E_schur(od=9.0130, ev=6.2358 @n=602) | net_lb(od=-6.7591, ev=-3.9821)
+  N0= 600: worst_win_eig(od=2.4065 @601, ev=2.4086 @601) | max_E_schur(od=8.1615, ev=5.6317 @n=912) | net_lb(od=-5.7551, ev=-3.2231)
+  N0=1000: worst_win_eig(od=2.9155 @1001, ev=2.9172 @1001) | max_E_schur(od=13.8449, ev=6.1938 @n=1011) | net_lb(od=-10.9294, ev=-3.2765)
+  N0=1500: worst_win_eig(od=3.0346 @1501, ev=3.0347 @1501) | max_E_schur(od=7.1373, ev=3.8954 @n=2252) | net_lb(od=-4.1027, ev=-0.8607)
+
+====================================================================
+c = 61.0 (a=2.05544, sup|S|<=12.6567, obs max|S|=8.6927, sum_theta=18.3907)
+====================================================================
+Candidate (b) SPLIT:
+  Hankel_bound (analytic 2*sup|S|) = 25.3133, DivDiff_sym = 18.3907, Sum = 43.7040
+  Obs 2*max|S| = 17.3855, Sum_obs = 35.7762
+  inf_{n>60000?} Q_nn(60000)=10.4000 | max D(1..60000)=10.4000
+  Smallest N (<=60000) with bound >= 0.5: analytic N=-1, obs_S N=-1
+
+Candidate (a) CRUDE Schur test (truncated row sums up to n_max=60000):
+  N=  500: inf Q_nn=2.999 | max_row(od=29.738, ev=25.339) | min(Q_nn-row): od=-20.075, ev=-15.675
+  N= 1000: inf Q_nn=3.083 | max_row(od=23.689, ev=23.241) | min(Q_nn-row): od=-15.622, ev=-15.173
+  N= 2000: inf Q_nn=3.888 | max_row(od=32.214, ev=30.796) | min(Q_nn-row): od=-22.211, ev=-20.794
+  N= 5000: inf Q_nn=4.037 | max_row(od=28.011, ev=27.363) | min(Q_nn-row): od=-17.663, ev=-17.015
+  N=10000: inf Q_nn=4.758 | max_row(od=33.668, ev=32.564) | min(Q_nn-row): od=-24.545, ev=-24.189
+  N=20000: inf Q_nn=5.456 | max_row(od=31.240, ev=30.368) | min(Q_nn-row): od=-23.060, ev=-22.189
+  N=30000: inf Q_nn=5.618 | max_row(od=46.159, ev=46.577) | min(Q_nn-row): od=-37.011, ev=-37.428
+  N=40000: inf Q_nn=5.884 | max_row(od=26.894, ev=26.407) | min(Q_nn-row): od=-16.247, ev=-15.759
+  N=50000: inf Q_nn=6.143 | max_row(od=22.371, ev=22.301) | min(Q_nn-row): od=-10.023, ev=-9.954
+
+Candidate (c) DISCRETE IMS (ratio=1.25):
+  N0= 200: worst_win_eig(od=1.3317 @201, ev=1.3319 @314) | max_E_schur(od=11.8683, ev=8.6931 @n=777) | net_lb(od=-10.5366, ev=-7.3612)
+  N0= 400: worst_win_eig(od=1.7270 @401, ev=1.7235 @401) | max_E_schur(od=18.8358, ev=7.8440 @n=401) | net_lb(od=-17.1088, ev=-6.1204)
+  N0= 600: worst_win_eig(od=1.9009 @601, ev=1.9019 @601) | max_E_schur(od=12.3675, ev=7.4478 @n=949) | net_lb(od=-10.4666, ev=-5.5458)
+  N0=1000: worst_win_eig(od=2.3082 @1001, ev=2.3091 @1001) | max_E_schur(od=8.1763, ev=6.5819 @n=3819) | net_lb(od=-5.8681, ev=-4.2728)
+  N0=1500: worst_win_eig(od=2.7805 @1501, ev=2.7803 @1501) | max_E_schur(od=9.7436, ev=7.7263 @n=11183) | net_lb(od=-6.9631, ev=-4.9460)
+
+Candidate (c) DISCRETE IMS (ratio=1.50):
+  N0= 200: worst_win_eig(od=1.3133 @201, ev=1.3199 @201) | max_E_schur(od=13.4369, ev=6.9647 @n=688) | net_lb(od=-12.1236, ev=-5.6448)
+  N0= 400: worst_win_eig(od=1.7200 @401, ev=1.7186 @401) | max_E_schur(od=17.6471, ev=5.9589 @n=401) | net_lb(od=-15.9272, ev=-4.2403)
+  N0= 600: worst_win_eig(od=1.8999 @601, ev=1.9016 @601) | max_E_schur(od=10.8022, ev=6.0261 @n=2038) | net_lb(od=-8.9023, ev=-4.1245)
+  N0=1000: worst_win_eig(od=2.3055 @1001, ev=2.3074 @1001) | max_E_schur(od=8.0135, ev=4.6071 @n=1502) | net_lb(od=-5.7080, ev=-2.2996)
+  N0=1500: worst_win_eig(od=2.7802 @1501, ev=2.7801 @1501) | max_E_schur(od=13.5417, ev=6.5692 @n=3377) | net_lb(od=-10.7615, ev=-3.7890)

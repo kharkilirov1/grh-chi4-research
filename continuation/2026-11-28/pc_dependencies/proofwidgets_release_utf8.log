@@ -1,0 +1,11 @@
+COMMAND ['C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\.tools\\lean-4.19.0-windows\\bin\\lake.exe', '-v', 'build', 'proofwidgets:release']
+✔ [0/2] Ran job computation
+✖ [1/2] (Optional) Fetching proofwidgets:package.optRelease
+trace: .> curl -s -S -f -o .\.\.lake/packages\proofwidgets\.lake\ProofWidgets4.tar.gz -L https://github.com/leanprover-community/ProofWidgets4/releases/download/v0.0.57/ProofWidgets4.tar.gz
+trace: .> tar -xvvz -f .\.\.lake/packages\proofwidgets\.lake\ProofWidgets4.tar.gz -C .\.\.lake/packages\proofwidgets\.lake\build
+error: failed to execute 'tar': Tried to read from handle containing non UTF-8 data.
+✖ [2/2] Running proofwidgets:release
+error: failed to fetch GitHub release (see 'proofwidgets:package.optRelease' for details)
+Some required builds logged failures:
+- proofwidgets:release
+error: build failed

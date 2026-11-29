@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">GRH · χ₄ Research</title>
+  <desc id="desc">Arithmetic candidates, reproducible numerics and Lean verification. The central conjecture remains open.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#111c35"/><stop offset="1" stop-color="#202c50"/></linearGradient>
+    <linearGradient id="accent" x1="0" x2="1"><stop stop-color="#5ce0c2"/><stop offset="1" stop-color="#8ba7ff"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="#9db4df" stroke-opacity=".09"/></pattern>
+  </defs>
+  <rect width="1280" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="20" fill="url(#grid)"/>
+  <rect x="54" y="55" width="5" height="210" rx="2.5" fill="url(#accent)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="88" y="94" font-size="15" font-weight="700" letter-spacing="3" fill="#8de8d2">RESEARCH NOTEBOOK · χ₄ / χ₁₂</text>
+    <text x="84" y="171" font-size="64" font-weight="700" fill="#f2f6ff">GRH · χ₄</text>
+    <text x="88" y="214" font-size="23" fill="#c5d3ee">Arithmetic candidates. Reproducible evidence.</text>
+    <text x="88" y="251" font-size="17" fill="#98abc9">NUMERICS   /   LEAN   /   INDEPENDENT AUDIT</text>
+    <rect x="966" y="58" width="250" height="40" rx="20" fill="#2e3c5e" stroke="#627598"/>
+    <circle cx="990" cy="78" r="5" fill="#ffce72"/>
+    <text x="1007" y="84" font-size="15" font-weight="700" fill="#f7da9e">MAIN CONJECTURE OPEN</text>
+    <text x="952" y="217" font-size="78" font-family="Georgia, serif" fill="#7894cf" fill-opacity=".55">Σ γₖ</text>
+    <text x="967" y="253" font-size="16" fill="#97afd8">A candidate, with explicit obligations.</text>
+  </g>
+</svg>

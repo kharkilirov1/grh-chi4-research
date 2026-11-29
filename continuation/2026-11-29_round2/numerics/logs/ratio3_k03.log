@@ -1,0 +1,11 @@
+{"phase": "begin", "family": "ratio3", "k": 3, "N": 81}
+{"phase": "FFT Gram", "N": 81, "q": 10, "seconds": 0.0034291249994566897}
+{"phase": "FFT Gram", "N": 81, "q": 20, "seconds": 0.007085483999617281}
+{"phase": "FFT Gram", "N": 81, "q": 30, "seconds": 0.017190851000123075}
+{"phase": "FFT Gram", "N": 81, "q": 40, "seconds": 0.025192742999934126}
+{"phase": "FFT Gram", "N": 81, "q": 50, "seconds": 0.03705420400001458}
+{"phase": "FFT Gram", "N": 81, "q": 60, "seconds": 0.047307187000114936}
+{"phase": "FFT Gram", "N": 81, "q": 70, "seconds": 0.05455570199956128}
+{"phase": "FFT Gram", "N": 81, "q": 80, "seconds": 0.061816863999411}
+{"phase": "FFT Gram", "N": 81, "q": 81, "seconds": 0.06273705800049356}
+{"phase": "saved", "file": "ratio3/level_k03_N81.json", "delta": "0.032876114178598077635", "epsilon": "0.10182024760857828652", "eta": "0.03988446720426433754", "seconds": 0.07352832399919862}

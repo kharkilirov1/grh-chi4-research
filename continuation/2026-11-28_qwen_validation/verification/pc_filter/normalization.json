@@ -1,0 +1,272 @@
+{
+  "work_status": "вычислено",
+  "numeric_status": "diagnostic",
+  "grh_proved": false,
+  "scope": "finite numerical filter only; no asymptotic or Lean proof",
+  "candidate_kind": "technical_control",
+  "qwen_candidate_tested": false,
+  "tested_lambdas": [
+    "0.3",
+    "0.5",
+    "0.7",
+    "0.9"
+  ],
+  "implementation_sha256": "e224b8cbf6fde403debc0ad2423adfd81687b3f7b2490f905b2bdc565f8e8763",
+  "input": {
+    "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\continuation\\2026-11-28_qwen_validation\\inputs\\antigravity\\research\\2026-11-29\\spectral_and_blaschke_sync\\high_k13_results.json",
+    "sha256": "9176ac03575d3876a92a92dd14d4c42456cc118327b3c5dfe2a1feff72653cdd",
+    "level_count": 14,
+    "step_count": 13,
+    "max_k": 13,
+    "max_N": 24576,
+    "source_numeric_status": "diagnostic",
+    "input_absolute_error_guard": "1/10000000000",
+    "guard_is_certified_error_bound": false
+  },
+  "callable": {
+    "spec": "controls:target_row_normalization",
+    "source_file": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\continuation\\2026-11-28_qwen_validation\\filter\\controls.py",
+    "source_sha256": "5223c4dc2733e24a4dd293d3351ee0c02109e257917403c3e7858323ceb85260",
+    "execution_contract": "trusted Python code; not a sandbox"
+  },
+  "decision": "SURVIVES_FINITE_FILTER",
+  "reason": "Only the four specified finite twin checks were passed; this is not a proof",
+  "real": {
+    "truth": "TRUE",
+    "reason": "Technical target-row normalization control; no analytic or infinite conclusion",
+    "details": {
+      "control_not_qwen_candidate": true,
+      "diagnostic_absolute_tolerance": "1e-20",
+      "checks": [
+        {
+          "k": 0,
+          "N": 3,
+          "j": 1,
+          "holds": true,
+          "absolute_difference": {
+            "midpoint": 3.333333333333333e-41,
+            "guard_radius": 3.333333333333333e-41,
+            "certified": false
+          }
+        },
+        {
+          "k": 1,
+          "N": 6,
+          "j": 3,
+          "holds": true,
+          "absolute_difference": {
+            "midpoint": 5e-41,
+            "guard_radius": 5e-41,
+            "certified": false
+          }
+        },
+        {
+          "k": 13,
+          "N": 24576,
+          "j": 24576,
+          "holds": true,
+          "absolute_difference": {
+            "midpoint": 1e-40,
+            "guard_radius": 1e-40,
+            "certified": false
+          }
+        }
+      ]
+    }
+  },
+  "twins": [
+    {
+      "lambda": "0.3",
+      "truth": "FALSE",
+      "reason": "Technical target-row normalization control; no analytic or infinite conclusion",
+      "details": {
+        "control_not_qwen_candidate": true,
+        "diagnostic_absolute_tolerance": "1e-20",
+        "checks": [
+          {
+            "k": 0,
+            "N": 3,
+            "j": 1,
+            "holds": false,
+            "absolute_difference": {
+              "midpoint": 0.1832595714594046,
+              "guard_radius": 4.333333333333333e-41,
+              "certified": false
+            }
+          },
+          {
+            "k": 1,
+            "N": 6,
+            "j": 3,
+            "holds": false,
+            "absolute_difference": {
+              "midpoint": 0.2748893571891069,
+              "guard_radius": 6.5e-41,
+              "certified": false
+            }
+          },
+          {
+            "k": 13,
+            "N": 24576,
+            "j": 24576,
+            "holds": false,
+            "absolute_difference": {
+              "midpoint": 0.5497787143782138,
+              "guard_radius": 1.3e-40,
+              "certified": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "lambda": "0.5",
+      "truth": "FALSE",
+      "reason": "Technical target-row normalization control; no analytic or infinite conclusion",
+      "details": {
+        "control_not_qwen_candidate": true,
+        "diagnostic_absolute_tolerance": "1e-20",
+        "checks": [
+          {
+            "k": 0,
+            "N": 3,
+            "j": 1,
+            "holds": false,
+            "absolute_difference": {
+              "midpoint": 0.13089969389957473,
+              "guard_radius": 5e-41,
+              "certified": false
+            }
+          },
+          {
+            "k": 1,
+            "N": 6,
+            "j": 3,
+            "holds": false,
+            "absolute_difference": {
+              "midpoint": 0.19634954084936207,
+              "guard_radius": 7.5e-41,
+              "certified": false
+            }
+          },
+          {
+            "k": 13,
+            "N": 24576,
+            "j": 24576,
+            "holds": false,
+            "absolute_difference": {
+              "midpoint": 0.39269908169872414,
+              "guard_radius": 1.5e-40,
+              "certified": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "lambda": "0.7",
+      "truth": "FALSE",
+      "reason": "Technical target-row normalization control; no analytic or infinite conclusion",
+      "details": {
+        "control_not_qwen_candidate": true,
+        "diagnostic_absolute_tolerance": "1e-20",
+        "checks": [
+          {
+            "k": 0,
+            "N": 3,
+            "j": 1,
+            "holds": false,
+            "absolute_difference": {
+              "midpoint": 0.07853981633974483,
+              "guard_radius": 5.666666666666667e-41,
+              "certified": false
+            }
+          },
+          {
+            "k": 1,
+            "N": 6,
+            "j": 3,
+            "holds": false,
+            "absolute_difference": {
+              "midpoint": 0.11780972450961724,
+              "guard_radius": 8.5e-41,
+              "certified": false
+            }
+          },
+          {
+            "k": 13,
+            "N": 24576,
+            "j": 24576,
+            "holds": false,
+            "absolute_difference": {
+              "midpoint": 0.23561944901923448,
+              "guard_radius": 1.7e-40,
+              "certified": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "lambda": "0.9",
+      "truth": "FALSE",
+      "reason": "Technical target-row normalization control; no analytic or infinite conclusion",
+      "details": {
+        "control_not_qwen_candidate": true,
+        "diagnostic_absolute_tolerance": "1e-20",
+        "checks": [
+          {
+            "k": 0,
+            "N": 3,
+            "j": 1,
+            "holds": false,
+            "absolute_difference": {
+              "midpoint": 0.026179938779914945,
+              "guard_radius": 6.333333333333333e-41,
+              "certified": false
+            }
+          },
+          {
+            "k": 1,
+            "N": 6,
+            "j": 3,
+            "holds": false,
+            "absolute_difference": {
+              "midpoint": 0.039269908169872414,
+              "guard_radius": 9.5e-41,
+              "certified": false
+            }
+          },
+          {
+            "k": 13,
+            "N": 24576,
+            "j": 24576,
+            "holds": false,
+            "absolute_difference": {
+              "midpoint": 0.07853981633974483,
+              "guard_radius": 1.9e-40,
+              "certified": false
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "fixed_parameters": {},
+  "parameters_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "parameters_frozen_before_twins": true,
+  "lazy_data": {
+    "full_integral_formulas": true,
+    "dense_high_N_matrix_created": false,
+    "formula_evaluations": 1,
+    "used_formula_terms": 1,
+    "max_formula_terms": 200000,
+    "max_block_entries": 256,
+    "max_materialized_block_entries": 0,
+    "formula_decimal_precisions": [
+      50,
+      80
+    ],
+    "numeric_status": "diagnostic"
+  }
+}

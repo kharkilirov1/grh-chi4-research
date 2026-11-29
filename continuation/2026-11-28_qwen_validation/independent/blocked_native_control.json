@@ -1,0 +1,10 @@
+{
+  "N": 96,
+  "block": 17,
+  "native_leading_dimension": 96,
+  "strict_upper_bitwise_unchanged": true,
+  "max_reconstruction_error": 5.551115123125783e-16,
+  "max_system_residual": 7.682743330406083e-14,
+  "blas_library": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+  "source_sha256": "c0f2ec8acaced1d4827a35e5a9fbd522ff2e2ccf6cfb759b542a5bbb247e6f1c"
+}

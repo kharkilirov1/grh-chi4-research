@@ -1,0 +1,29 @@
+c=14 Nm=161 (80s)  lam0e=1.722378e-15 lam0o=3.715164e-12 (sub 3.715167e-12) nu0=2.726658e-9 lam1e=4.1311e-9
+ step1 even->odd: lam0o/lam0e=2156.999 = Gam^2*kap*(rho/lam0e) = 3269.65*0.329846*2.00004
+        Gam_o/T_c=2.60017  bound Gam^2*kap=1078.479  (Gam^2*kap-1)/c^2=5.49734
+ step2 odd->even_perp: nu0/lam0o=733.926 = 2985.03*0.112339*2.18863   Gam_s/T_c=2.48443  bound Gam^2*kap=335.3361
+ Cauchy: lam1e/nu0=1.51508 (>=1)   lam1e/lam0o=1111.96   kap thresholds 1/gamma1^2=0.02758
+c=14 N=120 delta=0.0001   4T_c=87.9646
+  even n=0: lam=1.750038e-15  -dlog(lam)/da=79.4408 (/4T=0.9031)  beta_n/beta_0e=1.0
+  even n=1: lam=4.160483e-9  -dlog(lam)/da=79.06735 (/4T=0.89885)  beta_n/beta_0e=1.02353
+  even n=2: lam=0.0002368553  -dlog(lam)/da=62.877 (/4T=0.7148)  beta_n/beta_0e=1.03078
+  odd n=0: lam=3.757202e-12  -dlog(lam)/da=81.7034 (/4T=0.92882)  beta_n/beta_0e=0.977659
+  odd n=1: lam=1.728962e-6  -dlog(lam)/da=68.41134 (/4T=0.77771)  beta_n/beta_0e=0.96878
+  odd n=2: lam=0.02025769  -dlog(lam)/da=50.73855 (/4T=0.57681)  beta_n/beta_0e=0.954117
+c=28 Nm=201 (153s)  lam0e=5.006616e-34 lam0o=4.802167e-30 (sub 4.806801e-30) nu0=1.569496e-26 lam1e=2.400582e-26
+ step1 even->odd: lam0o/lam0e=9600.898 = Gam^2*kap*(rho/lam0e) = 13908.0*0.341979*2.01858
+        Gam_o/T_c=2.68136  bound Gam^2*kap=4756.26  (Gam^2*kap-1)/c^2=6.06538
+ step2 odd->even_perp: nu0/lam0o=3265.156 = 14002.4*0.118441*1.96879   Gam_s/T_c=2.69044  bound Gam^2*kap=1658.461
+ Cauchy: lam1e/nu0=1.52952 (>=1)   lam1e/lam0o=4994.14   kap thresholds 1/gamma1^2=0.02758
+c=28 N=160 delta=0.0001   4T_c=175.929
+  even n=0: lam=5.403918e-34  -dlog(lam)/da=178.7499 (/4T=1.016)  beta_n/beta_0e=1.0
+  even n=1: lam=2.506929e-26  -dlog(lam)/da=167.211 (/4T=0.95045)  beta_n/beta_0e=0.893979
+  even n=2: lam=5.4217e-20  -dlog(lam)/da=139.7728 (/4T=0.79448)  beta_n/beta_0e=0.958658
+  odd n=0: lam=5.224313e-30  -dlog(lam)/da=158.014 (/4T=0.89817)  beta_n/beta_0e=0.964333
+  odd n=1: lam=6.302629e-23  -dlog(lam)/da=166.0765 (/4T=0.944)  beta_n/beta_0e=1.08973
+  odd n=2: lam=3.675281e-17  -dlog(lam)/da=155.5668 (/4T=0.88426)  beta_n/beta_0e=1.08607
+c=33 Nm=241 (266s)  lam0e=1.013478e-40 lam0o=1.396838e-36 (sub 1.405197e-36) nu0=6.234691e-33 lam1e=9.545308e-33
+ step1 even->odd: lam0o/lam0e=13865.1 = Gam^2*kap*(rho/lam0e) = 19398.2*0.343713*2.07954
+        Gam_o/T_c=2.68687  bound Gam^2*kap=6667.399  (Gam^2*kap-1)/c^2=6.12158
+ step2 odd->even_perp: nu0/lam0o=4436.88 = 18648.2*0.119246*1.99526   Gam_s/T_c=2.63441  bound Gam^2*kap=2223.712
+ Cauchy: lam1e/nu0=1.531 (>=1)   lam1e/lam0o=6792.86   kap thresholds 1/gamma1^2=0.02758

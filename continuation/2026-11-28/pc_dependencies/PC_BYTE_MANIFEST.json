@@ -1,0 +1,130 @@
+{
+  "source": "Windows PC exact bytes",
+  "files": [
+    {
+      "name": "aesop.log",
+      "size": 754,
+      "sha256": "5e7ff9e075c4242495b86039ad47a485909c78c7868dc8223a2f27ae425983b4"
+    },
+    {
+      "name": "batteries.log",
+      "size": 767,
+      "sha256": "b30fe3ef061a1d4f804b1de402ec7cef67e7ffe5bc5691a134711fd75fea1ffa"
+    },
+    {
+      "name": "Cli.log",
+      "size": 755,
+      "sha256": "e0c2df693d21730f1fbf2826519b33f0e1bf40d9ed24f8e26f326e7862d6de57"
+    },
+    {
+      "name": "finish_pinned_dependencies.py",
+      "size": 5181,
+      "sha256": "980a771220b46bde7b602d5080c02a1d13b94be9945761b22c1718c8737d3a5d"
+    },
+    {
+      "name": "fix_proofwidgets_tag.py",
+      "size": 3545,
+      "sha256": "382e12da129e7e668ee1ec71a0136b99d3e297367c948b9bac21d7c83ff5101b"
+    },
+    {
+      "name": "fix_proofwidgets_tar_utf8.py",
+      "size": 4360,
+      "sha256": "b7ba524cfa754555cc737980ec1784c4b19c8a4ef9c07effbfe83f024372d524"
+    },
+    {
+      "name": "importGraph.log",
+      "size": 799,
+      "sha256": "42b8d19dcdfcba07c14e55ca31b76f38adc48700cbf8034266b4feaa6e1f2fc7"
+    },
+    {
+      "name": "install_verified_proofwidgets_archive.py",
+      "size": 6898,
+      "sha256": "83d8196dae5a3d265ce1d0018eb3cf1c8591019ad511df20eb7e1b8747f05df9"
+    },
+    {
+      "name": "LeanSearchClient.log",
+      "size": 796,
+      "sha256": "a5bd02937cf9d3f6b1a13d57596f46948abbdba3bc5f446e2df0506a052407a0"
+    },
+    {
+      "name": "mathlib.log",
+      "size": 256,
+      "sha256": "124f035def474c55e328ecfd37a08c50b1b18c002768c5b0f3a7b4549f895c5e"
+    },
+    {
+      "name": "mathlib_recovery.log",
+      "size": 372,
+      "sha256": "2f9ae3b7d0977e369898d1bbc6a459de0ebdb2f89ba9a62ebe500725b07e5f0e"
+    },
+    {
+      "name": "plausible.log",
+      "size": 791,
+      "sha256": "49dc07687e00fd6d9c0ee77dc2b6d4130f9a79061940acbe5801cd0b4d32d02e"
+    },
+    {
+      "name": "prepare_pinned_dependencies.py",
+      "size": 4985,
+      "sha256": "dcf990ac7f17191d866b391ac6b562766cc7ff5971056b206c4d75cf36f2191b"
+    },
+    {
+      "name": "proofwidgets.log",
+      "size": 803,
+      "sha256": "020b52ee2ba5d2d794b9b1379583a0ba1d57945cf41c8377cc06de2139f5fd14"
+    },
+    {
+      "name": "proofwidgets_manual_release.log",
+      "size": 489,
+      "sha256": "834957bedf4235be96d1c3e213803d61ebcb914147c6fef537e85de922ae4f0b"
+    },
+    {
+      "name": "proofwidgets_manual_release_integrity.json",
+      "size": 49701,
+      "sha256": "eba2e0ca7baaebc9cc883d04a2be6d41c1125d44afe859990d6767f0425a9d62"
+    },
+    {
+      "name": "proofwidgets_manual_release_status.json",
+      "size": 1183,
+      "sha256": "fa3a8ef9d8c11b330b414378071006df87b91ba0429ebf4ac42e5a4d2118608c"
+    },
+    {
+      "name": "proofwidgets_release.log",
+      "size": 848,
+      "sha256": "276ba9066db8445758e82a6051464c05def965a09b28152e273f254817dc78fe"
+    },
+    {
+      "name": "proofwidgets_release_utf8.log",
+      "size": 848,
+      "sha256": "276ba9066db8445758e82a6051464c05def965a09b28152e273f254817dc78fe"
+    },
+    {
+      "name": "proofwidgets_release_utf8_status.json",
+      "size": 786,
+      "sha256": "c9790b3cf9e8019eb877f577c48110a4477c096a020a453feaf0f2d5c3a6bc87"
+    },
+    {
+      "name": "proofwidgets_tag_fetch.log",
+      "size": 240,
+      "sha256": "0e0aeed58a8c3d90df7cac8f7ada697c9b01fa89148205117c85fda9e3825221"
+    },
+    {
+      "name": "proofwidgets_tag_status.json",
+      "size": 604,
+      "sha256": "d15dac85eef301f57fec79a88941dc0e2d5a1eb68ea12c2a8ae14a666e07d48e"
+    },
+    {
+      "name": "Qq.log",
+      "size": 752,
+      "sha256": "4d183fb77389034314453d9a4e667efff4c593828e7349e5429cdcaca23ce405"
+    },
+    {
+      "name": "recovery_status.json",
+      "size": 2449,
+      "sha256": "dd55871c115a126bb4bf8d1473913cbd46eb2a6cc0e659c336b063e3938555c0"
+    },
+    {
+      "name": "status.json",
+      "size": 3528,
+      "sha256": "0825bf1f6d640c5fd9b55dff39ed3fedd78c2eedee936f44e51a4ad23b297cd0"
+    }
+  ]
+}

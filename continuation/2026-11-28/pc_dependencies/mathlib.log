@@ -1,0 +1,5 @@
+COMMAND ['init']
+Initialized empty Git repository in C:/Users/Kharki/Desktop/GRH_Chi4_Research/continuation/2026-11-28/pc_dependencies/staging/mathlib/.git/
+
+COMMAND ['remote', 'add', 'origin', 'https://github.com/leanprover-community/mathlib4.git']
+

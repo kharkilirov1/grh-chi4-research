@@ -1,0 +1,12 @@
+{
+  "status": "INCOMPLETE_FULL_FORK_CHAIN",
+  "tail_certificates": 32,
+  "tail_certificates_status": "direct adaptive cutoffs, all verified",
+  "rayleigh_upper_bounds": 16,
+  "fully_certified_forks": 0,
+  "total_forks": 15,
+  "old_checkpoints_counted": false,
+  "first_fork": "25.21 -> 27.7",
+  "first_fork_status": "not certified; shifted Schur comparison fails for selected method and N=300",
+  "notes": "See README_RU.md for proof and limitations."
+}

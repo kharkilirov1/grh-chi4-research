@@ -1,0 +1,150 @@
+{
+  "status": "\u0432\u044b\u0447\u0438\u0441\u043b\u0435\u043d\u043e; finite diagnostic, not interval certified",
+  "grh_proved": false,
+  "family": "ratio3",
+  "k": 2,
+  "N": 27,
+  "delta": "0.040782450155090252636",
+  "epsilon": "0.13567901653633017455",
+  "eta": "0.050445280320403703897",
+  "cos2_q_r": "0.45989117773202884033",
+  "coefficient_precision": "longdouble decimal strings; matrix float64; not certified digits",
+  "coefficients": {
+    "projection_1": [
+      "0.19137431200571059738",
+      "-0.18275886646695729815",
+      "0.26989102359416635509",
+      "0.25631499993629548004",
+      "-0.24553233417704936629",
+      "-0.07115640164680991365",
+      "0.05102034493996889438",
+      "0.038617881949376942153",
+      "0.59434630723734396487",
+      "-0.010970283396010649607",
+      "-0.016643577611678339189",
+      "0.07038663644620002489",
+      "0.022569060919761971077",
+      "0.00031434567345319095297",
+      "-0.05081114260607532564",
+      "0.07811697426775077428",
+      "0.017973764492854761439",
+      "0.009952406918447813329",
+      "0.034522115580290580904",
+      "-0.00040144638259648384828",
+      "0.036548579983387684856",
+      "0.023876970544938344219",
+      "0.027529233358300573245",
+      "0.03880697803227367641",
+      "0.06308775214354844719",
+      "0.07323506769221319899",
+      "0.67205446243266174874"
+    ],
+    "projection_H12": [
+      "0.041070130694566603797",
+      "-0.30613890250440901599",
+      "0.15012873664247890646",
+      "-0.14165153762951909733",
+      "-0.587763935555496121",
+      "-0.40329563478038792362",
+      "-0.21276434243609044039",
+      "-0.39402161345076375473",
+      "0.58684350931993584387",
+      "0.26632819827693425695",
+      "0.10028141598468712405",
+      "0.08904567530694967888",
+      "0.024954447238017140337",
+      "-0.00074283902158846827585",
+      "-0.13203118026254481047",
+      "0.20926585252301989412",
+      "0.040302962517585511515",
+      "-0.061908691505358945843",
+      "0.013937380258386061984",
+      "0.040446308605542489662",
+      "-0.04968964333267123608",
+      "0.064693797230864684624",
+      "0.0023342017753866435723",
+      "-0.07148257539197895444",
+      "0.110052985253489052544",
+      "0.074216657957057361846",
+      "0.7129795623546348092"
+    ]
+  },
+  "twins": [],
+  "residuals": [
+    {
+      "iteration": 0,
+      "maximum_absolute_by_rhs": [
+        "1.3999760552219076004e-16",
+        "1.2105117255800657006e-16"
+      ]
+    },
+    {
+      "iteration": 1,
+      "maximum_absolute_by_rhs": [
+        "5.42101086242752217e-20",
+        "5.42101086242752217e-20"
+      ]
+    },
+    {
+      "iteration": 2,
+      "maximum_absolute_by_rhs": [
+        "1.084202172485504434e-19",
+        "5.42101086242752217e-20"
+      ]
+    }
+  ],
+  "generator": {
+    "seconds": 0.009818926000662032,
+    "max_diagonal_error_before_exact_replacement": 2.220446049250313e-16,
+    "max_fft_imaginary_part": 4.839988669328403e-18,
+    "matrix_bytes": 5832
+  },
+  "factorization_and_initial_solve_seconds": 0.006721329000356491,
+  "strict_upper_sha256": "9be91c3b36dc73df3407f942e8edb88c8bf3d6b69161114b4a8ca4f6c6eb246d",
+  "strict_upper_bitwise_preserved": true,
+  "peak_parent_rss_kib": 50352,
+  "workers": 1,
+  "blas_threads": 4,
+  "block_size": 27,
+  "blas_libraries": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 4,
+      "prefix": "libscipy_openblas",
+      "filepath": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 4,
+      "prefix": "libscipy_openblas",
+      "filepath": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 9,
+      "prefix": "libgomp",
+      "filepath": "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0",
+      "version": null
+    }
+  ],
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "longdouble_mantissa_bits": 63,
+  "source_sha256": {
+    "round2_solver.py": "58a9fdbec945409aa4ed36b489e1e442591646b8b0696fdd15e69ccd61991c5a",
+    "fft_gram_solver.py": "0e48cf747c502aac631bc137cab2a0b2c59bf794c4d2ccbddd15f4911d258ede",
+    "blocked_native.py": "c0f2ec8acaced1d4827a35e5a9fbd522ff2e2ccf6cfb759b542a5bbb247e6f1c",
+    "independent_kernels.cpp": "f1e98154ed2cfa1a30d21b836794af5e4a227d7648b91020f0d0da953d42364f",
+    "independent_kernels.so": "75b8df33e16dc19e597f6e707223a6fe2ab382aba4240f4acce2cb839731dee5"
+  },
+  "elapsed_seconds": 0.020224436999342288
+}

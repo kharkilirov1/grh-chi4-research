@@ -1,0 +1,149 @@
+{
+  "grh_proved": false,
+  "files": [
+    {
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Antigravity\\AGENTS.md",
+      "archive_path": "antigravity/AGENTS.md",
+      "bytes": 3960,
+      "sha256": "8c815b3087c00748bc1a60b3cb7d0abd3205f7a91edacfca070138bfb977a2e8"
+    },
+    {
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Antigravity\\STATE.md",
+      "archive_path": "antigravity/STATE.md",
+      "bytes": 9862,
+      "sha256": "86245e012c20eef000ac2f3c61a1348ddaaab127e8e6b6020b5e1e6f695111cf"
+    },
+    {
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Antigravity\\docs\\MISSING_LINK_SPEC.md",
+      "archive_path": "antigravity/docs/MISSING_LINK_SPEC.md",
+      "bytes": 15038,
+      "sha256": "30bec2ff9cbb5752ff50758a78f9f419a497d66b3cc5113f0cb6078b23243fbe"
+    },
+    {
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Antigravity\\docs\\STATUS_POLICY.md",
+      "archive_path": "antigravity/docs/STATUS_POLICY.md",
+      "bytes": 10018,
+      "sha256": "3e70a62dbadb83e9c7cedd2e6353cb4bb87508706bfa95fcc5d0c3c181f54ece"
+    },
+    {
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Antigravity\\tickets\\GRH-003.md",
+      "archive_path": "antigravity/tickets/GRH-003.md",
+      "bytes": 6021,
+      "sha256": "c47d91292190f6f3c365efbdd10e506f102cebe982a623a7fcca3cebb945a541"
+    },
+    {
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Antigravity\\tickets\\GRH-017.md",
+      "archive_path": "antigravity/tickets/GRH-017.md",
+      "bytes": 3447,
+      "sha256": "9b79da351fdc201d43a4476ac30e1f87dab093c801ce2b2d91cb51205e542266"
+    },
+    {
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Antigravity\\tickets\\GRH-020.md",
+      "archive_path": "antigravity/tickets/GRH-020.md",
+      "bytes": 5580,
+      "sha256": "7db614aa43a9c670501ca69788e0f8f960e164690129e36da9e29cc07d1a9bd5"
+    },
+    {
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Antigravity\\research\\2026-11-29\\spectral_and_blaschke_sync\\activate_lean_sync.py",
+      "archive_path": "antigravity/research/2026-11-29/spectral_and_blaschke_sync/activate_lean_sync.py",
+      "bytes": 7958,
+      "sha256": "8f3b3e57e3eb2f60482d6e96193307dbc99d521e9b02f977965c65e5fba46393"
+    },
+    {
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Antigravity\\research\\2026-11-29\\spectral_and_blaschke_sync\\BLASCHKE_ISOMETRY_OBSTRUCTION.md",
+      "archive_path": "antigravity/research/2026-11-29/spectral_and_blaschke_sync/BLASCHKE_ISOMETRY_OBSTRUCTION.md",
+      "bytes": 8675,
+      "sha256": "abd1477c4f76e6a26a936359a454c6ad04c7ff9e6bbfa98f236590ea8e07a266"
+    },
+    {
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Antigravity\\research\\2026-11-29\\spectral_and_blaschke_sync\\chi12_extended.c",
+      "archive_path": "antigravity/research/2026-11-29/spectral_and_blaschke_sync/chi12_extended.c",
+      "bytes": 10307,
+      "sha256": "cc2626a4ee2e83c66c4608e288e8980d5a0af9fa636cc988dcccdc4adef76a73"
+    },
+    {
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Antigravity\\research\\2026-11-29\\spectral_and_blaschke_sync\\fast_lz_simd.c",
+      "archive_path": "antigravity/research/2026-11-29/spectral_and_blaschke_sync/fast_lz_simd.c",
+      "bytes": 11748,
+      "sha256": "407825a72357c43c60b08d1b7feea0e5461ce847c1a2f2f6de2d7e20dc2039e2"
+    },
+    {
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Antigravity\\research\\2026-11-29\\spectral_and_blaschke_sync\\high_k13_results.json",
+      "archive_path": "antigravity/research/2026-11-29/spectral_and_blaschke_sync/high_k13_results.json",
+      "bytes": 10724,
+      "sha256": "9176ac03575d3876a92a92dd14d4c42456cc118327b3c5dfe2a1feff72653cdd"
+    },
+    {
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Antigravity\\research\\2026-11-29\\spectral_and_blaschke_sync\\README_RU.md",
+      "archive_path": "antigravity/research/2026-11-29/spectral_and_blaschke_sync/README_RU.md",
+      "bytes": 9069,
+      "sha256": "1a00f4b44c294c778306172d7e2e6fd0c7e722eb65384a1af80a5f13f6a87680"
+    },
+    {
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Antigravity\\research\\2026-11-29\\spectral_and_blaschke_sync\\solve_high_k.py",
+      "archive_path": "antigravity/research/2026-11-29/spectral_and_blaschke_sync/solve_high_k.py",
+      "bytes": 5415,
+      "sha256": "3f5891fdf1eba4d8576cd2bb84cd8d9b29ac167e2ff4e0b0fb904d194330d1b3"
+    },
+    {
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Antigravity\\research\\2026-11-29\\spectral_and_blaschke_sync\\sync_round_results.json",
+      "archive_path": "antigravity/research/2026-11-29/spectral_and_blaschke_sync/sync_round_results.json",
+      "bytes": 11187,
+      "sha256": "e1cc30fc2ceb01aff3ceee7c72b591dfa4bde37af847abc9761e91a405784a72"
+    },
+    {
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Antigravity\\research\\2026-11-29\\spectral_and_blaschke_sync\\TAIL_AND_SPECTRAL_ASYMPTOTIC.md",
+      "archive_path": "antigravity/research/2026-11-29/spectral_and_blaschke_sync/TAIL_AND_SPECTRAL_ASYMPTOTIC.md",
+      "bytes": 11513,
+      "sha256": "151123b585062e5b995e52b4613b32cd42db833b3ffd92f51d1995e4d7238e84"
+    },
+    {
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Antigravity\\research\\2026-11-29\\spectral_and_blaschke_sync\\UNIFORM_GRID_DISCRETIZATION.md",
+      "archive_path": "antigravity/research/2026-11-29/spectral_and_blaschke_sync/UNIFORM_GRID_DISCRETIZATION.md",
+      "bytes": 30074,
+      "sha256": "65b7bef2fca28966b2aaaac6334b04d7e681541f12cfa907c92b5380b1712ca2"
+    },
+    {
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Antigravity\\research\\2026-11-29\\spectral_and_blaschke_sync\\verify_sync_round.py",
+      "archive_path": "antigravity/research/2026-11-29/spectral_and_blaschke_sync/verify_sync_round.py",
+      "bytes": 15869,
+      "sha256": "02ea123d48fb10ff00a7780f3de6530833491a5ad3754b751f05d54e81a0302b"
+    },
+    {
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Antigravity\\research\\2026-11-29\\spectral_and_blaschke_sync\\lean_ready\\Audit.lean",
+      "archive_path": "antigravity/research/2026-11-29/spectral_and_blaschke_sync/lean_ready/Audit.lean",
+      "bytes": 2984,
+      "sha256": "c842efa3ddecf00636dca9cb76233cd9520912b3dd66e5831daed60c7397c713"
+    },
+    {
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Antigravity\\research\\2026-11-29\\spectral_and_blaschke_sync\\lean_ready\\GRHChi4.lean",
+      "archive_path": "antigravity/research/2026-11-29/spectral_and_blaschke_sync/lean_ready/GRHChi4.lean",
+      "bytes": 222,
+      "sha256": "611c5fde5604bd223e4d49485845adb373000d6561d2485696f5fbcf808aee18"
+    },
+    {
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Antigravity\\research\\2026-11-29\\spectral_and_blaschke_sync\\lean_ready\\GRHChi4\\BlaschkeObstruction.lean",
+      "archive_path": "antigravity/research/2026-11-29/spectral_and_blaschke_sync/lean_ready/GRHChi4/BlaschkeObstruction.lean",
+      "bytes": 9937,
+      "sha256": "fe2d8b717988ef4077753858914214ec40d4bc58652827b5062333b4b995614c"
+    },
+    {
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Antigravity\\research\\2026-11-29\\spectral_and_blaschke_sync\\lean_ready\\GRHChi4\\PythagoreanDiscretization.lean",
+      "archive_path": "antigravity/research/2026-11-29/spectral_and_blaschke_sync/lean_ready/GRHChi4/PythagoreanDiscretization.lean",
+      "bytes": 6181,
+      "sha256": "48b2954ce3850786c6cb3e8068b097d620c945236b45553e454c29b463a8901b"
+    },
+    {
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Antigravity\\research\\2026-11-29\\spectral_and_blaschke_sync\\lean_ready\\GRHChi4\\TailCauchySchwarz.lean",
+      "archive_path": "antigravity/research/2026-11-29/spectral_and_blaschke_sync/lean_ready/GRHChi4/TailCauchySchwarz.lean",
+      "bytes": 11748,
+      "sha256": "2a58f4ff9788e89c1c25cbb231bc646a82204221322fa2f4ff362b569ceffc55"
+    },
+    {
+      "path": "C:\\Users\\Kharki\\.gemini\\antigravity\\brain\\a3af6fcf-05cd-423c-9308-ca980eb6b0df\\scratch\\high_k13_results.json",
+      "archive_path": "scratch_version/high_k13_results.json",
+      "bytes": 10619,
+      "sha256": "6b48c67fbb2f132a3aabd19d96452ffdb4e467e06894ba132e190d78c753b62a"
+    }
+  ]
+}

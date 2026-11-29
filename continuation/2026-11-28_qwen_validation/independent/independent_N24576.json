@@ -1,0 +1,97 @@
+{
+  "N": 24576,
+  "status": "diagnostic finite full Gram; not an interval certificate",
+  "grh_proved": false,
+  "delta": 0.01515974495557972,
+  "epsilon": 0.04325893368988178,
+  "eta": 0.017321845437898546,
+  "extended_strings": {
+    "delta": "0.015159744955579721099",
+    "epsilon": "0.04325893368988178604",
+    "eta": "0.017321845437898547278"
+  },
+  "cos2_q_r": 0.45753109290953026,
+  "generator": {
+    "seconds": 248.51760276499954,
+    "max_diagonal_error_before_exact_replacement": 4.551914400963142e-15,
+    "max_fft_imaginary_part": 5.406436460762826e-14,
+    "matrix_bytes": 4831838208
+  },
+  "cross_seconds": 11.206304163000823,
+  "cholesky_seconds": 43.85046672899989,
+  "refinement_seconds": 5.043324899001163,
+  "total_seconds": 308.6176985560014,
+  "timing_definition": "generation + cross + successful solve + refinement; excludes checkpoint I/O and failed attempts",
+  "current_process_wall_seconds": 64.99117834199933,
+  "checkpoint_mode": "loaded",
+  "residual_checks": [
+    {
+      "iteration": 0,
+      "max_abs_residual": 1.0332446703786857e-15
+    },
+    {
+      "iteration": 1,
+      "max_abs_residual": 2.8731357570865868e-18
+    },
+    {
+      "iteration": 2,
+      "max_abs_residual": 2.744386749103933e-18
+    }
+  ],
+  "factorization_method": "blocked",
+  "block_size": 512,
+  "strict_upper_sha256_before": "0ed50f24bcb46a4916691b89401dd206fea112dc3893a8e5a8602b3235673149",
+  "strict_upper_sha256_after": "0ed50f24bcb46a4916691b89401dd206fea112dc3893a8e5a8602b3235673149",
+  "mixed_rhs_reciprocity_error": 9.215718466126788e-19,
+  "min_N_pivot_sq_jge2": 1.301290284568573,
+  "in_place_factor_pointer_verified": true,
+  "workers": 4,
+  "blas_threads": 4,
+  "peak_parent_rss_kib": 4782748,
+  "peak_single_child_rss_kib": 4770192,
+  "blas_libraries_during_factorization": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 4,
+      "prefix": "libscipy_openblas",
+      "filepath": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 4,
+      "prefix": "libscipy_openblas",
+      "filepath": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 9,
+      "prefix": "libgomp",
+      "filepath": "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0",
+      "version": null
+    }
+  ],
+  "lapack_functions": [
+    "dpotrf (diagonal blocks)"
+  ],
+  "native_blas_functions": [
+    "cblas_dtrsm",
+    "cblas_dsyrk",
+    "cblas_dgemm"
+  ],
+  "longdouble_mantissa_bits": 63,
+  "source_sha256": {
+    "fft_gram_solver.py": "0e48cf747c502aac631bc137cab2a0b2c59bf794c4d2ccbddd15f4911d258ede",
+    "independent_kernels.cpp": "f1e98154ed2cfa1a30d21b836794af5e4a227d7648b91020f0d0da953d42364f",
+    "blocked_native.py": "c0f2ec8acaced1d4827a35e5a9fbd522ff2e2ccf6cfb759b542a5bbb247e6f1c",
+    "checkpointed_solver.py": "58c84d99ee2cf7d13f6c578efd082b56b8140dff2d2c07213dce83957ffc28b6"
+  }
+}

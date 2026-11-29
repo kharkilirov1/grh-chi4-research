@@ -1,0 +1,2 @@
+RUN C:\Users\Kharki\AppData\Local\Programs\Python\Python312\python.exe -m venv C:\Users\Kharki\Desktop\GRH_Chi4_Research\.venv
+RUN C:\Users\Kharki\Desktop\GRH_Chi4_Research\.venv\Scripts\python.exe -m pip install -r requirements-verification.txt

@@ -1,0 +1,31 @@
+GRHChi4.inner_sq_eq_capturedGain_mul_norm_sq.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  (x h : E) : inner x h ^ 2 = GRHChi4.capturedGain x h * ‖h‖ ^ 2
+'GRHChi4.inner_sq_eq_capturedGain_mul_norm_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+GRHChi4.finite_relativeGain_inner_sum_bound.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  {ι : Type u_2} (s : Finset ι) (x h : ι → E) (D : ℝ) (henergy : ∀ i ∈ s, ‖x i‖ ^ 2 ≤ D) :
+  (∑ i ∈ s, inner (x i) (h i)) ^ 2 ≤ (D * ∑ i ∈ s, GRHChi4.relativeGain (x i) (h i)) * ∑ i ∈ s, ‖h i‖ ^ 2
+'GRHChi4.finite_relativeGain_inner_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+GRHChi4.nested_projection_energy_antitone.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  (spaces : ℕ → Submodule ℝ E) [∀ (k : ℕ), CompleteSpace ↥(spaces k)] (hnested : ∀ (k : ℕ), spaces k ≤ spaces (k + 1))
+  (u : E) : Antitone fun k => ‖GRHChi4.projectionResidual (spaces k) u‖ ^ 2
+'GRHChi4.nested_projection_energy_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+GRHChi4.nested_projection_tail_gain_bound.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  (spaces : ℕ → Submodule ℝ E) [∀ (k : ℕ), CompleteSpace ↥(spaces k)] (hnested : ∀ (k : ℕ), spaces k ≤ spaces (k + 1))
+  (u v : E) (K n : ℕ) :
+  |inner (GRHChi4.projectionResidual (spaces K) u) v - inner (GRHChi4.projectionResidual (spaces (K + n)) u) v| ^ 2 ≤
+    (‖GRHChi4.projectionResidual (spaces K) u‖ ^ 2 *
+        ∑ i ∈ Finset.range n,
+          GRHChi4.relativeGain (GRHChi4.projectionResidual (spaces (K + i)) u)
+            (GRHChi4.projectionIncrement (spaces (K + i)) (spaces (K + i + 1)) v)) *
+      (‖GRHChi4.projectionResidual (spaces K) v‖ ^ 2 - ‖GRHChi4.projectionResidual (spaces (K + n)) v‖ ^ 2)
+'GRHChi4.nested_projection_tail_gain_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+GRHChi4.nested_projection_tail_gain_bound_between.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  (spaces : ℕ → Submodule ℝ E) [∀ (k : ℕ), CompleteSpace ↥(spaces k)] (hnested : ∀ (k : ℕ), spaces k ≤ spaces (k + 1))
+  (u v : E) (K M : ℕ) (hKM : K ≤ M) :
+  |inner (GRHChi4.projectionResidual (spaces K) u) v - inner (GRHChi4.projectionResidual (spaces M) u) v| ^ 2 ≤
+    (‖GRHChi4.projectionResidual (spaces K) u‖ ^ 2 *
+        ∑ i ∈ Finset.range (M - K),
+          GRHChi4.relativeGain (GRHChi4.projectionResidual (spaces (K + i)) u)
+            (GRHChi4.projectionIncrement (spaces (K + i)) (spaces (K + i + 1)) v)) *
+      (‖GRHChi4.projectionResidual (spaces K) v‖ ^ 2 - ‖GRHChi4.projectionResidual (spaces M) v‖ ^ 2)
+'GRHChi4.nested_projection_tail_gain_bound_between' depends on axioms: [propext, Classical.choice, Quot.sound]

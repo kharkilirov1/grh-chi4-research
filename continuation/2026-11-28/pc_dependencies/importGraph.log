@@ -1,0 +1,18 @@
+COMMAND ['init']
+Initialized empty Git repository in C:/Users/Kharki/Desktop/GRH_Chi4_Research/continuation/2026-11-28/pc_dependencies/staging/importGraph/.git/
+
+COMMAND ['remote', 'add', 'origin', 'https://github.com/leanprover-community/import-graph']
+
+COMMAND ['fetch', '--depth=1', '--no-tags', 'origin', 'e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b']
+From https://github.com/leanprover-community/import-graph
+ * branch            e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b -> FETCH_HEAD
+
+COMMAND ['checkout', '--detach', 'e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b']
+HEAD is now at e6a9f0f Merge pull request #65 from leanprover-community/bump_to_v4.19.0
+
+COMMAND ['rev-parse', 'HEAD']
+e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b
+
+COMMAND ['rev-parse', '--is-shallow-repository']
+true
+

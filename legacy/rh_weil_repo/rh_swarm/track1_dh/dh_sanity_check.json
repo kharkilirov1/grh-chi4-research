@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "note": "Non-circular sanity check only; NOT used in any certificate.",
+  "kappa": "0.284079043840412296028291832393",
+  "functional_equation_max_err": 5.679625008945916e-51,
+  "lambda_dh_sample": {
+    "n=2": "0.196908588294147",
+    "n=3": "-0.312092728516164",
+    "n=4": "-1.44223196460646",
+    "n=5": "0.0",
+    "n=6_composite_nonzero": "1.93635607662104"
+  },
+  "logderiv_series_err_s5_N100": 2.727481148260945e-11,
+  "critical_zeros_found_T40": 15,
+  "first_5_critical_zeros": [
+    "5.09415984457",
+    "8.9399144081",
+    "12.1335454258",
+    "14.4040031123",
+    "17.1302394006"
+  ],
+  "weil_even_c10_matrix": "0.00262047242883046018",
+  "weil_even_c10_spectral_T40": "0.00262039468807836225",
+  "weil_even_c10_ratio": "1.00002966757",
+  "weil_odd_anti_c10_matrix": "0.341329864239960653",
+  "weil_odd_anti_c10_spectral_T40": "0.341329284171949319",
+  "weil_odd_anti_c10_ratio": "1.00000169944",
+  "offline_zero_rho1": [
+    "0.80851718245663738555",
+    "85.699348485377592172"
+  ],
+  "offline_zero_abs_f": 2.882931819948227e-50,
+  "offline_quadruple_negative_contrib_example": "-0.584301427532"
+}

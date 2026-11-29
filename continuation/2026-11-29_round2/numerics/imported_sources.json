@@ -1,0 +1,32 @@
+[
+  {
+    "name": "fft_gram_solver.py",
+    "source": "continuation/2026-11-28_qwen_validation/independent/fft_gram_solver.py",
+    "source_sha256": "0e48cf747c502aac631bc137cab2a0b2c59bf794c4d2ccbddd15f4911d258ede",
+    "copied_sha256": "0e48cf747c502aac631bc137cab2a0b2c59bf794c4d2ccbddd15f4911d258ede"
+  },
+  {
+    "name": "independent_kernels.cpp",
+    "source": "continuation/2026-11-28_qwen_validation/independent/independent_kernels.cpp",
+    "source_sha256": "f1e98154ed2cfa1a30d21b836794af5e4a227d7648b91020f0d0da953d42364f",
+    "copied_sha256": "f1e98154ed2cfa1a30d21b836794af5e4a227d7648b91020f0d0da953d42364f"
+  },
+  {
+    "name": "independent_kernels.so",
+    "source": "continuation/2026-11-28_qwen_validation/independent/independent_kernels.so",
+    "source_sha256": "75b8df33e16dc19e597f6e707223a6fe2ab382aba4240f4acce2cb839731dee5",
+    "copied_sha256": "75b8df33e16dc19e597f6e707223a6fe2ab382aba4240f4acce2cb839731dee5"
+  },
+  {
+    "name": "blocked_native.py",
+    "source": "continuation/2026-11-28_qwen_validation/independent/blocked_native.py",
+    "source_sha256": "c0f2ec8acaced1d4827a35e5a9fbd522ff2e2ccf6cfb759b542a5bbb247e6f1c",
+    "copied_sha256": "c0f2ec8acaced1d4827a35e5a9fbd522ff2e2ccf6cfb759b542a5bbb247e6f1c"
+  },
+  {
+    "name": "direct_reference.py",
+    "source": "continuation/2026-11-28/gain_experiment/full_gram_gains.py",
+    "source_sha256": "c68dbf79005f022ca262a3791f8860aaa86ca4a0b9b0eaaef682bf9ba7819fab",
+    "copied_sha256": "c68dbf79005f022ca262a3791f8860aaa86ca4a0b9b0eaaef682bf9ba7819fab"
+  }
+]

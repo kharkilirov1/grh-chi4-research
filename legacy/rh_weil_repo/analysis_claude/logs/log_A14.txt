@@ -1,0 +1,8 @@
+c=14 N=80 phi_1                 : form route=0.16266993023922432837  kernel route=0.16266993023922432837  rel.diff=6.56e-61
+c=14 N=80 phi_3                 : form route=0.24734485574575214661  kernel route=0.24734485574575214661  rel.diff=7.13e-61
+c=14 N=80 phi_9                 : form route=0.17296059036538081817  kernel route=0.17296059036538081817  rel.diff=1.04e-61
+c=14 N=80 u0(odd ground state)  : form route=-3.1012875061731257871e-12  kernel route=-3.1012875061731257871e-12  rel.diff=5.75e-50
+c=28 N=120 phi_1                 : form route=0.26320776280897811597  kernel route=0.26320776280897811597  rel.diff=4.31e-61
+c=28 N=120 phi_3                 : form route=0.30521953210268937885  kernel route=0.30521953210268937885  rel.diff=5.32e-62
+c=28 N=120 phi_9                 : form route=0.56296605054016958139  kernel route=0.56296605054016958139  rel.diff=9.99e-62
+c=28 N=120 u0(odd ground state)  : form route=-5.7341281511054681023e-30  kernel route=-5.7341281511054681023e-30  rel.diff=3.33e-33

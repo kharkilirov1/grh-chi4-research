@@ -1,0 +1,175 @@
+{
+  "status": "exact integer/rational computations, no GRH assumption",
+  "good": {
+    "seed": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "seed_flattening_rank": 2,
+    "orbit_rank": 4,
+    "all_norms_squared": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "chosen_group_indices": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "chosen_coordinates": [
+      [
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        1,
+        -1
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        -1,
+        0,
+        -1
+      ]
+    ],
+    "chosen_gram": [
+      [
+        4,
+        -2,
+        -2,
+        1
+      ],
+      [
+        -2,
+        4,
+        1,
+        1
+      ],
+      [
+        -2,
+        1,
+        4,
+        -2
+      ],
+      [
+        1,
+        1,
+        -2,
+        4
+      ]
+    ],
+    "chosen_gram_det": 81
+  },
+  "poor": {
+    "seed": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "seed_flattening_rank": 1,
+    "orbit_rank": 2,
+    "all_norms_squared": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "chosen_group_indices": [
+      0,
+      1
+    ],
+    "chosen_coordinates": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "chosen_gram": [
+      [
+        4,
+        -2
+      ],
+      [
+        -2,
+        4
+      ]
+    ],
+    "chosen_gram_det": 12
+  },
+  "explicit_good_selected_names": [
+    "I",
+    "S",
+    "T",
+    "ST"
+  ],
+  "explicit_good_coordinates": [
+    [
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      -1,
+      -1
+    ],
+    [
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      -1,
+      -1
+    ]
+  ],
+  "explicit_good_det": -3,
+  "explicit_good_gram_det": 81,
+  "exact_norm_squared_per_column": 4,
+  "total_four_column_cost": 16
+}

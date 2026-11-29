@@ -1,0 +1,11 @@
+root = true
+
+[*]
+charset = utf-8
+indent_style = space
+indent_size = 4
+
+[*.{md,yml,yaml,json,toml,svg}]
+indent_size = 2
+
+# Preserve archived byte-level provenance. Avoid format-on-save on snapshots.

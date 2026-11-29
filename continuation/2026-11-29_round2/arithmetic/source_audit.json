@@ -1,0 +1,29 @@
+{
+  "status": "PASSED",
+  "grh_proved": false,
+  "source_sha256": "cd4eb236c355fd324dae48c4a0a29b759b584fc3741197109c3c309642cf8449",
+  "theorem_count": 13,
+  "forbidden_matches": {
+    "\\bsorry\\b": [],
+    "\\badmit\\b": [],
+    "\\bnative_decide\\b": [],
+    "^\\s*axiom\\s": []
+  },
+  "covered_theorems": [
+    "GRHChi4.Round2.chiFour_mul",
+    "GRHChi4.Round2.chiThree_mul",
+    "GRHChi4.Round2.chiFour_isMultiplicative",
+    "GRHChi4.Round2.chiThree_isMultiplicative",
+    "GRHChi4.Round2.chiTwelve_isMultiplicative",
+    "GRHChi4.Round2.chiTwelve_residue_formula",
+    "GRHChi4.Round2.quotientCoefficient_isMultiplicative",
+    "GRHChi4.Round2.quotientCoefficient_squarefree",
+    "GRHChi4.Round2.arithmeticCoefficient_isMultiplicative",
+    "GRHChi4.Round2.arithmeticCoefficient_squarefree",
+    "GRHChi4.Round2.moebius_twentyFive",
+    "GRHChi4.Round2.arithmeticCoefficient_twentyFive",
+    "GRHChi4.Round2.arithmeticCoefficient_twentyFive_ne_unrestricted_product"
+  ],
+  "source_unchanged_during_check": true,
+  "linux_receipt": "verification/linux/receipt.json"
+}

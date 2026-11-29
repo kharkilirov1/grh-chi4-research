@@ -1,0 +1,1230 @@
+{
+  "schema": "uniform-grid-line-audit/v1",
+  "source_path": "/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/continuation/2026-11-28_qwen_validation/inputs/antigravity/research/2026-11-29/spectral_and_blaschke_sync/UNIFORM_GRID_DISCRETIZATION.md",
+  "source_sha256": "65b7bef2fca28966b2aaaac6334b04d7e681541f12cfa907c92b5380b1712ca2",
+  "source_line_count": 144,
+  "scope": "Only validation of the supplied note; no new proposed GRH proof; no GRH or simplicity used as an unconditional premise.",
+  "legend": {
+    "verdict": [
+      "верен",
+      "ошибка",
+      "пробел"
+    ],
+    "audit_evidence_status": [
+      "доказано",
+      "вычислено",
+      "предположение"
+    ],
+    "warning": "Evidence status applies to the audit finding: доказано + ошибка means a rigorously demonstrated error, not a proved source claim. Correct conditional implications retain their explicit hypotheses."
+  },
+  "summary_counts": {
+    "верен": 50,
+    "пробел": 13,
+    "ошибка": 15
+  },
+  "formal_compilation_performed_in_this_audit": false,
+  "references": {
+    "DE_ROTON": {
+      "author": "Anne de Roton",
+      "title": "Une approche hilbertienne de l’hypothèse de Riemann généralisée",
+      "url": "https://www.numdam.org/article/BSMF_2006__134_3_417_0.pdf",
+      "locations": [
+        "Definition 2 and B_F^lambda, p.419",
+        "Theorem 1, p.419",
+        "Theorem 2, p.420",
+        "Proposition 7.1, p.442",
+        "Proposition 7.2, pp.443–444",
+        "Section 7.2, p.444"
+      ]
+    },
+    "BURNOL": {
+      "author": "Jean-François Burnol",
+      "title": "A lower bound in an approximation problem involving the zeros of the Riemann zeta function",
+      "url": "https://arxiv.org/pdf/math/0103058",
+      "locations": [
+        "Theorem 1.3, PDF page 4 of 17",
+        "Section 5"
+      ]
+    },
+    "LZ": {
+      "author": "John Lewis and Don Zagier",
+      "title": "Cotangent sums, quantum modular forms, and the generalized Riemann hypothesis",
+      "url": "https://people.mpim-bonn.mpg.de/zagier/files/preprints/Cotangents4arXiv.pdf",
+      "locations": [
+        "Section 3.2, Propositions 4–7"
+      ]
+    },
+    "BCF": {
+      "author": "Sandro Bettin, J. Brian Conrey, David W. Farmer",
+      "title": "An optimal choice of Dirichlet polynomials for the Nyman-Beurling criterion",
+      "url": "https://arxiv.org/pdf/1211.5191",
+      "locations": [
+        "Theorem 1, p.2"
+      ]
+    },
+    "BCF_META": {
+      "url": "https://arxiv.org/abs/1211.5191",
+      "locations": [
+        "Journal reference and related DOI10.1134/S0081543813030036"
+      ]
+    },
+    "NUMERIC": {
+      "local_file": "/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/continuation/2026-11-28_qwen_validation/audit/UNIFORM_GRID_NUMERIC_CHECKS.json",
+      "reproducer": "/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/continuation/2026-11-28_qwen_validation/audit/verify_uniform_grid_audit.py"
+    },
+    "TICKETS": {
+      "local_provenance": "/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/continuation/2026-11-28_qwen_validation/inputs/INPUT_PROVENANCE_TICKETS.json",
+      "source_project": "GRH_Chi4_Research_Antigravity",
+      "sha256": {
+        "GRH-018.md": "0798025829b3adecdcbf5b3bf0f85887e60132cea6b497c36b38b30d5a98c286",
+        "GRH-019.md": "7beda6ab49615dedd3033c5d705376c0f2d798ed7167affd5a123dc40984c1b0"
+      }
+    },
+    "DLMF": {
+      "author": "NIST DLMF",
+      "url": "https://dlmf.nist.gov/25.11.E18",
+      "locations": [
+        "Equation 25.11.18, Hurwitz-zeta derivative at zero"
+      ]
+    }
+  },
+  "findings": [
+    {
+      "id": "UG001",
+      "source_lines": [
+        11,
+        11
+      ],
+      "section": "1",
+      "claim": "Бинарная функция S4 и генераторы G_a.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Для принятого в записке правостороннего суммирования S4 принимает 0 или 1. Значения в точках скачков не влияют на L².",
+      "conditions_or_correction": "H12 понимается как функция χ12 из проекта.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG002",
+      "source_lines": [
+        12,
+        15
+      ],
+      "section": "1",
+      "claim": "Замкнутые пространства, ортопроекторы и остатки δ, ε, η.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "V_N конечномерно; непрерывное пространство задано замыканием, поэтому ортопроекторы существуют.",
+      "conditions_or_correction": "При использовании комплексного преобразования Меллина явно комплексировать вещественную модель; расстояния к реальным целям сохраняются.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG003",
+      "source_lines": [
+        17,
+        18
+      ],
+      "section": "1",
+      "claim": "Унитарность преобразования Меллина и формула Ghat_a=a^s β(s)/s.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Это преобразование Лапласа после x=exp(−τ) с нормировкой Планшереля 1/(2π). Для G_a интеграл Меллина сходится при Re s>0.",
+      "conditions_or_correction": "",
+      "reference_ids": [
+        "LZ"
+      ]
+    },
+    {
+      "id": "UG004",
+      "source_lines": [
+        19,
+        19
+      ],
+      "section": "1",
+      "claim": "Определение PW_[0,Λ] и равенство норм F и ψ.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Следует из Фурье–Планшереля и конечного носителя ψ. Конечный интервал также обеспечивает F∈H∞.",
+      "conditions_or_correction": "",
+      "reference_ids": []
+    },
+    {
+      "id": "UG005",
+      "source_lines": [
+        19,
+        21
+      ],
+      "section": "1",
+      "claim": "Формула интеграла Бохнера и принадлежность V_[1/M,1] для произвольного Λ.",
+      "verdict": "пробел",
+      "audit_evidence_status": "доказано",
+      "reason": "В определении стоит Λ, в следующей формуле — log M, но равенство этих параметров не указано.",
+      "conditions_or_correction": "Установить Λ=log M. Тогда формула и принадлежность верны; Bochner-интегрируемость следует из постоянства нормы exp(τ/2)G_exp(−τ).",
+      "reference_ids": []
+    },
+    {
+      "id": "UG006",
+      "source_lines": [
+        27,
+        29
+      ],
+      "section": "2.1",
+      "claim": "Пифагорово расщепление и δ_N≥δ_cont(N), ε_N≥ε_cont(N).",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "V_N⊂V_[1/N,1]; два слагаемых принадлежат взаимно ортогональным пространствам.",
+      "conditions_or_correction": "Lean проверяет лишь общую формулу при явно переданной ортогональности; аналитические пространства не реализованы.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG007",
+      "source_lines": [
+        32,
+        35
+      ],
+      "section": "2.2",
+      "claim": "Безусловная нижняя граница с m_ρ² для критических нулей β и равномерной сетки.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Применяется de Roton, Theorem 2: для β имеем Ψβ(1/x)=−G1(x)∈L², β∈Selberg class. Дискретный перенос снизу следует только из включения пространств.",
+      "conditions_or_correction": "Предъявленное в записке отдельное доказательство ошибочно; истинность утверждения обосновывается внешней теоремой и проверкой её гипотез.",
+      "reference_ids": [
+        "DE_ROTON"
+      ]
+    },
+    {
+      "id": "UG008",
+      "source_lines": [
+        35,
+        35
+      ],
+      "section": "2.2",
+      "claim": "При правом нуле β обе нормированные нижние границы бесконечны.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Если Re ρ>1/2, то x^(conj(ρ)−1)∈L² и ортогонален всем G_a; отсюда δ_cont≥(2 Re ρ−1)/|ρ|²>0.",
+      "conditions_or_correction": "",
+      "reference_ids": [
+        "LZ",
+        "DE_ROTON"
+      ]
+    },
+    {
+      "id": "UG009",
+      "source_lines": [
+        37,
+        37
+      ],
+      "section": "2.2 proof",
+      "claim": "Нормировка унитарных дилатаций и G_θ=√θ D_θ G1.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Непосредственная замена переменной в L²(0,∞).",
+      "conditions_or_correction": "",
+      "reference_ids": []
+    },
+    {
+      "id": "UG010",
+      "source_lines": [
+        38,
+        39
+      ],
+      "section": "2.2 proof",
+      "claim": "Фаза Uχ4, унитарность и носитель U G1 на [1,∞).",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Функциональное уравнение β даёт напечатанную гамма-формулу; модуль равен 1 на критической линии почти всюду. Инверсия переводит G1 в функцию с требуемым носителем.",
+      "conditions_or_correction": "В нулях отношение следует понимать по продолжению либо почти всюду.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG011",
+      "source_lines": [
+        41,
+        42
+      ],
+      "section": "2.2 proof",
+      "claim": "Сходимость явного интеграла Меллина при 0<Re w<2.",
+      "verdict": "ошибка",
+      "audit_evidence_status": "доказано",
+      "reason": "На бесконечности абсолютная степень t^(Re w−2); для вещественного w≥1 интеграл неотрицательной функции расходится.",
+      "conditions_or_correction": "Верная обычная полоса: −1<Re w<1; для предъявленного вычисления достаточно 0<Re w<1.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG012",
+      "source_lines": [
+        43,
+        44
+      ],
+      "section": "2.2 proof",
+      "claim": "Uχ(t)=2(1−cos(πt/2))/(πt) и Uχ(t)=πt/4+O(t³).",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Верно после исправления полосы предыдущего интеграла. Разложение при нуле получается из ряда косинуса.",
+      "conditions_or_correction": "",
+      "reference_ids": []
+    },
+    {
+      "id": "UG013",
+      "source_lines": [
+        45,
+        46
+      ],
+      "section": "2.2 proof",
+      "claim": "Определение φ_w,k на полосе 0<Re w<1.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Интеграл и его производные по w сходятся равномерно на компактах. Но φ_w,0 является U[(t^(−w)−1)χ], а не U[t^(−w)χ].",
+      "conditions_or_correction": "Для последующих заявленных спариваний добавить Uχ к φ_w,0 до дифференцирования.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG014",
+      "source_lines": [
+        47,
+        47
+      ],
+      "section": "2.2 proof",
+      "claim": "Оценка φ_w,k(t)=O(1/t) на [1,∞) равномерно на компактах w.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Достаточно |1−cos|≤2 и сходимости интеграла u^(σ−2)(log u)^k для σ<1; интегрирование по частям не требуется.",
+      "conditions_or_correction": "",
+      "reference_ids": []
+    },
+    {
+      "id": "UG015",
+      "source_lines": [
+        48,
+        48
+      ],
+      "section": "2.2 proof",
+      "claim": "Малое t: φ_w,k=∂_w^k[U(w)t^(−w)]+O(t).",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Вычитание участка 0<u<1 оставляет O(t), равномерно на компактах. Пропущенное Uχ также имеет порядок O(t), поэтому эту асимптотику ошибка не разрушает.",
+      "conditions_or_correction": "",
+      "reference_ids": []
+    },
+    {
+      "id": "UG016",
+      "source_lines": [
+        49,
+        49
+      ],
+      "section": "2.2 proof",
+      "claim": "Y=U⁻¹Qλφ принадлежит K, и Qλ снимается в спаривании с U DθG.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Срез t≥λ устраняет критическую сингулярность при нуле; на бесконечности действует оценка O(1/t). Поддержка U DθG лежит в [θ,∞).",
+      "conditions_or_correction": "",
+      "reference_ids": []
+    },
+    {
+      "id": "UG017",
+      "source_lines": [
+        50,
+        50
+      ],
+      "section": "2.2 proof",
+      "claim": "Заявленная точная формула скалярного произведения DθG с Y.",
+      "verdict": "ошибка",
+      "audit_evidence_status": "доказано",
+      "reason": "При k=0 правильное значение на Re s=1/2 равно θ^(s−1/2)B(s)−√θ B(1). Пропущено −√θ π/4.",
+      "conditions_or_correction": "Добавить Uχ к φ_w,0. Для k≥1 производная пропущенной постоянной равна нулю.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG018",
+      "source_lines": [
+        51,
+        51
+      ],
+      "section": "2.2 proof",
+      "claim": "Все Y^λ_ρ,k при k<mρ ортогональны непрерывному пространству.",
+      "verdict": "ошибка",
+      "audit_evidence_status": "доказано",
+      "reason": "Уже k=0 даёт ⟨DθG,Yρ,0⟩=−√θ π/4≠0. Поэтому заявленные векторы не лежат в ортогональном дополнении.",
+      "conditions_or_correction": "Исправление определения φ необходимо до применения проекционного аргумента.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG019",
+      "source_lines": [
+        52,
+        52
+      ],
+      "section": "2.2 proof",
+      "claim": "Голоморфность U около критического нуля, равные кратности пары, |U(ρ)|=1.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Следует из функционального уравнения и явной гамма-формулы фазы, регулярной около Re s=1/2.",
+      "conditions_or_correction": "",
+      "reference_ids": []
+    },
+    {
+      "id": "UG020",
+      "source_lines": [
+        53,
+        53
+      ],
+      "section": "2.2 proof",
+      "claim": "Предел нормированной Gram-матрицы δρσ/(k+ℓ+1).",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "После y=log(1/t) диагональный интеграл равен L^(k+ℓ+1)/(k+ℓ+1), а при разных ординатах имеет порядок O(L^(k+ℓ)); L=log(1/λ). Конечный L²-член не меняет предела.",
+      "conditions_or_correction": "Это не восстанавливает отсутствующую ортогональность.",
+      "reference_ids": [
+        "DE_ROTON"
+      ]
+    },
+    {
+      "id": "UG021",
+      "source_lines": [
+        54,
+        54
+      ],
+      "section": "2.2 proof",
+      "claim": "Существование конечного предела спариваний χ с Y.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "При нуле произведение ограничено t^(1/2)(log(1/t))^k, а при бесконечности — константой на t²; применима сходимость интегралов.",
+      "conditions_or_correction": "",
+      "reference_ids": []
+    },
+    {
+      "id": "UG022",
+      "source_lines": [
+        55,
+        55
+      ],
+      "section": "2.2 proof",
+      "claim": "Нормированное целевое спаривание равно 1/ρ для k=0.",
+      "verdict": "ошибка",
+      "audit_evidence_status": "доказано",
+      "reason": "Для буквально определённой φ правильный предел равен 1/ρ−1. Нулевой предел для k≥1 сохраняется.",
+      "conditions_or_correction": "Добавление Uχ восстанавливает 1/ρ.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG023",
+      "source_lines": [
+        56,
+        57
+      ],
+      "section": "2.2 proof",
+      "claim": "Обратный элемент матрицы Гильберта (C_m⁻¹)00=m².",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Воспроизводящее ядро полиномов степени <m в точке 0 равно Σ_(r<m)(2r+1)=m².",
+      "conditions_or_correction": "Lean проверяет только последнюю конечную сумму, не формулу обратной матрицы или ортогональность Лежандра.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG024",
+      "source_lines": [
+        58,
+        58
+      ],
+      "section": "2.2 proof",
+      "claim": "Заключение предъявленного доказательства нижней границы.",
+      "verdict": "ошибка",
+      "audit_evidence_status": "доказано",
+      "reason": "Применение проекционной оценки незаконно: использованные векторы не ортогональны V.",
+      "conditions_or_correction": "Исправить φ и целевое спаривание, затем сначала брать liminf при фиксированном конечном наборе нулей и лишь после этого supremum по наборам. Альтернатива — корректное применение de Roton.",
+      "reference_ids": [
+        "DE_ROTON"
+      ]
+    },
+    {
+      "id": "UG025",
+      "source_lines": [
+        62,
+        62
+      ],
+      "section": "2.3",
+      "claim": "Символическое выражение B11 через ξ′(1)/ξ(1) и β′(1).",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Логарифмическая производная completed β даёт точно напечатанное выражение. Также B11=γ+6log2+5logπ−8logΓ(1/4).",
+      "conditions_or_correction": "Не отождествлять без GRH с суммой 1/|ρ|² по всем нулям.",
+      "reference_ids": [
+        "DLMF"
+      ]
+    },
+    {
+      "id": "UG026",
+      "source_lines": [
+        62,
+        62
+      ],
+      "section": "2.3",
+      "claim": "Десятичное значение B11=0.1555679799014641…",
+      "verdict": "ошибка",
+      "audit_evidence_status": "вычислено",
+      "reason": "Два стабильных маршрута при 50/80/100 dps дают 0.1555679799235859288621580538390170…; ошибка опубликованных цифр около −2.21218e−11.",
+      "conditions_or_correction": "Сохранить символическую формулу, исправить десятичные цифры. Вычисление не является интервальным сертификатом.",
+      "reference_ids": [
+        "NUMERIC"
+      ]
+    },
+    {
+      "id": "UG027",
+      "source_lines": [
+        64,
+        64
+      ],
+      "section": "2.3",
+      "claim": "Конечный limsup(log N)δ_N≤B11 влечёт δ_N→0 и GRH(χ4).",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "δ_N≥0, поэтому ограниченность произведения с log N заставляет δ_N→0; критерий LZ применим.",
+      "conditions_or_correction": "Это условное следствие предполагаемой верхней оценки, а не доказательство самой оценки.",
+      "reference_ids": [
+        "LZ"
+      ]
+    },
+    {
+      "id": "UG028",
+      "source_lines": [
+        65,
+        66
+      ],
+      "section": "2.3",
+      "claim": "Hadamard-сумма с первой степенью кратности при уже выведенной GRH.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "До GRH знаменатель имеет вид ρ(1−ρ); после GRH он равен |ρ|². Нули считаются с mρ, а не mρ².",
+      "conditions_or_correction": "Условие GRH здесь является следствием пункта 1, не неявным внешним входом.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG029",
+      "source_lines": [
+        67,
+        69
+      ],
+      "section": "2.3",
+      "claim": "Сравнение mρ² и mρ заставляет все нетривиальные нули быть простыми.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Разность — сходящийся ряд неотрицательных слагаемых mρ(mρ−1)/|ρ|²; каждое равно нулю.",
+      "conditions_or_correction": "Использовать корректную внешнюю нижнюю границу. Lean-лемма покрывает лишь конечную алгебру.",
+      "reference_ids": [
+        "DE_ROTON"
+      ]
+    },
+    {
+      "id": "UG030",
+      "source_lines": [
+        71,
+        71
+      ],
+      "section": "2.3 discussion",
+      "claim": "Эквивалентность точной верхней оценки исчезновению непрерывного спектра.",
+      "verdict": "пробел",
+      "audit_evidence_status": "предположение",
+      "reason": "Спектральный оператор, разложение и соответствующее факторпространство здесь не определены; теорема об эквивалентности не дана.",
+      "conditions_or_correction": "Удалить эквивалентность либо сформулировать объект и доказать соответствующую теорему.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG031",
+      "source_lines": [
+        71,
+        71
+      ],
+      "section": "2.3 discussion",
+      "claim": "BCF получают верхнюю ζ-асимптотику при RH и моментном условии на 1/ζ′.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Это Theorem 1 BCF; условие Σ_(|Imρ|≤T)|ζ′(ρ)|⁻²≪T^(3/2−d), d>0.",
+      "conditions_or_correction": "Результат относится к ζ и уже требует простоты через конечность обратных производных; он не доказывает заявленную χ4-верхнюю асимптотику.",
+      "reference_ids": [
+        "BCF"
+      ]
+    },
+    {
+      "id": "UG032",
+      "source_lines": [
+        71,
+        71
+      ],
+      "section": "2.3 discussion",
+      "claim": "Библиографическая атрибуция BCF: Acta Arith. 2013.",
+      "verdict": "ошибка",
+      "audit_evidence_status": "доказано",
+      "reason": "Указанная статья arXiv:1211.5191 имеет journal reference Sovrem. Probl. Mat.16 (2012), 38–44; английская публикация связана DOI10.1134/S0081543813030036, а не Acta Arith.",
+      "conditions_or_correction": "Исправить библиографию.",
+      "reference_ids": [
+        "BCF_META"
+      ]
+    },
+    {
+      "id": "UG033",
+      "source_lines": [
+        71,
+        77
+      ],
+      "section": "2.3 / 3 intro",
+      "claim": "Полный безусловный перенос любой непрерывной верхней асимптотики.",
+      "verdict": "пробел",
+      "audit_evidence_status": "предположение",
+      "reason": "Маршрут A даёт операторную оценку для PW-пакетов с множителем ||F||. Наличие непрерывного экстремума само по себе не даёт контролируемого PW-представления.",
+      "conditions_or_correction": "Оставить точную количественную теорему 3.2 и явно сохранять условие на рост нормы из 3.3.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG034",
+      "source_lines": [
+        77,
+        77
+      ],
+      "section": "3 intro",
+      "claim": "Сверхполиномиальная абсолютная точность для любых пакетов.",
+      "verdict": "пробел",
+      "audit_evidence_status": "предположение",
+      "reason": "Коэффициент оценки сверхполиномиально мал, но ||F_M|| может произвольно расти. Универсальное утверждение без нормировки не следует.",
+      "conditions_or_correction": "Говорить об операторной/относительной оценке либо добавить ограничение на ||F_M||.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG035",
+      "source_lines": [
+        79,
+        81
+      ],
+      "section": "3.1",
+      "claim": "Модуль непрерывности ||G_b−G_a||²≤Δ(2+0.5log(b/Δ)).",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Оценка хвоста и объединения интервалов пересечения скачков корректны, постоянная сохраняется.",
+      "conditions_or_correction": "Δ=b−a>0.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG036",
+      "source_lines": [
+        82,
+        83
+      ],
+      "section": "3.1",
+      "claim": "Округление a вверх до ceil(Na)/N и равномерная сеточная оценка.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "0≤Δ<1/N, b≥1/N, b≤1; оценка монотонна по Δ в нужном диапазоне. Случай Δ=0 тривиален.",
+      "conditions_or_correction": "",
+      "reference_ids": []
+    },
+    {
+      "id": "UG037",
+      "source_lines": [
+        85,
+        86
+      ],
+      "section": "3.1 proof",
+      "claim": "Хвост u>1/Δ ограничен Δ.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Бинарность S даёт квадрат разности ≤1; интеграл u⁻² на хвосте равен Δ.",
+      "conditions_or_correction": "",
+      "reference_ids": []
+    },
+    {
+      "id": "UG038",
+      "source_lines": [
+        87,
+        88
+      ],
+      "section": "3.1 proof",
+      "claim": "Объединение нечётных скачков и оценка нечётной гармонической суммы.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Каждый интервал даёт Δ/m. Для X≥1 сумма по нечётным m≤X не превосходит 1+0.5log X. Перекрытия допустимы для верхней оценки.",
+      "conditions_or_correction": "",
+      "reference_ids": []
+    },
+    {
+      "id": "UG039",
+      "source_lines": [
+        89,
+        89
+      ],
+      "section": "3.1 proof",
+      "claim": "Монотонность Δ(2+0.5log(b/Δ)) в использованном диапазоне.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Производная равна 1.5+0.5log(b/Δ)>0 при 0<Δ≤b.",
+      "conditions_or_correction": "",
+      "reference_ids": []
+    },
+    {
+      "id": "UG040",
+      "source_lines": [
+        91,
+        95
+      ],
+      "section": "3.2",
+      "claim": "Конструкция c_j, g_N∈V_N и заявленная оценка дискретизации.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "При 1≤M≤N все выбранные узлы допустимы; интегралы c_j конечны. Теорема доказана маршрутом A.",
+      "conditions_or_correction": "Если V_N вещественно, использовать вещественную ψ или комплексирование; для реальных целей можно взять вещественную часть.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG041",
+      "source_lines": [
+        97,
+        99
+      ],
+      "section": "3.2 proof A",
+      "claim": "Minkowski и Cauchy–Schwarz дают sqrt(M(2+0.5log N)/N)||F||.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Интеграл exp(τ) равен M−1≤M. Bochner-интеграл допустим; FB∈H² благодаря F∈H∞.",
+      "conditions_or_correction": "Не требует GRH, простоты нулей или спектральной верхней асимптотики.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG042",
+      "source_lines": [
+        101,
+        101
+      ],
+      "section": "3.2 route B",
+      "claim": "Утверждение floor(N/M)≥2 для всех 1≤M≤N.",
+      "verdict": "ошибка",
+      "audit_evidence_status": "доказано",
+      "reason": "Например M=N даёт floor(N/M)=1. Также крайняя ячейка требует корректной индексации.",
+      "conditions_or_correction": "Добавить M≤N/2 либо отдельно обработать крайние узлы. При специальном M=N exp(−sqrt(log N)), log N≥4 это условие выполняется.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG043",
+      "source_lines": [
+        101,
+        101
+      ],
+      "section": "3.2 route B",
+      "claim": "Две поточечные оценки |R_N| с множителями 2 и (2M/N)|t|.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Следуют из |exp(iu)−exp(iv)|≤min(2,|u−v|) и Cauchy–Schwarz на интервале длины log M.",
+      "conditions_or_correction": "Нужны корректная сеточная разбивка и заявленная граница её шага.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG044",
+      "source_lines": [
+        101,
+        101
+      ],
+      "section": "3.2 route B",
+      "claim": "Сходимость взвешенного интеграла с |t|^(4/3).",
+      "verdict": "ошибка",
+      "audit_evidence_status": "доказано",
+      "reason": "Даже приведённый в записке второй момент ~0.5Tlog T влечёт массу на [T,2T] порядка Tlog T. После веса t^(−2/3) получается порядок T^(1/3)log T, а не конечный интеграл.",
+      "conditions_or_correction": "Утверждение о сходимости удалить; указанная интерполяция не допустима.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG045",
+      "source_lines": [
+        101,
+        101
+      ],
+      "section": "3.2 route B",
+      "claim": "Независимая оценка с (M/N)^(2/3) и согласие двух маршрутов.",
+      "verdict": "ошибка",
+      "audit_evidence_status": "доказано",
+      "reason": "Вывод использует расходящийся интеграл. Поэтому этот маршрут в предъявленном виде не доказывает оценку.",
+      "conditions_or_correction": "Для теоремы 3.2 достаточно корректного маршрута A; не заявлять независимое подтверждение B.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG046",
+      "source_lines": [
+        104,
+        104
+      ],
+      "section": "3.3",
+      "claim": "Выбор M=N exp(−sqrt(log N)) и log M/log N→1.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "При log N≥4 имеем 1≤M≤N, а указанное отношение является точным тождеством.",
+      "conditions_or_correction": "",
+      "reference_ids": []
+    },
+    {
+      "id": "UG047",
+      "source_lines": [
+        105,
+        106
+      ],
+      "section": "3.3 assumptions",
+      "claim": "Нормовое условие охватывает полиномиальный и квазиполиномиальный рост по log M.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "При фиксированных A,C величины A loglog M и (loglog M)^C имеют порядок o(sqrt(log N)); дополнительный log N поглощается.",
+      "conditions_or_correction": "Само существование таких приближающих семейств — предположение, не доказанное документом.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG048",
+      "source_lines": [
+        112,
+        112
+      ],
+      "section": "3.3 proof",
+      "claim": "Дискретизационная ошибка имеет порядок o((log N)^−1/2).",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Подстановка нормового условия в корректную теорему 3.2 даёт ровно этот порядок.",
+      "conditions_or_correction": "Условно на существование F_M с указанным ростом.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG049",
+      "source_lines": [
+        113,
+        113
+      ],
+      "section": "3.3 proof",
+      "claim": "Получение limsup(log N)||(I−P_N)f||²≤B_ff.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Неравенство треугольника вместе с логарифмической эквивалентностью даёт верхнюю оценку; перекрёстный член тоже o(1/log N).",
+      "conditions_or_correction": "Условно на заявленную ошибку и норму непрерывных аппроксимантов.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG050",
+      "source_lines": [
+        107,
+        107
+      ],
+      "section": "3.3 conclusion",
+      "claim": "Точный предел для δ_N при предположениях 3.3 для цели 1.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Верхняя оценка влечёт GRH и простоту по корректному 2.3, после чего de Roton даёт совпадающую нижнюю константу.",
+      "conditions_or_correction": "Не использовать GRH и простоту как вход; они здесь логические следствия сильной условной предпосылки.",
+      "reference_ids": [
+        "DE_ROTON",
+        "LZ"
+      ]
+    },
+    {
+      "id": "UG051",
+      "source_lines": [
+        113,
+        113
+      ],
+      "section": "3.3 proof",
+      "claim": "Дословный перенос нижней оценки с 1 на H12 и α1+βH12 по одной регулярности Mellin-образа.",
+      "verdict": "пробел",
+      "audit_evidence_status": "предположение",
+      "reason": "Регулярность U(s)L12(s)/s около ρ сама по себе не оправдывает предел обрезанных спариваний ⟨UH12,Qλφρ,k⟩ или требуемую равномерную интегрируемость. Кроме того, исходная φ ошибочна.",
+      "conditions_or_correction": "Нужна отдельная доказанная лемма для целевого H12 и соответствующие оценки в пространстве t; de Roton Theorem 2 непосредственно касается цели χ.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG052",
+      "source_lines": [
+        107,
+        107
+      ],
+      "section": "3.3 conclusion",
+      "claim": "Точный предел для ε_N.",
+      "verdict": "пробел",
+      "audit_evidence_status": "предположение",
+      "reason": "Условная верхняя граница доказана; требуемая совпадающая нижняя для H12 в документе не обоснована.",
+      "conditions_or_correction": "Добавить корректную weighted-target lower-bound лемму; это не опровержение возможной истинности предела.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG053",
+      "source_lines": [
+        108,
+        109
+      ],
+      "section": "3.3 conclusion",
+      "claim": "Поляризация даёт предел η_N из трёх пределов квадратов норм.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Точное тождество η_N=(||Q_N(1+H)||²−δ_N−ε_N)/2.",
+      "conditions_or_correction": "Все три предела должны быть независимо обоснованы, включая нижние границы для H и 1+H.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG054",
+      "source_lines": [
+        109,
+        109
+      ],
+      "section": "3.3 conclusion",
+      "claim": "Предел cos² угла равен B1H²/(B11 BHH).",
+      "verdict": "пробел",
+      "audit_evidence_status": "доказано",
+      "reason": "Алгебра верна при положительном BHH и уже установленных трёх пределах. Положительность знаменателя и нужные пределы в этой записке не завершены.",
+      "conditions_or_correction": "Явно потребовать/доказать BHH>0 и нижние оценки. Не принимать конечную численную таблицу за эти доказательства.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG055",
+      "source_lines": [
+        109,
+        109
+      ],
+      "section": "3.3 conclusion",
+      "claim": "Десятичная универсальная константа угла ≈0.4383.",
+      "verdict": "пробел",
+      "audit_evidence_status": "предположение",
+      "reason": "Это прежняя экстраполяция хвостов, а не сертифицированная спектральная сумма; старые скрипты используют эмпирический коэффициент 1.15 для BHH и добавляют хвост B11 к B1H.",
+      "conditions_or_correction": "Оставить как эвристическую численную оценку, ссылаясь на REVIEW_ADDITIONAL_NOTE.md и исходные скрипты.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG056",
+      "source_lines": [
+        119,
+        121
+      ],
+      "section": "4",
+      "claim": "Заявленные экстремумы конечной таблицы (k+1)γ_k.",
+      "verdict": "верен",
+      "audit_evidence_status": "вычислено",
+      "reason": "Из high_k13_results.json подтверждаются внутренние минимумы 1,4,7,11 и максимумы 3,6,8; округления верны.",
+      "conditions_or_correction": "k=12 — конечная точка имеющейся таблицы; правый сосед γ13 не рассчитан, поэтому максимум бесконечной последовательности здесь не подтверждён.",
+      "reference_ids": [
+        "NUMERIC"
+      ]
+    },
+    {
+      "id": "UG057",
+      "source_lines": [
+        123,
+        123
+      ],
+      "section": "4",
+      "claim": "Первая пара нулей доказанно объясняет биение фактических проекторных ошибок.",
+      "verdict": "пробел",
+      "audit_evidence_status": "предположение",
+      "reason": "Фактор N^(2itρ) действительно возникает в недиагональном Gram-члене сопряжённых дуальных векторов. Это ещё не разложение оптимальной проекции, не оценка остатка и не доказательство доминирования первой пары.",
+      "conditions_or_correction": "Квалифицировать как спектральную эвристику, согласуемую с таблицей.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG058",
+      "source_lines": [
+        123,
+        123
+      ],
+      "section": "4",
+      "claim": "Первая пара составляет 34.9% константы B11.",
+      "verdict": "ошибка",
+      "audit_evidence_status": "вычислено",
+      "reason": "При напечатанном t1 и исправленной B11 отношение равно 0.352204739790149693…=35.2204739790…%.",
+      "conditions_or_correction": "С исходной B11 получается 35.2204739840…%; ни один вариант не даёт 34.9%. Интерпретация B11 как полной положительной критической суммы условна на GRH/учёт кратностей.",
+      "reference_ids": [
+        "NUMERIC"
+      ]
+    },
+    {
+      "id": "UG059",
+      "source_lines": [
+        124,
+        124
+      ],
+      "section": "4",
+      "claim": "Число t1=6.0209489046976… как вход фазового расчёта.",
+      "verdict": "верен",
+      "audit_evidence_status": "вычислено",
+      "reason": "Совпадает с поставленным числом first_zero_t1 с точностью округления.",
+      "conditions_or_correction": "Этот аудит не сертифицирует существование, первенство, простоту или полноту списка нулей; фазовые вычисления условны на данный десятичный вход.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG060",
+      "source_lines": [
+        126,
+        126
+      ],
+      "section": "4",
+      "claim": "Δφ=8.34681208… и остаток 2.06362678…",
+      "verdict": "ошибка",
+      "audit_evidence_status": "вычислено",
+      "reason": "Для t1=6.0209489046976 пересчёт даёт 8.346807515173264580… и 2.063622207993678103….",
+      "conditions_or_correction": "Исправить числа; ошибка значительно больше погрешности последних напечатанных цифр t1.",
+      "reference_ids": [
+        "NUMERIC"
+      ]
+    },
+    {
+      "id": "UG061",
+      "source_lines": [
+        127,
+        127
+      ],
+      "section": "4",
+      "claim": "Период около 3.045 диадических шагов и угол 118.24°.",
+      "verdict": "верен",
+      "audit_evidence_status": "вычислено",
+      "reason": "Правильные значения 3.044736232650019525… и 118.2368430275058859…°.",
+      "conditions_or_correction": "Точная строка 3.04473… является усечением; округление до пяти знаков после запятой дало бы 3.04474. Причинный вывод о γ не следует.",
+      "reference_ids": [
+        "NUMERIC"
+      ]
+    },
+    {
+      "id": "UG062",
+      "source_lines": [
+        128,
+        128
+      ],
+      "section": "4",
+      "claim": "Средние 0.3373 и 0.4655 по последним окнам.",
+      "verdict": "верен",
+      "audit_evidence_status": "вычислено",
+      "reason": "Пересчёт предоставленных чисел даёт 0.33725766709773274… и 0.46552902274903777….",
+      "conditions_or_correction": "Это проверка арифметики supplied JSON, не независимый большой матричный расчёт.",
+      "reference_ids": [
+        "NUMERIC"
+      ]
+    },
+    {
+      "id": "UG063",
+      "source_lines": [
+        129,
+        129
+      ],
+      "section": "4",
+      "claim": "Шаг k=12 захватывает 57.66% полного падения.",
+      "verdict": "верен",
+      "audit_evidence_status": "вычислено",
+      "reason": "JSON даёт share_of_step=0.5766460026004407, что соответствует указанному округлению.",
+      "conditions_or_correction": "Независимая верификация матричного алгоритма относится к отдельной работе команды.",
+      "reference_ids": [
+        "NUMERIC"
+      ]
+    },
+    {
+      "id": "UG064",
+      "source_lines": [
+        130,
+        130
+      ],
+      "section": "4",
+      "claim": "При N=24576 значения (log N)δ и cos² равны 0.153258 и 0.4575, отклонение B11 около 1.48%.",
+      "verdict": "верен",
+      "audit_evidence_status": "вычислено",
+      "reason": "Из JSON: 0.1532578302628741 и 0.457531092909599; относительное отклонение исправленной B11 составляет 1.4849776039…%.",
+      "conditions_or_correction": "Конечная близость не доказывает предел или скорость сходимости.",
+      "reference_ids": [
+        "NUMERIC"
+      ]
+    },
+    {
+      "id": "UG065",
+      "source_lines": [
+        130,
+        130
+      ],
+      "section": "4",
+      "claim": "Затухающая амплитуда O(1/log N) у фактического cos².",
+      "verdict": "пробел",
+      "audit_evidence_status": "предположение",
+      "reason": "В документе нет аналитического разложения с остатком, равномерного контроля Gram-обратной или бесконечной численной сертификации.",
+      "conditions_or_correction": "Оставить как гипотезу; конечная таблица не устанавливает O-оценку.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG066",
+      "source_lines": [
+        136,
+        136
+      ],
+      "section": "5",
+      "claim": "Ссылки GRH-018 на хвостовую лемму и GRH-019 на барьер Бляшке.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "По точным tickets исходного проекта Antigravity GRH-018 — хвостовая лемма и угловой критерий, GRH-019 — изометрический барьер Вольтерра–Бляшке. Ссылки записки правильны.",
+      "conditions_or_correction": "Не смешивать с другой копией GRH_Chi4_Research, где нумерация tickets отличается. Полученные tickets проверены по отдельному INPUT_PROVENANCE_TICKETS.json.",
+      "reference_ids": [
+        "TICKETS"
+      ]
+    },
+    {
+      "id": "UG067",
+      "source_lines": [
+        136,
+        138
+      ],
+      "section": "5",
+      "claim": "Перечисленные форма окна и свойства необходимы любому доказательству C.",
+      "verdict": "ошибка",
+      "audit_evidence_status": "доказано",
+      "reason": "Достаточное условие не является необходимым. Например γ_k=1/2 на степенях двойки и 0 иначе имеет расходящуюся сумму, но бесконечно много нулевых трёхшаговых окон.",
+      "conditions_or_correction": "Говорить о выбранной достаточной цели; необходимость конкретного окна, бинарности или точного использования π/4 не установлена.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG068",
+      "source_lines": [
+        139,
+        139
+      ],
+      "section": "5",
+      "claim": "Σ_j g_(K+j)≥c δ_(K+2)/(K+1) ⇒ Σ_j γ_(K+j)≥c/(K+1).",
+      "verdict": "ошибка",
+      "audit_evidence_status": "доказано",
+      "reason": "Из δ_(K+j)≥δ_(K+2) следует обратное направление для деления. Конечный рациональный контрпример и глобальный пример с δ_k=exp(1−2^k), γ_k=(k+2)^−2 приведены в отчёте.",
+      "conditions_or_correction": "Заменить правую нормировку δ_(K+2) на δ_K либо добавить доказанную сравнимость δ_(K+2)/δ_K и скорректировать константу.",
+      "reference_ids": [
+        "NUMERIC"
+      ]
+    },
+    {
+      "id": "UG069",
+      "source_lines": [
+        140,
+        140
+      ],
+      "section": "5",
+      "claim": "Трёхшаговое окно автоматически сглаживает провалы первой спектральной фазы.",
+      "verdict": "пробел",
+      "audit_evidence_status": "предположение",
+      "reason": "Причинная модель первой фазы и униформная оценка её влияния на g не выведены; выбор трёх шагов сам не даёт нижней границы.",
+      "conditions_or_correction": "Оставить как мотивацию выбора окна.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG070",
+      "source_lines": [
+        141,
+        141
+      ],
+      "section": "5",
+      "claim": "При Blaschke-изометрии g̃=λ0²g и δ̃≥1−λ0².",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Если одновременно заменить генераторы на T G и seed на T H, оставляя цель 1 фиксированной, то δ̃=1−λ0²+λ0²δ, g̃=λ0²g.",
+      "conditions_or_correction": "Трансформация только базиса при неизменном H не обеспечивает заявленной формулы для g.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG071",
+      "source_lines": [
+        141,
+        141
+      ],
+      "section": "5",
+      "claim": "Σ трёх g_k имеет порядок (K+1)^−2.",
+      "verdict": "пробел",
+      "audit_evidence_status": "предположение",
+      "reason": "Это ранее не доказанная шаговая асимптотика. Даже знание главного члена δ_k~A/k само по себе не разрешает почленное дифференцирование остатка.",
+      "conditions_or_correction": "Удалить знак asyмp из доказанной части или явно добавить самостоятельную асимптотическую гипотезу.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG072",
+      "source_lines": [
+        141,
+        141
+      ],
+      "section": "5",
+      "claim": "Абсолютной оценки g-window≥c/(K+1)² самой по себе недостаточно для C.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Сумма таких нижних границ сходится, а в Blaschke-двойнике остаток может быть отделён от нуля.",
+      "conditions_or_correction": "Это не доказывает, что все возможные успешные методы обязаны иметь выбранную форму обратного доминирования.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG073",
+      "source_lines": [
+        143,
+        143
+      ],
+      "section": "5",
+      "claim": "Бинарность G_a и её потеря у TρG_a.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "G_a²=G_a для выбранного представителя; Volterra-поправка создаёт отрицательные значения около 0.",
+      "conditions_or_correction": "",
+      "reference_ids": []
+    },
+    {
+      "id": "UG074",
+      "source_lines": [
+        143,
+        143
+      ],
+      "section": "5",
+      "claim": "Blaschke-преобразование уничтожает целочисленность скачков.",
+      "verdict": "ошибка",
+      "audit_evidence_status": "доказано",
+      "reason": "Volterra-поправка непрерывна в каждой точке x>0; следовательно, Δ(TρG_a)=ΔG_a=±1.",
+      "conditions_or_correction": "Заменить на потерю бинарности значений. Утверждение о размерах скачков удалить.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG075",
+      "source_lines": [
+        143,
+        143
+      ],
+      "section": "5",
+      "claim": "Отрицательная асимптотика TρG_a пропорциональна x^(ρ−1) при x→0.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "TρG_a=−(2ρ−1)C_a x^(ρ−1)+O(1), C_a=∫_0^1 y^(−ρ)G_a(y)dy>0 при 1/2<ρ<1.",
+      "conditions_or_correction": "Функция сохраняет скачки; выражение «непрерывные отрицательные значения» не означает глобальную непрерывность.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG076",
+      "source_lines": [
+        144,
+        144
+      ],
+      "section": "5",
+      "claim": "Отношение ⟨1,G_a⟩/||G_a||² равно 1, а для TρG_a равно λ0.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Бинарность и β(1)=π/4 дают оба исходных числителя и знаменателя; T изометричен и T*1=λ0·1.",
+      "conditions_or_correction": "Цель 1 фиксирована.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG077",
+      "source_lines": [
+        144,
+        144
+      ],
+      "section": "5",
+      "claim": "Любая потеря множителя 1−ε в Cauchy–Schwarz запрещает любое доказательство δ→0.",
+      "verdict": "пробел",
+      "audit_evidence_status": "предположение",
+      "reason": "Двойник исключает только аргументы, использующие исключительно сохраняемые им данные и ослабленные моментные ограничения. Другие использованные свойства могут исключить двойник.",
+      "conditions_or_correction": "Сузить запрет до чётко указанного класса данных; универсальная необходимость точного π/4 не доказана.",
+      "reference_ids": []
+    },
+    {
+      "id": "UG078",
+      "source_lines": [
+        27,
+        69
+      ],
+      "section": "Lean scope",
+      "claim": "Формальный охват PythagoreanDiscretization.lean.",
+      "verdict": "верен",
+      "audit_evidence_status": "доказано",
+      "reason": "Файл имеет четыре теоремы: общая Пифагорова формула с horth; её неравенство; Σ(2r+1)=m²; конечная лемма о положительных весах.",
+      "conditions_or_correction": "В нём нет χ4, χ12, Mellin, нулей L-функций, теоремы de Roton/Burnol, аналитического пространства сетки или оценки 3.2. Самостоятельный kernel build здесь не заявляется.",
+      "reference_ids": []
+    }
+  ],
+  "revision_note": "UG066 checked against the original Antigravity tickets, not the differently numbered main project copy; source cross-references are correct."
+}

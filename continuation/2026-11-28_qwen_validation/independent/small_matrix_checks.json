@@ -1,0 +1,92 @@
+{
+  "status": "independent diagnostic agreement",
+  "checks": [
+    {
+      "N": 3,
+      "max_gram_difference": 2.220446049250313e-16,
+      "generator": {
+        "seconds": 0.0011967399987042882,
+        "max_diagonal_error_before_exact_replacement": 1.1102230246251565e-16,
+        "max_fft_imaginary_part": 0.0,
+        "matrix_bytes": 72
+      },
+      "max_cross_difference": 8.841668716619289e-17
+    },
+    {
+      "N": 5,
+      "max_gram_difference": 1.1102230246251565e-16,
+      "generator": {
+        "seconds": 0.0010155430009035626,
+        "max_diagonal_error_before_exact_replacement": 0.0,
+        "max_fft_imaginary_part": 0.0,
+        "matrix_bytes": 200
+      }
+    },
+    {
+      "N": 6,
+      "max_gram_difference": 1.1102230246251565e-16,
+      "generator": {
+        "seconds": 0.0010788460003823275,
+        "max_diagonal_error_before_exact_replacement": 1.1102230246251565e-16,
+        "max_fft_imaginary_part": 0.0,
+        "matrix_bytes": 288
+      },
+      "max_cross_difference": 8.857931749206571e-17
+    },
+    {
+      "N": 12,
+      "max_gram_difference": 2.220446049250313e-16,
+      "generator": {
+        "seconds": 0.002749043000221718,
+        "max_diagonal_error_before_exact_replacement": 1.1102230246251565e-16,
+        "max_fft_imaginary_part": 0.0,
+        "matrix_bytes": 1152
+      },
+      "max_cross_difference": 1.7054500173196985e-16
+    },
+    {
+      "N": 24,
+      "max_gram_difference": 4.440892098500626e-16,
+      "generator": {
+        "seconds": 0.0064603600003465544,
+        "max_diagonal_error_before_exact_replacement": 1.1102230246251565e-16,
+        "max_fft_imaginary_part": 3.2766998990673022e-18,
+        "matrix_bytes": 4608
+      },
+      "max_cross_difference": 1.512326505345718e-16
+    },
+    {
+      "N": 48,
+      "max_gram_difference": 6.661338147750939e-16,
+      "generator": {
+        "seconds": 0.018865033000110998,
+        "max_diagonal_error_before_exact_replacement": 1.1102230246251565e-16,
+        "max_fft_imaginary_part": 1.1906604476114536e-17,
+        "matrix_bytes": 18432
+      },
+      "max_cross_difference": 4.994377307554476e-16
+    },
+    {
+      "N": 96,
+      "max_gram_difference": 9.992007221626409e-16,
+      "generator": {
+        "seconds": 0.04679451700030768,
+        "max_diagonal_error_before_exact_replacement": 1.1102230246251565e-16,
+        "max_fft_imaginary_part": 2.537984042606807e-17,
+        "matrix_bytes": 73728
+      },
+      "max_cross_difference": 3.9920323990916273e-16
+    },
+    {
+      "N": 192,
+      "max_gram_difference": 1.5543122344752192e-15,
+      "generator": {
+        "seconds": 0.12052200099969923,
+        "max_diagonal_error_before_exact_replacement": 1.1102230246251565e-16,
+        "max_fft_imaginary_part": 8.056105356093611e-17,
+        "matrix_bytes": 294912
+      },
+      "max_cross_difference": 3.885780586188048e-16
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+'GRHChi4.Round2.chiFour_mul' depends on axioms: [propext, Quot.sound]
+'GRHChi4.Round2.chiThree_mul' depends on axioms: [propext, Quot.sound]
+'GRHChi4.Round2.chiFour_isMultiplicative' depends on axioms: [propext, Quot.sound]
+'GRHChi4.Round2.chiThree_isMultiplicative' depends on axioms: [propext, Quot.sound]
+'GRHChi4.Round2.chiTwelve_isMultiplicative' depends on axioms: [propext, Quot.sound]
+'GRHChi4.Round2.chiTwelve_residue_formula' depends on axioms: [propext, Quot.sound]
+'GRHChi4.Round2.quotientCoefficient_isMultiplicative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.Round2.quotientCoefficient_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.Round2.arithmeticCoefficient_isMultiplicative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.Round2.arithmeticCoefficient_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.Round2.moebius_twentyFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.Round2.arithmeticCoefficient_twentyFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.Round2.arithmeticCoefficient_twentyFive_ne_unrestricted_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

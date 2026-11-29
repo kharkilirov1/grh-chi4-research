@@ -1,0 +1,30 @@
+{
+  "assertion_status": "вычислено",
+  "grh_proved": false,
+  "status": "PASSED",
+  "baseline_file": "LOCAL_BASELINE.json",
+  "baseline_sha256": "4eecbccf8e4e2460713ee3024897007b00a795a279ad581e1e5b650e85126801",
+  "scope": "Byte hashes of pre-existing files; new validation outputs and runtime caches are outside the baseline.",
+  "protected_files_checked": 1332,
+  "roots": [
+    {
+      "root": "/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research",
+      "protected_files_checked": 1332,
+      "changed": [],
+      "missing": [],
+      "read_errors": [],
+      "registry_grh_proved": false,
+      "original_manifests": {
+        "inventory/SOURCE_MANIFEST.json": {
+          "sha256": "114f8bc2ce608e61e8ace52d9292b13c83346e9884baf98b10413cd0a6171f6f",
+          "matches_baseline": true
+        },
+        "inventory/SOURCE_SHA256SUMS.txt": {
+          "sha256": "620384c5e294dc540b095cb7014c5c6ba4ce6a4a2b93af5eec7391982cbad351",
+          "matches_baseline": true
+        }
+      },
+      "passed": true
+    }
+  ]
+}

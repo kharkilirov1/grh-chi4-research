@@ -1,0 +1,307 @@
+{
+  "status": "43 core table entries agree to their displayed 8-decimal rounding",
+  "checks": [
+    {
+      "N": 3,
+      "field": "delta",
+      "quoted": 0.05723118,
+      "independent": 0.05723117732974037,
+      "absolute_difference": 2.670259631465388e-09
+    },
+    {
+      "N": 3,
+      "field": "epsilon",
+      "quoted": 0.32777549,
+      "independent": 0.32777548921273947,
+      "absolute_difference": 7.872605345404793e-10
+    },
+    {
+      "N": 3,
+      "field": "eta",
+      "quoted": 0.05196707,
+      "independent": 0.05196707121578159,
+      "absolute_difference": 1.2157815934554783e-09
+    },
+    {
+      "N": 3,
+      "field": "gamma",
+      "quoted": 0.00279818,
+      "independent": 0.0027981793009916427,
+      "absolute_difference": 6.990083572730454e-10
+    },
+    {
+      "N": 6,
+      "field": "delta",
+      "quoted": 0.05123214,
+      "independent": 0.05123213966572393,
+      "absolute_difference": 3.3427607210034793e-10
+    },
+    {
+      "N": 6,
+      "field": "epsilon",
+      "quoted": 0.21431624,
+      "independent": 0.21431623706624092,
+      "absolute_difference": 2.933759069012609e-09
+    },
+    {
+      "N": 6,
+      "field": "eta",
+      "quoted": 0.05622967,
+      "independent": 0.05622966618634928,
+      "absolute_difference": 3.813650721606887e-09
+    },
+    {
+      "N": 6,
+      "field": "gamma",
+      "quoted": 0.00049356,
+      "independent": 0.000493559346488694,
+      "absolute_difference": 6.535113059426625e-10
+    },
+    {
+      "N": 12,
+      "field": "delta",
+      "quoted": 0.04732654,
+      "independent": 0.04732654423970406,
+      "absolute_difference": 4.239704060049476e-09
+    },
+    {
+      "N": 12,
+      "field": "epsilon",
+      "quoted": 0.16855905,
+      "independent": 0.1685590454565853,
+      "absolute_difference": 4.543414700020065e-09
+    },
+    {
+      "N": 12,
+      "field": "eta",
+      "quoted": 0.05515402,
+      "independent": 0.05515401708670353,
+      "absolute_difference": 2.913296465179016e-09
+    },
+    {
+      "N": 12,
+      "field": "gamma",
+      "quoted": 0.01072977,
+      "independent": 0.010729769780222378,
+      "absolute_difference": 2.1977762144909097e-10
+    },
+    {
+      "N": 24,
+      "field": "delta",
+      "quoted": 0.04234983,
+      "independent": 0.04234982980086499,
+      "absolute_difference": 1.9913500709511922e-10
+    },
+    {
+      "N": 24,
+      "field": "epsilon",
+      "quoted": 0.13645035,
+      "independent": 0.136450350760163,
+      "absolute_difference": 7.601629881115457e-10
+    },
+    {
+      "N": 24,
+      "field": "eta",
+      "quoted": 0.05111609,
+      "independent": 0.051116085802168865,
+      "absolute_difference": 4.197831138252894e-09
+    },
+    {
+      "N": 24,
+      "field": "gamma",
+      "quoted": 0.05910654,
+      "independent": 0.05910653588542657,
+      "absolute_difference": 4.114573431968083e-09
+    },
+    {
+      "N": 48,
+      "field": "delta",
+      "quoted": 0.03679097,
+      "independent": 0.036790969381017224,
+      "absolute_difference": 6.189827747582477e-10
+    },
+    {
+      "N": 48,
+      "field": "epsilon",
+      "quoted": 0.10777363,
+      "independent": 0.10777363179244503,
+      "absolute_difference": 1.7924450396167302e-09
+    },
+    {
+      "N": 48,
+      "field": "eta",
+      "quoted": 0.04264365,
+      "independent": 0.04264364938551024,
+      "absolute_difference": 6.144897576887409e-10
+    },
+    {
+      "N": 48,
+      "field": "gamma",
+      "quoted": 0.02123695,
+      "independent": 0.02123694813387814,
+      "absolute_difference": 1.866121861204828e-09
+    },
+    {
+      "N": 96,
+      "field": "delta",
+      "quoted": 0.03352986,
+      "independent": 0.03352985586287449,
+      "absolute_difference": 4.13712551022849e-09
+    },
+    {
+      "N": 96,
+      "field": "epsilon",
+      "quoted": 0.09774768,
+      "independent": 0.09774768348043694,
+      "absolute_difference": 3.480436938652076e-09
+    },
+    {
+      "N": 96,
+      "field": "eta",
+      "quoted": 0.0398448,
+      "independent": 0.039844800831953076,
+      "absolute_difference": 8.319530758749138e-10
+    },
+    {
+      "N": 96,
+      "field": "gamma",
+      "quoted": 0.06236877,
+      "independent": 0.06236876653929497,
+      "absolute_difference": 3.46070502810214e-09
+    },
+    {
+      "N": 192,
+      "field": "delta",
+      "quoted": 0.02863022,
+      "independent": 0.02863022177539143,
+      "absolute_difference": 1.775391427621953e-09
+    },
+    {
+      "N": 192,
+      "field": "epsilon",
+      "quoted": 0.09037804,
+      "independent": 0.09037803963643176,
+      "absolute_difference": 3.635682449543154e-10
+    },
+    {
+      "N": 192,
+      "field": "eta",
+      "quoted": 0.03591905,
+      "independent": 0.035919050547457254,
+      "absolute_difference": 5.474572531416477e-10
+    },
+    {
+      "N": 192,
+      "field": "gamma",
+      "quoted": 0.06234933,
+      "independent": 0.06234933369148826,
+      "absolute_difference": 3.691488260904041e-09
+    },
+    {
+      "N": 384,
+      "field": "delta",
+      "quoted": 0.02587008,
+      "independent": 0.025870077472533892,
+      "absolute_difference": 2.527466107932197e-09
+    },
+    {
+      "N": 384,
+      "field": "epsilon",
+      "quoted": 0.07535605,
+      "independent": 0.07535604737262691,
+      "absolute_difference": 2.6273730829862174e-09
+    },
+    {
+      "N": 384,
+      "field": "eta",
+      "quoted": 0.03074069,
+      "independent": 0.030740693026692356,
+      "absolute_difference": 3.0266923550792413e-09
+    },
+    {
+      "N": 384,
+      "field": "gamma",
+      "quoted": 0.04125011,
+      "independent": 0.04125010986878753,
+      "absolute_difference": 1.3121247144365356e-10
+    },
+    {
+      "N": 768,
+      "field": "delta",
+      "quoted": 0.0234438,
+      "independent": 0.02344380136850044,
+      "absolute_difference": 1.3685004379704324e-09
+    },
+    {
+      "N": 768,
+      "field": "epsilon",
+      "quoted": 0.06524625,
+      "independent": 0.0652462497356825,
+      "absolute_difference": 2.6431751232181e-10
+    },
+    {
+      "N": 768,
+      "field": "eta",
+      "quoted": 0.02745609,
+      "independent": 0.027456091799858307,
+      "absolute_difference": 1.799858307532931e-09
+    },
+    {
+      "N": 768,
+      "field": "gamma",
+      "quoted": 0.09192807,
+      "independent": 0.09192806773686855,
+      "absolute_difference": 2.2631314461341034e-09
+    },
+    {
+      "N": 1536,
+      "field": "delta",
+      "quoted": 0.02036858,
+      "independent": 0.020368577868542848,
+      "absolute_difference": 2.1314571531372284e-09
+    },
+    {
+      "N": 1536,
+      "field": "epsilon",
+      "quoted": 0.05940585,
+      "independent": 0.05940585074929017,
+      "absolute_difference": 7.492901646366512e-10
+    },
+    {
+      "N": 1536,
+      "field": "eta",
+      "quoted": 0.02390829,
+      "independent": 0.023908290072517935,
+      "absolute_difference": 7.25179361005246e-11
+    },
+    {
+      "N": 1536,
+      "field": "gamma",
+      "quoted": 0.06240476,
+      "independent": 0.06240476466203944,
+      "absolute_difference": 4.662039441993837e-09
+    },
+    {
+      "N": 3072,
+      "field": "delta",
+      "quoted": 0.01845398,
+      "independent": 0.018453975771651532,
+      "absolute_difference": 4.228348466500664e-09
+    },
+    {
+      "N": 3072,
+      "field": "epsilon",
+      "quoted": 0.05280128,
+      "independent": 0.05280127573486404,
+      "absolute_difference": 4.265135959691246e-09
+    },
+    {
+      "N": 3072,
+      "field": "eta",
+      "quoted": 0.02101087,
+      "independent": 0.021010868646611613,
+      "absolute_difference": 1.3533883874705666e-09
+    }
+  ],
+  "max_absolute_difference": 4.662039441993837e-09
+}

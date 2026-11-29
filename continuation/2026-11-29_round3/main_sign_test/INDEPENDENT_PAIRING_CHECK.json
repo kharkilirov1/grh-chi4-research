@@ -1,0 +1,200 @@
+[
+  {
+    "k": 3,
+    "N": 24,
+    "status": "вычислено; independent complete finite cotangent integrals",
+    "grh_proved": false,
+    "comparisons": [
+      {
+        "d": 1,
+        "direct_finite_cotangent": "-1.910906329005701564938e-17",
+        "periodic_primitive_method": "-1.913750459423307215570e-17",
+        "absolute_difference": "2.844130417605650632278e-20"
+      },
+      {
+        "d": 3,
+        "direct_finite_cotangent": "2.008823337708298684134e-17",
+        "periodic_primitive_method": "2.012565786313205521119e-17",
+        "absolute_difference": "3.742448604906836984337e-20"
+      },
+      {
+        "d": 19,
+        "direct_finite_cotangent": "-3.488418696480799465669e-03",
+        "periodic_primitive_method": "-3.488418696480799524749e-03",
+        "absolute_difference": "5.908054807098744865002e-20"
+      },
+      {
+        "d": 55,
+        "direct_finite_cotangent": "-1.889029302251600728797e-04",
+        "periodic_primitive_method": "-1.889029302251601054375e-04",
+        "absolute_difference": "3.255782891008716928294e-20"
+      }
+    ],
+    "seconds": 0.003221682999992481
+  },
+  {
+    "k": 4,
+    "N": 48,
+    "status": "вычислено; independent complete finite cotangent integrals",
+    "grh_proved": false,
+    "comparisons": [
+      {
+        "d": 1,
+        "direct_finite_cotangent": "4.961919005015691386262e-17",
+        "periodic_primitive_method": "4.954171632711223393091e-17",
+        "absolute_difference": "7.747372304467993171426e-20"
+      },
+      {
+        "d": 3,
+        "direct_finite_cotangent": "-5.265156800132730907649e-18",
+        "periodic_primitive_method": "-5.505986849882994818754e-18",
+        "absolute_difference": "2.408300497502639111049e-19"
+      },
+      {
+        "d": 59,
+        "direct_finite_cotangent": "-6.827452929638485800816e-04",
+        "periodic_primitive_method": "-6.827452929638485367241e-04",
+        "absolute_difference": "4.335749898757949860606e-20"
+      },
+      {
+        "d": 185,
+        "direct_finite_cotangent": "-8.937020160119709070961e-06",
+        "periodic_primitive_method": "-8.937020160119832235673e-06",
+        "absolute_difference": "1.231647116673081617053e-19"
+      }
+    ],
+    "seconds": 0.024621768000088196
+  },
+  {
+    "k": 5,
+    "N": 96,
+    "status": "вычислено; independent complete finite cotangent integrals",
+    "grh_proved": false,
+    "comparisons": [
+      {
+        "d": 1,
+        "direct_finite_cotangent": "-2.502135326189203201608e-17",
+        "periodic_primitive_method": "-2.516733904964480071094e-17",
+        "absolute_difference": "1.459857877527686948652e-19"
+      },
+      {
+        "d": 3,
+        "direct_finite_cotangent": "-4.038600152949300622907e-18",
+        "periodic_primitive_method": "-4.426379542816495787351e-18",
+        "absolute_difference": "3.877793898671951644445e-19"
+      },
+      {
+        "d": 47,
+        "direct_finite_cotangent": "-7.908380206509299735628e-05",
+        "periodic_primitive_method": "-7.908380206509297250777e-05",
+        "absolute_difference": "2.484850560109295135314e-20"
+      },
+      {
+        "d": 61,
+        "direct_finite_cotangent": "1.366085935493692903989e-03",
+        "periodic_primitive_method": "1.366085935493692899119e-03",
+        "absolute_difference": "4.870439446712226949643e-21"
+      }
+    ],
+    "seconds": 0.03374080200001117
+  },
+  {
+    "k": 6,
+    "N": 192,
+    "status": "вычислено; independent complete finite cotangent integrals",
+    "grh_proved": false,
+    "comparisons": [
+      {
+        "d": 1,
+        "direct_finite_cotangent": "-1.474514954580286030250e-17",
+        "periodic_primitive_method": "-1.450383847176371797336e-17",
+        "absolute_difference": "2.413110740391423291376e-19"
+      },
+      {
+        "d": 3,
+        "direct_finite_cotangent": "5.144666363385806684416e-19",
+        "periodic_primitive_method": "8.832761874051106114777e-19",
+        "absolute_difference": "3.688095510665299430361e-19"
+      },
+      {
+        "d": 73,
+        "direct_finite_cotangent": "8.928232326664130132700e-04",
+        "periodic_primitive_method": "8.928232326664129883884e-04",
+        "absolute_difference": "2.488159282559507246013e-20"
+      },
+      {
+        "d": 113,
+        "direct_finite_cotangent": "-1.899337222055839347343e-06",
+        "periodic_primitive_method": "-1.899337222055907886288e-06",
+        "absolute_difference": "6.853894478522504359833e-20"
+      }
+    ],
+    "seconds": 0.25360019000004286
+  },
+  {
+    "k": 7,
+    "N": 384,
+    "status": "вычислено; independent complete finite cotangent integrals",
+    "grh_proved": false,
+    "comparisons": [
+      {
+        "d": 1,
+        "direct_finite_cotangent": "-3.622251695638289969992e-17",
+        "periodic_primitive_method": "-3.556424804509475631193e-17",
+        "absolute_difference": "6.582689112881433879903e-19"
+      },
+      {
+        "d": 3,
+        "direct_finite_cotangent": "-4.333420558153000534674e-18",
+        "periodic_primitive_method": "-2.083595461539229954886e-18",
+        "absolute_difference": "2.249825096613770579787e-18"
+      },
+      {
+        "d": 107,
+        "direct_finite_cotangent": "-6.580708180643471427844e-04",
+        "periodic_primitive_method": "-6.580708180643465360441e-04",
+        "absolute_difference": "6.067402880300960116289e-19"
+      },
+      {
+        "d": 949,
+        "direct_finite_cotangent": "9.468339680409491689740e-08",
+        "periodic_primitive_method": "9.468339680413251814990e-08",
+        "absolute_difference": "3.760125250239954814509e-20"
+      }
+    ],
+    "seconds": 8.071429741999964
+  },
+  {
+    "k": 8,
+    "N": 768,
+    "status": "вычислено; independent complete finite cotangent integrals",
+    "grh_proved": false,
+    "comparisons": [
+      {
+        "d": 1,
+        "direct_finite_cotangent": "2.715757035486737747121e-17",
+        "periodic_primitive_method": "2.816763082250357035350e-17",
+        "absolute_difference": "1.010060467636192882290e-18"
+      },
+      {
+        "d": 3,
+        "direct_finite_cotangent": "-1.173437093478744974728e-17",
+        "periodic_primitive_method": "-1.272503424493167198973e-17",
+        "absolute_difference": "9.906633101442222424486e-19"
+      },
+      {
+        "d": 385,
+        "direct_finite_cotangent": "1.262756933740195762963e-06",
+        "periodic_primitive_method": "1.262756933740262000485e-06",
+        "absolute_difference": "6.623752152594938234992e-20"
+      },
+      {
+        "d": 511,
+        "direct_finite_cotangent": "5.124611786022127977389e-04",
+        "periodic_primitive_method": "5.124611786022123351530e-04",
+        "absolute_difference": "4.625858683192547726737e-19"
+      }
+    ],
+    "seconds": 17.053660747000094
+  }
+]

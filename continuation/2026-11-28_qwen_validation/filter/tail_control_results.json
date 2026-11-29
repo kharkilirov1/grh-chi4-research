@@ -1,0 +1,4292 @@
+{
+  "work_status": "вычислено",
+  "numeric_status": "diagnostic",
+  "grh_proved": false,
+  "scope": "finite numerical filter only; no asymptotic or Lean proof",
+  "candidate_kind": "geometric_control",
+  "qwen_candidate_tested": false,
+  "tested_lambdas": [
+    "0.3",
+    "0.5",
+    "0.7",
+    "0.9"
+  ],
+  "implementation_sha256": "e224b8cbf6fde403debc0ad2423adfd81687b3f7b2490f905b2bdc565f8e8763",
+  "input": {
+    "path": "/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/continuation/2026-11-28_qwen_validation/inputs/antigravity/research/2026-11-29/spectral_and_blaschke_sync/high_k13_results.json",
+    "sha256": "9176ac03575d3876a92a92dd14d4c42456cc118327b3c5dfe2a1feff72653cdd",
+    "level_count": 14,
+    "step_count": 13,
+    "max_k": 13,
+    "max_N": 24576,
+    "source_numeric_status": "diagnostic",
+    "input_absolute_error_guard": "1/10000000000",
+    "guard_is_certified_error_bound": false
+  },
+  "callable": {
+    "spec": "controls:tail_lemma",
+    "source_file": "/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/continuation/2026-11-28_qwen_validation/filter/controls.py",
+    "source_sha256": "5223c4dc2733e24a4dd293d3351ee0c02109e257917403c3e7858323ceb85260",
+    "execution_contract": "trusted Python code; not a sandbox"
+  },
+  "decision": "REJECT",
+  "reason": "The condition is also true on at least one Blaschke twin",
+  "real": {
+    "truth": "TRUE",
+    "reason": "Finite geometric tail lemma; it is expected to hold for real and twin models",
+    "details": {
+      "control_not_qwen_candidate": true,
+      "one_step_structural_identity_count": 13,
+      "one_step_blocks": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "multi_step_numeric_check_count": 78,
+      "empty_blocks_are_zero_identities": true,
+      "minimum_multi_step_margin": 0.0007313801059418543,
+      "multi_step_checks": [
+        {
+          "K": 0,
+          "M": 2,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.002177113659396035,
+            "guard_radius": 6.023080227986016e-10,
+            "certified": false
+          }
+        },
+        {
+          "K": 0,
+          "M": 3,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.013955372185388101,
+            "guard_radius": 1.6427365992549983e-09,
+            "certified": false
+          }
+        },
+        {
+          "K": 0,
+          "M": 4,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.06622418964820026,
+            "guard_radius": 5.268325405154725e-09,
+            "certified": false
+          }
+        },
+        {
+          "K": 0,
+          "M": 5,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.08320266093741677,
+            "guard_radius": 8.8677868289974e-09,
+            "certified": false
+          }
+        },
+        {
+          "K": 0,
+          "M": 6,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.13777830365921334,
+            "guard_radius": 1.722524467913916e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 0,
+          "M": 7,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.18789446159133144,
+            "guard_radius": 2.323465654253607e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 0,
+          "M": 8,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.22034692556679447,
+            "guard_radius": 2.93195380830263e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 0,
+          "M": 9,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.3010021035517401,
+            "guard_radius": 4.332980587871882e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 0,
+          "M": 10,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.3537725665836479,
+            "guard_radius": 5.4220159093839855e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 0,
+          "M": 11,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.37772453611002577,
+            "guard_radius": 6.39827861706512e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 0,
+          "M": 12,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.38762391418996234,
+            "guard_radius": 7.3437950317303e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 0,
+          "M": 13,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.4241262753890119,
+            "guard_radius": 8.607321330437904e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 1,
+          "M": 3,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.004668513971189201,
+            "guard_radius": 1.8814317049515283e-09,
+            "certified": false
+          }
+        },
+        {
+          "K": 1,
+          "M": 4,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.03651415674526972,
+            "guard_radius": 5.8064769330858355e-09,
+            "certified": false
+          }
+        },
+        {
+          "K": 1,
+          "M": 5,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.04661348486276639,
+            "guard_radius": 9.460158782280427e-09,
+            "certified": false
+          }
+        },
+        {
+          "K": 1,
+          "M": 6,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.08896772807242594,
+            "guard_radius": 1.7942419904227074e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 1,
+          "M": 7,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.12502673668199565,
+            "guard_radius": 2.4036905092086565e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 1,
+          "M": 8,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.14912862338720467,
+            "guard_radius": 3.0158330647207165e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 1,
+          "M": 9,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.21783255344216992,
+            "guard_radius": 4.425479413903963e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 1,
+          "M": 10,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.2619705605823278,
+            "guard_radius": 5.519090202481592e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 1,
+          "M": 11,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.2821200442046153,
+            "guard_radius": 6.496817695337275e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 1,
+          "M": 12,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.29052420372993615,
+            "guard_radius": 7.442794966084132e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 1,
+          "M": 13,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.32230279745684265,
+            "guard_radius": 8.708414095720546e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 2,
+          "M": 4,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.015431660907633364,
+            "guard_radius": 6.528197954143645e-09,
+            "certified": false
+          }
+        },
+        {
+          "K": 2,
+          "M": 5,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.021137674859557785,
+            "guard_radius": 1.0183770739877029e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 2,
+          "M": 6,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.05344735685308032,
+            "guard_radius": 1.8791149339122806e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 2,
+          "M": 7,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.08067150367317011,
+            "guard_radius": 2.4897977443354106e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 2,
+          "M": 8,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.10013690178076659,
+            "guard_radius": 3.100882377944382e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 2,
+          "M": 9,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.15997901014967802,
+            "guard_radius": 4.517726655774498e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 2,
+          "M": 10,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.1985838193527674,
+            "guard_radius": 5.6133765608449276e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 2,
+          "M": 11,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.21660877029258097,
+            "guard_radius": 6.591001739194371e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 2,
+          "M": 12,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.22424382205086102,
+            "guard_radius": 7.536737655272749e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 2,
+          "M": 13,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.2531874058987907,
+            "guard_radius": 8.802961968048002e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 3,
+          "M": 5,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.0028340983834780086,
+            "guard_radius": 1.019303229328533e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 3,
+          "M": 6,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.024346495086740243,
+            "guard_radius": 1.9001038269933722e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 3,
+          "M": 7,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.044604242828483,
+            "guard_radius": 2.5010435548350955e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 3,
+          "M": 8,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.06067125654968194,
+            "guard_radius": 3.1053449497864567e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 3,
+          "M": 9,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.11136122836491517,
+            "guard_radius": 4.532000794045718e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 3,
+          "M": 10,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.14480318941587053,
+            "guard_radius": 5.628628225354096e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 3,
+          "M": 11,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.1610543545241337,
+            "guard_radius": 6.60492056209308e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 3,
+          "M": 12,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.1680930964598109,
+            "guard_radius": 7.549800098572607e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 3,
+          "M": 13,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.19444533115951063,
+            "guard_radius": 8.8159501578159e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 4,
+          "M": 6,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.012949183129616904,
+            "guard_radius": 1.6957162063217725e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 4,
+          "M": 7,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.027162882346013034,
+            "guard_radius": 2.2661716853164652e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 4,
+          "M": 8,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.03978190334945183,
+            "guard_radius": 2.858962338106093e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 4,
+          "M": 9,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.08187884463471594,
+            "guard_radius": 4.308068298811097e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 4,
+          "M": 10,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.11015090544805729,
+            "guard_radius": 5.407805095556393e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 4,
+          "M": 11,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.12453823088519368,
+            "guard_radius": 6.382256406794327e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 4,
+          "M": 12,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.13092217846019702,
+            "guard_radius": 7.325881498272477e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 4,
+          "M": 13,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.15457134883718474,
+            "guard_radius": 8.592676524193035e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 5,
+          "M": 7,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.014321100860602372,
+            "guard_radius": 2.0263193922919813e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 5,
+          "M": 8,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.025130842215251668,
+            "guard_radius": 2.5930380543208502e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 5,
+          "M": 9,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.06034405264842767,
+            "guard_radius": 4.05791907803464e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 5,
+          "M": 10,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.0849287535093686,
+            "guard_radius": 5.1560606057911386e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 5,
+          "M": 11,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.09809859649922245,
+            "guard_radius": 6.127140578476481e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 5,
+          "M": 12,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.10407313320703782,
+            "guard_radius": 7.069046932737618e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 5,
+          "M": 13,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.12581540492120458,
+            "guard_radius": 8.334965220061717e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 6,
+          "M": 8,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.004059746359922679,
+            "guard_radius": 1.770751542718797e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 6,
+          "M": 9,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.03284367657191596,
+            "guard_radius": 3.280429045031315e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 6,
+          "M": 10,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.05134418711066774,
+            "guard_radius": 4.39430207795082e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 6,
+          "M": 11,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.061645828551822934,
+            "guard_radius": 5.368975100506901e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 6,
+          "M": 12,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.06646041053141949,
+            "guard_radius": 6.311834603132671e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 6,
+          "M": 13,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.08473215685508832,
+            "guard_radius": 7.583574875238709e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 7,
+          "M": 9,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.020046774576212918,
+            "guard_radius": 2.838267703999145e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 7,
+          "M": 10,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.03333700174184286,
+            "guard_radius": 3.9450807089198e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 7,
+          "M": 11,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.04202958233951475,
+            "guard_radius": 4.906531084830077e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 7,
+          "M": 12,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.04629970863386201,
+            "guard_radius": 5.843365812094694e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 7,
+          "M": 13,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.06190295699004469,
+            "guard_radius": 7.112744285147389e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 8,
+          "M": 10,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.011951225389298836,
+            "guard_radius": 3.6447894177982814e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 8,
+          "M": 11,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.020727850877419508,
+            "guard_radius": 4.5381494090025606e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 8,
+          "M": 12,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.02504771911847309,
+            "guard_radius": 5.452550045851993e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 8,
+          "M": 13,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.038263681865729114,
+            "guard_radius": 6.700122507051663e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 9,
+          "M": 11,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.0032308425099870845,
+            "guard_radius": 3.079092311982817e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 9,
+          "M": 12,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.005305435811442464,
+            "guard_radius": 4.001651550874977e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 9,
+          "M": 13,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.013676308618774785,
+            "guard_radius": 5.2862102040939405e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 10,
+          "M": 12,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.0007313801059418543,
+            "guard_radius": 2.8722847268385393e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 10,
+          "M": 13,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.005891751468519007,
+            "guard_radius": 4.2177106742827846e-08,
+            "certified": false
+          }
+        },
+        {
+          "K": 11,
+          "M": 13,
+          "holds": true,
+          "margin": {
+            "midpoint": 0.002834900338645736,
+            "guard_radius": 3.325135600182159e-08,
+            "certified": false
+          }
+        }
+      ]
+    }
+  },
+  "twins": [
+    {
+      "lambda": "0.3",
+      "truth": "TRUE",
+      "reason": "Finite geometric tail lemma; it is expected to hold for real and twin models",
+      "details": {
+        "control_not_qwen_candidate": true,
+        "one_step_structural_identity_count": 13,
+        "one_step_blocks": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            12,
+            13
+          ]
+        ],
+        "multi_step_numeric_check_count": 78,
+        "empty_blocks_are_zero_identities": true,
+        "minimum_multi_step_margin": 7.63189634667981e-08,
+        "multi_step_checks": [
+          {
+            "K": 0,
+            "M": 2,
+            "holds": true,
+            "margin": {
+              "midpoint": 1.196387968139971e-05,
+              "guard_radius": 3.237346645918787e-12,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 3,
+            "holds": true,
+            "margin": {
+              "midpoint": 6.785345037740359e-05,
+              "guard_radius": 7.881096116508341e-12,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 4,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0002759001236451553,
+              "guard_radius": 2.276958899022559e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 5,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00032892587984422063,
+              "guard_radius": 3.573542960403028e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 6,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0004912032544252505,
+              "guard_radius": 6.295748503295487e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 7,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0005983978485211869,
+              "guard_radius": 7.960042726466673e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 8,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0006541537766303231,
+              "guard_radius": 9.490178494016654e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0008033587847960961,
+              "guard_radius": 1.2664605559372e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0008745934706163004,
+              "guard_radius": 1.4811724862516945e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0008998583097766266,
+              "guard_radius": 1.6570988819845712e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0009089125441463318,
+              "guard_radius": 1.8185932497017373e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0009439632861793272,
+              "guard_radius": 2.019734197238773e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 3,
+            "holds": true,
+            "margin": {
+              "midpoint": 1.9431252142353702e-05,
+              "guard_radius": 8.870025686113301e-12,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 4,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0001285308561110752,
+              "guard_radius": 2.4901880444327358e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 5,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00014937601780577733,
+              "guard_radius": 3.802494474013863e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 6,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00025461533311881425,
+              "guard_radius": 6.568363216502274e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 7,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00029812347321897493,
+              "guard_radius": 8.253235158403773e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 8,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00031694524417810087,
+              "guard_radius": 9.788563899755185e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00041251674220932984,
+              "guard_radius": 1.2988530883974314e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00044588733130705466,
+              "guard_radius": 1.5145615620066966e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00045481530719092397,
+              "guard_radius": 1.6906408759928302e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0004575227235835337,
+              "guard_radius": 1.8521352058142105e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.000472260475655298,
+              "guard_radius": 2.0536137777845144e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 4,
+            "holds": true,
+            "margin": {
+              "midpoint": 4.3057580863725085e-05,
+              "guard_radius": 2.756532536700702e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 5,
+            "holds": true,
+            "margin": {
+              "midpoint": 4.7695463468445774e-05,
+              "guard_radius": 4.06015777784544e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 6,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0001137949198258773,
+              "guard_radius": 6.864941444784676e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 7,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00012619967971652822,
+              "guard_radius": 8.538071787127961e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 8,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0001299804958717169,
+              "guard_radius": 1.0059230864989956e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00019315010354778697,
+              "guard_radius": 1.327669348728222e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00020772998455410367,
+              "guard_radius": 1.5433069939168333e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00021006077172902696,
+              "guard_radius": 1.7189351902284498e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00021053323098696713,
+              "guard_radius": 1.880167945053787e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0002161517861900867,
+              "guard_radius": 2.081404118556552e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 5,
+            "holds": true,
+            "margin": {
+              "midpoint": 2.3621037757392873e-07,
+              "guard_radius": 3.9048239292734244e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 6,
+            "holds": true,
+            "margin": {
+              "midpoint": 3.596526814840266e-05,
+              "guard_radius": 6.76442662400217e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 7,
+            "holds": true,
+            "margin": {
+              "midpoint": 3.6449738583846504e-05,
+              "guard_radius": 8.378207253253396e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 8,
+            "holds": true,
+            "margin": {
+              "midpoint": 3.6683999998602724e-05,
+              "guard_radius": 9.862260460958828e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 7.733392640456887e-05,
+              "guard_radius": 1.309876968096824e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 8.199088770341454e-05,
+              "guard_radius": 1.524705484755491e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 8.216931345338649e-05,
+              "guard_radius": 1.6993595134343787e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 8.224924277202578e-05,
+              "guard_radius": 1.8600942026571917e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 8.365699738008446e-05,
+              "guard_radius": 2.0607009934496733e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 6,
+            "holds": true,
+            "margin": {
+              "midpoint": 2.6970463053049346e-05,
+              "guard_radius": 5.7325614386422236e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 7,
+            "holds": true,
+            "margin": {
+              "midpoint": 2.8503319344296376e-05,
+              "guard_radius": 7.221912758578998e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 8,
+            "holds": true,
+            "margin": {
+              "midpoint": 2.9974331952271194e-05,
+              "guard_radius": 8.658417745322145e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 6.19657943514883e-05,
+              "guard_radius": 1.1948095136471406e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 6.367860165939812e-05,
+              "guard_radius": 1.409409410367994e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 6.3933111562778e-05,
+              "guard_radius": 1.5830123626625297e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 6.43065001169722e-05,
+              "guard_radius": 1.7431824961375076e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 6.47049966796712e-05,
+              "guard_radius": 1.9433765617806295e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 5,
+            "M": 7,
+            "holds": true,
+            "margin": {
+              "midpoint": 1.7305501047725866e-05,
+              "guard_radius": 6.183872780717221e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 5,
+            "M": 8,
+            "holds": true,
+            "margin": {
+              "midpoint": 2.1966950592169273e-05,
+              "guard_radius": 7.53468491884582e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 5,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 4.716717206587196e-05,
+              "guard_radius": 1.0850924225330961e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 5,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 4.7625171071509666e-05,
+              "guard_radius": 1.2982047661830038e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 5,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 4.8464967151221355e-05,
+              "guard_radius": 1.4705148706076868e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 5,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 4.9261102242210766e-05,
+              "guard_radius": 1.6300901471698847e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 5,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 4.938426095076966e-05,
+              "guard_radius": 1.8295624564855872e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 6,
+            "M": 8,
+            "holds": true,
+            "margin": {
+              "midpoint": 2.629011529476533e-07,
+              "guard_radius": 4.637155697452171e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 6,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 3.462429119301947e-05,
+              "guard_radius": 8.037663766124292e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 6,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 3.611784827783863e-05,
+              "guard_radius": 1.0198995527319101e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 6,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 3.6376201775382906e-05,
+              "guard_radius": 1.1930157300025323e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 6,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 3.6764675450034584e-05,
+              "guard_radius": 1.3528490078499312e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 6,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 3.706993095083465e-05,
+              "guard_radius": 1.5532980961746022e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 7,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 2.9208369500792724e-05,
+              "guard_radius": 6.668958962235788e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 7,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 2.932572563634837e-05,
+              "guard_radius": 8.798233612190871e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 7,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 3.0494304085064803e-05,
+              "guard_radius": 1.0493505204655016e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 7,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 3.142486116103539e-05,
+              "guard_radius": 1.2076247692579829e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 7,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 3.148939225396643e-05,
+              "guard_radius": 1.4068666103343731e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 8,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 8.748225640712125e-06,
+              "guard_radius": 7.811790262865402e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 8,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 1.4907528649730616e-05,
+              "guard_radius": 9.352296641582877e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 8,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 1.7781952668430527e-05,
+              "guard_radius": 1.0884913057719164e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 8,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 1.8739040769377655e-05,
+              "guard_radius": 1.2822093946645374e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 9,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 1.0669317986637721e-06,
+              "guard_radius": 5.83034800042214e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 9,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 1.7315388666289103e-06,
+              "guard_radius": 7.386130851305297e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 9,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 1.8060339438361131e-06,
+              "guard_radius": 9.396399121736973e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 10,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 7.63189634667981e-08,
+              "guard_radius": 5.0537913401130534e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 10,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 7.335537929462302e-07,
+              "guard_radius": 7.166986425928679e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 11,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 5.940604037086406e-07,
+              "guard_radius": 5.4764553579378586e-11,
+              "certified": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "lambda": "0.5",
+      "truth": "TRUE",
+      "reason": "Finite geometric tail lemma; it is expected to hold for real and twin models",
+      "details": {
+        "control_not_qwen_candidate": true,
+        "one_step_structural_identity_count": 13,
+        "one_step_blocks": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            12,
+            13
+          ]
+        ],
+        "multi_step_numeric_check_count": 78,
+        "empty_blocks_are_zero_identities": true,
+        "minimum_multi_step_margin": 2.73198692125793e-07,
+        "multi_step_checks": [
+          {
+            "K": 0,
+            "M": 2,
+            "holds": true,
+            "margin": {
+              "midpoint": 3.980320912245283e-05,
+              "guard_radius": 1.077355274483284e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 3,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00022606968128084602,
+              "guard_radius": 2.626182383267275e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 4,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0009208372178150032,
+              "guard_radius": 7.595479161950202e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 5,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.001098406148846837,
+              "guard_radius": 1.1928323231870073e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 6,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0016418864801322262,
+              "guard_radius": 2.1032639192063096e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 7,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.002002282389008628,
+              "guard_radius": 2.660498841144724e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 8,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.002190264289820792,
+              "guard_radius": 3.173133900015816e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0026920472839502677,
+              "guard_radius": 4.2372866546063987e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0029325352126387217,
+              "guard_radius": 4.957552722530652e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.003018132607181874,
+              "guard_radius": 5.547955097219618e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.003048875877339446,
+              "guard_radius": 6.090050838724911e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.003167617043537482,
+              "guard_radius": 6.765404347160727e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 3,
+            "holds": true,
+            "margin": {
+              "midpoint": 6.486646535323926e-05,
+              "guard_radius": 2.9564509076691454e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 4,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.000429907829487299,
+              "guard_radius": 8.308007845680644e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 5,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0005001874165427524,
+              "guard_radius": 1.2693657479976346e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 6,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0008534978894827221,
+              "guard_radius": 2.1944118155039768e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 7,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0010014667095805574,
+              "guard_radius": 2.7585810918324473e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 8,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0010662103562938448,
+              "guard_radius": 3.272992250681369e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0013890730154168043,
+              "guard_radius": 4.3457145580304937e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0015032039258544324,
+              "guard_radius": 5.069344797113574e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0015342660287937817,
+              "guard_radius": 5.660276204426768e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0015438185450509848,
+              "guard_radius": 6.202379554141645e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0015947523414684675,
+              "guard_radius": 6.878881642536407e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 4,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00014447599002968272,
+              "guard_radius": 9.19837723000833e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 5,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00016055996867270314,
+              "guard_radius": 1.3555386897867137e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 6,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0003830940920723157,
+              "guard_radius": 2.2936190566577077e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 7,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0004269821214484445,
+              "guard_radius": 2.8539252957982263e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 8,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0004413276584659998,
+              "guard_radius": 3.3636380317967016e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0006558270407944691,
+              "guard_radius": 4.442239746376302e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0007070429807329179,
+              "guard_radius": 5.165661891459839e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0007159830451176893,
+              "guard_radius": 5.755099747866562e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0007180321316314764,
+              "guard_radius": 6.296334731587693e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0007384056112205741,
+              "guard_radius": 6.972042408227676e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 5,
+            "holds": true,
+            "margin": {
+              "midpoint": 1.11774727756588e-06,
+              "guard_radius": 1.3042197055300494e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 6,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00012175990356184126,
+              "guard_radius": 2.2606741791590887e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 7,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00012524079510559355,
+              "guard_radius": 2.8012128062084276e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 8,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00012736273080858447,
+              "guard_radius": 3.2985566548441083e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0002661348843331811,
+              "guard_radius": 4.3835675230282344e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0002838110655642729,
+              "guard_radius": 5.104314118982228e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.000285376660982131,
+              "guard_radius": 5.690507437224432e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0002860393719920324,
+              "guard_radius": 6.230081923519863e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00029211933077171885,
+              "guard_radius": 6.903699951032722e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 6,
+            "holds": true,
+            "margin": {
+              "midpoint": 9.064485490846155e-05,
+              "guard_radius": 1.916709000019711e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 7,
+            "holds": true,
+            "margin": {
+              "midpoint": 9.68779290541974e-05,
+              "guard_radius": 2.4156756327689224e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 8,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00010268324501448578,
+              "guard_radius": 2.897127153624025e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00021178588704944912,
+              "guard_radius": 3.9999594240461753e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00021910686158152338,
+              "guard_radius": 4.71996015818891e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00022070315182083823,
+              "guard_radius": 5.302642494496955e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00022225923870844024,
+              "guard_radius": 5.84032968079974e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00022467902449202853,
+              "guard_radius": 6.51257514185791e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 5,
+            "M": 7,
+            "holds": true,
+            "margin": {
+              "midpoint": 5.854017619867433e-05,
+              "guard_radius": 2.0691748771144685e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 5,
+            "M": 8,
+            "holds": true,
+            "margin": {
+              "midpoint": 7.475355496962616e-05,
+              "guard_radius": 2.521953395173449e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 5,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00016069034490797925,
+              "guard_radius": 3.6337151739383824e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 5,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00016350351379209747,
+              "guard_radius": 4.348750993865131e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 5,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00016692576387719973,
+              "guard_radius": 4.927107557565458e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 5,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0001698449841171164,
+              "guard_radius": 5.46280338422764e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 5,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00017117225122232537,
+              "guard_radius": 6.132637780499309e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 6,
+            "M": 8,
+            "holds": true,
+            "margin": {
+              "midpoint": 1.1056523249907572e-06,
+              "guard_radius": 1.5532578176214561e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 6,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00011700281037247734,
+              "guard_radius": 2.69329797706653e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 6,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00012280893951782486,
+              "guard_radius": 3.418454168721565e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 6,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00012408890327844494,
+              "guard_radius": 3.999502244120146e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 6,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0001255686583200423,
+              "guard_radius": 4.536057302356277e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 6,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00012724580692415077,
+              "guard_radius": 5.209162654556882e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 7,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 9.825214086936054e-05,
+              "guard_radius": 2.2352319604555555e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 7,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 9.918234519280473e-05,
+              "guard_radius": 2.949660480349472e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 7,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00010339992322656833,
+              "guard_radius": 3.5186816751001985e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 7,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00010665269301512033,
+              "guard_radius": 4.0500112085982325e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 7,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0001073770702274673,
+              "guard_radius": 4.719074930605492e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 8,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 2.962440936798894e-05,
+              "guard_radius": 2.6195298979755503e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 8,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 5.047417782438714e-05,
+              "guard_radius": 3.136661009092095e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 8,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 6.0205911148658716e-05,
+              "guard_radius": 3.6511819465344777e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 8,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 6.379283576091236e-05,
+              "guard_radius": 4.3017294112314603e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 9,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 3.657194785328906e-06,
+              "guard_radius": 1.9562602436289745e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 9,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 5.9342018957066445e-06,
+              "guard_radius": 2.478535624838021e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 9,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 6.3985310923857874e-06,
+              "guard_radius": 3.153586874004111e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 10,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 2.73198692125793e-07,
+              "guard_radius": 1.6962389764459884e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 10,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 2.5907634912445385e-06,
+              "guard_radius": 2.4058334277237637e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 11,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 2.048806490209625e-06,
+              "guard_radius": 1.8385864569086004e-10,
+              "certified": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "lambda": "0.7",
+      "truth": "TRUE",
+      "reason": "Finite geometric tail lemma; it is expected to hold for real and twin models",
+      "details": {
+        "control_not_qwen_candidate": true,
+        "one_step_structural_identity_count": 13,
+        "one_step_blocks": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            12,
+            13
+          ]
+        ],
+        "multi_step_numeric_check_count": 78,
+        "empty_blocks_are_zero_identities": true,
+        "minimum_multi_step_margin": 9.068526311303379e-07,
+        "multi_step_checks": [
+          {
+            "K": 0,
+            "M": 2,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00011090303702251742,
+              "guard_radius": 3.00400168466325e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 3,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0006322205175305562,
+              "guard_radius": 7.347255013601932e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 4,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0025867909930094445,
+              "guard_radius": 2.1308157607077756e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 5,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0030898936380910373,
+              "guard_radius": 3.351932883206241e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 6,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.004630210188681746,
+              "guard_radius": 5.923224362301962e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 7,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.005661764569936823,
+              "guard_radius": 7.501562034929464e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 8,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.006203652278419587,
+              "guard_radius": 8.95593339366462e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.007641115198393747,
+              "guard_radius": 1.197973290256177e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.008336775646571431,
+              "guard_radius": 1.4030070625972822e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.008586591450005393,
+              "guard_radius": 1.5712569593970746e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.008676805734337758,
+              "guard_radius": 1.725835818705938e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.009023301037780635,
+              "guard_radius": 1.918544470127876e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 3,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00018231282572328314,
+              "guard_radius": 8.276458616838903e-11,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 4,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.001214359052126241,
+              "guard_radius": 2.331583517351459e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 5,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0014169091209065403,
+              "guard_radius": 3.567771330514344e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 6,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0024244526890625675,
+              "guard_radius": 6.18041437070421e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 7,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.002860231714674188,
+              "guard_radius": 7.778708286968793e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 8,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0030561720156609784,
+              "guard_radius": 9.238377553183937e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.003991655142115399,
+              "guard_radius": 1.228657683739624e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00433250070369731,
+              "guard_radius": 1.434663969206114e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.004429056967250693,
+              "guard_radius": 1.6030759309765292e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.004459691014930555,
+              "guard_radius": 1.7576625072137795e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.004615635072689836,
+              "guard_radius": 1.9507094880372677e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 4,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00041140903758436894,
+              "guard_radius": 2.5827287507901655e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 5,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00046098099208595337,
+              "guard_radius": 3.8111131231569433e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 6,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0011001235551813023,
+              "guard_radius": 6.460706367460733e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 7,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0012415835241798969,
+              "guard_radius": 8.048553957279004e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 8,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0012945306846466919,
+              "guard_radius": 9.495248998904833e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0019240332343310228,
+              "guard_radius": 1.2560256588650703e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0020867114540069416,
+              "guard_radius": 1.4619941404990053e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0021203823979744504,
+              "guard_radius": 1.6299953781670127e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.002129622155871941,
+              "guard_radius": 1.7843414277131122e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0021988269124360096,
+              "guard_radius": 1.9771759318638214e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 5,
+            "holds": true,
+            "margin": {
+              "midpoint": 5.540101627288362e-06,
+              "guard_radius": 3.6707556397253195e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 6,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0003546310772713022,
+              "guard_radius": 6.372534632418411e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 7,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00037808449051127433,
+              "guard_radius": 7.905153670516659e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 8,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00039389971614348107,
+              "guard_radius": 9.317218632426237e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0008065806483309743,
+              "guard_radius": 1.2400615199214411e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.000871996129693687,
+              "guard_radius": 1.445296958546435e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0008835724743144897,
+              "guard_radius": 1.61239190225044e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0008883666258862803,
+              "guard_radius": 1.766272902948202e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0009156869184234641,
+              "guard_radius": 1.9585285999019665e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 6,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0002592494813648913,
+              "guard_radius": 5.409410969810093e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 7,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0002849918591334401,
+              "guard_radius": 6.824943507228805e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 8,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00030791634792781003,
+              "guard_radius": 8.192203425317879e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0006316299469916186,
+              "guard_radius": 1.1326227581052405e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0006641018192852819,
+              "guard_radius": 1.3376618147048938e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0006741376565335337,
+              "guard_radius": 1.503768585397575e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0006808143195165961,
+              "guard_radius": 1.6571172867115113e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0006957269045171012,
+              "guard_radius": 1.8489913480202384e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 5,
+            "M": 7,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00017021868123118705,
+              "guard_radius": 5.85124570183789e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 5,
+            "M": 8,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00022061717594371838,
+              "guard_radius": 7.137431363296615e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 5,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0004755878657533705,
+              "guard_radius": 1.0297017061723657e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 5,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0004930493800159485,
+              "guard_radius": 1.233346366510642e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 5,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0005072788544360691,
+              "guard_radius": 1.3982302064951344e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 5,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0005174337578520251,
+              "guard_radius": 1.55101518064786e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 5,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0005280033468426849,
+              "guard_radius": 1.7422105750052006e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 6,
+            "M": 8,
+            "holds": true,
+            "margin": {
+              "midpoint": 4.802961003663097e-06,
+              "guard_radius": 4.4043605331351044e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 6,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00033938282556380406,
+              "guard_radius": 7.644520674968651e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 6,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0003618277465978159,
+              "guard_radius": 9.709683211153312e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 6,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0003685489962137057,
+              "guard_radius": 1.1366093312010193e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 6,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00037407755879345715,
+              "guard_radius": 1.2896343790053466e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 6,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00038372414222891755,
+              "guard_radius": 1.4817569565728738e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 7,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00028169664781637027,
+              "guard_radius": 6.34857801584748e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 7,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00028834261362256424,
+              "guard_radius": 8.38340007989623e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 7,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0003025690415771635,
+              "guard_radius": 1.0005670479674157e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 7,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0003128083276677733,
+              "guard_radius": 1.152107886248964e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 7,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0003186679547103103,
+              "guard_radius": 1.3430862120969953e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 8,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 8.640470671099559e-05,
+              "guard_radius": 7.449445824740014e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 8,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0001471622737866241,
+              "guard_radius": 8.924207277052997e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 8,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00017553340008499884,
+              "guard_radius": 1.0391817271244369e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 8,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00018856348918827254,
+              "guard_radius": 1.224899437187604e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 9,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 1.0996304331490971e-05,
+              "guard_radius": 5.571976321864889e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 9,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 1.78348810644974e-05,
+              "guard_radius": 7.06153476109845e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 9,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 2.0767379004153985e-05,
+              "guard_radius": 8.988363511880825e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 10,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 9.068526311303379e-07,
+              "guard_radius": 4.835396939251806e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 10,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 8.352960702370823e-06,
+              "guard_radius": 6.860676481060082e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 11,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 6.253805769418716e-06,
+              "guard_radius": 5.244835421136969e-10,
+              "certified": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "lambda": "0.9",
+      "truth": "TRUE",
+      "reason": "Finite geometric tail lemma; it is expected to hold for real and twin models",
+      "details": {
+        "control_not_qwen_candidate": true,
+        "one_step_structural_identity_count": 13,
+        "one_step_blocks": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            12,
+            13
+          ]
+        ],
+        "multi_step_numeric_check_count": 78,
+        "empty_blocks_are_zero_identities": true,
+        "minimum_multi_step_margin": 6.444843641794468e-06,
+        "multi_step_checks": [
+          {
+            "K": 0,
+            "M": 2,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00041867390759312055,
+              "guard_radius": 1.1376270167665121e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 3,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.002425710110967668,
+              "guard_radius": 2.823964918562399e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 4,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.010123947316615258,
+              "guard_radius": 8.291410969298028e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 5,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.012168039037539137,
+              "guard_radius": 1.3142454445020306e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 6,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.01843975560715447,
+              "guard_radius": 2.3457905514356425e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 7,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0228226858524631,
+              "guard_radius": 2.9877010278811138e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 8,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.025194680602782,
+              "guard_radius": 3.5837596421943006e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0313365945870908,
+              "guard_radius": 4.832401191144852e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.03443293181336643,
+              "guard_radius": 5.686512008149494e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.035585293863472096,
+              "guard_radius": 6.39113263920901e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.036010407861953135,
+              "guard_radius": 7.0404552915001196e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 0,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.03761008633744286,
+              "guard_radius": 7.85268962201595e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 3,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0007148611141446606,
+              "guard_radius": 3.189673602273718e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 4,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.004867442790963295,
+              "guard_radius": 9.086676279287624e-10,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 5,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.005750243558306507,
+              "guard_radius": 1.4000656780613344e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 6,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0099626650246275,
+              "guard_radius": 2.448289397176216e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 7,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.012032145076669559,
+              "guard_radius": 3.0988171012724595e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 8,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.013055672986926206,
+              "guard_radius": 3.6974756679429762e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.017245434552645215,
+              "guard_radius": 4.956222378410256e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0189568930189893,
+              "guard_radius": 5.814610209618639e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.019509058491699878,
+              "guard_radius": 6.520096841279117e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.019700381107182374,
+              "guard_radius": 7.1695460353467055e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 1,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.020553928533397086,
+              "guard_radius": 7.983374783677448e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 4,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0017068694383781532,
+              "guard_radius": 1.0087126096297676e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 5,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.001978736139704543,
+              "guard_radius": 1.4974816684319367e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 6,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.004732391203920649,
+              "guard_radius": 2.5607561859780563e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 7,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.005617561742913217,
+              "guard_radius": 3.207916967892417e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 8,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.006057677533626022,
+              "guard_radius": 3.801900664299098e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0090237370686085,
+              "guard_radius": 5.067748530607204e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.010013956255662143,
+              "guard_radius": 5.926361279897448e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.01030755623769851,
+              "guard_radius": 6.630401287836969e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.01040983217989473,
+              "guard_radius": 7.278971496300738e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 2,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.01090895803026448,
+              "guard_radius": 8.092163220009613e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 5,
+            "holds": true,
+            "margin": {
+              "midpoint": 6.491483531698043e-05,
+              "guard_radius": 1.4492761928572024e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 6,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0016168305989629121,
+              "guard_radius": 2.5340164519265045e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 7,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0019618917472351487,
+              "guard_radius": 3.1601389153013874e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 8,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00220806384657075,
+              "guard_radius": 3.7408026597785604e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.004254292484863391,
+              "guard_radius": 5.0145674933579945e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.004810860541061014,
+              "guard_radius": 5.870670281008916e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.004993997803072749,
+              "guard_radius": 6.5712686280111465e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.005069286140202697,
+              "guard_radius": 7.218049503648154e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 3,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00537434748789353,
+              "guard_radius": 8.029138951648191e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 6,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0010998671420461752,
+              "guard_radius": 2.1628613796976854e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 7,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0013558632719580723,
+              "guard_radius": 2.742672404700078e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 8,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0015715419908937322,
+              "guard_radius": 3.3055479640259745e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.003168303273889158,
+              "guard_radius": 4.600211141011883e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.003526507877557094,
+              "guard_radius": 5.455827478843002e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.003674315751141369,
+              "guard_radius": 6.152543545681849e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0037456770580251916,
+              "guard_radius": 6.797210178350642e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 4,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.003963886756244697,
+              "guard_radius": 7.606902030726529e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 5,
+            "M": 7,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0007755606329479064,
+              "guard_radius": 2.3612272374125615e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 5,
+            "M": 8,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0010660079697947429,
+              "guard_radius": 2.891428945434409e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 5,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0023258099036685405,
+              "guard_radius": 4.197020249281223e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 5,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0025817474274103555,
+              "guard_radius": 5.047215879219223e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 5,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0027286038290705588,
+              "guard_radius": 5.739015509228671e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 5,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.002807061975992068,
+              "guard_radius": 6.381401020329844e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 5,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0029846486959406067,
+              "guard_radius": 7.188428169908723e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 6,
+            "M": 8,
+            "holds": true,
+            "margin": {
+              "midpoint": 5.1994530096125656e-05,
+              "guard_radius": 1.8004472817385037e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 6,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0015361779791941749,
+              "guard_radius": 3.139774070886064e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 6,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0017462850335015281,
+              "guard_radius": 4.001787969046669e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 6,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0018353627631666654,
+              "guard_radius": 4.696587421662356e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 6,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0018846198858956864,
+              "guard_radius": 5.339894025301e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 6,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.002022245690533137,
+              "guard_radius": 6.1507297678813914e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 7,
+            "M": 9,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.001212707747919464,
+              "guard_radius": 2.6157868118269944e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 7,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0013199483629115975,
+              "guard_radius": 3.465576803104061e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 7,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0014237071910460865,
+              "guard_radius": 4.1463599538099965e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 7,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.001486075311071907,
+              "guard_radius": 4.783555330436133e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 7,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0015871621083005285,
+              "guard_radius": 5.589762634809999e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 8,
+            "M": 10,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00040155703746432806,
+              "guard_radius": 3.0881280197033334e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 8,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0006830689117715783,
+              "guard_radius": 3.707888011468019e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 8,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0008148210588964723,
+              "guard_radius": 4.325278094895744e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 8,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.0009265181458189234,
+              "guard_radius": 5.10979245099021e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 9,
+            "M": 11,
+            "holds": true,
+            "margin": {
+              "midpoint": 5.777041832616674e-05,
+              "guard_radius": 2.327563595077185e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 9,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 9.357454068074221e-05,
+              "guard_radius": 2.9538488673176094e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 9,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 0.00013895165528787938,
+              "guard_radius": 3.767189690168952e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 10,
+            "M": 12,
+            "holds": true,
+            "margin": {
+              "midpoint": 6.444843641794468e-06,
+              "guard_radius": 2.0281661859525013e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 10,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 5.5056597005532734e-05,
+              "guard_radius": 2.882770947093041e-09,
+              "certified": false
+            }
+          },
+          {
+            "K": 11,
+            "M": 13,
+            "holds": true,
+            "margin": {
+              "midpoint": 3.4821257933385016e-05,
+              "guard_radius": 2.2074777115610406e-09,
+              "certified": false
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "fixed_parameters": {},
+  "parameters_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "parameters_frozen_before_twins": true,
+  "lazy_data": {
+    "full_integral_formulas": true,
+    "dense_high_N_matrix_created": false,
+    "formula_evaluations": 0,
+    "used_formula_terms": 0,
+    "max_formula_terms": 200000,
+    "max_block_entries": 256,
+    "max_materialized_block_entries": 0,
+    "formula_decimal_precisions": [
+      50,
+      80
+    ],
+    "numeric_status": "diagnostic"
+  }
+}

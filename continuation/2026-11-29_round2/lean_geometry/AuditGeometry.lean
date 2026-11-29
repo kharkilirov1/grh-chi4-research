@@ -1,0 +1,17 @@
+import BlockProjectionGeometry
+
+#print axioms GRHChi4.Round2.projection_pairing_sq_le_drop
+#print axioms GRHChi4.Round2.projection_drop_of_star
+#print axioms GRHChi4.Round2.nested_projection_drop_of_star
+#print axioms GRHChi4.Round2.target_pairing_eq_residual_pairing
+#print axioms GRHChi4.Round2.nested_projection_drop_of_target_star
+#print axioms GRHChi4.Round2.projection_energy_antitone
+#print axioms GRHChi4.Round2.coefficient_le_log_drop
+#print axioms GRHChi4.Round2.block_sum_le_log_terminal
+#print axioms GRHChi4.Round2.block_sum_le_log_positive_lower
+#print axioms GRHChi4.Round2.block_coefficients_summable_and_tsum_le
+#print axioms GRHChi4.Round2.block_coefficients_summable_of_positive_limit
+#print axioms GRHChi4.Round2.nested_projection_block_log_budget
+#print axioms GRHChi4.Round2.nested_projection_target_block_budget_of_positive_limit
+#print axioms GRHChi4.Round2.zero_direction_counterexample
+#print axioms GRHChi4.Round2.real_log_zero_denominator

@@ -1,0 +1,18 @@
+COMMAND ['init']
+Initialized empty Git repository in C:/Users/Kharki/Desktop/GRH_Chi4_Research/continuation/2026-11-28/pc_dependencies/staging/batteries/.git/
+
+COMMAND ['remote', 'add', 'origin', 'https://github.com/leanprover-community/batteries']
+
+COMMAND ['fetch', '--depth=1', '--no-tags', 'origin', 'f5d04a9c4973d401c8c92500711518f7c656f034']
+From https://github.com/leanprover-community/batteries
+ * branch            f5d04a9c4973d401c8c92500711518f7c656f034 -> FETCH_HEAD
+
+COMMAND ['checkout', '--detach', 'f5d04a9c4973d401c8c92500711518f7c656f034']
+HEAD is now at f5d04a9 chore: bump toolchain to v4.19.0 (#1217)
+
+COMMAND ['rev-parse', 'HEAD']
+f5d04a9c4973d401c8c92500711518f7c656f034
+
+COMMAND ['rev-parse', '--is-shallow-repository']
+true
+

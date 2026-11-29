@@ -1,0 +1,15 @@
+{"phase": "begin", "family": "ratio3", "k": 7, "N": 6561}
+{"phase": "FFT Gram", "N": 6561, "q": 820, "seconds": 0.43202967300021555}
+{"phase": "FFT Gram", "N": 6561, "q": 1640, "seconds": 1.3250539070013474}
+{"phase": "FFT Gram", "N": 6561, "q": 2460, "seconds": 2.564135732000068}
+{"phase": "FFT Gram", "N": 6561, "q": 3280, "seconds": 4.209218340000007}
+{"phase": "FFT Gram", "N": 6561, "q": 4100, "seconds": 6.286186308001561}
+{"phase": "FFT Gram", "N": 6561, "q": 4920, "seconds": 9.003109050001513}
+{"phase": "FFT Gram", "N": 6561, "q": 5740, "seconds": 12.237253450000935}
+{"phase": "FFT Gram", "N": 6561, "q": 6560, "seconds": 16.0060255590015}
+{"phase": "FFT Gram", "N": 6561, "q": 6561, "seconds": 16.006387762001395}
+{"phase": "factor", "done": 512, "N": 6561}
+{"phase": "factor", "done": 2560, "N": 6561}
+{"phase": "factor", "done": 4608, "N": 6561}
+{"phase": "factor", "done": 6561, "N": 6561}
+{"phase": "saved", "file": "ratio3/level_k07_N6561.json", "delta": "0.017946893962836450655", "epsilon": "0.050620993723601061156", "eta": "0.02080343461221538352", "seconds": 18.340049056998396}

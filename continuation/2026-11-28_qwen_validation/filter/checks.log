@@ -1,0 +1,16 @@
+test_callable_loader_and_cli_error_reporting (__main__.FilterChecks.test_callable_loader_and_cli_error_reporting) ... ok
+test_cli_plugin_imports_the_same_scalar_class (__main__.FilterChecks.test_cli_plugin_imports_the_same_scalar_class) ... ok
+test_complete_three_valued_decision_table (__main__.FilterChecks.test_complete_three_valued_decision_table) ... ok
+test_controls_exercise_rejection_and_survival (__main__.FilterChecks.test_controls_exercise_rejection_and_survival) ... ok
+test_exact_transformation_laws_on_decimal_input (__main__.FilterChecks.test_exact_transformation_laws_on_decimal_input) ... ok
+test_full_gram_against_independent_period_integrals (__main__.FilterChecks.test_full_gram_against_independent_period_integrals) ... ok
+test_h_pairings_against_independent_period_integrals (__main__.FilterChecks.test_h_pairings_against_independent_period_integrals) ... ok
+test_lazy_budgets_and_immutable_parameters (__main__.FilterChecks.test_lazy_budgets_and_immutable_parameters) ... ok
+test_pairing_covariance_and_unchanged_gram (__main__.FilterChecks.test_pairing_covariance_and_unchanged_gram) ... ok
+test_small_projection_solves_reproduce_residuals_and_twins (__main__.FilterChecks.test_small_projection_solves_reproduce_residuals_and_twins) ... ok
+test_unknown_precision_failures_and_missing_certification (__main__.FilterChecks.test_unknown_precision_failures_and_missing_certification) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.292s
+
+OK

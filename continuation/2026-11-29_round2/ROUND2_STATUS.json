@@ -1,0 +1,77 @@
+{
+  "assertion_status": "вычислено",
+  "grh_proved": false,
+  "date_local": "2026-11-29",
+  "timezone": "Asia/Almaty",
+  "tasks": {
+    "1": "COMPLETED; 28/28 binary64 matches after working-longdouble computation; raw LD differences retained",
+    "2": "COMPLETED; all91 blocks; exact DP and4096 partitions; unconstrained loss0",
+    "3": "COMPLETED; 9 ratio3 states and8 transitions; gamma8 requiresN59049",
+    "4": "COMPLETED;12240 increment coefficients; descriptive statistics only",
+    "5": "COMPLETED_PREVIOUS_ROUND; verified copies included",
+    "6": "COMPLETED;28 new Lean theorems; Linux andWindows; standard axiom audit"
+  },
+  "lean_theorems": {
+    "geometry": 15,
+    "arithmetic": 13,
+    "linux": "PASSED",
+    "windows": "PASSED"
+  },
+  "numerics": {
+    "status": "PASSED numerical/artifact checks; not a proof of exact integral error bounds",
+    "grh_proved": false,
+    "level_count": 23,
+    "projection_vector_count": 102,
+    "projection_coefficient_count": 353940,
+    "increment_count": 8,
+    "maximum_final_system_residual": 3.767602549387128e-18,
+    "maximum_parent_RSS_GiB": 4.694248199462891,
+    "imported_originals_unchanged": true,
+    "level_source_hashes_verified": true,
+    "increment_checks": [
+      {
+        "k": 3,
+        "saved_coefficients_equal_fine_minus_embedded_coarse": true,
+        "80digit_weighted_mean_difference_from_saved_longdouble": "1.83908708765441881805286843274e-20"
+      },
+      {
+        "k": 4,
+        "saved_coefficients_equal_fine_minus_embedded_coarse": true,
+        "80digit_weighted_mean_difference_from_saved_longdouble": "1.92765998264747409873859961633e-21"
+      },
+      {
+        "k": 5,
+        "saved_coefficients_equal_fine_minus_embedded_coarse": true,
+        "80digit_weighted_mean_difference_from_saved_longdouble": "5.71863643748657058321249931305e-21"
+      },
+      {
+        "k": 6,
+        "saved_coefficients_equal_fine_minus_embedded_coarse": true,
+        "80digit_weighted_mean_difference_from_saved_longdouble": "2.66306821438719169837886087479e-21"
+      },
+      {
+        "k": 7,
+        "saved_coefficients_equal_fine_minus_embedded_coarse": true,
+        "80digit_weighted_mean_difference_from_saved_longdouble": "9.62458990797832583574061533678e-22"
+      },
+      {
+        "k": 8,
+        "saved_coefficients_equal_fine_minus_embedded_coarse": true,
+        "80digit_weighted_mean_difference_from_saved_longdouble": "1.20834902990053556653880566418e-20"
+      },
+      {
+        "k": 9,
+        "saved_coefficients_equal_fine_minus_embedded_coarse": true,
+        "80digit_weighted_mean_difference_from_saved_longdouble": "8.26175631670574701160392516828e-21"
+      },
+      {
+        "k": 10,
+        "saved_coefficients_equal_fine_minus_embedded_coarse": true,
+        "80digit_weighted_mean_difference_from_saved_longdouble": "1.55529629978471692539295352761e-20"
+      }
+    ],
+    "source_sha256": "c8f036a96edd7fbefc8fc988ecacb7dcb23f4506dbfce9d1419118e0fa83e2b0"
+  },
+  "integrity_pc": "PASSED",
+  "scope": "Finite diagnostics and exact conditional/arithmetical theorems; no GRH or Alpoge result used as an input."
+}

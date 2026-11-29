@@ -1,0 +1,15 @@
+{
+  "N": 24576,
+  "generator": {
+    "seconds": 248.51760276499954,
+    "max_diagonal_error_before_exact_replacement": 4.551914400963142e-15,
+    "max_fft_imaginary_part": 5.406436460762826e-14,
+    "matrix_bytes": 4831838208
+  },
+  "checkpoint_filename": "TEMP_gram_N24576.npy",
+  "checkpoint_bytes": 4831838336,
+  "checkpoint_sha256": "472ec83c847027df42567dca94b4a5c6ab75ca4e8e4184544722152faff0164a",
+  "result_filename": "independent_N24576.json",
+  "retained_in_deliverable": false,
+  "removed_after_success_utc": "2026-11-28T18:35:02.410715+00:00"
+}

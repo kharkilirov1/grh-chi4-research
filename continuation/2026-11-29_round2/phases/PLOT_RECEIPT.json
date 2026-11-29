@@ -1,0 +1,15 @@
+{
+  "assertion_status": "вычислено",
+  "grh_proved": false,
+  "plots": [
+    {
+      "name": "coefficient_mass.png",
+      "sha256": "fdffd412f1b3aaa71080694590cb01dc6b379305ced352d68989e935437a25b4"
+    },
+    {
+      "name": "gamma_grids.png",
+      "sha256": "0235efcad49e2793be74aebf7cfe260c2f8ee8fd608466917770bf1d7917bef3"
+    }
+  ],
+  "scope": "Descriptive data plots; L1 coefficient mass is not a Hilbert-space energy density."
+}

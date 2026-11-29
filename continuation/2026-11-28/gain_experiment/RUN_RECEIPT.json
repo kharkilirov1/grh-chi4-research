@@ -1,0 +1,93 @@
+{
+  "scope": "Concrete finite chi4/chi12 Gram computations and exact condition-number argument; not GRH proof",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "mpmath": "1.3.0",
+  "observed_process_exit_codes": {
+    "full_gram_gains_default": 0,
+    "full_gram_gains_1536_60_90": 0,
+    "verify_full_integrals": 0,
+    "independent_3072": 0,
+    "user_table_core_comparison": 0
+  },
+  "source_integrity": "Historical files were read, not modified by this subtask",
+  "files": [
+    {
+      "file": "CONDITION_NUMBER_CORRECTION.md",
+      "size": 2876,
+      "sha256": "313f0c3b9f31725e68b268b0001dd8c3fccbdea338119aa5e6ec6e3881fae322"
+    },
+    {
+      "file": "PREREGISTERED_EXPECTATIONS.md",
+      "size": 1981,
+      "sha256": "a33536074e8fe92396b120f20c704fa6aca8cb32b7f412e58290c0b6054798c2"
+    },
+    {
+      "file": "REPORT.md",
+      "size": 10599,
+      "sha256": "d726698020a17342eae8f316810f0a28d455ab5992501d098756d875b30f3481"
+    },
+    {
+      "file": "extended_gram_results.json",
+      "size": 10844,
+      "sha256": "4e9cab4eadfcd1dc74bd65a9506ff4a4cd52b2e99131626bf64f20b914731c31"
+    },
+    {
+      "file": "extended_gram_run.log",
+      "size": 8816,
+      "sha256": "25855f06439842bc33728642c90b921a8f46bb0287eef757cb3fa8ee0a25bcd3"
+    },
+    {
+      "file": "full_gram_gains.py",
+      "size": 7418,
+      "sha256": "c68dbf79005f022ca262a3791f8860aaa86ca4a0b9b0eaaef682bf9ba7819fab"
+    },
+    {
+      "file": "full_gram_results.json",
+      "size": 11959,
+      "sha256": "65a34c64d0a2a6f60bd90f0a61fcb98d2db6b20c510e5d9c10babc4adae20279"
+    },
+    {
+      "file": "full_gram_run.log",
+      "size": 9961,
+      "sha256": "b4f91da8e56cabdca49d68b4a449bf0a26b4d440e55fc44d4476b21f2e7c1c4d"
+    },
+    {
+      "file": "independent_3072_results.json",
+      "size": 1025,
+      "sha256": "317e5ab63364ec587998bb18b1c97149bea2584922b438450c96a634b5add833"
+    },
+    {
+      "file": "independent_3072_run.log",
+      "size": 1025,
+      "sha256": "317e5ab63364ec587998bb18b1c97149bea2584922b438450c96a634b5add833"
+    },
+    {
+      "file": "independent_integral_checks.json",
+      "size": 2886,
+      "sha256": "428b2dab4e27a1fb1e7fd2f3956e7afb7971e642f23be36e50958a1ec6d8dfec"
+    },
+    {
+      "file": "independent_integral_run.log",
+      "size": 2886,
+      "sha256": "428b2dab4e27a1fb1e7fd2f3956e7afb7971e642f23be36e50958a1ec6d8dfec"
+    },
+    {
+      "file": "run_3072.py",
+      "size": 849,
+      "sha256": "2ba76763de9ee87d36efd69fa4ce8ec9a67ecf4e8305a6f04e3aff2539206143"
+    },
+    {
+      "file": "user_table_comparison.json",
+      "size": 7627,
+      "sha256": "cd3a98fcd42efec80a170e5bed89baf2058f606ac9aced8779f5d34c2b329961"
+    },
+    {
+      "file": "verify_full_integrals.py",
+      "size": 3020,
+      "sha256": "6572af206317eb30368d658d2861d88818aa158f4fa0723a5ca57724af575f7b"
+    }
+  ]
+}

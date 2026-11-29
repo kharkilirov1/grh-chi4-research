@@ -1,0 +1,74 @@
+{
+  "scope": "read-only independent checks of saved outputs; no Gram recomputation",
+  "interval_upper_is_negative": true,
+  "interval_ordered": true,
+  "certificate_script_hash_matches": true,
+  "windows": [
+    {
+      "k": 3,
+      "N": 24,
+      "window_count": 37,
+      "negative_count": 18,
+      "nonnegative_count": 19,
+      "counts_match": true,
+      "negative_mass_fraction_from_saved_decimal_rows": "0.4612557211829386573175282431391318207800822555987458430774412567956995",
+      "fraction_difference": 0.0,
+      "row_signs_consistent": true
+    },
+    {
+      "k": 4,
+      "N": 48,
+      "window_count": 72,
+      "negative_count": 44,
+      "nonnegative_count": 28,
+      "counts_match": true,
+      "negative_mass_fraction_from_saved_decimal_rows": "0.5291560552764385338292684335206199626149255544307347835280266592289747",
+      "fraction_difference": 0.0,
+      "row_signs_consistent": true
+    },
+    {
+      "k": 5,
+      "N": 96,
+      "window_count": 144,
+      "negative_count": 72,
+      "nonnegative_count": 72,
+      "counts_match": true,
+      "negative_mass_fraction_from_saved_decimal_rows": "0.4876296909362376207674102176179771125252144843805419937537337053621745",
+      "fraction_difference": 0.0,
+      "row_signs_consistent": true
+    },
+    {
+      "k": 6,
+      "N": 192,
+      "window_count": 293,
+      "negative_count": 149,
+      "nonnegative_count": 144,
+      "counts_match": true,
+      "negative_mass_fraction_from_saved_decimal_rows": "0.5042430331623752160912940829460662822922935194925966233580784679026554",
+      "fraction_difference": 0.0,
+      "row_signs_consistent": true
+    },
+    {
+      "k": 7,
+      "N": 384,
+      "window_count": 584,
+      "negative_count": 320,
+      "nonnegative_count": 264,
+      "counts_match": true,
+      "negative_mass_fraction_from_saved_decimal_rows": "0.5212149256239192225412492047711102777619936641955964078443574232204236",
+      "fraction_difference": 0.0,
+      "row_signs_consistent": true
+    },
+    {
+      "k": 8,
+      "N": 768,
+      "window_count": 1168,
+      "negative_count": 580,
+      "nonnegative_count": 588,
+      "counts_match": true,
+      "negative_mass_fraction_from_saved_decimal_rows": "0.5003684378218309332722776916070034734157826092725028832152792384674448",
+      "fraction_difference": 0.0,
+      "row_signs_consistent": true
+    }
+  ]
+}

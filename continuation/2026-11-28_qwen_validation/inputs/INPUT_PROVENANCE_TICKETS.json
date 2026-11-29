@@ -1,0 +1,18 @@
+{
+  "assertion_status": "вычислено",
+  "grh_proved": false,
+  "files": [
+    {
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Antigravity\\tickets\\GRH-018.md",
+      "relative_path": "antigravity/tickets/GRH-018.md",
+      "bytes": 4999,
+      "sha256": "0798025829b3adecdcbf5b3bf0f85887e60132cea6b497c36b38b30d5a98c286"
+    },
+    {
+      "path": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Antigravity\\tickets\\GRH-019.md",
+      "relative_path": "antigravity/tickets/GRH-019.md",
+      "bytes": 4969,
+      "sha256": "7beda6ab49615dedd3033c5d705376c0f2d798ed7167affd5a123dc40984c1b0"
+    }
+  ]
+}

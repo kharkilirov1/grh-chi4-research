@@ -1,0 +1,83 @@
+{
+  "N": 6144,
+  "status": "diagnostic finite full Gram; not an interval certificate",
+  "grh_proved": false,
+  "delta": 0.01738547659772425,
+  "epsilon": 0.04896873851190242,
+  "eta": 0.019584214906498684,
+  "extended_strings": {
+    "delta": "0.017385476597724248862",
+    "epsilon": "0.04896873851190242349",
+    "eta": "0.019584214906498685106"
+  },
+  "cos2_q_r": 0.4505124687859243,
+  "generator": {
+    "seconds": 13.738484387000426,
+    "max_diagonal_error_before_exact_replacement": 1.2212453270876722e-15,
+    "max_fft_imaginary_part": 1.0795189338551077e-14,
+    "matrix_bytes": 301989888
+  },
+  "cross_seconds": 0.6962475350010209,
+  "cholesky_seconds": 0.7379088389989192,
+  "total_seconds": 15.557807102999504,
+  "residual_checks": [
+    {
+      "iteration": 0,
+      "max_abs_residual": 5.630803982803467e-16
+    },
+    {
+      "iteration": 1,
+      "max_abs_residual": 1.3721933745519665e-18
+    },
+    {
+      "iteration": 2,
+      "max_abs_residual": 1.3552527156068805e-18
+    }
+  ],
+  "mixed_rhs_reciprocity_error": 2.168404344971009e-19,
+  "min_N_pivot_sq_jge2": 1.301290284568573,
+  "in_place_factor_pointer_verified": true,
+  "workers": 4,
+  "blas_threads": 4,
+  "peak_parent_rss_kib": 365496,
+  "peak_single_child_rss_kib": 356620,
+  "blas_libraries_during_factorization": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 4,
+      "prefix": "libscipy_openblas",
+      "filepath": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 4,
+      "prefix": "libscipy_openblas",
+      "filepath": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 9,
+      "prefix": "libgomp",
+      "filepath": "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0",
+      "version": null
+    }
+  ],
+  "lapack_functions": [
+    "dpotrf",
+    "dpotrs"
+  ],
+  "longdouble_mantissa_bits": 63,
+  "source_sha256": {
+    "fft_gram_solver.py": "0e48cf747c502aac631bc137cab2a0b2c59bf794c4d2ccbddd15f4911d258ede",
+    "independent_kernels.cpp": "f1e98154ed2cfa1a30d21b836794af5e4a227d7648b91020f0d0da953d42364f"
+  }
+}

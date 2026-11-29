@@ -1,0 +1,17 @@
+bits 180
+xmin [3.351600230178196503722 +/- 1.65e-22]
+weighted_E5_lower [0.4270140350758837916720 +/- 3.06e-24]
+inside_ratio [0.3101813080707175590234 +/- 2.34e-23]
+all_integer_inside_tail_upper [0.2677749424103522571000 +/- 4.18e-23]
+outside_ratio [1.593574385940130227338e-5 +/- 2.70e-27]
+all_integer_outside_tail_upper [8.058802821820771324436e-14 +/- 1.71e-36]
+E3_minus_arch_lower [0.1592390926654509465438 +/- 2.06e-23]
+xmin_gt_one True
+positive_product_lower True
+positive_score_lower True
+positive_kappa True
+inside_ratio_between_zero_and_one True
+outside_ratio_between_zero_and_one True
+positive_outer_denominator True
+margin_gt_015 True
+PASS: E3(K'/K) - A(K'/K) > 0.15

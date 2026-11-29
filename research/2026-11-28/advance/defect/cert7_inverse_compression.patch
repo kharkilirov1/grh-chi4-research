@@ -1,0 +1,135 @@
+--- original/cert7.py
++++ constrained/cert7.py
+@@ -1,3 +1,6 @@
++# Isolated audit variant, 2026-11-28. Original archive is unchanged.
++# Original cert7.py SHA256: f6f5fa38bf8c56618ceee040637dfe43d569e53cf6460930fa04c4e2c5577790
++# See ../PROOF_inverse_compression.md for the new inequality.
+ """cert7 (= cert6 + structured odd-sector row assembly: Cauchy/partial-fraction sums via rigorous arb_poly convolutions,
+  tail columns in parallel processes).  Everything after the row assembly is cert6 verbatim.
+ cert6 (= cert5 + parallel components, flint threads, blocked inertia via Schur complements, --lower-only).
+@@ -7,9 +10,13 @@
+   V = span{e_n : n in head} (+) span{T_1..T_r},   T_s supported on M < n <= K  (echo tails),
+   R = V^perp = (span{e_n : n > M}) (-) span{T}.
+ Lower bound:  Q >= D - B (even)  /  Q >= D - g - B (odd),  D = diag(h_n), so C_R >= P_R Delta P_R and
+-  (C_R - s)^{-1} <= P_R (Delta - s)^{-1} P_R  (Schur-complement inequality), Delta_n = h_n - B (- g).
+-  For x in V, w = P_R Q x = y - T Pi x,  y = (Qx)_{n>M},  Pi = G_T^{-1} A_{T.}.
+-  Ktilde(x) = <w, Delta^{-1} w>, rows M<n<=Z explicit, rows n>Z by the analytic bound of stage4 (prefix K).
++  Delta_n = h_n - B (- g). Let H=T^* Delta^{-1} T and F=T^* Delta^{-1}Y,
++  where Yx=(Qx)_{n>M}. Exact constrained inversion gives
++  (P_R Delta P_R)|_R^{-1} = Delta^{-1}-Delta^{-1}T H^{-1}T^*Delta^{-1}.
++  Default --inverse-compression constrained uses Ktilde=Kbase-F^*H^{-1}F.
++  Legacy --inverse-compression euclidean uses w=P_RQx=Yx-T Pi x,
++  Pi=G_T^{-1}A_{T.}, and Ktilde=<w,Delta^{-1}w>.
++  Kbase uses explicit rows M<n<=Z and the unchanged analytic bound for n>Z.
+   If A_V - s G_V - kappa(s) Ktilde >= 0 (interval LDL) then lambda_0 >= s; <=1 negative pivot at t => <=1 level below t.
+ Upper bound: Rayleigh quotient of a trial vector in V (exact Galerkin subspace).
+ Components (digamma by Euler-Maclaurin with remainder, exponential tails with remainder, prime sums) in mpmath.iv;
+@@ -30,7 +37,7 @@
+ def iv2arb(x):
+     def ex(v):
+         s, man, e, bc = v
+-        r = arb(man)*arb(2)**e if man else arb(0)
++        r = arb(int(man))*arb(2)**int(e) if man else arb(0)
+         return -r if s else r
+     pair = x if isinstance(x, tuple) else x._mpi_
+     lo, hi = ex(pair[0]), ex(pair[1])
+@@ -266,7 +273,7 @@
+     L = comp['L']; pi = arb.pi()
+     h = [iv2arb(x) for x in comp['h']]; A = [iv2arb(x) for x in comp['aa']]; d = [iv2arb(x) for x in comp['dg']]
+     B = iv2arb(comp['B']); Lb = iv2arb(L)
+-    g = pi/(1 - (-(3*Lb/2)).exp()) if odd else arb(0)
++    g = pi/((2 if a.odd_g == 'half' else 1)*(1 - (-(3*Lb/2)).exp())) if odd else arb(0)
+     Delta = [None]*(Z + 2)
+     for n in range(M + 1, Z + 2): Delta[n] = h[n] - B - g
+     beta, betaZ = Delta[M + 1], Delta[Z + 1]
+@@ -470,6 +477,7 @@
+     for i in range(r):
+         for j in range(r): GV[nh + i, nh + j] = GT[i, j]
+     Kt = K0 + Kfar + eta*GV
++    old_penalty_for_compare = None
+     AV = arb_mat(dimV, dimV)
+     for i in range(nh):
+         for j in range(nh): AV[i, j] = Ahh[i, j]
+@@ -483,16 +491,32 @@
+             for i in range(nh): AT[s, i] = AhT[i, s]
+             for s2 in range(r): AT[s, nh + s2] = ATT[s, s2]
+         K0 = None; Kfar = None; Kg = None                       # cert7: free large blocks before the Schur update
+-        Pi = GT.solve(AT)
+-        T1 = Pi.transpose()*Fm; Fm = None
+-        Kt = Kt - T1; Kt = Kt - T1.transpose(); T1 = None      # Fm^T Pi = (Pi^T Fm)^T
+-        Kt = Kt + Pi.transpose()*(TDT*Pi)
++        if a.inverse_compression == 'constrained':
++            if a.compare_inverse:
++                Pi_old = GT.solve(AT)
++                T_old = Pi_old.transpose()*Fm
++                old_penalty_for_compare = Kt - T_old - T_old.transpose() + Pi_old.transpose()*(TDT*Pi_old)
++                Pi_old = T_old = None
++            # Exact inverse of the compressed positive diagonal on T^perp.
++            # Kbase - Fm^T (T^T Delta^-1 T)^-1 Fm is an upper bound
++            # for the tail penalty.  Finite-tail and far-row majorants in
++            # Kbase are retained unchanged. No Euclidean Pi is needed.
++            weighted_coeff = TDT.solve(Fm)
++            Kt = Kt - Fm.transpose()*weighted_coeff
++            weighted_coeff = None; Fm = None
++        else:
++            Pi = GT.solve(AT)
++            T1 = Pi.transpose()*Fm; Fm = None
++            Kt = Kt - T1; Kt = Kt - T1.transpose(); T1 = None
++            Kt = Kt + Pi.transpose()*(TDT*Pi)
+     K0 = None; Kfar = None; Kg = None
+     if a.lower_only:
+         GV = None                                               # cert7: GV = I (+) G_T is applied sparsely in count()
+     print(f'[{time.time()-t0:.0f}s] Schur blocks ready (dimV={dimV})', flush=True)
+     res = dict(kind=kind, sector=a.sector, c=a.c, M=M, K=K, Z=Z, J=J, tails=a.tails, r=r, dps=a.dps, step=a.step, theta_L=a.theta,
+                B_upper=str(comp['Bex']), beta=beta.str(8), betaZ=betaZ.str(8), eta=eta.str(5), engine=('cert7' if (odd and not a.no_struct) else 'cert6'), leaf=a.leaf, threads=a.threads)
++    res['inverse_compression'] = a.inverse_compression
++    res['odd_g'] = a.odd_g
+     E = None
+     if not a.lower_only:
+         E = trial_and_model(AV, GV, Kt, nh, r, dimV, res)
+@@ -521,7 +545,7 @@
+             Mat = None                                          # cert7: no tolist() copy, release the input
+             neg += ldl(A11)
+             try: X = A11.solve(A12)
+-            except ZeroDivisionError: raise ArithmeticError(f'undecided block solve at size {Mat.nrows()}')
++            except ZeroDivisionError: raise ArithmeticError(f'undecided block solve at size {n_}')
+             Mat = A22 - A12.transpose()*X
+         return neg + ldl(Mat)
+     def count(sv):
+@@ -543,7 +567,15 @@
+         except ArithmeticError as e:
+             res['negative_pivots_at_' + label] = 'undecided: ' + str(e); res[label] = sv
+         print(f'[{time.time()-t0:.0f}s] inertia at {label}={sv}: {res["negative_pivots_at_" + label]}', flush=True)
+-    if a.lower_only and a.s0 is not None and isinstance(res.get('negative_pivots_at_s0'), int) and res['negative_pivots_at_s0'] > 0:
++    if old_penalty_for_compare is not None and a.s0 is not None:
++        saved_penalty = Kt; Kt = old_penalty_for_compare
++        try:
++            res['comparison_euclidean_negative_at_s0'] = count(a.s0)
++        except ArithmeticError as e:
++            res['comparison_euclidean_negative_at_s0'] = 'undecided: ' + str(e)
++        Kt = saved_penalty; old_penalty_for_compare = saved_penalty = None
++        print(f'[{time.time()-t0:.0f}s] old Euclidean inertia at s0={a.s0}: {res["comparison_euclidean_negative_at_s0"]}', flush=True)
++    if a.lower_only and not a.skip_lower_fallback and a.s0 is not None and isinstance(res.get('negative_pivots_at_s0'), int) and res['negative_pivots_at_s0'] > 0:
+         for fac in ('19/20', '9/10', '4/5', '13/20', '1/2', '3/10', '1/10'):     # largest certified lower bound below s0 (for retries)
+             sv = str(F(a.s0)*F(fac))
+             try:
+@@ -552,7 +584,9 @@
+     if a.t1 is not None and isinstance(res.get('negative_pivots_at_t1'), int):
+         t = arb(F(a.t1).numerator)/F(a.t1).denominator
+         res['exactly_one_below_t1'] = bool(res['negative_pivots_at_t1'] <= 1 and E is not None and E < t)
+-    res['status'] = 'PASS' if (res.get('negative_pivots_at_s0') == 0 if a.s0 is not None else True) and (res.get('exactly_one_below_t1', True)) else 'FAIL'
++    lower_ok = (res.get('negative_pivots_at_s0') == 0) if a.s0 is not None else True
++    upper_ok = (res.get('exactly_one_below_t1') is True) if a.t1 is not None else True
++    res['status'] = 'PASS' if lower_ok and upper_ok else 'FAIL'
+     res['seconds'] = round(time.time() - t0, 1)
+     out = a.out or os.path.join(HERE, f"cert6_{kind}_{a.sector}_c{a.c.replace('/', '_')}_M{M}_K{K}_Z{Z}_{a.tails}.json")
+     json.dump(res, open(out, 'w'), indent=2); print(json.dumps(res, indent=2), flush=True)
+@@ -592,4 +626,8 @@
+     p.add_argument('--chunk', type=int, default=200); p.add_argument('--Z2', type=int, default=0); p.add_argument('--upper-only', dest='upper_only', action='store_true'); p.add_argument('--Jg', type=int, default=14); p.add_argument('--out', default=None)
+     p.add_argument('--no-struct', dest='no_struct', action='store_true'); p.add_argument('--struct-extra', dest='struct_extra', type=int, default=128); p.add_argument('--dump', default=None); p.add_argument('--threads', type=int, default=1); p.add_argument('--procs', type=int, default=1); p.add_argument('--leaf', type=int, default=256)
+     p.add_argument('--lower-only', dest='lower_only', action='store_true')
++    p.add_argument('--inverse-compression', choices=['euclidean','constrained'], default='constrained')
++    p.add_argument('--odd-g', choices=['old','half'], default='old')
++    p.add_argument('--compare-inverse', action='store_true')
++    p.add_argument('--skip-lower-fallback', action='store_true')
+     run(p.parse_args())

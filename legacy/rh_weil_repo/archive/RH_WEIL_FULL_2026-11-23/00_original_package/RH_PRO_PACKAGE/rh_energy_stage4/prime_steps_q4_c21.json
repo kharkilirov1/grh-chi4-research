@@ -1,0 +1,38 @@
+[
+  {
+    "power": 1,
+    "intervals": 15,
+    "collatz_upper": 5.25277299869332,
+    "max_power_root": 5.25277299869332
+  },
+  {
+    "power": 2,
+    "intervals": 67,
+    "collatz_upper": 4.156454111250613,
+    "max_power_root": 4.109445600816795
+  },
+  {
+    "power": 3,
+    "intervals": 209,
+    "collatz_upper": 3.477617124329596,
+    "max_power_root": 3.8870137696509377
+  },
+  {
+    "power": 4,
+    "intervals": 561,
+    "collatz_upper": 3.3688997218975443,
+    "max_power_root": 3.7255764442767654
+  },
+  {
+    "power": 5,
+    "intervals": 1383,
+    "collatz_upper": 3.332096924255115,
+    "max_power_root": 3.6433283093210607
+  },
+  {
+    "power": 6,
+    "intervals": 3171,
+    "collatz_upper": 3.312896530872166,
+    "max_power_root": 3.580598696043397
+  }
+]

@@ -1,0 +1,4 @@
+chi4 c=42.0 sigma=1.0: even0=0.16 odd0=0.1753 even1=0.208
+chi4 c=42.0 sigma=1.1: even0=0.1917 odd0=0.2095 even1=0.247
+chi4 c=42.0 sigma=1.25: even0=0.2388 odd0=0.2602 even1=0.305
+chi4 c=42.0 sigma=1.5: even0=0.3164 odd0=0.3429 even1=0.397

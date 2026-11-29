@@ -1,0 +1,18 @@
+COMMAND ['init']
+Initialized empty Git repository in C:/Users/Kharki/Desktop/GRH_Chi4_Research/continuation/2026-11-28/pc_dependencies/staging/Cli/.git/
+
+COMMAND ['remote', 'add', 'origin', 'https://github.com/leanprover/lean4-cli']
+
+COMMAND ['fetch', '--depth=1', '--no-tags', 'origin', '02dbd02bc00ec4916e99b04b2245b30200e200d0']
+From https://github.com/leanprover/lean4-cli
+ * branch            02dbd02bc00ec4916e99b04b2245b30200e200d0 -> FETCH_HEAD
+
+COMMAND ['checkout', '--detach', '02dbd02bc00ec4916e99b04b2245b30200e200d0']
+HEAD is now at 02dbd02 Merge pull request #35 from leanprover/bump_to_v4.19.0
+
+COMMAND ['rev-parse', 'HEAD']
+02dbd02bc00ec4916e99b04b2245b30200e200d0
+
+COMMAND ['rev-parse', '--is-shallow-repository']
+true
+

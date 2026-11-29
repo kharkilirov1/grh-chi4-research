@@ -1,0 +1,46 @@
+[649s] components ready; B=1101649155434760716229726095441/250000000000000000000000000000 beta=0.893220
+[658s] head 4050, tails r=306
+[684s] HH sums ready
+[725s] HH block assembled
+[773s] tail columns 25/306
+[791s] tail columns 50/306
+[807s] tail columns 75/306
+[827s] tail columns 100/306
+[846s] tail columns 125/306
+[865s] tail columns 150/306
+[884s] tail columns 175/306
+[910s] tail columns 200/306
+[944s] tail columns 225/306
+[974s] tail columns 250/306
+[997s] tail columns 275/306
+[1007s] tail columns 300/306
+[1009s] tail columns ready
+[1115s] tail-tail blocks ready
+[1479s] Gamma sums over (64800,1000000] ready
+[1947s] Schur blocks ready (dimV=4356)
+[2503s] inertia at s0=3.9812e-34: 0
+{
+  "kind": "chi4",
+  "sector": "odd",
+  "c": "619/20",
+  "M": 4050,
+  "K": 16200,
+  "Z": 64800,
+  "J": 40,
+  "tails": "echo2",
+  "r": 306,
+  "dps": 99,
+  "step": 9,
+  "theta_L": "2.9",
+  "B_upper": "1101649155434760716229726095441/250000000000000000000000000000",
+  "beta": "[0.89322005 +/- 3.21e-9]",
+  "betaZ": "[3.6655773 +/- 2.51e-8]",
+  "eta": "[1.7141e-66 +/- 1.37e-71]",
+  "engine": "cert7",
+  "leaf": 256,
+  "threads": 16,
+  "negative_pivots_at_s0": 0,
+  "s0": "3.9812e-34",
+  "status": "PASS",
+  "seconds": 2503.5
+}

@@ -1,0 +1,67 @@
+{
+  "status": "finite floating-point checks, not interval certificates",
+  "max_N": 12,
+  "L_checks": [
+    {
+      "L": 4,
+      "max_fft_difference": 0.0,
+      "sum_a": 2.0
+    },
+    {
+      "L": 8,
+      "max_fft_difference": 2.220446049250313e-16,
+      "sum_a": 3.999999999999999
+    },
+    {
+      "L": 12,
+      "max_fft_difference": 0.0,
+      "sum_a": 7.9999999999999964
+    },
+    {
+      "L": 16,
+      "max_fft_difference": 8.881784197001252e-16,
+      "sum_a": 7.99999999999999
+    },
+    {
+      "L": 20,
+      "max_fft_difference": 1.7763568394002505e-15,
+      "sum_a": 7.9999999999999964
+    },
+    {
+      "L": 24,
+      "max_fft_difference": 4.440892098500626e-16,
+      "sum_a": 15.999999999999975
+    },
+    {
+      "L": 28,
+      "max_fft_difference": 5.329070518200751e-15,
+      "sum_a": 15.99999999999999
+    },
+    {
+      "L": 32,
+      "max_fft_difference": 3.552713678800501e-15,
+      "sum_a": 15.999999999999979
+    },
+    {
+      "L": 36,
+      "max_fft_difference": 7.993605777301127e-15,
+      "sum_a": 23.999999999999993
+    },
+    {
+      "L": 40,
+      "max_fft_difference": 3.552713678800501e-15,
+      "sum_a": 15.999999999999984
+    },
+    {
+      "L": 44,
+      "max_fft_difference": 7.105427357601002e-15,
+      "sum_a": 23.99999999999999
+    },
+    {
+      "L": 48,
+      "max_fft_difference": 7.105427357601002e-15,
+      "sum_a": 31.999999999999993
+    }
+  ],
+  "max_H_entry_difference": 1.4210854715202004e-14
+}

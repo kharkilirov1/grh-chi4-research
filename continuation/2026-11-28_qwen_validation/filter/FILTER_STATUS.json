@@ -1,0 +1,69 @@
+{
+  "work_status": "вычислено",
+  "implementation_check_status": "PASSED",
+  "grh_proved": false,
+  "analytic_qwen_candidate_received": false,
+  "task5_status": "awaiting concrete candidate with fixed constants and proof text",
+  "input_sha256": "9176ac03575d3876a92a92dd14d4c42456cc118327b3c5dfe2a1feff72653cdd",
+  "tests_passed": 11,
+  "controls": [
+    {
+      "file": "tail_control_results.json",
+      "candidate_kind": "geometric_control",
+      "real": "TRUE",
+      "twins": {
+        "0.3": "TRUE",
+        "0.5": "TRUE",
+        "0.7": "TRUE",
+        "0.9": "TRUE"
+      },
+      "decision": "REJECT",
+      "fit_real_used": false,
+      "lazy_data": {
+        "full_integral_formulas": true,
+        "dense_high_N_matrix_created": false,
+        "formula_evaluations": 0,
+        "used_formula_terms": 0,
+        "max_formula_terms": 200000,
+        "max_block_entries": 256,
+        "max_materialized_block_entries": 0,
+        "formula_decimal_precisions": [
+          50,
+          80
+        ],
+        "numeric_status": "diagnostic"
+      }
+    },
+    {
+      "file": "normalization_control_results.json",
+      "candidate_kind": "technical_control",
+      "real": "TRUE",
+      "twins": {
+        "0.3": "FALSE",
+        "0.5": "FALSE",
+        "0.7": "FALSE",
+        "0.9": "FALSE"
+      },
+      "decision": "SURVIVES_FINITE_FILTER",
+      "fit_real_used": false,
+      "lazy_data": {
+        "full_integral_formulas": true,
+        "dense_high_N_matrix_created": false,
+        "formula_evaluations": 1,
+        "used_formula_terms": 1,
+        "max_formula_terms": 200000,
+        "max_block_entries": 256,
+        "max_materialized_block_entries": 0,
+        "formula_decimal_precisions": [
+          50,
+          80
+        ],
+        "numeric_status": "diagnostic"
+      }
+    }
+  ],
+  "input_error_guard_is_certified": false,
+  "existing_lean_sources_modified": false,
+  "implementation_sha256": "e224b8cbf6fde403debc0ad2423adfd81687b3f7b2490f905b2bdc565f8e8763",
+  "verification_receipt_sha256": "73c9f799ba6a81f153c6a9397127a1b574a47262626eefdf3f4619d257db0b29"
+}

@@ -1,0 +1,201 @@
+{
+  "zip_sha256": "a53b5244490268fa0af9f6ebf074aae681ff5edaba119c53488c597488c9c0fa",
+  "zip_bytes": 54513,
+  "files": [
+    {
+      "path": "verification/pc_continuation_patch.json",
+      "bytes": 18468,
+      "sha256": "ee55ca83786055503ec3b6cd83d727072bf208a769c00f7b02f419afdf60043d"
+    },
+    {
+      "path": "verification/pc_continuation_preflight_20261129/source_integrity.log",
+      "bytes": 194,
+      "sha256": "4516767c73733382375fd4324748328914c6d271d5caa507911f850d43d6c4c0"
+    },
+    {
+      "path": "verification/pc_continuation_preflight_20261129/status.json",
+      "bytes": 4570,
+      "sha256": "f515d3346325a2d0cb4a763f9f61115c99dd81a2b875419596971e9511a55615"
+    },
+    {
+      "path": "verification/pc_continuation_preflight_20261129/tickets.log",
+      "bytes": 196,
+      "sha256": "8e8b86f172c419cf84f8344ee7fc4240c715ea9fc51fb899fd1466b85f3e570b"
+    },
+    {
+      "path": "verification/pc_portable_setup_20261128.log",
+      "bytes": 258,
+      "sha256": "40c2778b940e7d1ee03d63798c0dd60069f56b432b10f75b10024b16901c57fe"
+    },
+    {
+      "path": "verification/pc_preflight_20261128/source_integrity.log",
+      "bytes": 194,
+      "sha256": "4516767c73733382375fd4324748328914c6d271d5caa507911f850d43d6c4c0"
+    },
+    {
+      "path": "verification/pc_preflight_20261128/status.json",
+      "bytes": 3405,
+      "sha256": "8d128673802ec3cadd108c7439c4e49b18bef4085eb40c81c864eda3ea6295d2"
+    },
+    {
+      "path": "verification/pc_preflight_20261128/tickets.log",
+      "bytes": 196,
+      "sha256": "594ab75d8df7b1c0285dc98547ae33d3a9d4b04d4bce894f5bc7efb2a43f3fb2"
+    },
+    {
+      "path": "verification/pc_python_setup_attempt1_20261129/interruption_record.json",
+      "bytes": 394,
+      "sha256": "e2658ca9cb12b9ca09f6b423dbb655c5cf26ec0c9c40d455862d4e23f779bb19"
+    },
+    {
+      "path": "verification/pc_python_setup_attempt1_20261129/legacy_certs_probe.log",
+      "bytes": 430,
+      "sha256": "174e4be8e1e5083351a02faf4f5bc73634ebf38b4003ac0cb1dd1e40bfc827be"
+    },
+    {
+      "path": "verification/pc_python_setup_attempt1_20261129/setup.log",
+      "bytes": 248,
+      "sha256": "bd323f1f3e13a738e6990f333c8e2a757efe17c45d731c7b5b7b74b1d8bb357c"
+    },
+    {
+      "path": "verification/pc_range_setup_20261128.log",
+      "bytes": 7144,
+      "sha256": "c0b41b85ce19f7ebb8f9667d9338520dd58afc7d58fe73af6875a749049c5578"
+    },
+    {
+      "path": "verification/pc_setup_20261128.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "verification/pc_toolchain_download.json",
+      "bytes": 356,
+      "sha256": "50c7ba4fbbb4116a80cd86fdebe75a6a21cc5d3dfbb792f5ec8e16aeb1f76e68"
+    },
+    {
+      "path": "verification/pc_transfer_repair_20261129/index_truncated.txt",
+      "bytes": 72106,
+      "sha256": "23fb3102032273c5b62b41732f72a12c99b13c999934a2b5f59ab5c1d5a778b0"
+    },
+    {
+      "path": "verification/pc_transfer_repair_20261129/status.json",
+      "bytes": 439,
+      "sha256": "0f44ba58dd97045505b95ba1720722f706ebdd4d69a36e9850e0a980e277902d"
+    },
+    {
+      "path": "verification/pc_transfer_repair_20261129/tickets.log",
+      "bytes": 196,
+      "sha256": "8e8b86f172c419cf84f8344ee7fc4240c715ea9fc51fb899fd1466b85f3e570b"
+    },
+    {
+      "path": "verification/pc_windows_20261129/lean_axioms.log",
+      "bytes": 7174,
+      "sha256": "a5c0fdc94a710c150cc93d80a1206f59bada5f95d1beede6dbd3648d3013ad1c"
+    },
+    {
+      "path": "verification/pc_windows_20261129/lean_build.log",
+      "bytes": 319,
+      "sha256": "f65691d56a264398cf40f58efa96a60a9a312a9eccd547c8ac46a56733310f55"
+    },
+    {
+      "path": "verification/pc_windows_20261129/lean_version.log",
+      "bytes": 76,
+      "sha256": "ac45440c370c2409c4fda2e1693aa1f1354989a0bcf1563ee3133bb006806400"
+    },
+    {
+      "path": "verification/pc_windows_20261129/model_00.log",
+      "bytes": 605,
+      "sha256": "4b0edbf9d62c53c79132a0195952934ea3d2f3a00d2a2208a4268abc03f9f608"
+    },
+    {
+      "path": "verification/pc_windows_20261129/model_01.log",
+      "bytes": 364,
+      "sha256": "3a969ce1ecbf1bfdcf0fa5252a5dd2bac82314067921c15837e7fe4de8c2bc31"
+    },
+    {
+      "path": "verification/pc_windows_20261129/model_02.log",
+      "bytes": 2211,
+      "sha256": "07379944cc850a6af9a76862451deb636070f35eb6a50ba0012865de9e547436"
+    },
+    {
+      "path": "verification/pc_windows_20261129/model_03.log",
+      "bytes": 11818,
+      "sha256": "1c46413bbeff06949a859d6c424cc04ac59feb999bd6d2ee4f6a8665ef5d2dd6"
+    },
+    {
+      "path": "verification/pc_windows_20261129/model_04.log",
+      "bytes": 4593,
+      "sha256": "c92affadfeb6b30beccf8a2e8ceb5b66305befe7b3981fdcb16a3e22baddf036"
+    },
+    {
+      "path": "verification/pc_windows_20261129/setup_and_verify.json",
+      "bytes": 809,
+      "sha256": "f220a8dae5d170a63fdb7d913179dca6cd27f53fe8091551027abded1ddf91d1"
+    },
+    {
+      "path": "verification/pc_windows_20261129/setup_and_verify.log",
+      "bytes": 2571,
+      "sha256": "509bec27866d5a7e30d2ab409cbe68526982203936acc6e33976347b2eb646ff"
+    },
+    {
+      "path": "verification/pc_windows_20261129/source_integrity.log",
+      "bytes": 194,
+      "sha256": "4516767c73733382375fd4324748328914c6d271d5caa507911f850d43d6c4c0"
+    },
+    {
+      "path": "verification/pc_windows_20261129/status.json",
+      "bytes": 11745,
+      "sha256": "26f866cacb255612768cd2fcbe2aa2585000f551106603c5617cff7c3e3a6f17"
+    },
+    {
+      "path": "verification/pc_windows_20261129/tickets.log",
+      "bytes": 196,
+      "sha256": "8e8b86f172c419cf84f8344ee7fc4240c715ea9fc51fb899fd1466b85f3e570b"
+    },
+    {
+      "path": "verification/pc_windows_attempt3_20261129/setup_and_verify.json",
+      "bytes": 676,
+      "sha256": "d5cdca696850daf238a00afde42ae65ef092317d9c65a1f489c4129f79e382d3"
+    },
+    {
+      "path": "verification/pc_windows_attempt3_20261129/setup_and_verify.log",
+      "bytes": 18239,
+      "sha256": "ba8430a4aa81bff8c939438e3ee7b84b875692f8e99415a9a5e523da0c8c02cf"
+    },
+    {
+      "path": "verification/pc_windows_attempt3_20261129/source_integrity.log",
+      "bytes": 194,
+      "sha256": "4516767c73733382375fd4324748328914c6d271d5caa507911f850d43d6c4c0"
+    },
+    {
+      "path": "verification/pc_windows_attempt3_20261129/status.json",
+      "bytes": 4636,
+      "sha256": "dcd760b981e887fdf0ac6a56a8b82e0b772ac6be5befe04314b4ce89b54c8403"
+    },
+    {
+      "path": "verification/pc_windows_attempt3_20261129/tickets.log",
+      "bytes": 247,
+      "sha256": "0da89b8f8ddf3ed9221a539c553b68abbc638c5a9ea638ba360d378f085a7f22"
+    },
+    {
+      "path": "verification/pc_windows_setup_attempt1_20261129/setup_and_verify.json",
+      "bytes": 420,
+      "sha256": "8e3a198a20ba4efe01b949fc47f9ed8fe0573db819591f9f2a858da8d973245a"
+    },
+    {
+      "path": "verification/pc_windows_setup_attempt1_20261129/setup_and_verify.log",
+      "bytes": 2406,
+      "sha256": "e841c8006d07b5914801b8e46e862770ea7d73f9ae7cf3387c0ed72030b3f5df"
+    },
+    {
+      "path": "verification/pc_windows_setup_attempt2_20261129/setup_and_verify.json",
+      "bytes": 420,
+      "sha256": "d9a6edc5103e50e1f56e91ab83b418c5edd98d7a951c2d668cb1733c553952ed"
+    },
+    {
+      "path": "verification/pc_windows_setup_attempt2_20261129/setup_and_verify.log",
+      "bytes": 3281,
+      "sha256": "8e1b5a7bafb6fa30bda09316877ef8f96fb878262aa3fe6d0c3df4166c8392ce"
+    }
+  ]
+}

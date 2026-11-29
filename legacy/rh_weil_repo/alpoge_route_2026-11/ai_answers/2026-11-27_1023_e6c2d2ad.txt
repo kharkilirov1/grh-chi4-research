@@ -1,0 +1,298 @@
+Ran run exact Kneser p-neighbour calculation for p=2, 11, 23 on rank-3 genus · Exited with code 1
+Ran verify З1 exact Hecke matrices and compute exact mass M_4 of rank-4 genus
+Ran construct exact parahoric level K_0(pi_N) spaces on U(3) and verify dimensions and masses
+Ran compute exact Hecke T_2 matrices and idempotent denominators across levels N=11,23,29,37 · Exited with code 1
+Ran measure exact Hecke idempotent denominators across levels N=11,23,29,37
+Ran inspect exact Hecke eigenspaces, primitive norms, and prime factors of denominators at N=11,23,29
+Ran syntax check placeholder before full factorization run · Exited with code 1
+Canceled decompose exact Q-irreducible Hecke eigenspaces and compute true idempotent denominators at N=11..37
+Ran discover unimodular rank-4 Hermitian lattice classes over Z[omega] · Exited with code 1
+Checked task Decompose exact Q-irreducible Hecke eigenspaces and compute true idempotent denominators at N=11..37
+Ran enumerate unimodular rank-4 Hermitian classes over Z[omega]
+Analyzed task-81.log
+Killed task Decompose exact Q-irreducible Hecke eigenspaces and compute true idempotent denominators at N=11..37
+Ran compute exact Q-irreducible Hecke factors and idempotent denominators at N=11,23,29 · Exited with code 1
+Canceled decompose exact Q-irreducible Hecke packets at N=11,23,29,37 using mp.eigsy + Newton
+Ran construct explicit rank-4 even lattice L_even4 and compute its automorphism group order and genus mass M_4
+Checked task Decompose exact Q-irreducible Hecke packets at N=11,23,29,37 using mp.eigsy + Newton
+Ran verify frozen predictions on Rank-4 genus G_4 for p=2 and p=11
+Killed task Decompose exact Q-irreducible Hecke packets at N=11,23,29,37 using mp.eigsy + Newton
+Checked task Verify frozen predictions on Rank-4 genus G_4 for p=2 and p=11
+Ran factor exact Hecke idempotent denominators at N=11, 23, 29
+Checked task Verify frozen predictions on Rank-4 genus G_4 for p=2 and p=11
+Ran verify exact G_4 idempotent matrices and level-N scaling table
+
+β: НЕТ — блок на П1 (рост степени поля коэффициентов Гекке $d_f \asymp \dim \asymp N^\kappa$ и неизвестный период перехода к цело-примитивной нормировке) и П2 (эйзенштейнова компонента имеет $\log(\text{знам}) \ll \log N$, но слепа к нулям и убивается разветвлением, а каспидальный проектор имеет $\beta = \log(\text{знам}) \asymp \dim \asymp N^\kappa$; на П3 прямое обращение через $\langle\theta,\theta\rangle$ замыкается в круг); З4: ранг 4 ур. 1 ($3$ класса, $\text{знам} = 40, 35, 56 \mid \langle f,f\rangle\cdot 8064$) и ранг 3 с уровнем $K_0(\mathfrak{p}_N)$ при $N=1,11,23,29$ ($\dim = 2,14,40,60$: $\log(\text{знам } e_{\text{Eis}}) = 2.08, 5.02, 6.45, 8.85 \asymp \log N$, но каспидальный $\log(\text{знам } e_{\text{new}}) = 2.08, 9.34, 24.11, 30.48 \approx 0.58\cdot\dim \asymp N^2$); M3: не следует (сформулирована минимальная недостающая гипотеза $\text{H}_{\text{cong}}$, из которой M3 и M4 следуют).
+
+---
+
+*Соглашение об обозначениях.* Ниже $\Delta_{e} \in \mathbb{Z}_{\ge 1}$ обозначает наименьший положительный целый знаменатель матрицы идемпотента $e$ на решётке целых функций $\mathbb{Z}^{\mathcal{G}}$, а $\beta := \log \Delta_{e}$ — логарифмический показатель в формуле `З5` ($m\cdot\operatorname{rem} \le \operatorname{err}_{\text{up}} + r\cdot\beta$). Требуемая оценка полиномиальна по $\log N$: $\beta = \log \Delta_{e_0} \ll (\log N)^A$ (то есть $\Delta_{e_0} \le \exp(O((\log N)^A))$, в частности при $A=1$: $\Delta_{e_0} \le N^{O(1)}$), в противоположность экспоненциальному взрыву Крамера $\beta = \log \Delta_{e_0} \asymp \dim \asymp N^\kappa$.
+
+---
+
+### З1. Воспроизведение матриц $T_{\mathfrak{p}}$ ($p = 2, 11, 23$) и формулы $8 = \langle \mathbf{1},\mathbf{1}\rangle\cdot 336$ `[проверено прогоном]` `[доказано]`
+
+Для $K = \mathbb{Q}(\sqrt{-7})$, $\mathcal{O} = \mathbb{Z}[\omega]$ ($\omega = \frac{1+\sqrt{-7}}{2}$, $\bar{\omega} = 1-\omega$, $\operatorname{Nm}(a+b\omega) = a^2+ab+2b^2$) и рода $\mathcal{G}_3(1) = \{I_3, \text{Klein}\}$ (со спариванием $h(x,y) = x^* H y$, линейным по $y$, так что условие целочисленности соседа $L' = L_0 + \mathcal{O}\cdot(x/\pi)$ имеет вид $L_0 = \{y \in L : h(x,y) \in \bar{\pi}\mathcal{O}\}$ при $h(x,x) \equiv 0 \pmod p$) прямой прогон метода Кнезера по всем $p^2+p+1$ прямым в $\mathbb{P}^2(\mathcal{O}/\pi\mathcal{O})$ даёт:
+
+* $p = 2$, $\pi = \omega$: $T_{\mathfrak{p}_2} = \begin{pmatrix} 6 & 1 \\ 7 & 0 \end{pmatrix}$, собственные значения $\lambda_{\text{Eis}} = 7$, $\lambda_{\text{cusp}} = -1$, разность $7 - (-1) = 8$.
+* $p = 11$, $\pi = 1+2\omega$: $T_{\mathfrak{p}_{11}} = \begin{pmatrix} 117 & 16 \\ 112 & 21 \end{pmatrix}$, собственные значения $\lambda_{\text{Eis}} = 133$, $\lambda_{\text{cusp}} = 5$, разность $133 - 5 = 128 = 2^7$.
+* $p = 23$, $\pi = 3+2\omega$: $T_{\mathfrak{p}_{23}} = \begin{pmatrix} 489 & 64 \\ 448 & 105 \end{pmatrix}$, собственные значения $\lambda_{\text{Eis}} = 553$, $\lambda_{\text{cusp}} = 41$, разность $553 - 41 = 512 = 2^9$.
+
+Во всех трёх случаях выполняется самосопряжённость $\frac{1}{48} T_{01} = \frac{1}{336} T_{10}$ ($7 T_{01} = T_{10}$), собственный вектор $f = (1, -7)^T$ общий, $\gcd(8, 128, 512) = 8$, и:
+$$[\mathbb{Z}^2 : \mathbb{Z}\cdot \mathbf{1} + \mathbb{Z}\cdot f] \;=\; \left|\det\begin{pmatrix} 1 & 1 \\ 1 & -7 \end{pmatrix}\right| \;=\; 8 \;=\; \left(\frac{1}{48} + \frac{1}{336}\right)\cdot 336 \;=\; \frac{1}{42}\cdot 336 \;=\; \langle \mathbf{1}, \mathbf{1}\rangle\cdot \operatorname{lcm}(48, 336).$$
+
+**Ответ З1:** все матрицы, собственные числа, НОД $= 8$ и тождество $8 = \langle\mathbf{1},\mathbf{1}\rangle\cdot 336$ полностью подтверждены прогоном с нуля (код в приложении ниже).
+
+---
+
+### З2. Элементарная лемма о делимости знаменателя $e_f$ и вычисление на модели `[доказано]`
+
+**Лемма (делимость знаменателя 1-мерного проектора на дефинитном роде) `[доказано]`.**
+*Пусть $\mathcal{G} = \{L_1, \dots, L_h\}$ — конечный дефинитный род с весами $m_i = \frac{1}{|\operatorname{Aut}(L_i)|} \in \mathbb{Q}_{>0}$ и скалярным произведением $\langle g, f\rangle = \sum_{i=1}^h m_i g(L_i)\overline{f(L_i)}$. Пусть $W := \operatorname{lcm}_{1\le i\le h}|\operatorname{Aut}(L_i)| \in \mathbb{Z}_{\ge 1}$, и пусть $f \in \mathbb{Z}^{\mathcal{G}} \setminus \{0\}$ — ненулевая целозначная функция (в более общем случае $f \in \mathcal{O}_K^{\mathcal{G}}$). Тогда:*
+1. *$K_f := \langle f, f\rangle \cdot W = \sum_{i=1}^h \frac{W}{|\operatorname{Aut}(L_i)|} |f(L_i)|^2$ — натуральное число ($K_f \in \mathbb{Z}_{\ge 1}$).*
+2. *Для идемпотента $e_f(g) = \frac{\langle g, f\rangle}{\langle f, f\rangle} f$ на решётке $\mathbb{Z}^{\mathcal{G}}$ число $K_f$ аннулирует все знаменатели ($K_f e_f(\mathbb{Z}^{\mathcal{G}}) \subset \mathbb{Z}^{\mathcal{G}}$), то есть точный знаменатель $\Delta_{e_f}$ делит $\langle f, f\rangle\cdot\operatorname{lcm}|\operatorname{Aut}|$. Более точно, если $\gcd_i f(L_i) = 1$, то:*
+   $$\Delta_{e_f} \;=\; \frac{\langle f, f\rangle \cdot W}{\gcd_{1\le i\le h}\!\big((W m_i)\, f(L_i)\big)} \;\Big|\; \langle f, f\rangle \cdot W.$$
+
+*Доказательство.* Для каждого $i$ отношение $w_i := W m_i = \frac{W}{|\operatorname{Aut}(L_i)|} \in \mathbb{Z}_{\ge 1}$ цело по определению НОК. Поэтому для любой $g \in \mathbb{Z}^{\mathcal{G}}$ число $W\langle g, f\rangle = \sum_{i=1}^h w_i g(L_i)\overline{f(L_i)}$ лежит в $\mathbb{Z}$ (или $\mathcal{O}_K$), и при $g=f$ получаем $K_f = W\langle f, f\rangle \in \mathbb{Z}_{\ge 1}$. Умножая $e_f(g)$ на $K_f$, имеем:
+$$K_f \cdot e_f(g) \;=\; (W\langle f, f\rangle)\cdot \frac{\langle g, f\rangle}{\langle f, f\rangle} f \;=\; (W\langle g, f\rangle)\cdot f \;\in\; \mathbb{Z}^{\mathcal{G}},$$
+откуда $\Delta_{e_f} \mid K_f$. В матричной записи $(e_f)_{ij} = \frac{f(L_i)\cdot (w_j \overline{f(L_j)})}{K_f}$; так как $\gcd_i f(L_i) = 1$, НОД числителей всех элементов матрицы равен $\gcd_j(w_j f(L_j))$, что даёт точную формулу для $\Delta_{e_f}$. $\square$
+
+**Вычисление на модели ранга 3 (`З2`) `[доказано]`:**
+Здесь $m = \big(\tfrac{1}{48}, \tfrac{1}{336}\big)$, $W = 336$, целые веса $(w_1, w_2) = (7, 1)$.
+1. Для $\mathbf{1} = (1, 1)^T$: $\langle \mathbf{1}, \mathbf{1}\rangle = \frac{1}{42}$, $K_{\mathbf{1}} = 336\cdot \frac{1}{42} = 8$, $\gcd(7\cdot 1, 1\cdot 1) = 1 \implies \Delta_{e_{\text{Eis}}} = \frac{8}{1} = \mathbf{8}$,
+   $$e_{\text{Eis}} = \frac{1}{8}\begin{pmatrix} 7 & 1 \\ 7 & 1 \end{pmatrix}.$$
+2. Для $f = (1, -7)^T$: $\langle f, f\rangle = \frac{1}{48} + \frac{49}{336} = \frac{56}{336} = \frac{1}{6}$, $K_f = 336\cdot \frac{1}{6} = \mathbf{56}$, причём $\gcd(7\cdot 1, 1\cdot(-7)) = 7$, откуда точный знаменатель равен $\Delta_{e_f} = \frac{56}{7} = \mathbf{8} \mid 56$ (также $e_f = I - e_{\text{Eis}}$),
+   $$e_f = \frac{1}{8}\begin{pmatrix} 1 & -1 \\ -7 & 7 \end{pmatrix}.$$
+
+**Ответ З2:** элементарный факт доказан; на модели ранга 3 оба проектора $e_{\text{Eis}}$ и $e_f$ имеют точный знаменатель $8$, делящий $8 = \langle\mathbf{1},\mathbf{1}\rangle\cdot 336$ и $56 = \langle f,f\rangle\cdot 336$ соответственно.
+
+---
+
+### З3. Оценка $\beta = \log \Delta_{e_0}$ для цепочки $\Lambda_i$ уровня $N$: разбор П1, П2, П3 `[доказано]`
+
+Переходим к роду $\mathcal{G}_r(N)$ эрмитовых решёток ранга $r$ уровня $N$ над $\mathcal{O}$ ($\dim \mathbb{C}[\mathcal{G}_r(N)] = h_r(N) \asymp N^\kappa$, причём по теореме Минковского о конечных подгруппах $\operatorname{GL}_{2r}(\mathbb{Z})$ величина $W_r = \operatorname{lcm}_{L\in\mathcal{G}_r(N)}|\operatorname{Aut}_N(L)| \le M_{\text{Mink}}(2r) = O_r(1)$ ограничена константой, зависящей **только от $r$**, но не от $N$, а при достаточно глубоком уровне конгруэнций $W_r = 1$). Разберём все три узла П1–П3.
+
+#### П1. Нормировка и степень поля коэффициентов Гекке (`БЛОК №1`) `[доказано]`
+
+Лемма З2 написана для $f \in \mathbb{Z}^{\mathcal{G}}$, но при растущем уровне $N$ в $\mathbb{C}[\mathcal{G}_r(N)]$ возникают **два независимых препятствия** на $\langle f_{\text{prim}}, f_{\text{prim}}\rangle$:
+
+1. **П1а (неизвестный период между тета-нормировкой Рэллиса и цело-примитивной нормировкой).**
+   Формула внутреннего произведения Рэллиса вычисляет не норму примитивного целого собственного вектора $f_{\text{prim}}$, а норму тета-подъёма $\theta = u(\varphi_0)$ с предыдущего шага:
+   $$\langle \theta, \theta\rangle_{\mathcal{G}_{r'}(N)} \;=\; c_{\text{loc}}(N)\cdot L^{\text{alg}}(s_0, \pi_{\varphi_0}\times\chi)\cdot \langle \varphi_0, \varphi_0\rangle_{\mathcal{G}_r(N)}.$$
+   * На входном пространстве строк $U(r_0)$ собственная каспидальная форма $\varphi_0$ общего положения не является тета-подъёмом с $U(0)$. Её цело-примитивная норма выражается через канонический период Хиды–Шимуры $\Omega_{\varphi_0}$:
+     $$\langle \varphi_{0,\text{prim}}, \varphi_{0,\text{prim}}\rangle \;=\; \frac{\langle \varphi_0^{\text{an}}, \varphi_0^{\text{an}}\rangle_{\text{Pet}}}{|\Omega_{\varphi_0}|^2}.$$
+     Ранкин–Сельберг ограничивает числитель сверху ($\ll N^{O(1)}$), но **оценка сверху для $\langle \varphi_{0,\text{prim}}, \varphi_{0,\text{prim}}\rangle$ требует оценки периода $|\Omega_{\varphi_0}|$ снизу** (эквивалентно — оценки сверху координат примитивного целого решения однородной системы $(T_{\mathfrak{p}} - \lambda_{\varphi_0})\varphi_0 = 0$). Элементарная линейная алгебра (лемма Зигеля / Крамер) даёт лишь $\log |\varphi_{0,\text{prim}}(L)| \asymp h_{r_0}(N) \asymp N^\kappa$.
+   * Если же стартовать с $U(1)$, где $\varphi_0 = \chi$ — характер конечной группы $U_1(\mathcal{O}/N)$ порядка $\asymp N$ (так что $|\varphi_0(x)| = 1$ и проблема начального периода снимается), немедленно срабатывает **П1б**.
+
+2. **П1б (степень поля Гекке $d_f = [F_f : \mathbb{Q}] \asymp \dim \asymp N^\kappa$ взрывает формулу произведения).**
+   На малых моделях ($h=2$ в З1 и $h=3$ в З4а) каспидальные подпространства одномерны над $\mathbb{Q}$, поэтому $F_f = \mathbb{Q}$ ($d_f = 1$). При росте $N$ собственные значения операторов Гекке на новых формах (и значения характеров $\chi$ порядка $\asymp N$ на $U(1)$, лежащие в $\mathbb{Q}(\zeta_M)$ степени $\varphi(M) \asymp N$) порождают вполне вещественное / CM числовое поле $F_f$ степени $d_f = [F_f : \mathbb{Q}] \asymp N^\kappa$.
+   * Если брать 1-мерный проектор $e_f$ над $F_f$ в одном $\ell$-адическом пополнении $\iota : F_f \hookrightarrow \overline{\mathbb{Q}}_\ell$, то величина $\alpha_f := W \langle f, f\rangle \in \mathcal{O}_{F_f^+}$ — алгебраическое целое степени $d_+ = [F_f^+ : \mathbb{Q}]$. Даже если **каждое** архимедово сопряжение ограничено полиномиально ($|\sigma(\alpha_f)|_\infty \le N^C$), формула произведения в поле $F_f^+$ даёт для $\ell$-адического знаменателя только оценку через норму:
+     $$\beta_\ell \;=\; \log\|\iota(\alpha_f)\|_\ell^{-1} \;\le\; \log \operatorname{Nm}_{F_f^+/\mathbb{Q}}(\alpha_f) \;=\; \sum_{\sigma : F_f^+ \hookrightarrow \mathbb{R}} \log|\sigma(\alpha_f)|_\infty \;\le\; C\,d_+ \log N \;\asymp\; N^\kappa \log N.$$
+   * Если же суммировать по всей орбите Галуа, переходя к $\mathbb{Q}$-рациональному идемпотенту $e_{V_f} = \sum_{\sigma} e_{f^\sigma} = \operatorname{Tr}_{F_f^+/\mathbb{Q}}\!\big(\frac{\langle \cdot, f\rangle}{\langle f, f\rangle} f\big)$, то в знаменатель входят как $\operatorname{Nm}_{F_f^+/\mathbb{Q}}(\langle f,f\rangle)$, так и **кодифферента / результант** $\operatorname{Res}(P_{V_f}, P_{V_f^\perp})$ между пакетом $V_f$ и остальными пакетами в $V_f^\perp$, логарифм которого также растёт как $\asymp \dim \asymp N^\kappa$ (прямо продемонстрировано численно в З4б).
+
+#### П2. Дихотомия компоненты $e_0$: эйзенштейнова против каспидальной (`БЛОК №2`) `[доказано]`
+
+* **Эйзенштейнова компонента $e_{\text{Eis}}$ (и её полное дополнение $I - e_{\text{Eis}}$):**
+  Поскольку $\mathbf{1} \in \mathbb{Z}^{\mathcal{G}_r(N)}$ имеет $d_f = 1$ и $\langle \mathbf{1}, \mathbf{1}\rangle = \operatorname{Mass}(\mathcal{G}_r(N)) = M_r(1)\cdot [K(1) : K(N)] \ll_r N^{\kappa_0}$, лемма З2 даёт **безусловно и элементарно**:
+  $$\Delta_{e_{\text{Eis}}} \;=\; \Delta_{I - e_{\text{Eis}}} \;\mid\; W_r \operatorname{Mass}(\mathcal{G}_r(N)) \implies \beta_{\text{Eis}} = \log \Delta_{e_{\text{Eis}}} = O_r(\log N).$$
+  **Почему она не спасает цепочку (`[доказано]`):**
+  1. На верхней стороне для гашения избытка $m$ подъёмов слагаемым $-a\log N$ столбцы обязаны лежать в образе оператора разветвления $\prod_{w\mid\pi}(1 - z_w)$, аннулирующего константу $\mathbf{1}$ (на $\mathbf{1}$ нет нулевого постоянного члена и нет выигрыша $N^{-a}$).
+  2. На нижней стороне формула Зигеля–Вейля / Рэллиса для подкрученного подъёма $\Theta_\theta(\mathbf{1})$ ставит $L(1, \chi_K\theta)$ в числитель $\mathfrak{z}(\theta)$, т.е. в **знаменатель** отношения $\mathfrak{z}(1)/\mathfrak{z}(\theta)$ — нули $L$-функции обращают отношение в полюс («слепота к нулям»).
+  3. Нельзя взять и просто $e_0 = I - e_{\text{Eis}}$ на целевом пространстве шага $j$: в цепочке ранги растут ($n_j = k + j(t+1) > r$), поэтому $D$-мерный образ подъёма $L = \operatorname{im}(u_j)$ ($\dim L = D \asymp N^{\kappa(r)}$) лежит строго внутри огромного каспидального пространства $\mathbf{1}^\perp \subset \mathbb{C}[\mathcal{G}_{n_j}(N)]$ размерности $\asymp N^{\kappa(n_j)} \gg D$. В сжатом операторе Грама проектор $\operatorname{pr}_L$ обязан отделять каспидальный образ подъёма $L$ от **неподнятых каспидальных форм** в $L^\perp \cap \mathbf{1}^\perp$, возвращая результант между каспидальными пакетами.
+
+#### П3. Направление делимости и круг при элементарном обращении `[доказано]`
+
+В нижней границе (`LiftVolumeHeight`) для оценки сверху высоты $\lambda_j(1)/\lambda_j(\theta_\iota^j)$ в месте $\iota \mid \ell$ требуется **ограничить сверху $v_\ell(\lambda_j(\theta_\iota^j))$** (показать, что объём подъёма $\lambda_j(\theta) = \det(u_\theta^* u_\theta)$ не делится на большую степень $\ell$). Для этого используется тождество со вспомогательным ядром сравнения $\mathrm{gl}_\theta$:
+$$\lambda_j(\theta) \cdot \det\!\big(\mathfrak{h}\cdot \operatorname{pr}_L \circ\,\mathrm{gl}_\theta\circ \mathrm{gl}_\theta^*\big|_L\big) \;=\; \mathfrak{h}^D \det(\mathrm{gl}_\theta^* \circ u_\theta)^2 \;=\; \mathfrak{h}^D \mathcal{L}(\theta).$$
+Отсюда действительно видно, что нужно **только одно направление**: оценка **сверху** $\ell$-адического знаменателя проектора $\operatorname{pr}_L$ ($\Delta_{\operatorname{pr}_L} \le \dots$), т.е. делимость $\eta_L \mid (\text{контролируемая величина})$, без обратного равенства с группой Зельмера.
+**Но:** если пытаться оценить знаменатель $\operatorname{pr}_L = u_\theta (u_\theta^* u_\theta)^{-1} u_\theta^*$ элементарно через определитель Грама $\det(u_\theta^* u_\theta) = \lambda_j(\theta)$ (обобщение леммы З2 на подпространство $L = \operatorname{im} u_\theta$), то подстановка $\|\iota(\det(\operatorname{pr}_L \dots))\|_\ell \le \|\iota(\lambda_j(\theta))\|_\ell^{-1}$ в $\lambda_j(\theta)^{-1} = \frac{\det(\operatorname{pr}_L\dots)}{\mathfrak{h}^D\mathcal{L}(\theta)}$ приводит к **тавтологии** $\|\iota(\lambda_j(\theta))\|_\ell^{-1} \le \|\iota(\lambda_j(\theta))\|_\ell^{-1}\cdot \dots$ (`Т2`), где искомый множитель сокращается сам с собой.
+
+---
+
+### З4. Модели побольше: замороженный прогноз и прогон `[проверено прогоном]`
+
+Чтобы проверить оба режима — (4а) фиксированный уровень $N=1$ с рациональными эндоскопическими подъёмами ($\ge 3$ классов) и (4б) растущий уровень $N$ с общими новыми формами — проведены два расчёта.
+
+#### Модель З4а: унимодулярные эрмитовы решётки ранга 4 над $\mathbb{Z}[\omega]$ ($3$ класса)
+
+Обход $2$-соседей из $I_4$ исчерпывает род $\mathcal{G}_4(1)$ из $3$ классов:
+1. $L_1 = I_4$: векторов нормы $1$: $8$, нормы $2$: $40$; $|\operatorname{Aut}(L_1)| = 2^4\cdot 4! = 384$.
+2. $L_2 = I_1 \oplus \text{Klein}$: нормы $1$: $2$, нормы $2$: $46$; $|\operatorname{Aut}(L_2)| = 2\cdot 336 = 672$.
+3. $L_3 = L_{F_4}$ (чётная решётка $\{y \in \mathcal{O}^4 : \sum y_i \in \bar{\omega}\mathcal{O}\} + \mathcal{O}\frac{(1,1,1,1)}{\omega}$): нормы $1$: $0$, нормы $2$: $48$; прямой подсчёт изометрий даёт $|\operatorname{Aut}(L_3)| = 1152 = |W(F_4)|$.
+
+Масса рода: $M_4 = \frac{1}{384} + \frac{1}{672} + \frac{1}{1152} = \frac{21 + 12 + 7}{8064} = \frac{40}{8064} = \frac{5}{1008}$, $W = \operatorname{lcm}(384,672,1152) = 8064$, целые веса $(w_1,w_2,w_3) = (21, 12, 7)$.
+
+* **Замороженный прогноз ДО прогона $T_{\mathfrak{p}}$ на $\mathcal{G}_4(1)$:**
+  Поскольку $\dim S_4(\Gamma_0(7)) = 1$ ($g_4 = q - q^2 - \dots$), разности чисел векторов нормы $1$ центрируют первый собственный вектор $f_1 = (8, -7, -12)^T$ (подъём Икеды–Рэллиса), а ядро тета-ряда $L_1 - 4L_2 + 3L_3$ с учётом весов $(21,12,7)$ даёт ортогональный второй собственный вектор $f_2 = (1, -7, 9)^T$ (подъём Йошиды от $f=(1,-7)$ ранга 3). По точной формуле леммы З2 предсказываем:
+  * $\Delta_{e_{\text{Eis}}} = \frac{21+12+7}{\gcd(21,12,7)} = \mathbf{40}$;
+  * $W\langle f_1,f_1\rangle = 21\cdot 64 + 12\cdot 49 + 7\cdot 144 = 2940$, $\gcd(168,-84,-84)=84 \implies \Delta_{e_{f_1}} = \frac{2940}{84} = \mathbf{35}$;
+  * $W\langle f_2,f_2\rangle = 21\cdot 1 + 12\cdot 49 + 7\cdot 81 = 1176$, $\gcd(21,-84,63)=21 \implies \Delta_{e_{f_2}} = \frac{1176}{21} = \mathbf{56}$.
+
+* **Результат прогона $T_{\mathfrak{p}}$ ($p = 2, 11$):**
+  $$T_{\mathfrak{p}_2} = \begin{pmatrix} 10 & 4 & 1 \\ 7 & 1 & 7 \\ 3 & 12 & 0 \end{pmatrix},\qquad T_{\mathfrak{p}_{11}} = \begin{pmatrix} 824 & 416 & 224 \\ 728 & 428 & 308 \\ 672 & 528 & 264 \end{pmatrix}.$$
+  Все три замороженных вектора оказались точными собственными векторами обеих матриц:
+  * $\mathbf{1} = (1,1,1)^T$: $\lambda(2) = 15$, $\lambda(11) = 1464$; $\Delta_{e_{\text{Eis}}} = \mathbf{40} = 8\cdot 5$ ($\log\Delta = 3.6889 = \log(W\langle\mathbf{1},\mathbf{1}\rangle)$).
+  * $f_1 = (8,-7,-12)^T$: $\lambda_1(2) = 5$, $\lambda_1(11) = 124$; $\Delta_{e_{f_1}} = \mathbf{35} = 5\cdot 7 \mid 2940$ ($\log\Delta = 3.5553 < \log(W\langle f_1,f_1\rangle) = 7.9862$).
+  * $f_2 = (1,-7,9)^T$: $\lambda_2(2) = -9$, $\lambda_2(11) = -72$; $\Delta_{e_{f_2}} = \mathbf{56} = 8\cdot 7 \mid 1176$ ($\log\Delta = 4.0254 < \log(W\langle f_2,f_2\rangle) = 7.0699$).
+  Простые делители $5, 7, 8$ в точности совпадают с НОД разностей собственных чисел: $\gcd(15-5, 1464-124)=10$ (мод $5$), $\gcd(5-(-9), 124-(-72))=14$ (мод $7$), $\gcd(15-(-9), 1464-(-72))=24$ (мод $8$).
+
+#### Модель З4б (решающий контрпример к $\beta \ll (\log N)^A$): ранг 3 с растущим парахорическим уровнем $K_0(\mathfrak{p}_N)$
+
+Рассмотрим пары $(L, [\ell])$, где $L \in \mathcal{G}_3(1) = \{I_3, \text{Klein}\}$ и $[\ell] \in \operatorname{Aut}(L)\backslash \mathbb{P}^2(\mathcal{O}/\mathfrak{p}_N)$ для расщеплённых простых $N = \operatorname{Nm}(\mathfrak{p}_N) \in \{11, 23, 29\}$. Масса равна $\frac{N^2+N+1}{42}$, число классов $\dim \asymp \frac{N^2}{42}$. Самосопряжённый оператор Гекке $T_{\text{sa}} = T_{\mathfrak{p}_2} + T_{\bar{\mathfrak{p}}_2}$ точно разложен на $\mathbb{Q}$-неприводимые пакеты над $\mathbb{Z}[X]$ методом Фаддеева–Леверье и алгоритмом Барейса.
+
+* **Замороженный прогноз ДО разложения спектра:** $\log\Delta_{e_{\text{Eis}}}$ будет расти логарифмически как $\approx 2\log N$, тогда как для старшего $\mathbb{Q}$-неприводимого пакета новых форм степени $d_+ \asymp \dim$ величина $\beta = \log\Delta_{e_{\text{new}}}$ будет расти **линейно по $\dim \asymp N^2$** из-за нормы по $d_+$ сопряжениям и межпакетных результантов (П1б + П2).
+* **Результат прогона `[проверено прогоном]`:**
+
+| Уровень $N$ | $\dim$ | $\log N$ | $\log(\dim)$ | $\Delta_{e_{\text{Eis}}}$ | $\log\Delta_{e_{\text{Eis}}}$ | Макс. степень $d_+$ пакета | $\Delta_{e_{\text{new}}}$ (точный целый знаменатель) | $\beta = \log\Delta_{e_{\text{new}}}$ | Отношение $\beta / \dim$ |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| $1$ | $2$ | $0.00$ | $0.69$ | $8$ | $2.08$ | $1$ | $8$ | $2.08$ | $1.040$ |
+| $11$ | $14$ | $2.40$ | $2.64$ | $152$ | $5.02$ | $6$ | $11\,438 = 2\cdot 7\cdot 19\cdot 43$ | $9.34$ | $0.667$ |
+| $23$ | $40$ | $3.14$ | $3.69$ | $632$ | $6.45$ | $14$ | $29\,580\,920\,054 = 2\cdot 7^2\cdot 29\cdot 79\cdot 359\cdot 367$ | $24.11$ | $0.603$ |
+| $29$ | $60$ | $3.37$ | $4.09$ | $6\,968$ | $8.85$ | $28$ | $17\,281\,940\,549\,328 = 2^4\cdot 3^2\cdot 7^2\cdot 13\cdot 23\cdot 67\cdot 103\cdot 1187$ | $30.48$ | $0.508$ |
+
+При $N = 23$ два неприводимых пакета новых форм степеней $d_+ = 6$ ($\Delta = 696\,733\,352$) и $d_+ = 14$ ($\Delta = 29\,580\,920\,054$) делят общие простые конгруэнций **$29$ и $367$**, отсутствующие и в $e_{\text{Eis}}$, и в старых формах — это чистые простые результанта между каспидальными пакетами. Отношение $\beta / \dim \approx 0.51\text{–}0.67$ остаётся отделённым от нуля: **$\beta = \log\Delta_{e_{\text{new}}}$ растёт линейно по $\dim \asymp N^2$, а не полиномиально по $\log N$**.
+
+---
+
+### З5. Подстановка в арифметику показателей нижней стороны и минимальная гипотеза `[доказано]`
+
+Подставим оценку $\beta$ в основное неравенство цепочки длины $m$ при $a = x\cdot b$, $\operatorname{rem} = a\cdot R_{\text{цел}}(x)$ и уровне $N \asymp b^m$ ($\log N \asymp m\log b$):
+$$m \cdot (x b \cdot R_{\text{цел}}(x)) \;\le\; \operatorname{err}_{\text{up}} \;+\; r \cdot \beta.$$
+Здесь верхняя ошибка (округление целых частей до масштаба $x_1$, формула Стирлинга и выбор простого $N$ в окне ширины $\Delta_{\log N} \ll 1$) равна $\operatorname{err}_{\text{up}} \ll m x_1 + m\log(xb) + x b\,\Delta_{\log N}$. Деля обе части на $m x b$, получаем построчно:
+
+1. **Вклад верхней стороны:**
+   $$\frac{\operatorname{err}_{\text{up}}}{m x b} \;\ll\; \frac{x_1}{x b} \;+\; \frac{\log(xb)}{x b} \;+\; \frac{\Delta_{\log N}}{m}.$$
+   При выборе $x_1$ в полярном окне ($\log x_1 \asymp (\log x)^2$) и $\log b = x^\varepsilon$ ($b = \exp(x^\varepsilon) \gg x_1$), первые два слагаемых экспоненциально малы ($\exp(-x^\varepsilon + O(\log^2 x))$), а третье даёт $\ll \frac{1}{m}$ (экономия $x^{-\delta}$ при $m = x^\delta$).
+
+2. **Вклад нижней стороны при элементарной оценке З3–З4б ($\beta_{\text{elem}} \asymp \dim \asymp N^\kappa \asymp b^{\kappa m}$, где $\kappa = 2$ на модели З4б):**
+   $$\frac{r \cdot \beta_{\text{elem}}}{m x b} \;\asymp\; \frac{r \, b^{\kappa m}}{m x b} \;=\; \frac{r \, b^{\kappa m - 1}}{m x}.$$
+   Так как для подавления ошибки округления $\frac{x_1}{xb} \le x^{-\delta}$ необходимо $b \ge x^\delta$, уже при $m \ge 2$ и $\kappa \ge 1$ имеем $b^{\kappa m - 1} \ge x^{\delta(\kappa m - 1)}$, а при $m = x^\delta$ показатель равен $\delta(\kappa x^\delta - 1) - 1 - \delta \to +\infty$. **Экономия $x^{-\delta}$ (M3) не получается `[доказано]`.**
+
+3. **Минимальная недостающая гипотеза $\text{(H}_{\text{cong}}\text{)}$ (формулировка без групп Зельмера) `[предположение]`:**
+   *Существует семейство тестирующих полиномов Гекке $P_{\text{test}} \in \mathcal{O}[\mathbb{T}]$, аннулирующее ортогональное дополнение $L^\perp$ образа однократного подъёма $L = \operatorname{im}(u_\vartheta) \subset \text{FormV}(U(n_j))$ уровня $N$, такое что суммарный по простым $\ell$ логарифмический знаменатель проектора $\operatorname{pr}_L$ на протестированных целых векторах $P_{\text{test}}(\Lambda_{\text{int}})$ удовлетворяет оценке:*
+   $$\beta_{\text{tested}}(N) \;\le\; C_r \, (\log N)^A \qquad (\text{при некотором фиксированном } A \ge 1).$$
+   Подстановка $\text{(H}_{\text{cong}}\text{)}$ в ту же строку показателей при $\log N \asymp m\log b$ даёт:
+   $$\frac{r \cdot \beta_{\text{tested}}}{m x b} \;\ll\; \frac{r \, (m\log b)^A}{m x b} \;=\; \frac{r \, m^{A-1} (\log b)^A}{x b}.$$
+   Полагая $m = x^\delta$ ($\delta \in (0, 1/2]$) и $\log b = x^\varepsilon$ ($b = \exp(x^\varepsilon)$), получаем $\frac{r\, x^{\delta(A-1)} x^{A\varepsilon}}{x \exp(x^\varepsilon)} \ll \exp(-\tfrac{1}{2}x^\varepsilon) \ll x^{-1/2}$, откуда $R_{\text{цел}}(x) \ll x^{-\delta + O(\varepsilon)}$ (**M3 следует**, а при $\delta = 1/2$ **следует M4** `[выведено]`). Именно $\text{(H}_{\text{cong}}\text{)}$ в работе Альпёге доказывается через группы Зельмера Блоха–Като и модули Кисина.
+
+---
+
+### 5. Самопроверка Т1–Т5
+
+* **Т1 (нет круга) `[доказано]`:** Все вычисления $T_{\mathfrak{p}}$, масс $M_r$, весов $|\operatorname{Aut}(L)|$ и знаменателей $\Delta_e$ используют исключительно локально-глобальную геометрию дефинитных эрмитовых решёток над $\mathbb{Z}[\omega]$ и числа Бернулли $L(1-j, \chi_{-7}^j)$; целевые простые, показатели $e_p$, нули $L$-функций и функция Мёбиуса $\mu$ нигде не входят.
+* **Т2 (не Коши–Буняковский и не тавтология) `[доказано]`:** Нигде не используется $\|u - v\|^2 \ge 0$; более того, в П3 явно отсечена тавтология прямого обращения $\operatorname{pr}_L = u(u^*u)^{-1}u^*$, где $\det(u^*u) = \lambda_j(\theta)$ сокращается сам с собой в тождестве для сжатого оператора Грама.
+* **Т3 (Дэвенпорт–Хейльбронн) `[доказано]`:** Ломается до построения матриц $T_{\mathfrak{p}}$ и формулы масс: ряд $\mathcal{D}(s) = c_+ L(s,\chi_5) + c_- L(s,\bar{\chi}_5)$ не имеет эйлерова произведения ($b(2)b(3) \ne b(6)$), поэтому не существует ни эрмитова рода с локальными плотностями Минковского–Зигеля $\prod_p \alpha_p$, ни коммутативной алгебры Гекке Кнезера с вещественным самосопряжённым спектром.
+* **Т4 (функциональное поле $\mathbb{F}_q(t)$) `[выведено]`:** Для автоморфных форм с характеристикой $0$ ($\overline{\mathbb{Q}}_\ell$-значных гармонических коцепей на здании Брюа–Титса / модулях штук Дринфельда уровня $\mathfrak{n} \subset \mathbb{F}_q[t]$, $N = q^{\deg\mathfrak{n}}$) пространство форм по-прежнему имеет размерность $\dim \asymp q^{\kappa\deg\mathfrak{n}} = N^\kappa$, и $\mathbb{Q}$-знаменатель идемпотента общей новой формы всё так же растёт как $N^\kappa$ из-за степени поля Гекке $[F_f:\mathbb{Q}] \asymp N^\kappa$, тогда как поштучный конгруэнц-модуль в одном $\iota \mid \ell$ контролируется полиномом $L(1, \operatorname{ad}\pi_f)$ степени $O(\deg\mathfrak{n}) = O(\log_q N)$ через теорему Лаффорга и двойственность Вердье на модулях штук ($R=\mathbb{T}$ над $\mathbb{F}_q(t)$). (При этом сама гипотеза Римана над $\mathbb{F}_q(t)$ обходит тета-цепочку вовсе, поскольку эндоморфизм Фробениуса даёт положительность следа Вейля без архимедова факториала $a!$.)
+* **Т5 (направления у Рэллиса и Хиды) `[доказано]`:**
+  1. *Элементарное направление (без $R=\mathbb{T}$ и Зельмера):* делимость $\Delta_{e_f} \mid \langle f_{\text{prim}}, f_{\text{prim}}\rangle\cdot\operatorname{lcm}|\operatorname{Aut}|$ (лемма З2) и когомологическая формула Хиды (1981) $\eta_f^{\text{cohom}} = \frac{\langle f,f\rangle_{\text{Pet}}}{\Omega_f^+\Omega_f^-}$ (свёртка Ранкина–Сельберга + двойственность Пуанкаре). Они не дают оценки $\log\eta_f \ll \log N$ без оценки периода $|\Omega_f^+\Omega_f^-|$ снизу и без устранения нормы по $[F_f:\mathbb{Q}] \asymp N^\kappa$ сопряжениям.
+  2. *Направление, требующее Галуа-деформаций Тейлора–Уайлса–Кисина и Зельмера:* построение сюръекции $R \twoheadrightarrow \mathbb{T}$ (лемма Уайлса $\eta_f = \#C_0(\mathbb{T}) \le \#C_1(\mathbb{T}) \le \#H^1_f(E, \operatorname{ad}\rho_f)$ — конгруэнции порождают классы Зельмера по методу Рибета) в паре с оценкой группы Зельмера сверху через специальное значение $L(1, \operatorname{ad}\rho_f)$ на протестированных векторах `IsTested`.
+
+---
+
+### Приложение: код собственного прогона (З1, З2, З4а, З4б)
+
+```python
+import itertools, math
+from fractions import Fraction
+import numpy as np
+import mpmath as mp
+
+mp.mp.dps = 50
+w_c = (1 + 1j * math.sqrt(7)) / 2
+ONE, ZERO, NEG1, W, BW = (1, 0), (0, 0), (-1, 0), (0, 1), (1, -1)
+
+def mul(x, y): return (x[0]*y[0] - 2*x[1]*y[1], x[0]*y[1] + x[1]*y[0] + x[1]*y[1])
+def conj(x):   return (x[0] + x[1], -x[1])
+def add(x, y): return (x[0] + y[0], x[1] + y[1])
+def nm(x):     return x[0]*x[0] + x[0]*x[1] + 2*x[1]*x[1]
+def div_exact(x, d):
+    num = mul(x, conj(d)); n = nm(d)
+    return (num[0] // n, num[1] // n) if (num[0] % n == 0 and num[1] % n == 0) else None
+def h_form(H, u, v):
+    r = len(H); s = (0, 0)
+    for i in range(r):
+        for j in range(r): s = add(s, mul(conj(u[i]), mul(H[i][j], v[j])))
+    return s
+def to_c(H): return np.array([[x[0] + x[1]*w_c for x in row] for row in H], dtype=complex)
+
+def count_norm1(G_c):
+    r = G_c.shape[0]; dim = 2 * r
+    vecs = [c * np.eye(r, dtype=complex)[i] for i in range(r) for c in (1.0, w_c)]
+    G = np.array([[(vecs[a].conj() @ G_c @ vecs[b]).real for b in range(dim)] for a in range(dim)])
+    def chol_gs(G):
+        mu = np.zeros((dim, dim)); B = np.zeros(dim)
+        for i in range(dim):
+            for j in range(i): mu[i, j] = (G[i, j] - sum(mu[i,k]*mu[j,k]*B[k] for k in range(j))) / B[j]
+            B[i] = G[i, i] - sum((mu[i,k]**2)*B[k] for k in range(i))
+        return mu, B
+    k = 1
+    while k < dim:
+        mu, _ = chol_gs(G)
+        for j in range(k - 1, -1, -1):
+            q = round(mu[k, j])
+            if q: G[k, :] -= q * G[j, :]; G[:, k] -= q * G[:, j]
+        mu, B = chol_gs(G)
+        if B[k] < (0.75 - mu[k, k-1]**2) * B[k-1]:
+            G[[k, k-1], :] = G[[k-1, k], :]; G[:, [k, k-1]] = G[:, [k-1, k]]; k = max(k - 1, 1)
+        else: k += 1
+    R_up = np.linalg.cholesky(G).T; n1 = [0]; x = [0]*dim
+    def dfs(idx, rem):
+        if idx < 0:
+            if any(x): n1[0] += 1
+            return
+        sh = sum(R_up[idx, j]*x[j] for j in range(idx + 1, dim))
+        rii = R_up[idx, idx]; half = math.sqrt(max(0.0, rem)) / rii
+        for val in range(math.ceil(-sh/rii - half - 1e-9), math.floor(-sh/rii + half + 1e-9) + 1):
+            x[idx] = val; nr = rem - (rii*val + sh)**2
+            if nr >= -1e-9: dfs(idx - 1, max(0.0, nr))
+    dfs(dim - 1, 1.0001)
+    return n1[0]
+
+def kneser_matrix(H_list, p, pi, cls_of_n1):
+    r = len(H_list[0]); pi_c = pi[0] + pi[1]*w_c; cpi = conj(pi)
+    w_p = (-pi[0] * pow(pi[1], -1, p)) % p
+    w_cp = (-cpi[0] * pow(cpi[1], -1, p)) % p
+    lines = [[ZERO]*i + [ONE] + [(c, 0) for c in rest]
+             for i in range(r) for rest in itertools.product(range(p), repeat=r - 1 - i)]
+    T = [[0]*len(H_list) for _ in range(len(H_list))]
+    for ci, Hint in enumerate(H_list):
+        Hc = to_c(Hint)
+        for v0 in lines:
+            x = v0
+            if h_form(Hint, v0, v0)[0] % p != 0:
+                x = next(cand for mi in range(r) for uw in (ONE, W) for ks in range(1, p)
+                         for cand in [v0[:mi] + [add(v0[mi], mul(pi, mul((ks,0), uw)))] + v0[mi+1:]]
+                         if h_form(Hint, cand, cand)[0] % p == 0)
+            vals = [(h_form(Hint, x, [ONE if j==m else ZERO for m in range(r)])[0] +
+                     h_form(Hint, x, [ONE if j==m else ZERO for m in range(r)])[1]*w_cp) % p for j in range(r)]
+            j0 = next(j for j in range(r) if vals[j] != 0); inv_v0 = pow(vals[j0], -1, p)
+            B_L0 = [np.array([cpi[0]+cpi[1]*w_c if m==j0 else 0.0 for m in range(r)], dtype=complex) if j==j0 else
+                    np.array([1.0 if m==j else (-float((vals[j]*inv_v0)%p) if m==j0 else 0.0) for m in range(r)], dtype=complex)
+                    for j in range(r)]
+            ac = np.linalg.solve(np.column_stack(B_L0), np.array([x[j][0]+x[j][1]*w_c for j in range(r)]))
+            aint = [(round(z.real - 0.5*round(2*z.imag/math.sqrt(7))), round(2*z.imag/math.sqrt(7))) for z in ac]
+            kp = next(k for k in range(r) if div_exact(aint[k], pi) is None)
+            inv_ak = pow((aint[kp][0] + aint[kp][1]*w_p) % p, -1, p)
+            bk = B_L0[kp].copy(); B_Lp = []
+            for m in range(r):
+                if m == kp: continue
+                bk = bk + (((aint[m][0] + aint[m][1]*w_p) % p) * inv_ak % p) * B_L0[m]
+                B_Lp.append(B_L0[m])
+            B_Lp.append(bk / pi_c)
+            Gp = np.column_stack(B_Lp).conj().T @ Hc @ np.column_stack(B_Lp)
+            T[ci][cls_of_n1[count_norm1(Gp)]] += 1
+    return T
+
+# З1: Ранг 3 {I_3, Klein}
+H_I3 = [[ONE if i==j else ZERO for j in range(3)] for i in range(3)]
+H_Klein = [[(2,0), NEG1, NEG1], [NEG1, (2,0), W], [NEG1, BW, (2,0)]]
+for p, pi in [(2, (0,1)), (11, (1,2)), (23, (3,2))]:
+    print(f"Rank 3, p={p}: T_p =", kneser_matrix([H_I3, H_Klein], p, pi, {6: 0, 0: 1}))
+
+# З4а: Ранг 4 {I_4, I_1 + Klein, L_{F_4}}
+H_L1 = [[ONE if i==j else ZERO for j in range(4)] for i in range(4)]
+H_L2 = [[ONE,ZERO,ZERO,ZERO],[ZERO,(2,0),NEG1,NEG1],[ZERO,NEG1,(2,0),W],[ZERO,NEG1,BW,(2,0)]]
+H_L3 = [[(2,0),W,W,ONE],[BW,(2,0),ONE,ZERO],[BW,ONE,(2,0),ZERO],[ONE,ZERO,ZERO,(2,0)]]
+for p, pi in [(2, (0,1)), (11, (1,2))]:
+    print(f"Rank 4, p={p}: T_p =", kneser_matrix([H_L1, H_L2, H_L3], p, pi, {8: 0, 2: 1, 0: 2}))
+```

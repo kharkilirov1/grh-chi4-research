@@ -1,0 +1,100 @@
+{
+  "status": "PASSED",
+  "checked_at_utc": "2026-11-28T16:03:46.467294+00:00",
+  "lean_version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "mathlib_revision": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "dependency_project": "/workspace/scratch/bb8c6d6944ab/GRH_Chi4_Research/lean",
+  "checks": [
+    {
+      "module": "RelativeGain",
+      "command": [
+        "/workspace/scratch/bb8c6d6944ab/.tools/lean-4.19.0-linux/bin/lean",
+        "--root=/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        "/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/lean/.lake/build/lib/lean/GRHChi4/RelativeGain.olean",
+        "/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/lean/GRHChi4/RelativeGain.lean"
+      ],
+      "returncode": 0,
+      "source_sha256": "3afc4bab159141b27daa9938bacea1a0139e9cab255cf5005c5e2550eb3638f4"
+    },
+    {
+      "module": "ProjectionGain",
+      "command": [
+        "/workspace/scratch/bb8c6d6944ab/.tools/lean-4.19.0-linux/bin/lean",
+        "--root=/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        "/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/lean/.lake/build/lib/lean/GRHChi4/ProjectionGain.olean",
+        "/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/lean/GRHChi4/ProjectionGain.lean"
+      ],
+      "returncode": 0,
+      "source_sha256": "7b25991c4b1d6626af3a384394b5d7a7591e12c7aa682c7be4d1d68778ccb62a"
+    },
+    {
+      "module": "NestedProjection",
+      "command": [
+        "/workspace/scratch/bb8c6d6944ab/.tools/lean-4.19.0-linux/bin/lean",
+        "--root=/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/lean",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "-o",
+        "/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/lean/.lake/build/lib/lean/GRHChi4/NestedProjection.olean",
+        "/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/lean/GRHChi4/NestedProjection.lean"
+      ],
+      "returncode": 0,
+      "source_sha256": "0a0ecf87cba478f8d9076f3723a78080da1a00e0371f11b865706b1b3630e2a4"
+    }
+  ],
+  "audit_returncode": 0,
+  "axioms_allowed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axiom_audit": [
+    [
+      "GRHChi4.projectionResidual_sq_le",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.projectionIncrement_mem",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.projectionIncrement_mem_orthogonal",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.projectionResidual_energy_difference",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.projectionIncrement_inner_swap",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.projectionResidual_inner_difference",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.relativeGain_nested_projection_formula",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.nested_projection_admissible",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.nested_projection_energy_step",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.nested_residuals_vanish_of_gain_unbounded",
+      "propext, Classical.choice, Quot.sound"
+    ]
+  ],
+  "scope": "10 theorems about nested actual orthogonal projections; no concrete chi4/chi12 L2 construction, no arithmetic divergence, no GRH proof."
+}

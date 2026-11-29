@@ -1,0 +1,23 @@
+{"phase": "begin", "family": "dyadic", "k": 13, "N": 24576}
+{"phase": "FFT Gram", "N": 24576, "q": 3072, "seconds": 4.373223822}
+{"phase": "FFT Gram", "N": 24576, "q": 6144, "seconds": 14.798464495999724}
+{"phase": "FFT Gram", "N": 24576, "q": 9216, "seconds": 32.29334129400013}
+{"phase": "FFT Gram", "N": 24576, "q": 12288, "seconds": 57.72391311899992}
+{"phase": "FFT Gram", "N": 24576, "q": 15360, "seconds": 90.14344852199974}
+{"phase": "FFT Gram", "N": 24576, "q": 18432, "seconds": 132.67521958100042}
+{"phase": "FFT Gram", "N": 24576, "q": 21504, "seconds": 182.99506016300074}
+{"phase": "FFT Gram", "N": 24576, "q": 24576, "seconds": 241.3078297459997}
+{"phase": "factor", "done": 512, "N": 24576}
+{"phase": "factor", "done": 2560, "N": 24576}
+{"phase": "factor", "done": 4608, "N": 24576}
+{"phase": "factor", "done": 6656, "N": 24576}
+{"phase": "factor", "done": 8704, "N": 24576}
+{"phase": "factor", "done": 10752, "N": 24576}
+{"phase": "factor", "done": 12800, "N": 24576}
+{"phase": "factor", "done": 14848, "N": 24576}
+{"phase": "factor", "done": 16896, "N": 24576}
+{"phase": "factor", "done": 18944, "N": 24576}
+{"phase": "factor", "done": 20992, "N": 24576}
+{"phase": "factor", "done": 23040, "N": 24576}
+{"phase": "factor", "done": 24576, "N": 24576}
+{"phase": "saved", "file": "dyadic/level_k13_N24576.json", "delta": "0.015159744955579720991", "epsilon": "0.0432589336898817849", "eta": "0.017321845437898545814", "seconds": 322.522102293}

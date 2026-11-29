@@ -1,0 +1,22 @@
+{"phase": "begin", "family": "ratio3", "k": 8, "N": 19683}
+{"phase": "FFT Gram", "N": 19683, "q": 2460, "seconds": 2.610345569000856}
+{"phase": "FFT Gram", "N": 19683, "q": 4920, "seconds": 9.565197514999454}
+{"phase": "FFT Gram", "N": 19683, "q": 7380, "seconds": 20.25711690299977}
+{"phase": "FFT Gram", "N": 19683, "q": 9840, "seconds": 36.652552628000194}
+{"phase": "FFT Gram", "N": 19683, "q": 12300, "seconds": 57.61137634000079}
+{"phase": "FFT Gram", "N": 19683, "q": 14760, "seconds": 86.14800978700077}
+{"phase": "FFT Gram", "N": 19683, "q": 17220, "seconds": 117.38787650400081}
+{"phase": "FFT Gram", "N": 19683, "q": 19680, "seconds": 155.34091677499964}
+{"phase": "FFT Gram", "N": 19683, "q": 19683, "seconds": 155.34220896700026}
+{"phase": "factor", "done": 512, "N": 19683}
+{"phase": "factor", "done": 2560, "N": 19683}
+{"phase": "factor", "done": 4608, "N": 19683}
+{"phase": "factor", "done": 6656, "N": 19683}
+{"phase": "factor", "done": 8704, "N": 19683}
+{"phase": "factor", "done": 10752, "N": 19683}
+{"phase": "factor", "done": 12800, "N": 19683}
+{"phase": "factor", "done": 14848, "N": 19683}
+{"phase": "factor", "done": 16896, "N": 19683}
+{"phase": "factor", "done": 18944, "N": 19683}
+{"phase": "factor", "done": 19683, "N": 19683}
+{"phase": "saved", "file": "ratio3/level_k08_N19683.json", "delta": "0.015530574854140264274", "epsilon": "0.044351720391531938132", "eta": "0.018089665712977123736", "seconds": 191.8420998599995}

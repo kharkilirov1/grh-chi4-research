@@ -1,0 +1,177 @@
+{
+  "status": "PASSED",
+  "grh_proved": false,
+  "timestamp_utc": "2026-11-29T02:41:25.210399+00:00",
+  "checks": {
+    "zeros_T300": {
+      "status": "PASSED",
+      "source_archive": "certify_zeros_T300_version.py",
+      "positive_count": 203,
+      "independent_positive_count": 203,
+      "root_width_max": "1/1208925819614629174706176"
+    },
+    "zeros_T3000": {
+      "status": "PASSED",
+      "source_archive": "certify_zeros.py",
+      "positive_count": 3130,
+      "independent_positive_count": 3130,
+      "root_width_max": "1/65536"
+    },
+    "CONSTANTS_INTERVAL_CERTIFICATE.json": {
+      "status": "PASSED",
+      "source": "certify_constants.py"
+    },
+    "SIGNED_SUM_CERTIFICATE.json": {
+      "status": "PASSED",
+      "source": "certify_signed_sum.py"
+    },
+    "B1H_TAIL_CERTIFICATE.json": {
+      "status": "PASSED",
+      "source": "certify_tail.py"
+    },
+    "B1H_SIGNED_CERTIFICATE_T3000.json": {
+      "status": "PASSED",
+      "source": "certify_signed_comparison.py"
+    }
+  },
+  "strict_comparison_all_zeros": "B1H_all > kappa*B11_positive_all > 0; margin > 0.00037001316231583613",
+  "critical_only_precision": "UNRESOLVED",
+  "source_scope": "Only new round3/constants_zeros files written; original-source integrity is handled by root separately.",
+  "files": [
+    {
+      "path": "B1H_SIGNED_CERTIFICATE_T3000.json",
+      "bytes": 209173,
+      "sha256": "cd885ed825d0fba950f27caa5d02b406a9cd0b5801485f15d11732b8ca5ef379"
+    },
+    {
+      "path": "B1H_TAIL_CERTIFICATE.json",
+      "bytes": 563188,
+      "sha256": "3cb7feb1d9ff1ac9845cf99b79fc6dcf0abe34fbd1c38a1d4fc57dcc8e2c4348"
+    },
+    {
+      "path": "CONSTANTS_INTERVAL_CERTIFICATE.json",
+      "bytes": 5077,
+      "sha256": "1cabef3f1a6c52c86df494a2b2f883e0aa7af6c6971e6b220129a926dc103e34"
+    },
+    {
+      "path": "CONSTANTS_ZEROS_REPORT_RU.md",
+      "bytes": 18804,
+      "sha256": "c3ec144053f2ebc2eb1b283c481e24bf9c9f8285c218bdb53451c050f9a6a613"
+    },
+    {
+      "path": "EULER_PRODUCT_B11_AND_MELLIN_SCOPE.md",
+      "bytes": 10319,
+      "sha256": "1d3e9d5c9bd4bf0c2e2d253c2717f2676db91f721390f347f9e510d28beefc9a"
+    },
+    {
+      "path": "SIGNED_SUM_CERTIFICATE.json",
+      "bytes": 6438,
+      "sha256": "6daeedd396ca660b781026ad5a721ef0f1c4d2f5c13a15d238f3e0642baefa3a"
+    },
+    {
+      "path": "SIGNED_SUM_PROOF.md",
+      "bytes": 14337,
+      "sha256": "cce571a2c66eebd5f39d07b5bcf74af48bf69d41258f15f64f47b4f9b2b46dfe"
+    },
+    {
+      "path": "certify_constants.py",
+      "bytes": 4239,
+      "sha256": "59c28e571ed004d046f25bc8017a59ff231c1c0a2a04da6c7e07e2598ffbfd58"
+    },
+    {
+      "path": "certify_signed_comparison.py",
+      "bytes": 5723,
+      "sha256": "8f89bb6f5e00cbb233b39274d32076c45b833e83c84b1e7adeb550feadb290ce"
+    },
+    {
+      "path": "certify_signed_sum.py",
+      "bytes": 5491,
+      "sha256": "2917a9d9b9fa5649cb7997b59d1eef556ca55a913bf7487f35e67b5bce8727ed"
+    },
+    {
+      "path": "certify_tail.py",
+      "bytes": 6448,
+      "sha256": "6467b436e1ddfc2a3c99f8150dcc43bf2c51c7cafa5650af6752ad7ded4e0431"
+    },
+    {
+      "path": "certify_zeros.py",
+      "bytes": 9827,
+      "sha256": "166557aa6463a4d3258d039f0e8127cfec951fd5c7a320373175e757e5ae0369"
+    },
+    {
+      "path": "certify_zeros_T300_version.py",
+      "bytes": 8502,
+      "sha256": "e61e5b180d47a21224f31ef622f65287721dbd7e41e049c1dab1d12492d551e1"
+    },
+    {
+      "path": "check_zero_certificate.log",
+      "bytes": 1350,
+      "sha256": "b37055b88bb0ac5e7c5072bbcd0ab390bbf72158d86735e26bb7408832ada1e5"
+    },
+    {
+      "path": "check_zero_certificate.py",
+      "bytes": 6228,
+      "sha256": "1ff89f546d13ca4c7e76148fae41fc0da188674cdd76f93efc383cf72d4e46d6"
+    },
+    {
+      "path": "check_zero_certificate_T3000.log",
+      "bytes": 1333,
+      "sha256": "7d2da063c7568ae2be9231a435bddb6b1eca46d89e9267af1056bd097e553d2b"
+    },
+    {
+      "path": "sources/KOUKOULOPOULOS_SOURCE.json",
+      "bytes": 432,
+      "sha256": "3ba39926cc22f9c037ef7de3f4b492b40adb04338d9c86dadf349b9fe443bd5e"
+    },
+    {
+      "path": "zeros_T300/contour_certificate.json",
+      "bytes": 2538308,
+      "sha256": "9fe9c2746de247c425e1f1d25f241f551d8a03e5cd6337d983ce65fd84dab052"
+    },
+    {
+      "path": "zeros_T300/independent_check.json",
+      "bytes": 1350,
+      "sha256": "b37055b88bb0ac5e7c5072bbcd0ab390bbf72158d86735e26bb7408832ada1e5"
+    },
+    {
+      "path": "zeros_T300/receipt.json",
+      "bytes": 2566,
+      "sha256": "abf9d63c563c18278b281adbc5c31ccd5ac6c0580df1a335e05ef0f45cb2de36"
+    },
+    {
+      "path": "zeros_T300/zero_intervals.json",
+      "bytes": 243662,
+      "sha256": "5c8e9cd92241519a7be8c928929a6267a4b3608bd9e6e461a0a7d97bb61d8d2f"
+    },
+    {
+      "path": "zeros_T300.log",
+      "bytes": 742,
+      "sha256": "f1a9e83d929278d10ea23658a0efa30a61c699abdd8015b671706025b630a42f"
+    },
+    {
+      "path": "zeros_T3000/contour_certificate.json",
+      "bytes": 5699638,
+      "sha256": "a6fa49364a197b5d592d85f0feb4290c2a8b0fb15ef33818d6a1efd45e6e5a70"
+    },
+    {
+      "path": "zeros_T3000/independent_check.json",
+      "bytes": 1333,
+      "sha256": "7d2da063c7568ae2be9231a435bddb6b1eca46d89e9267af1056bd097e553d2b"
+    },
+    {
+      "path": "zeros_T3000/receipt.json",
+      "bytes": 2535,
+      "sha256": "855dc37ff0f254bef562d89f4dfe3ce9ec60b94438e3d90e817592a9054671f7"
+    },
+    {
+      "path": "zeros_T3000/zero_intervals.json",
+      "bytes": 3102963,
+      "sha256": "b95506f3cdca8dddd67bda3bce10f3c3d12600e39124b787a337ddd849746842"
+    },
+    {
+      "path": "zeros_T3000.log",
+      "bytes": 6265,
+      "sha256": "4924c40bf86f5c0f7a2fe7b41b26f5b8eed7b503ca8fa0cd7c1e00fe41f12489"
+    }
+  ]
+}

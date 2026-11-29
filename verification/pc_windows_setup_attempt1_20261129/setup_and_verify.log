@@ -1,0 +1,29 @@
+RUN C:\Users\Kharki\AppData\Local\Programs\Python\Python312\python.exe scripts/bootstrap.py --setup
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+RUN C:\Users\Kharki\Desktop\GRH_Chi4_Research\.tools\lean-4.19.0-windows\bin\lake.EXE exe cache get Mathlib.Algebra.Order.BigOperators.Ring.Finset Mathlib.Analysis.InnerProductSpace.Basic Mathlib.Analysis.InnerProductSpace.Projection Mathlib.Analysis.SpecialFunctions.Pow.Real Mathlib.Tactic.Abel Mathlib.Tactic.FieldSimp Mathlib.Tactic.Linarith Mathlib.Tactic.NormNum Mathlib.Tactic.Ring
+✔ [2/12] Built Cache.Lean
+✔ [3/12] Built Cache.IO
+✔ [4/12] Built Cache.Lean:c.o
+✔ [5/12] Built Cache.Hashing
+✔ [6/12] Built Cache.IO:c.o
+✔ [7/12] Built Cache.Hashing:c.o
+✔ [8/12] Built Cache.Requests
+✔ [9/12] Built Cache.Main
+✔ [10/12] Built Cache.Requests:c.o
+✔ [11/12] Built Cache.Main:c.o
+✔ [12/12] Built cache
+installing leantar 0.1.15
+uncaught exception: failure in curl #[https://github.com/digama0/leangz/releases/download/v0.1.15/leantar-v0.1.15-x86_64-pc-windows-msvc.zip, -L, -o, C:\Users\Kharki\.cache\mathlib\leantar-0.1.15.exe.zip]:
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:01              0
+  0      0   0      0   0      0      0      0           00:01              0Warning: Failed to open the file 
+Warning: C:\Users\Kharki\.cache\mathlib\leantar-0.1.15.exe.zip: Permission 
+Warning: denied
+
+curl: (23) client returned ERROR on write of 1378 bytes
+
+SETUP FAILED: Command '['C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\.tools\\lean-4.19.0-windows\\bin\\lake.EXE', 'exe', 'cache', 'get', 'Mathlib.Algebra.Order.BigOperators.Ring.Finset', 'Mathlib.Analysis.InnerProductSpace.Basic', 'Mathlib.Analysis.InnerProductSpace.Projection', 'Mathlib.Analysis.SpecialFunctions.Pow.Real', 'Mathlib.Tactic.Abel', 'Mathlib.Tactic.FieldSimp', 'Mathlib.Tactic.Linarith', 'Mathlib.Tactic.NormNum', 'Mathlib.Tactic.Ring']' returned non-zero exit status 1.
+Traceback (most recent call last):
+  File "<stdin>", line 23, in <module>
+RuntimeError: Command failed with exit 1

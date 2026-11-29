@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Current research status / Текущее состояние
+    url: https://github.com/kharkilirov1/grh-chi4-research/blob/main/docs/RESEARCH_STATUS.md
+    about: Read the current proof boundary and unresolved arithmetic input first.
+  - name: Existing research tickets / Реестр задач
+    url: https://github.com/kharkilirov1/grh-chi4-research/tree/main/tickets
+    about: Check existing obligations and acceptance criteria before opening a duplicate.

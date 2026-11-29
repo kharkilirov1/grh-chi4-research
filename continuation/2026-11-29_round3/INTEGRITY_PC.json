@@ -1,0 +1,43 @@
+{
+  "status": "PASSED",
+  "assertion_status": "вычислено — побайтовая SHA256-проверка",
+  "grh_proved": false,
+  "timestamp_utc": "2026-11-29T02:38:32.843193+00:00",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "baseline_sha256": "825e4683d7ae356f815607202fac5dc3d5adb42cbae6a016cdd5b2b7f598dd5e",
+  "roots": [
+    {
+      "root": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research",
+      "protected_file_count": 1764,
+      "changed": [],
+      "missing": [],
+      "source_manifests": {
+        "inventory/SOURCE_MANIFEST.json": {
+          "sha256": "114f8bc2ce608e61e8ace52d9292b13c83346e9884baf98b10413cd0a6171f6f",
+          "unchanged": true
+        },
+        "inventory/SOURCE_SHA256SUMS.txt": {
+          "sha256": "620384c5e294dc540b095cb7014c5c6ba4ce6a4a2b93af5eec7391982cbad351",
+          "unchanged": true
+        }
+      }
+    },
+    {
+      "root": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Antigravity",
+      "protected_file_count": 1222,
+      "changed": [],
+      "missing": [],
+      "source_manifests": {
+        "inventory/SOURCE_MANIFEST.json": {
+          "sha256": "114f8bc2ce608e61e8ace52d9292b13c83346e9884baf98b10413cd0a6171f6f",
+          "unchanged": true
+        },
+        "inventory/SOURCE_SHA256SUMS.txt": {
+          "sha256": "620384c5e294dc540b095cb7014c5c6ba4ce6a4a2b93af5eec7391982cbad351",
+          "unchanged": true
+        }
+      }
+    }
+  ],
+  "scope": "All files present in the captured baseline; new files are allowed. No baseline/source manifest is rewritten."
+}

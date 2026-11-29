@@ -1,0 +1,13 @@
+# Research snapshots and their recorded SHA-256 values are byte-exact.
+# Preserve original bytes on every platform; do not normalize line endings.
+* -text
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.npz binary
+*.zip binary
+*.bundle binary
+*.so binary
+*.olean binary
+docs/assets/research-banner.svg text eol=lf

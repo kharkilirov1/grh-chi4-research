@@ -1,0 +1,55 @@
+name: Research task / Исследовательская задача
+description: A precise lemma, computation or formalization with a verifiable deliverable.
+title: '[Research] '
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Start with STATE.md and docs/RESEARCH_STATUS.md. Keep mathematical proof,
+        Lean verification and numerical evidence separate. Existing tasks live in tickets/.
+  - type: input
+    id: related-ticket
+    attributes:
+      label: Existing ticket or interface
+      description: For example GRH-003; write new if this is a distinct obligation.
+    validations:
+      required: true
+  - type: textarea
+    id: statement
+    attributes:
+      label: Exact statement and assumptions
+      description: Include quantifiers, normalization, zero cases and the target conclusion.
+    validations:
+      required: true
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: Intended result
+      options:
+        - Mathematical proof
+        - Counterexample or obstruction
+        - Lean formalization
+        - Finite numerical calculation
+        - Interval certificate
+        - Reproduction or documentation
+    validations:
+      required: true
+  - type: textarea
+    id: deliverable
+    attributes:
+      label: Acceptance criteria
+      description: What file, theorem, bound or reproducible check would complete this task?
+    validations:
+      required: true
+  - type: textarea
+    id: prior-work
+    attributes:
+      label: Prior work and known obstacles
+      description: Link relevant files, reports or primary sources; explain any repair of a rejected route.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction and resource budget
+      description: Commands, dependencies, precision, memory and expected outputs when applicable.

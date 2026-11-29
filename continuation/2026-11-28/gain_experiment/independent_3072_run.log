@@ -1,0 +1,31 @@
+{
+  "status": "independent double diagnostic, complete integrals; no interval enclosure",
+  "row": {
+    "N": 3072,
+    "delta": 0.018453975771651532,
+    "epsilon": 0.05280127573486404,
+    "eta": 0.021010868646611613,
+    "residual_correlation": 0.6730957165709832,
+    "min_gram_eigenvalue": 7.659933919191742e-05,
+    "condition2": 9824775.917872889,
+    "max_linear_system_residual": 6.661338147750939e-16,
+    "gram_diagonal_error": 5.995204332975845e-15,
+    "elapsed_seconds": 128.5684369679998
+  },
+  "increment": {
+    "k": 9,
+    "N": 1536,
+    "next_N": 3072,
+    "delta_drop": 0.0019146020968913158,
+    "epsilon_drop": 0.006604575014426128,
+    "eta_drop": 0.0028974214259063213,
+    "alpha": 0.09399782887386654,
+    "zeta": 0.6638958091870284,
+    "gamma": 0.06240476466203944,
+    "kplus1_gamma": 0.6240476466203944,
+    "absolute_gain": 0.0012710963083868412,
+    "partial_sum_gamma": 0.41466603494548615,
+    "partial_sum_alpha": 1.0676041074988691
+  },
+  "gram_condition_lower_bound": 2471855.496226601
+}

@@ -1,0 +1,75 @@
+{
+  "all_checks_passed": true,
+  "exact_projected_chi4_cells_checked": 120,
+  "exact_prefix_inverse_checked": 120,
+  "denominator_checks": [
+    {
+      "N": 1,
+      "U": 1,
+      "minimal_denominator": "3"
+    },
+    {
+      "N": 4,
+      "U": 3,
+      "minimal_denominator": "9"
+    },
+    {
+      "N": 7,
+      "U": 5,
+      "minimal_denominator": "45"
+    },
+    {
+      "N": 16,
+      "U": 11,
+      "minimal_denominator": "10395"
+    },
+    {
+      "N": 32,
+      "U": 21,
+      "minimal_denominator": "43648605"
+    },
+    {
+      "N": 64,
+      "U": 43,
+      "minimal_denominator": "883086389887727025"
+    },
+    {
+      "N": 120,
+      "U": 79,
+      "minimal_denominator": "1520337152568467948982317451826425"
+    }
+  ],
+  "first_coefficients": [
+    "1/3",
+    "2/3",
+    "1/3",
+    "-4/9",
+    "-8/9",
+    "2/3",
+    "4/5",
+    "8/15",
+    "0",
+    "-8/7",
+    "-4/21",
+    "-4/9"
+  ],
+  "binary_control_projected_dirichlet_coefficients": {
+    "1": "1/3",
+    "2": "2/3",
+    "6": "-1",
+    "12": "1",
+    "24": "-1"
+  },
+  "binary_bad_root_exact_interval": [
+    "3411639/5000000",
+    "6823279/10000000"
+  ],
+  "arb_bits": 160,
+  "beta_half_upper_expression": "[0.6685637772326189902993630243467491972939861155 +/- 4.59e-47]",
+  "J_upper_expression": "[0.09612495588082523632287842448805734757415795842 +/- 7.05e-48]",
+  "D_upper_expression": "[0.1748993596312345079161175857236585275313120157 +/- 4.30e-47]",
+  "rigorous_conclusions": [
+    "J_beta < 0.096125",
+    "D_infinity < 0.175"
+  ]
+}

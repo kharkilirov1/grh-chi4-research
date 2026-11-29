@@ -1,0 +1,49 @@
+{
+  "status": "PASSED",
+  "assertion_status": "вычислено — строгая конечная интервальная проверка",
+  "grh_proved": false,
+  "global_GRH_assumed": false,
+  "timestamp_utc": "2026-11-29T02:20:07.773338+00:00",
+  "python_flint": "0.9.0",
+  "bits": 128,
+  "height": 300,
+  "positive_zero_count": 203,
+  "both_signs_zero_count": 406,
+  "all_zeros_in_height_range_simple_and_critical": true,
+  "enumeration_method": "Argument principle on [-1/2,3/2] x [0,T]; bottom edge is strictly positive real analytically; convex nonzero image rectangle for every other dyadic segment; sum of certified endpoint argument increments. Equality with disjoint Hardy-Z sign changes proves completeness and simplicity.",
+  "no_real_nontrivial_zeros_reason": "For real s>0, beta(s)=sum_{n>=0}[(4n+1)^(-s)-(4n+3)^(-s)]>0.",
+  "winding": {
+    "lower_rational": "269833283144337922199472833236909930139/1329227995784915872903807060280344576",
+    "upper_rational": "269833283144337922199472833236909967703/1329227995784915872903807060280344576",
+    "arb": "[203.0000000000000000000000000000000 +/- 1.42e-32]"
+  },
+  "grid_denominator": 8,
+  "root_bracket_width_max": "1/1208925819614629174706176",
+  "finite_sum_B11_abs": {
+    "lower_rational": "101357074278536979177307143324998322595/680564733841876926926749214863536422912",
+    "upper_rational": "101357074278536979177307158844852537763/680564733841876926926749214863536422912",
+    "arb": "[0.1489308352878690016406156 +/- 3.86e-26]"
+  },
+  "finite_sum_B1H": {
+    "lower_rational": "55649719115362082621094943549658030427/340282366920938463463374607431768211456",
+    "upper_rational": "55649719115362082621096025560162296155/340282366920938463463374607431768211456",
+    "arb": "[0.16353982611238798793966 +/- 6.14e-24]"
+  },
+  "finite_sum_BHH": {
+    "lower_rational": "271533963490467230508655256344416708917/680564733841876926926749214863536422912",
+    "upper_rational": "271533963490467230508663866380009302325/680564733841876926926749214863536422912",
+    "arb": "[0.39898330017428686811316 +/- 7.42e-24]"
+  },
+  "infinite_tail_included": false,
+  "files_sha256": {
+    "contour_certificate.json": "9fe9c2746de247c425e1f1d25f241f551d8a03e5cd6337d983ce65fd84dab052",
+    "zero_intervals.json": "5c8e9cd92241519a7be8c928929a6267a4b3608bd9e6e461a0a7d97bb61d8d2f"
+  },
+  "script_sha256": "e61e5b180d47a21224f31ef622f65287721dbd7e41e049c1dab1d12492d551e1",
+  "evaluation_counts": {
+    "points": 3744,
+    "boxes": 7483,
+    "hardy": 18032
+  },
+  "elapsed_seconds": 9.027084061000096
+}

@@ -1,0 +1,28 @@
+{"phase": "loading Gram checkpoint", "monotonic": 12181.298603123, "VmHWM": "50016 kB", "VmRSS": "50016 kB", "N": 24576}
+{"phase": "Gram available", "monotonic": 12183.320950649, "VmHWM": "4768708 kB", "VmRSS": "4768708 kB", "N": 24576, "checkpoint_mode": "loaded"}
+{"phase": "cross vector complete", "monotonic": 12194.52815703, "VmHWM": "4770192 kB", "VmRSS": "4769664 kB", "seconds": 11.206304163000823}
+{"phase": "original upper hash saved", "monotonic": 12195.992689763, "VmHWM": "4770192 kB", "VmRSS": "4769668 kB", "sha256": "0ed50f24bcb46a4916691b89401dd206fea112dc3893a8e5a8602b3235673149"}
+{"phase": "starting factorization", "monotonic": 12196.001337468, "VmHWM": "4770192 kB", "VmRSS": "4769780 kB", "blas_threads": 4, "method": "blocked", "block": 512}
+{"phase": "blocked Cholesky progress", "monotonic": 12198.697611148, "VmHWM": "4778396 kB", "VmRSS": "4778396 kB", "done": 512, "N": 24576}
+{"phase": "blocked Cholesky progress", "monotonic": 12208.379466316, "VmHWM": "4778404 kB", "VmRSS": "4778404 kB", "done": 2560, "N": 24576}
+{"phase": "blocked Cholesky progress", "monotonic": 12216.487388023, "VmHWM": "4778404 kB", "VmRSS": "4778404 kB", "done": 4608, "N": 24576}
+{"phase": "blocked Cholesky progress", "monotonic": 12222.514068104, "VmHWM": "4778404 kB", "VmRSS": "4778404 kB", "done": 6656, "N": 24576}
+{"phase": "blocked Cholesky progress", "monotonic": 12227.8961395, "VmHWM": "4778404 kB", "VmRSS": "4778404 kB", "done": 8704, "N": 24576}
+{"phase": "blocked Cholesky progress", "monotonic": 12231.75434456, "VmHWM": "4778404 kB", "VmRSS": "4778404 kB", "done": 10752, "N": 24576}
+{"phase": "blocked Cholesky progress", "monotonic": 12234.838326897, "VmHWM": "4778404 kB", "VmRSS": "4778404 kB", "done": 12800, "N": 24576}
+{"phase": "blocked Cholesky progress", "monotonic": 12236.909632745, "VmHWM": "4778404 kB", "VmRSS": "4778404 kB", "done": 14848, "N": 24576}
+{"phase": "blocked Cholesky progress", "monotonic": 12238.224864664, "VmHWM": "4778404 kB", "VmRSS": "4778404 kB", "done": 16896, "N": 24576}
+{"phase": "blocked Cholesky progress", "monotonic": 12239.127790215, "VmHWM": "4778404 kB", "VmRSS": "4778404 kB", "done": 18944, "N": 24576}
+{"phase": "blocked Cholesky progress", "monotonic": 12239.513256392, "VmHWM": "4778404 kB", "VmRSS": "4778404 kB", "done": 20992, "N": 24576}
+{"phase": "blocked Cholesky progress", "monotonic": 12239.666582027, "VmHWM": "4778404 kB", "VmRSS": "4778404 kB", "done": 23040, "N": 24576}
+{"phase": "blocked Cholesky progress", "monotonic": 12239.684643985, "VmHWM": "4778404 kB", "VmRSS": "4778404 kB", "done": 24576, "N": 24576}
+{"phase": "factorization complete; starting blocked solve", "monotonic": 12239.684919961, "VmHWM": "4778404 kB", "VmRSS": "4778404 kB"}
+{"phase": "initial solve complete", "monotonic": 12239.843677348, "VmHWM": "4778844 kB", "VmRSS": "4778844 kB", "seconds": 43.85046672899989}
+{"phase": "original upper preserved bitwise", "monotonic": 12241.246042487, "VmHWM": "4778844 kB", "VmRSS": "4778844 kB", "sha256": "0ed50f24bcb46a4916691b89401dd206fea112dc3893a8e5a8602b3235673149"}
+{"phase": "starting original upper matvec", "monotonic": 12241.247115326, "VmHWM": "4779596 kB", "VmRSS": "4779596 kB", "iteration": 0}
+{"phase": "residual complete", "monotonic": 12242.788303769, "VmHWM": "4781140 kB", "VmRSS": "4781140 kB", "iteration": 0, "max_abs_residual": 1.0332446703786857e-15}
+{"phase": "starting original upper matvec", "monotonic": 12242.999369985, "VmHWM": "4781916 kB", "VmRSS": "4781916 kB", "iteration": 1}
+{"phase": "residual complete", "monotonic": 12244.617339659, "VmHWM": "4782688 kB", "VmRSS": "4782688 kB", "iteration": 1, "max_abs_residual": 2.8731357570865868e-18}
+{"phase": "starting original upper matvec", "monotonic": 12244.777540119, "VmHWM": "4782696 kB", "VmRSS": "4782696 kB", "iteration": 2}
+{"phase": "residual complete", "monotonic": 12246.289348398, "VmHWM": "4783468 kB", "VmRSS": "4783468 kB", "iteration": 2, "max_abs_residual": 2.744386749103933e-18}
+{"phase": "result saved", "monotonic": 12246.291138762, "VmHWM": "4783508 kB", "VmRSS": "4783508 kB", "delta": 0.01515974495557972, "epsilon": 0.04325893368988178, "eta": 0.017321845437898546}

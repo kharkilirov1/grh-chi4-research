@@ -1,0 +1,56 @@
+{
+  "status": "PASSED",
+  "grh_proved": false,
+  "source_sha256": "dbdbf9478d04aea78d87275fc4d53b890ad747bb44c0ddbd758db843a8df1852",
+  "audit_sha256": "4a34a3ebb586a880c993dcb9a3ad90ea30dea5a72fb85da54c74b9e31f596c4d",
+  "forbidden_source_tokens": [],
+  "exported_theorem_count": 15,
+  "all_exported_theorems_audited": true,
+  "unchanged_baseline_files": [
+    {
+      "path": "lean/GRHChi4/RelativeGain.lean",
+      "sha256": "3afc4bab159141b27daa9938bacea1a0139e9cab255cf5005c5e2550eb3638f4",
+      "baseline_match": true
+    },
+    {
+      "path": "lean/GRHChi4/ProjectionGain.lean",
+      "sha256": "7b25991c4b1d6626af3a384394b5d7a7591e12c7aa682c7be4d1d68778ccb62a",
+      "baseline_match": true
+    },
+    {
+      "path": "lean/GRHChi4/NestedProjection.lean",
+      "sha256": "0a0ecf87cba478f8d9076f3723a78080da1a00e0371f11b865706b1b3630e2a4",
+      "baseline_match": true
+    },
+    {
+      "path": "lean/Audit.lean",
+      "sha256": "7768e003da7d7104be88e5621f43c0b4fa13d05c1a4a86fb5f19541a0100ee66",
+      "baseline_match": true
+    },
+    {
+      "path": "lean/lakefile.toml",
+      "sha256": "9d1485a48c432020bfc1be1df58c4ea5e39a870fbcc31844535833f1adb74a9d",
+      "baseline_match": true
+    },
+    {
+      "path": "lean/lake-manifest.json",
+      "sha256": "e9b47cf13749d94646d6c55fd59563d1b329f93cd0a9934654e7b675f7e98e90",
+      "baseline_match": true
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+      "baseline_match": true
+    },
+    {
+      "path": "inventory/SOURCE_MANIFEST.json",
+      "sha256": "114f8bc2ce608e61e8ace52d9292b13c83346e9884baf98b10413cd0a6171f6f",
+      "baseline_match": true
+    },
+    {
+      "path": "tickets/index.json",
+      "sha256": "a850ea10f5cb927004f04f0289c3fd382a3d0ea9e037245708c3dc366ef65db9",
+      "baseline_match": true
+    }
+  ]
+}

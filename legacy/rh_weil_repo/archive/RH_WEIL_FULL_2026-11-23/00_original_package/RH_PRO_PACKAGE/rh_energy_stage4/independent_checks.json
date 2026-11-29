@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "kind": "independent numerical diagnostics; interval proofs are separate",
+  "special_function_arguments": [
+    0,
+    1,
+    100,
+    1000
+  ],
+  "quadrature": [
+    {
+      "c": 10,
+      "direct_quadrature_norm_squared": "1.196867156666576421005925408620683344459067900612326748678464200718639151467843262682275585389536976",
+      "enclosed_by_symbolic_interval": true
+    },
+    {
+      "c": 14,
+      "direct_quadrature_norm_squared": "1.405767230707991966809293175491811608414915829184637925497517343069358719673444437099226487288632524",
+      "enclosed_by_symbolic_interval": true
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+@@NEW
+"""cert6 (= cert5 + parallel components, flint threads, blocked inertia via Schur complements, --lower-only).
+cert5: Schur-complement certificate for Q_c with singular 'echo' tail vectors in the prefix.
+@@KEEP 1 31
+@@NEW
+    pair = x if isinstance(x, tuple) else x._mpi_
+    lo, hi = ex(pair[0]), ex(pair[1])
+@@KEEP 32 59
+@@NEW
+def components(kind, cF, Z, theta_L='2.9', step=0, terms=48, shift=160, tail_terms=70, procs=1):
+@@KEEP 60 79
+@@NEW
+    # per-n components: same code as cert5, split over processes (identical intervals; returned as exact _mpi_ endpoints)
+    nt = max(1, procs)*4; cuts = [round(i*(Z + 1)/nt) for i in range(nt + 1)]
+    tasks = [(kind, str(cF), iv.dps, cuts[i], cuts[i + 1], terms, shift, tail_terms) for i in range(nt) if cuts[i] < cuts[i + 1]]
+    if procs > 1:
+        import multiprocessing as mpc
+        with mpc.get_context('spawn').Pool(procs) as pool: parts = pool.map(_rows, tasks)
+    else:
+        parts = [_rows(t) for t in tasks]
+    h = [p[0] for part in parts for p in part]; aa = [p[1] for part in parts for p in part]; dg = [p[2] for part in parts for p in part]
+    assert len(h) == Z + 1
+    return dict(L=L, pr=pr, h=h, aa=aa, dg=dg, B=B, Bex=Bex, q=q)
+
+def _rows(task):
+    kind, cs, dps, n0, n1, terms, shift, tail_terms = task
+    iv.dps = dps
+    cF = F(cs); alpha = iv.mpf(3)/4
+    L = iv.ln(iv.mpf(cF.numerator)/cF.denominator); omega = 2*iv.pi/L
+    pw, q = coefficients(kind, cF); pr = [(n, iv.ln(n), W) for n, W in pw]
+@@KEEP 79 83
+@@NEW
+    out = []
+    for n in range(n0, n1):
+@@KEEP 85 96
+@@NEW
+        out.append((hn._mpi_, an._mpi_, dn._mpi_))
+    return out
+@@KEEP 98 114
+@@NEW
+    t0 = time.time(); ctx.prec = int(a.dps*3.33) + 20; iv.dps = a.dps; ctx.threads = a.threads
+@@KEEP 115 117
+@@NEW
+    comp = components(kind, cF, Z + 1, a.theta, a.step, procs=a.procs)
+@@KEEP 118 330
+@@NEW
+    res = dict(kind=kind, sector=a.sector, c=a.c, M=M, K=K, Z=Z, J=J, tails=a.tails, r=r, dps=a.dps, step=a.step, theta_L=a.theta,
+               B_upper=str(comp['Bex']), beta=beta.str(8), betaZ=betaZ.str(8), eta=eta.str(5), engine='cert6', leaf=a.leaf, threads=a.threads)
+    E = None
+    if not a.lower_only:
+        E = trial_and_model(AV, GV, Kt, nh, r, dimV, res)
+        print(f'[{time.time()-t0:.0f}s] trial vector / lower model done', flush=True)
+    def ldl(Mat):
+        n = Mat.nrows(); Dd = []; Lm = [[None]*n for _ in range(n)]; neg = 0
+        for k in range(n):
+            dk = Mat[k, k] - sum((Lm[k][j]*Lm[k][j]*Dd[j] for j in range(k)), arb(0))
+            if dk > 0: pass
+            elif dk < 0: neg += 1
+            else: raise ArithmeticError(f'undecided pivot {k}: {dk.str(5)}')
+            Dd.append(dk)
+            for i in range(k + 1, n):
+                Lm[i][k] = (Mat[i, k] - sum((Lm[i][j]*Lm[k][j]*Dd[j] for j in range(k)), arb(0)))/dk
+        return neg
+    def inertia(Mat):
+        # block elimination: In(M) = In(A11) + In(A22 - A12^T A11^{-1} A12)  (Haynsworth), A11 certified nonsingular by its LDL
+        neg = 0; b = a.leaf
+        while Mat.nrows() > b:
+            E_ = Mat.tolist()
+            A11 = arb_mat([row[:b] for row in E_[:b]]); A12 = arb_mat([row[b:] for row in E_[:b]]); A22 = arb_mat([row[b:] for row in E_[b:]])
+            del E_
+            neg += ldl(A11)
+            try: X = A11.solve(A12)
+            except ZeroDivisionError: raise ArithmeticError(f'undecided block solve at size {Mat.nrows()}')
+            Mat = A22 - A12.transpose()*X
+        return neg + ldl(Mat)
+    def count(sv):
+        s = arb(F(sv).numerator)/F(sv).denominator
+        assert s < beta
+        kap = beta/(beta - s) if s > 0 else arb(1)
+        return inertia(AV - s*GV - kap*Kt)
+    if a.upper_only: a.s0 = a.t1 = None
+    for label, sv in (('s0', a.s0), ('t1', a.t1)):
+        if sv is None: continue
+        try:
+            res['negative_pivots_at_' + label] = count(sv); res[label] = sv
+        except ArithmeticError as e:
+            res['negative_pivots_at_' + label] = 'undecided: ' + str(e); res[label] = sv
+        print(f'[{time.time()-t0:.0f}s] inertia at {label}={sv}: {res["negative_pivots_at_" + label]}', flush=True)
+    if a.lower_only and a.s0 is not None and isinstance(res.get('negative_pivots_at_s0'), int) and res['negative_pivots_at_s0'] > 0:
+        for fac in ('19/20', '9/10', '4/5', '13/20', '1/2', '3/10', '1/10'):     # largest certified lower bound below s0 (for retries)
+            sv = str(F(a.s0)*F(fac))
+            try:
+                if count(sv) == 0: res['lower_model_lowest'] = [mp.nstr(mp.mpf(F(sv).numerator)/F(sv).denominator, 6)]; res['certified_lower_fallback'] = sv; break
+            except ArithmeticError: pass
+    if a.t1 is not None and isinstance(res.get('negative_pivots_at_t1'), int):
+        t = arb(F(a.t1).numerator)/F(a.t1).denominator
+        res['exactly_one_below_t1'] = bool(res['negative_pivots_at_t1'] <= 1 and E is not None and E < t)
+    res['status'] = 'PASS' if (res.get('negative_pivots_at_s0') == 0 if a.s0 is not None else True) and (res.get('exactly_one_below_t1', True)) else 'FAIL'
+    res['seconds'] = round(time.time() - t0, 1)
+    out = a.out or os.path.join(HERE, f"cert6_{kind}_{a.sector}_c{a.c.replace('/', '_')}_M{M}_K{K}_Z{Z}_{a.tails}.json")
+    json.dump(res, open(out, 'w'), indent=2); print(json.dumps(res, indent=2), flush=True)
+
+def trial_and_model(AV, GV, Kt, nh, r, dimV, res):
+@@KEEP 330 350
+@@NEW
+    res.update(lower_model_lowest=[sev[0].str(12, radius=False), sev[1].str(8, radius=False)],
+@@KEEP 353 355
+@@NEW
+    return E
+@@KEEP 384 392
+@@NEW
+    p.add_argument('--threads', type=int, default=1); p.add_argument('--procs', type=int, default=1); p.add_argument('--leaf', type=int, default=256)
+    p.add_argument('--lower-only', dest='lower_only', action='store_true')
+@@KEEP 392 394

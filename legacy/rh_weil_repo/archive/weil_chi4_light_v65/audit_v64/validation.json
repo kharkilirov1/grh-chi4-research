@@ -1,0 +1,27 @@
+[
+  {
+    "test": "raw_even",
+    "passed": true,
+    "pivots": 133,
+    "relation": "interval intersection"
+  },
+  {
+    "test": "raw_odd",
+    "passed": true,
+    "pivots": 133,
+    "relation": "interval intersection"
+  },
+  {
+    "test": "raw_even_rounded",
+    "passed": true,
+    "pivots": 133,
+    "relation": "dense interval intersects rigorous lower/upper bracket"
+  },
+  {
+    "test": "same_tail_comparison",
+    "passed": true,
+    "positive_pivots": 128,
+    "failed_row": 128,
+    "relation": "all dense intervals enclosed; failing pivot strictly negative in all three"
+  }
+]

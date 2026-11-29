@@ -1,0 +1,26 @@
+{
+  "status": "PASSED",
+  "work_status": "вычислено",
+  "numeric_status": "diagnostic",
+  "grh_proved": false,
+  "tests_run": 11,
+  "failures": 0,
+  "errors": 0,
+  "elapsed_seconds": 0.29241770900080155,
+  "input_sha256": "9176ac03575d3876a92a92dd14d4c42456cc118327b3c5dfe2a1feff72653cdd",
+  "source_sha256": {
+    "blaschke_twin_filter.py": "e224b8cbf6fde403debc0ad2423adfd81687b3f7b2490f905b2bdc565f8e8763",
+    "controls.py": "5223c4dc2733e24a4dd293d3351ee0c02109e257917403c3e7858323ceb85260",
+    "verify_filter.py": "23e63f42f43b7ec74bee61837b1e13deee6a34013e18d9d3826d4bec509ab78a"
+  },
+  "independent_formula_checks": {
+    "gram_crosscheck_max_error": "9.05567907883e-72",
+    "h_crosscheck_max_error": "1.81113581577e-71",
+    "projection_vs_input_max_error": "8.7622009372e-17"
+  },
+  "limitations": [
+    "No certified high-k solve error bound",
+    "No analytic Qwen candidate received",
+    "Finite controls do not prove C, an asymptotic assertion, or GRH"
+  ]
+}

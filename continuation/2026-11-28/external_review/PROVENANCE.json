@@ -1,0 +1,23 @@
+{
+  "additional_note": {
+    "path": "ADDITIONAL_NOTE_ORIGINAL.txt",
+    "sha256": "d8edc6049335aa2349bcf980632fd54948c7adaf6958a2bd3d4bbbea32217c39"
+  },
+  "initial_context": {
+    "path": "INITIAL_CONTEXT_ORIGINAL.txt",
+    "sha256": "ab6508ee8340e1dfdbfe8509a7747295c3e0629f7d08c3b0ab3cf549c7f215b5"
+  },
+  "source_scripts": {
+    "origin": "C:\\Users\\Kharki\\.gemini\\antigravity\\brain\\a3af6fcf-05cd-423c-9308-ca980eb6b0df\\scratch",
+    "normalization": "UTF-8 text copy; newlines normalized; original files unchanged",
+    "files": [
+      "source_scripts/verify_all_laws.py",
+      "source_scripts/burnol_zeros.py",
+      "source_scripts/verify_fast.py",
+      "source_scripts/gamma_ld.c",
+      "source_scripts/burnol_exact.py",
+      "source_scripts/check_gamma.py",
+      "source_scripts/gamma_quad.c"
+    ]
+  }
+}

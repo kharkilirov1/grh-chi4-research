@@ -1,0 +1,324 @@
+{
+  "arithmetic": "exact SymPy rational and integer",
+  "scope": "finite prefix of one actual projected chi4 generator",
+  "cases": [
+    {
+      "N": 3,
+      "D_N": "3",
+      "det_Lambda": "3",
+      "max_absolute_entry": 3,
+      "norm2_upper_from_frobenius": "sqrt(11)",
+      "general_norm2_upper": 21,
+      "weighted_frobenius_squared": "11",
+      "inverse_frobenius_diagnostic": 1.4529663145135578,
+      "log_determinant": 1.0986122886681098,
+      "log_determinant_per_cell": 0.3662040962227033,
+      "scalar_clearing_log_determinant": 3.295836866004329,
+      "whole_refined_grid_minimal_determinant": "3",
+      "whole_refined_grid_log_determinant": 1.0986122886681098,
+      "whole_refined_grid_corrector_norm": 3,
+      "all_assertions_passed": true,
+      "cell_vector": [
+        "1/3",
+        "1",
+        "1"
+      ],
+      "Lambda": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "cleaned_vector": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "N": 6,
+      "D_N": "9",
+      "det_Lambda": "9",
+      "max_absolute_entry": 3,
+      "norm2_upper_from_frobenius": "sqrt(23)",
+      "general_norm2_upper": 78,
+      "weighted_frobenius_squared": "221/10",
+      "inverse_frobenius_diagnostic": 2.0578065752724592,
+      "log_determinant": 2.1972245773362196,
+      "log_determinant_per_cell": 0.3662040962227033,
+      "scalar_clearing_log_determinant": 13.183347464017316,
+      "whole_refined_grid_minimal_determinant": "27",
+      "whole_refined_grid_log_determinant": 3.295836866004329,
+      "whole_refined_grid_corrector_norm": 9,
+      "all_assertions_passed": true,
+      "cell_vector": [
+        "1/3",
+        "1",
+        "1",
+        "5/9",
+        "0",
+        "0"
+      ],
+      "Lambda": [
+        [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "cleaned_vector": [
+        1,
+        1,
+        1,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "N": 9,
+      "D_N": "45",
+      "det_Lambda": "45",
+      "max_absolute_entry": 5,
+      "norm2_upper_from_frobenius": "3*sqrt(6)",
+      "general_norm2_upper": 171,
+      "weighted_frobenius_squared": "3447/70",
+      "inverse_frobenius_diagnostic": 2.5084548389421615,
+      "log_determinant": 3.8066624897703196,
+      "log_determinant_per_cell": 0.42296249886336884,
+      "scalar_clearing_log_determinant": 34.259962407932875,
+      "whole_refined_grid_minimal_determinant": "405",
+      "whole_refined_grid_log_determinant": 6.00388706710654,
+      "whole_refined_grid_corrector_norm": 15,
+      "all_assertions_passed": true,
+      "cell_vector": [
+        "1/3",
+        "1",
+        "1",
+        "5/9",
+        "0",
+        "0",
+        "7/15",
+        "1",
+        "1"
+      ],
+      "Lambda": [
+        [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "cleaned_vector": [
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "N": 18,
+      "D_N": "10395",
+      "det_Lambda": "10395",
+      "max_absolute_entry": 11,
+      "norm2_upper_from_frobenius": "11*sqrt(2)",
+      "general_norm2_upper": 666,
+      "weighted_frobenius_squared": "159536609/680680",
+      "inverse_frobenius_diagnostic": 3.5283186767446617,
+      "log_determinant": 9.249080200292113,
+      "log_determinant_per_cell": 0.5138377889051173,
+      "scalar_clearing_log_determinant": 166.48344360525803,
+      "whole_refined_grid_minimal_determinant": "7577955",
+      "whole_refined_grid_log_determinant": 15.840753932300771,
+      "whole_refined_grid_corrector_norm": 33,
+      "all_assertions_passed": true
+    },
+    {
+      "N": 36,
+      "D_N": "1003917915",
+      "det_Lambda": "1003917915",
+      "max_absolute_entry": 23,
+      "norm2_upper_from_frobenius": "sqrt(1646)",
+      "general_norm2_upper": 2628,
+      "weighted_frobenius_squared": "534725137739371/334267483550",
+      "inverse_frobenius_diagnostic": 5.2443446059479015,
+      "log_determinant": 20.727176096905456,
+      "log_determinant_per_cell": 0.5757548915807071,
+      "scalar_clearing_log_determinant": 746.1783394885964,
+      "whole_refined_grid_minimal_determinant": "168059789309637225",
+      "whole_refined_grid_log_determinant": 39.66309619974841,
+      "whole_refined_grid_corrector_norm": 69,
+      "all_assertions_passed": true
+    },
+    {
+      "N": 60,
+      "D_N": "500899824099675",
+      "det_Lambda": "500899824099675",
+      "max_absolute_entry": 37,
+      "norm2_upper_from_frobenius": "3*sqrt(559)",
+      "general_norm2_upper": 7260,
+      "weighted_frobenius_squared": "7481686841772170311458423/1547048557595343502700",
+      "inverse_frobenius_diagnostic": 7.049936519629472,
+      "log_determinant": 33.84742724512351,
+      "log_determinant_per_cell": 0.5641237874187252,
+      "scalar_clearing_log_determinant": 2030.8456347074107,
+      "whole_refined_grid_minimal_determinant": "1115181695636107541159574297065625",
+      "whole_refined_grid_log_determinant": 76.0943254161672,
+      "whole_refined_grid_corrector_norm": 117,
+      "all_assertions_passed": true
+    }
+  ]
+}

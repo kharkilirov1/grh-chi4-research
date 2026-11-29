@@ -1,0 +1,63 @@
+{
+  "assertion_status": "вычислено",
+  "grh_proved": false,
+  "scope": "Finite computation, verification, and preparation for supplied Qwen candidates.",
+  "task_1": {
+    "status": "completed",
+    "blocks": 91,
+    "passed": 91,
+    "equalities": 13,
+    "strict_multistep": 78,
+    "input_sha256": "9176ac03575d3876a92a92dd14d4c42456cc118327b3c5dfe2a1feff72653cdd"
+  },
+  "task_2": {
+    "status": "completed",
+    "script_sha256": "e224b8cbf6fde403debc0ad2423adfd81687b3f7b2490f905b2bdc565f8e8763",
+    "tail_control": "REJECT",
+    "normalization_api_control": "SURVIVES_FINITE_FILTER",
+    "qwen_candidates_tested": 0,
+    "windows_controls_passed": true
+  },
+  "task_3": {
+    "status": "completed",
+    "levels": [
+      10,
+      11,
+      12,
+      13
+    ],
+    "maximum_N": 24576,
+    "maximum_absolute_state_difference": 3.048724e-15,
+    "maximum_absolute_gamma_difference": 4.097126438728884e-14,
+    "gamma13_computed": false
+  },
+  "task_4": {
+    "status": "completed",
+    "verdict_counts": {
+      "верен": 50,
+      "пробел": 13,
+      "ошибка": 15
+    },
+    "source_sha256": "65b7bef2fca28966b2aaaac6334b04d7e681541f12cfa907c92b5380b1712ca2"
+  },
+  "task_5": {
+    "status": "awaiting_concrete_candidate",
+    "reason": "No analytic candidate with fixed constants, finite predicate and proof has been supplied. Controls are not Qwen candidates.",
+    "new_candidate_theorems": 0,
+    "existing_theorems_audited": 42,
+    "existing_linux_build": "PASSED",
+    "existing_windows_build": "PASSED",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "integrity": {
+    "local": "PASSED",
+    "pc": "PASSED",
+    "pc_protected_files": 2571,
+    "original_manifests_unchanged": true,
+    "registries_grh_proved": false
+  }
+}

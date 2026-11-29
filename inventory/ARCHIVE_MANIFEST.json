@@ -1,0 +1,71 @@
+{
+  "archives": [
+    {
+      "source": "GRH_push_2026-11-28.zip",
+      "bytes": 76401,
+      "sha256": "8fa21582f9ee3ede5d2f3ee2b2daea55f96a8f4d7af17cc4e5432b83b7d265a2",
+      "members": 24,
+      "git_members": 0,
+      "same_content_in_source_tree": 24,
+      "archived_unique_members": []
+    },
+    {
+      "source": "GRH_broad_mechanisms_2026-11-28.zip",
+      "bytes": 72992,
+      "sha256": "58ca4ba89f9f285ce49cb085d9d5eed58ffd6b386b1b250cee37a53a06c5ee8b",
+      "members": 19,
+      "git_members": 0,
+      "same_content_in_source_tree": 19,
+      "archived_unique_members": []
+    },
+    {
+      "source": "GRH_last_link_audit_2026-11-28.zip",
+      "bytes": 41976,
+      "sha256": "58d3385dc479bee7e7b1a12dc6fcdba27dc2de921b25db13e1159347276c83c6",
+      "members": 7,
+      "git_members": 0,
+      "same_content_in_source_tree": 7,
+      "archived_unique_members": []
+    },
+    {
+      "source": "grh_chi4_candidate_2026_11_28.zip",
+      "bytes": 117305,
+      "sha256": "80729d2d26a9a345c00f2c6094eb2ba99668dd5f51a0b3750887e137c41f399c",
+      "members": 43,
+      "git_members": 0,
+      "same_content_in_source_tree": 42,
+      "archived_unique_members": [
+        {
+          "source": "grh_chi4_candidate_2026_11_28.zip!/MANIFEST.json",
+          "destination": "archives/grh_chi4_candidate_2026_11_28/MANIFEST.json",
+          "bytes": 7510,
+          "sha256": "246124252e75b8b9291a50b93310dba65c19168f0d9820d31714cf30b53334f7"
+        }
+      ]
+    },
+    {
+      "source": "recheck_input/chat_files/775892baa89cad4c2bbc453aae3c42d4031ccbcdbb555cc1a1582563358786c6/rh_weil_repo_unified(2).zip",
+      "bytes": 19920347,
+      "sha256": "496ef73b63adb33e202fcdeb1b386e97ebb5ba8de81a3f0786de5924f22c602c",
+      "members": 2156,
+      "git_members": 1128,
+      "same_content_in_source_tree": 1028,
+      "archived_unique_members": []
+    }
+  ],
+  "git_history": {
+    "head": "048141a9f39cafb08591678a7eab4abc0a18b3c6",
+    "commit_count": 6,
+    "bundle": "archives/legacy_rh_weil_repo_history.bundle",
+    "bundle_verify_exit_code": 0,
+    "bundle_verify_output": "The bundle contains these 2 refs:\n048141a9f39cafb08591678a7eab4abc0a18b3c6 refs/heads/master\n048141a9f39cafb08591678a7eab4abc0a18b3c6 HEAD\nThe bundle records a complete history.\nThe bundle uses this hash algorithm: sha1\n/workspace/scratch/bb8c6d6944ab/GRH_Chi4_Research/archives/legacy_rh_weil_repo_history.bundle is okay\n",
+    "source_git_fsck_full_exit_code": 0,
+    "scan": {
+      "reachable_objects": 1104,
+      "blobs_scanned": 1010,
+      "blob_bytes": 22500529,
+      "strong_token_pattern_findings": [],
+      "limitations": "Heuristic literal-pattern scan, not a proof of absence of secrets."
+    }
+  }
+}

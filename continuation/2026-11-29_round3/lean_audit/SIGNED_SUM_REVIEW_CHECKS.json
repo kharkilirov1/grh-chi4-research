@@ -1,0 +1,66 @@
+{
+  "status": "PASSED",
+  "grh_proved": false,
+  "method": "Exact rational checks of saved certificate components; no zero or prime sum recomputation",
+  "source_sha256_matches": true,
+  "interval_checks": {
+    "L12_at_1": {
+      "finite_rational_endpoints": true,
+      "ordered": true,
+      "decimal_endpoints_outward": true
+    },
+    "beta_logder_at_1": {
+      "finite_rational_endpoints": true,
+      "ordered": true,
+      "decimal_endpoints_outward": true
+    },
+    "L3_logder_at_2": {
+      "finite_rational_endpoints": true,
+      "ordered": true,
+      "decimal_endpoints_outward": true
+    },
+    "prime_main_term": {
+      "finite_rational_endpoints": true,
+      "ordered": true,
+      "decimal_endpoints_outward": true
+    },
+    "prime_correction_partial": {
+      "finite_rational_endpoints": true,
+      "ordered": true,
+      "decimal_endpoints_outward": true
+    },
+    "prime_tail_abs_bound": {
+      "finite_rational_endpoints": true,
+      "ordered": true,
+      "decimal_endpoints_outward": true
+    },
+    "archimedean_term": {
+      "finite_rational_endpoints": true,
+      "ordered": true,
+      "decimal_endpoints_outward": true
+    },
+    "integral_with_exact_main_tail": {
+      "finite_rational_endpoints": true,
+      "ordered": true,
+      "decimal_endpoints_outward": true
+    },
+    "integral_tail_abs_bound": {
+      "finite_rational_endpoints": true,
+      "ordered": true,
+      "decimal_endpoints_outward": true
+    },
+    "S_an": {
+      "finite_rational_endpoints": true,
+      "ordered": true,
+      "decimal_endpoints_outward": true
+    }
+  },
+  "final_lower_encloses_component_lower_minus_error": true,
+  "final_upper_encloses_component_upper_plus_error": true,
+  "proof_and_source_sha256": {
+    "SIGNED_SUM_PROOF.md": "cce571a2c66eebd5f39d07b5bcf74af48bf69d41258f15f64f47b4f9b2b46dfe",
+    "certify_signed_sum.py": "2917a9d9b9fa5649cb7997b59d1eef556ca55a913bf7487f35e67b5bce8727ed",
+    "certify_constants.py": "59c28e571ed004d046f25bc8017a59ff231c1c0a2a04da6c7e07e2598ffbfd58",
+    "SIGNED_SUM_CERTIFICATE.json": "6daeedd396ca660b781026ad5a721ef0f1c4d2f5c13a15d238f3e0642baefa3a"
+  }
+}

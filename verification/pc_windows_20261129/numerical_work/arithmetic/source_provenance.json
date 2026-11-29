@@ -1,0 +1,66 @@
+[
+  {
+    "store": "push_read_1",
+    "url": "https://github.com/lsernau/grh-lean/blob/72fead1/grh-compact/src/New/Filling/FillingTheorem.lean",
+    "title": "FillingTheorem.lean",
+    "modified_date": "2026-11-25T20:38:07Z",
+    "source_ref": "72fead1",
+    "full_sha": "not independently confirmed"
+  },
+  {
+    "store": "push_source2_1",
+    "url": "https://github.com/lsernau/grh-lean/blob/72fead1/grh-compact/src/New/Rows/RowVolume.lean",
+    "title": "RowVolume.lean",
+    "modified_date": "2026-11-25T20:38:07Z",
+    "source_ref": "72fead1",
+    "full_sha": "not independently confirmed"
+  },
+  {
+    "store": "push_source2_2",
+    "url": "https://github.com/lsernau/grh-lean/blob/72fead1/grh-compact/src/New/Rows/Separation.lean",
+    "title": "Separation.lean",
+    "modified_date": "2026-11-25T20:38:07Z",
+    "source_ref": "72fead1",
+    "full_sha": "not independently confirmed"
+  },
+  {
+    "store": "push_gh_2",
+    "url": "https://github.com/lsernau/grh-lean/blob/72fead1/grh-compact/src/New/Rows/ComparisonForms.lean",
+    "title": "ComparisonForms.lean",
+    "modified_date": "2026-11-25T20:38:07Z",
+    "source_ref": "72fead1",
+    "full_sha": "not independently confirmed"
+  },
+  {
+    "store": "push_gh_3",
+    "url": "https://github.com/lsernau/grh-lean/blob/72fead1/grh-compact/src/New/Selmer/FitTwists.lean",
+    "title": "FitTwists.lean",
+    "modified_date": "2026-11-25T20:38:07Z",
+    "source_ref": "72fead1",
+    "full_sha": "not independently confirmed"
+  },
+  {
+    "store": "push_read_3",
+    "url": "https://github.com/lsernau/grh-lean/blob/72fead1/grh/src/New/Determinant/AuxiliaryForms/SpanningForms.lean",
+    "title": "SpanningForms.lean",
+    "modified_date": "2026-11-25T20:38:07Z",
+    "source_ref": "72fead1",
+    "full_sha": "not independently confirmed"
+  },
+  {
+    "store": "push_source3_0",
+    "url": "https://github.com/lsernau/grh-lean/blob/72fead1/grh-compact/src/New/Trace/GoodFormTransfer.lean",
+    "title": "GoodFormTransfer.lean",
+    "modified_date": "2026-11-25T20:38:07Z",
+    "source_ref": "72fead1",
+    "full_sha": "not independently confirmed"
+  },
+  {
+    "store": "push_source3_1",
+    "url": "https://github.com/lsernau/grh-lean/blob/72fead1/grh-compact/src/New/Filling/RowDimension.lean",
+    "title": "RowDimension.lean",
+    "modified_date": "2026-11-25T20:38:07Z",
+    "source_ref": "72fead1",
+    "full_sha": "not independently confirmed"
+  }
+]

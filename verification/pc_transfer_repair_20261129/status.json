@@ -1,0 +1,8 @@
+{
+  "status": "BYTE_TRANSFER_VERIFIED",
+  "bytes": 73775,
+  "sha256": "a850ea10f5cb927004f04f0289c3fd382a3d0ea9e037245708c3dc366ef65db9",
+  "prior_corrupted_sha256": "23fb3102032273c5b62b41732f72a12c99b13c999934a2b5f59ab5c1d5a778b0",
+  "cause": "Earlier text transfer accidentally included an exec output truncation notice; corrected with base64 transport and exact SHA-256.",
+  "updated_utc": "2026-11-28T17:05:02.669691+00:00"
+}

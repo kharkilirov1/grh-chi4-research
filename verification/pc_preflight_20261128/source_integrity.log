@@ -1,0 +1,7 @@
+{
+  "scope": "Imported historical source snapshot; no mathematical or Lean proof status implied",
+  "files_expected": 1134,
+  "bytes_read": 32964958,
+  "passed": true,
+  "failures": []
+}

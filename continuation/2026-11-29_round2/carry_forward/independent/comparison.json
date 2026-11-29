@@ -1,0 +1,280 @@
+{
+  "computed_at_utc": "2026-11-28T18:35:40.736541+00:00",
+  "status": "independent finite diagnostic verification; not an interval certificate",
+  "grh_proved": false,
+  "maximum_state_index": 13,
+  "maximum_transition_index": 12,
+  "gamma13_computed": false,
+  "input_files": [
+    {
+      "relative_path": "inputs/antigravity/research/2026-11-29/spectral_and_blaschke_sync/high_k13_results.json",
+      "sha256": "9176ac03575d3876a92a92dd14d4c42456cc118327b3c5dfe2a1feff72653cdd"
+    },
+    {
+      "relative_path": "inputs/scratch_version/high_k13_results.json",
+      "sha256": "6b48c67fbb2f132a3aabd19d96452ffdb4e467e06894ba132e190d78c753b62a"
+    }
+  ],
+  "both_inputs_have_identical_states": true,
+  "both_inputs_have_identical_steps": true,
+  "states": [
+    {
+      "k": 10,
+      "N": 3072,
+      "values": {
+        "delta": 0.01845397577165424,
+        "epsilon": 0.05280127573486633,
+        "eta": 0.021010868646614285
+      },
+      "extended_values": {
+        "delta": "0.018453975771654242848",
+        "epsilon": "0.052801275734866327674",
+        "eta": "0.021010868646614286185"
+      },
+      "absolute_differences_from_input": {
+        "delta": 5.07152e-16,
+        "epsilon": 9.32326e-16,
+        "eta": 8.79815e-16
+      },
+      "runtime_seconds": 4.155339515999003,
+      "runtime_definition": "single successful process total",
+      "matrix_GiB": 0.0703125,
+      "peak_parent_RSS_MiB": 132.66015625,
+      "maximum_recorded_parent_RSS_MiB_across_attempts": 132.66015625,
+      "last_max_abs_residual": 1.0028870095490916e-18,
+      "source_sha256": {
+        "fft_gram_solver.py": "0e48cf747c502aac631bc137cab2a0b2c59bf794c4d2ccbddd15f4911d258ede",
+        "independent_kernels.cpp": "f1e98154ed2cfa1a30d21b836794af5e4a227d7648b91020f0d0da953d42364f"
+      }
+    },
+    {
+      "k": 11,
+      "N": 6144,
+      "values": {
+        "delta": 0.01738547659772425,
+        "epsilon": 0.04896873851190242,
+        "eta": 0.019584214906498684
+      },
+      "extended_values": {
+        "delta": "0.017385476597724248862",
+        "epsilon": "0.04896873851190242349",
+        "eta": "0.019584214906498685106"
+      },
+      "absolute_differences_from_input": {
+        "delta": 1.464138e-15,
+        "epsilon": 2.55151e-15,
+        "eta": 1.734894e-15
+      },
+      "runtime_seconds": 15.557807102999504,
+      "runtime_definition": "single successful process total",
+      "matrix_GiB": 0.28125,
+      "peak_parent_RSS_MiB": 356.9296875,
+      "maximum_recorded_parent_RSS_MiB_across_attempts": 356.9296875,
+      "last_max_abs_residual": 1.3552527156068805e-18,
+      "source_sha256": {
+        "fft_gram_solver.py": "0e48cf747c502aac631bc137cab2a0b2c59bf794c4d2ccbddd15f4911d258ede",
+        "independent_kernels.cpp": "f1e98154ed2cfa1a30d21b836794af5e4a227d7648b91020f0d0da953d42364f"
+      }
+    },
+    {
+      "k": 12,
+      "N": 12288,
+      "values": {
+        "delta": 0.0163649403941075,
+        "epsilon": 0.04724740225704666,
+        "eta": 0.018986738982539435
+      },
+      "extended_values": {
+        "delta": "0.01636494039410750067",
+        "epsilon": "0.047247402257046661276",
+        "eta": "0.018986738982539433406"
+      },
+      "absolute_differences_from_input": {
+        "delta": 6.8433e-16,
+        "epsilon": 3.048724e-15,
+        "eta": 2.116594e-15
+      },
+      "runtime_seconds": 65.62080502999925,
+      "runtime_definition": "single successful process total",
+      "matrix_GiB": 1.125,
+      "peak_parent_RSS_MiB": 1241.3125,
+      "maximum_recorded_parent_RSS_MiB_across_attempts": 1241.3125,
+      "last_max_abs_residual": 1.9244588561617704e-18,
+      "source_sha256": {
+        "fft_gram_solver.py": "0e48cf747c502aac631bc137cab2a0b2c59bf794c4d2ccbddd15f4911d258ede",
+        "independent_kernels.cpp": "f1e98154ed2cfa1a30d21b836794af5e4a227d7648b91020f0d0da953d42364f"
+      }
+    },
+    {
+      "k": 13,
+      "N": 24576,
+      "values": {
+        "delta": 0.01515974495557972,
+        "epsilon": 0.04325893368988178,
+        "eta": 0.017321845437898546
+      },
+      "extended_values": {
+        "delta": "0.015159744955579721099",
+        "epsilon": "0.04325893368988178604",
+        "eta": "0.017321845437898547278"
+      },
+      "absolute_differences_from_input": {
+        "delta": 1.645901e-15,
+        "epsilon": 9.1204e-16,
+        "eta": 2.059722e-15
+      },
+      "runtime_seconds": 308.6176985560014,
+      "runtime_definition": "generation + cross + successful solve + refinement; excludes checkpoint I/O and failed attempts",
+      "matrix_GiB": 4.5,
+      "peak_parent_RSS_MiB": 4670.65234375,
+      "maximum_recorded_parent_RSS_MiB_across_attempts": 4837.078125,
+      "last_max_abs_residual": 2.744386749103933e-18,
+      "source_sha256": {
+        "fft_gram_solver.py": "0e48cf747c502aac631bc137cab2a0b2c59bf794c4d2ccbddd15f4911d258ede",
+        "independent_kernels.cpp": "f1e98154ed2cfa1a30d21b836794af5e4a227d7648b91020f0d0da953d42364f",
+        "blocked_native.py": "c0f2ec8acaced1d4827a35e5a9fbd522ff2e2ccf6cfb759b542a5bbb247e6f1c",
+        "checkpointed_solver.py": "58c84d99ee2cf7d13f6c578efd082b56b8140dff2d2c07213dce83957ffc28b6"
+      }
+    }
+  ],
+  "transitions": [
+    {
+      "k": 10,
+      "N": 3072,
+      "next_N": 6144,
+      "values": {
+        "alpha": 0.05790075738428327,
+        "zeta": 0.4970231142629746,
+        "gamma": 0.028778014753321392
+      },
+      "extended_values": {
+        "alpha": "0.057900757384283271561013120936494664588835354199328",
+        "zeta": "0.49702311426297456370466981252207521373899536256926",
+        "gamma": "0.028778014753321392700664214620551982766562778058162"
+      },
+      "absolute_differences_from_input": {
+        "alpha": 5.3376561013120937e-14,
+        "zeta": 5.963629533018748e-14,
+        "gamma": 2.307570066421462e-14
+      }
+    },
+    {
+      "k": 11,
+      "N": 6144,
+      "next_N": 12288,
+      "values": {
+        "alpha": 0.05870050198970881,
+        "zeta": 0.2032107539322764,
+        "gamma": 0.011928573265531818
+      },
+      "extended_values": {
+        "alpha": "0.058700501989708808224690894272404592137477694028434",
+        "zeta": "0.20321075393227639438584855649022252767665106814883",
+        "gamma": "0.011928573265531817513677086617071671941088571026821"
+      },
+      "absolute_differences_from_input": {
+        "alpha": 3.991177530910573e-14,
+        "zeta": 3.5779438584855647e-13,
+        "gamma": 1.2891513677086616e-14
+      }
+    },
+    {
+      "k": 12,
+      "N": 12288,
+      "next_N": 24576,
+      "values": {
+        "alpha": 0.07364496353202316,
+        "zeta": 0.576646002600513,
+        "gamma": 0.04246707383240171
+      },
+      "extended_values": {
+        "alpha": "0.073644963532023157827713255285933373286497356294394",
+        "zeta": "0.57664600260051300469978660046189736732634677628876",
+        "gamma": "0.042467073832401711264387288838939939436212187940560"
+      },
+      "absolute_differences_from_input": {
+        "alpha": 6.182782771325528e-14,
+        "zeta": 7.230469978660046e-14,
+        "gamma": 4.097126438728884e-14
+      }
+    }
+  ],
+  "maximum_absolute_state_difference": 3.048724e-15,
+  "maximum_absolute_gamma_difference": 4.097126438728884e-14,
+  "N24576_recovery": {
+    "failed_attempt_receipts": [
+      "attempt1_failure.json",
+      "attempt2_failure.json"
+    ],
+    "localized_failed_call": "scipy.linalg.lapack.dpotrf",
+    "underlying_failure_cause": "unresolved",
+    "successful_method": "native tiled Cholesky, block 512, no explicit inverse",
+    "strict_upper_sha256": "0ed50f24bcb46a4916691b89401dd206fea112dc3893a8e5a8602b3235673149"
+  },
+  "sum_of_three_new_gammas": 0.08317366185125492,
+  "source_sha256": {
+    "fft_gram_solver.py": "0e48cf747c502aac631bc137cab2a0b2c59bf794c4d2ccbddd15f4911d258ede",
+    "independent_kernels.cpp": "f1e98154ed2cfa1a30d21b836794af5e4a227d7648b91020f0d0da953d42364f",
+    "independent_kernels.so": "75b8df33e16dc19e597f6e707223a6fe2ab382aba4240f4acce2cb839731dee5",
+    "checkpointed_solver.py": "58c84d99ee2cf7d13f6c578efd082b56b8140dff2d2c07213dce83957ffc28b6",
+    "blocked_native.py": "c0f2ec8acaced1d4827a35e5a9fbd522ff2e2ccf6cfb759b542a5bbb247e6f1c",
+    "compare_results.py": "f8bf7bbfb9626efbc4a56877e575ca7008bab63fc9b27650d099fc36207af1d8",
+    "validate_controls.py": "7ab6f4c7c31a9a388d057c185596322a6034ea74f11dae4fcdddc62f0e0188d7"
+  },
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "mpmath": "1.3.0",
+    "threadpoolctl": "3.6.0",
+    "numpy_longdouble_itemsize": 16,
+    "numpy_longdouble_mantissa_bits": 63,
+    "lapack_small_levels": [
+      "dpotrf",
+      "dpotrs"
+    ],
+    "lapack_N24576": [
+      "dpotrf (diagonal blocks)"
+    ],
+    "native_blas_N24576": [
+      "cblas_dtrsm",
+      "cblas_dsyrk",
+      "cblas_dgemm"
+    ],
+    "blas_threads": 4,
+    "fft_processes": 4,
+    "explicit_openmp_threads": 4,
+    "blas_libraries": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 4,
+        "prefix": "libscipy_openblas",
+        "filepath": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 4,
+        "prefix": "libscipy_openblas",
+        "filepath": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 9,
+        "prefix": "libgomp",
+        "filepath": "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0",
+        "version": null
+      }
+    ]
+  }
+}

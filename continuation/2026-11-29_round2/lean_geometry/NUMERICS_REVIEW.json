@@ -1,0 +1,105 @@
+{
+  "status": "computed independent read-only review",
+  "grh_proved": false,
+  "dyadic_levels": 14,
+  "all_224_scalar_comparison_flags_reproduced": true,
+  "aggregate_counts_exactly_match_summary": true,
+  "binary64_mismatch_count": 64,
+  "max_coefficient_difference_from_scaled_base": "4.1632299867698974085E-14",
+  "coefficient_embeddings": [
+    {
+      "k": 3,
+      "N_fine": 48,
+      "count": 48,
+      "larger_grid_even_embedding_exact_working_value_match": true
+    },
+    {
+      "k": 4,
+      "N_fine": 96,
+      "count": 96,
+      "larger_grid_even_embedding_exact_working_value_match": true
+    },
+    {
+      "k": 5,
+      "N_fine": 192,
+      "count": 192,
+      "larger_grid_even_embedding_exact_working_value_match": true
+    },
+    {
+      "k": 6,
+      "N_fine": 384,
+      "count": 384,
+      "larger_grid_even_embedding_exact_working_value_match": true
+    },
+    {
+      "k": 7,
+      "N_fine": 768,
+      "count": 768,
+      "larger_grid_even_embedding_exact_working_value_match": true
+    },
+    {
+      "k": 8,
+      "N_fine": 1536,
+      "count": 1536,
+      "larger_grid_even_embedding_exact_working_value_match": true
+    },
+    {
+      "k": 9,
+      "N_fine": 3072,
+      "count": 3072,
+      "larger_grid_even_embedding_exact_working_value_match": true
+    },
+    {
+      "k": 10,
+      "N_fine": 6144,
+      "count": 6144,
+      "larger_grid_even_embedding_exact_working_value_match": true
+    }
+  ],
+  "maximum_reported_checks_not_independently_recomputed_gram": {
+    "b_dot_c_minus_eta_drop": "2.4648658765100139867E-19",
+    "weighted_sum_minus_b_dot_c": "3.515186731105346407E-20",
+    "norm2_minus_epsilon_drop": "6.30798141314486277E-17",
+    "h_dot_c_minus_epsilon_drop": "2.1497696201314142606E-18",
+    "max_coarse_basis_orthogonality": "9.139261037142878269E-16"
+  },
+  "independent_scalar_dot": {
+    "k": 10,
+    "N_fine": 6144,
+    "arithmetic_dps": 60,
+    "formula": "pi/(4*N_fine) * sum_i i*c_i from the exported decimal coefficient strings",
+    "weighted_pairing_42_digits": "0.00142665374011560150335296299784716925392954",
+    "difference_from_recorded_b_dot_c": "1.55529629978471692539295e-20",
+    "difference_from_recorded_eta_drop": "2.6205296299784716925393e-19",
+    "scope": "Independent scalar dot only, no Gram rebuild; high precision arithmetic does not certify the exported coefficients"
+  },
+  "input_sha256": {
+    "numerics/round2_solver.py": "58a9fdbec945409aa4ed36b489e1e442591646b8b0696fdd15e69ccd61991c5a",
+    "numerics/run_sequence.py": "358004cad958a18251a93da58f627db62bcf46111a8c7179bc45daf449e30571",
+    "numerics/blocked_native.py": "c0f2ec8acaced1d4827a35e5a9fbd522ff2e2ccf6cfb759b542a5bbb247e6f1c",
+    "numerics/assemble_summaries.py": "f86c73f30f3407966c6555466469295f37b68b1f66baf71a4cd73c5fb0fa07af",
+    "numerics/scaling_twins_summary.json": "36b56f78d4971cfca45ac7e994becf9b52c57506c013cd302d76af795a6663f4",
+    "numerics/dyadic/level_k00_N3.json": "40d1b43228f1989c9dd5bad9c6dd00d08ddba93a48d3480c49d9b05931c01168",
+    "numerics/dyadic/level_k01_N6.json": "ec318fbc95c731c34998dd5a28eb912ac213bc6336bcfa6297b7ce0664d11981",
+    "numerics/dyadic/level_k02_N12.json": "15ce5512c7b381af9b22039c4accbf48bf83c7442a93f4cefd2d9525a81e81c5",
+    "numerics/dyadic/level_k03_N24.json": "90156aa0b9a6904b81f697677f6f7adc1feda89ef7babcd115c24578f161891d",
+    "numerics/dyadic/level_k04_N48.json": "9ff3855ccba1d39a9b29170d34bd23e8a87008e4dd1ff12934daf2277d4bc6f7",
+    "numerics/dyadic/level_k05_N96.json": "9e57244dda5b07ab7063783330230315d8a49c50b58ca94df48d43d0b1b6685e",
+    "numerics/dyadic/level_k06_N192.json": "683d1749f749d080288165440eb635a1efe7cf322c25539286403f915b05f684",
+    "numerics/dyadic/level_k07_N384.json": "8a6c48b42fd713ccf6377ee34d2ee91ebec477d15a5ee0e033b00841fac64fb7",
+    "numerics/dyadic/level_k08_N768.json": "8b2f0a25ab808692f46277d7034b4664fad10bf222c86005977a04ebbeb00867",
+    "numerics/dyadic/level_k09_N1536.json": "82af72d88473d87c3200723e684548a4bac08b03d22348edfbb35ae273fea7b7",
+    "numerics/dyadic/level_k10_N3072.json": "e8041d3c9f30a4a91c65433fa4f33db2c65624a884e1751602a9a8c5c7d1f03a",
+    "numerics/dyadic/level_k11_N6144.json": "e4d07f1191cb8eb08e6b4ddf5ec3c8bc3f040d1641c5c4a08e51aa73e4eded8a",
+    "numerics/dyadic/level_k12_N12288.json": "10dd82e04bf7482a8e4b5620dfe7a5ea33b999c3028ddaacef78d167515e0a18",
+    "numerics/dyadic/level_k13_N24576.json": "2cc65e410e32cf2ece9b72e5d8850a8c5b6b2cd387eef7909f615052b529fade",
+    "numerics/coefficients/increment_k03.json": "61598794cb2d9b2e576bc5a19ccafac1a353cf460b5e78fe7d397a6859cbdf9e",
+    "numerics/coefficients/increment_k04.json": "93e7d71136d07e008266aa01e75b6ad45d43403e8614337e5905e0d9e9109068",
+    "numerics/coefficients/increment_k05.json": "be61d91346a598f8f0b9dbe5153dde20989b39420f3576f819c1d66dbc13e17b",
+    "numerics/coefficients/increment_k06.json": "0d4d6cd2d3b0fac764d9ba17b0d8ee7b43fc40ab92d8b2c4b075a5b69efc506e",
+    "numerics/coefficients/increment_k07.json": "a398229c96565f5de0dd45d833163eacd92653965666beb5c803a70a5857de02",
+    "numerics/coefficients/increment_k08.json": "9d01f8c970ba967163283fcd86c460ebcf8cfae851482a95db6bb8ecb8b09d66",
+    "numerics/coefficients/increment_k09.json": "03be86600fc55864598823a6f4d31c5b9770d9b96eac4a5d3dd1098d1d7281bf",
+    "numerics/coefficients/increment_k10.json": "45da66382a429a5b4ce3e52b4750ce9d6ad870c7be541268737fd0faf6a47593"
+  }
+}

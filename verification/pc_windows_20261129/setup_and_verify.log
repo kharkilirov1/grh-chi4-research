@@ -1,0 +1,27 @@
+Setup already completed successfully; evidence: verification/pc_windows_attempt3_20261129/setup_and_verify.json
+RUN C:\Users\Kharki\Desktop\GRH_Chi4_Research\.venv\Scripts\python.exe scripts/verify_project.py --output verification/pc_windows_20261129
+RUN C:\Users\Kharki\Desktop\GRH_Chi4_Research\.venv\Scripts\python.exe inventory/verify_source_manifest.py
+PASSED verification/pc_windows_20261129/source_integrity.log
+RUN C:\Users\Kharki\Desktop\GRH_Chi4_Research\.venv\Scripts\python.exe C:\Users\Kharki\Desktop\GRH_Chi4_Research\tickets\validate_tickets.py
+PASSED verification/pc_windows_20261129/tickets.log
+RUN C:\Users\Kharki\Desktop\GRH_Chi4_Research\.tools\lean-4.19.0-windows\bin\lake.EXE env lean --version
+PASSED verification/pc_windows_20261129/lean_version.log
+RUN C:\Users\Kharki\Desktop\GRH_Chi4_Research\.tools\lean-4.19.0-windows\bin\lake.EXE build
+PASSED verification/pc_windows_20261129/lean_build.log
+RUN C:\Users\Kharki\Desktop\GRH_Chi4_Research\.tools\lean-4.19.0-windows\bin\lake.EXE env lean -DwarningAsError=true Audit.lean
+PASSED verification/pc_windows_20261129/lean_axioms.log
+RUN C:\Users\Kharki\Desktop\GRH_Chi4_Research\.venv\Scripts\python.exe C:\Users\Kharki\Desktop\GRH_Chi4_Research\verification\pc_windows_20261129\numerical_work\verify_constructive_clearing.py
+PASSED verification/pc_windows_20261129/model_00.log
+RUN C:\Users\Kharki\Desktop\GRH_Chi4_Research\.venv\Scripts\python.exe C:\Users\Kharki\Desktop\GRH_Chi4_Research\verification\pc_windows_20261129\numerical_work\spectral\verify_push.py
+PASSED verification/pc_windows_20261129/model_01.log
+RUN C:\Users\Kharki\Desktop\GRH_Chi4_Research\.venv\Scripts\python.exe C:\Users\Kharki\Desktop\GRH_Chi4_Research\verification\pc_windows_20261129\numerical_work\arithmetic\finite_group_rank_model.py
+PASSED verification/pc_windows_20261129/model_02.log
+RUN C:\Users\Kharki\Desktop\GRH_Chi4_Research\.venv\Scripts\python.exe C:\Users\Kharki\Desktop\GRH_Chi4_Research\verification\pc_windows_20261129\numerical_work\arithmetic\phase_bridge.py
+PASSED verification/pc_windows_20261129/model_03.log
+RUN C:\Users\Kharki\Desktop\GRH_Chi4_Research\.venv\Scripts\python.exe C:\Users\Kharki\Desktop\GRH_Chi4_Research\verification\pc_windows_20261129\numerical_work\theta\verify_pick_failure.py
+PASSED verification/pc_windows_20261129/model_04.log
+{
+  "status": "PASSED",
+  "report": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\verification\\pc_windows_20261129\\status.json",
+  "scope": "Conditional lemmas, source integrity and finite models; GRH not proved"
+}

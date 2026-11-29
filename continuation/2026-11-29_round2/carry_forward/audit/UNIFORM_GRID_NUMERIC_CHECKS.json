@@ -1,0 +1,96 @@
+{
+  "schema": "uniform-grid-numeric-audit/v1",
+  "source": "/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/continuation/2026-11-28_qwen_validation/inputs/antigravity/research/2026-11-29/spectral_and_blaschke_sync/UNIFORM_GRID_DISCRETIZATION.md",
+  "source_sha256": "65b7bef2fca28966b2aaaac6334b04d7e681541f12cfa907c92b5380b1712ca2",
+  "source_sha256_matches": true,
+  "table_source": "/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/continuation/2026-11-28_qwen_validation/inputs/antigravity/research/2026-11-29/spectral_and_blaschke_sync/high_k13_results.json",
+  "table_sha256": "9176ac03575d3876a92a92dd14d4c42456cc118327b3c5dfe2a1feff72653cdd",
+  "status": "вычислено",
+  "interval_certificate": false,
+  "zero_search_performed": false,
+  "large_matrix_recomputation_performed": false,
+  "phase_scope": "High precision evaluation conditional on the printed decimal t1; not a certified enclosure of the first zero.",
+  "mpmath_version": "1.3.0",
+  "constant_precision_runs": [
+    {
+      "dps": 50,
+      "gamma_formula": "0.155567979923585928862158053839017030328614",
+      "dirichlet_derivative_argument": "0.155567979923585928862158053839017030328614",
+      "absolute_difference_two_stable_routes": "1.80411617931223206114486211532725026820025789407090787112431e-50",
+      "mp_diff_of_dirichlet_at_one_diagnostic": "0.1555679799014641268151677287999566228963"
+    },
+    {
+      "dps": 80,
+      "gamma_formula": "0.155567979923585928862158053839017030328613685775128577098066468934228207",
+      "dirichlet_derivative_argument": "0.155567979923585928862158053839017030328613685775128577098066468934228207",
+      "absolute_difference_two_stable_routes": "1.05421979432305232243485740512700190077099613823685075500778e-80",
+      "mp_diff_of_dirichlet_at_one_diagnostic": "0.1555679801979133095414155903508609925719"
+    },
+    {
+      "dps": 100,
+      "gamma_formula": "0.155567979923585928862158053839017030328613685775128577098066468934228206614",
+      "dirichlet_derivative_argument": "0.155567979923585928862158053839017030328613685775128577098066468934228206614",
+      "absolute_difference_two_stable_routes": "5.00056983685995304719405302383586669760210622734974414281618e-101",
+      "mp_diff_of_dirichlet_at_one_diagnostic": "0.1555679799014641268151677287999566228963"
+    }
+  ],
+  "numeric_values": {
+    "B11_formula": "EulerGamma + 6*log(2) + 5*log(pi) - 8*logGamma(1/4)",
+    "B11_evaluated": "0.155567979923585928862158053839017030328613685775128577098066",
+    "B11_printed_in_supplied_json": "0.1555679799014641268151677",
+    "printed_minus_evaluated": "-0.0000000000221218020469903538390170303286136857751285770980664689342282",
+    "relative_error_printed": "-0.00000000014220022692238114870991531122734341656324100995459159300495",
+    "literal_t1": "6.0209489046976",
+    "phase_2_t1_log2": "8.34680751517326458038848493651332843464377579423540101437573",
+    "phase_mod_2pi": "2.06362220799367810346319816995432266624943699548518937242584",
+    "phase_mod_degrees": "118.236843027505885903465587839271577167217817333536391779347",
+    "dyadic_period_steps": "3.04473623265001952545858237637740906806926310880587410011411",
+    "first_pair_share_using_corrected_B11": "0.352204739790149693192283842149309014617120346706935556102184",
+    "first_pair_share_using_supplied_B11": "0.352204739840233287120703231985507156946022488059272247074416",
+    "mean_k10_to_k12": "0.33725766709773274",
+    "mean_k7_to_k12": "0.46552902274903777",
+    "step_12_share_percent_from_supplied_table": "57.66460026004407",
+    "level_13_logN_delta_from_supplied_table": "0.1532578302628741",
+    "level_13_relative_gap_B11_percent": "1.48497760390445431301905723736118950761479989456696770134441",
+    "level_13_cos2_from_supplied_table": "0.457531092909599",
+    "interior_local_minimum_indices_in_supplied_table": [
+      1,
+      4,
+      7,
+      11
+    ],
+    "interior_local_maximum_indices_in_supplied_table": [
+      3,
+      6,
+      8
+    ],
+    "k12_local_maximum_limitation": "Right neighbor gamma_13 is absent; only a terminal maximum in the supplied finite table is observed."
+  },
+  "exact_rational_counterexample": {
+    "K": 0,
+    "delta": [
+      "1",
+      "9/10",
+      "9/10",
+      "9/10"
+    ],
+    "g": [
+      "1/10",
+      "0",
+      "0"
+    ],
+    "gamma": [
+      "1/10",
+      "0",
+      "0"
+    ],
+    "c": "1/9",
+    "claimed_premise_lhs": "1/10",
+    "claimed_premise_rhs": "1/10",
+    "claimed_conclusion_lhs": "1/10",
+    "claimed_conclusion_rhs": "1/9",
+    "premise_true": true,
+    "conclusion_false": true,
+    "hilbert_realization": "R^2, u=sqrt(1/10)e1+sqrt(9/10)e2, v=e1, V0={0}, V1=V2=V3=span(e1)"
+  }
+}

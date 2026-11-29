@@ -1,0 +1,134 @@
+{
+  "status": "PASSED",
+  "grh_proved": false,
+  "checked_at_utc": "2026-11-29T02:23:53.166191+00:00",
+  "lean_version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "mathlib_revision": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "dependency_project": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\lean",
+  "lean_bin": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\.tools\\lean-4.19.0-windows\\bin",
+  "source_sha256": "799962c7ce55d418c5e47160595bcbf0502ad5cb53f6379057c980670f1c85df",
+  "audit_sha256": "8509300683181f1b6ecc654e5748e2f1622e6c92929d40b5d6df0b472051a340",
+  "compile_command": [
+    "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\.tools\\lean-4.19.0-windows\\bin\\lean.exe",
+    "--root=C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\continuation\\2026-11-29_round3\\lean_audit",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "-o",
+    "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\continuation\\2026-11-29_round3\\lean_audit\\Round3Audit.olean",
+    "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\continuation\\2026-11-29_round3\\lean_audit\\Round3Audit.lean"
+  ],
+  "compile_returncode": 0,
+  "audit_command": [
+    "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\.tools\\lean-4.19.0-windows\\bin\\lean.exe",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\continuation\\2026-11-29_round3\\lean_audit\\AuditRound3.lean"
+  ],
+  "audit_returncode": 0,
+  "exported_theorems": [
+    "GRHChi4.Round3.weighted_cauchy_block_bound",
+    "GRHChi4.Round3.weighted_block_gain_le_sum",
+    "GRHChi4.Round3.nested_projection_block_gain_le_sum",
+    "GRHChi4.Round3.nested_projection_block_gain_le_sum_between",
+    "GRHChi4.Round3.step_bound_telescopes",
+    "GRHChi4.Round3.step_bound_limit",
+    "GRHChi4.Round3.tail_bound_cauchy_consequence",
+    "GRHChi4.Round3.zero_limit_tail_bound_implies_delta_bound",
+    "GRHChi4.Round3.counter_epsilon_pos",
+    "GRHChi4.Round3.counter_initial_values",
+    "GRHChi4.Round3.counter_epsilon_succ",
+    "GRHChi4.Round3.counter_step_equality_and_positive_drop",
+    "GRHChi4.Round3.counter_pairing_cauchy",
+    "GRHChi4.Round3.counter_epsilon_tendsto_zero",
+    "GRHChi4.Round3.counter_eta_tendsto_zero",
+    "GRHChi4.Round3.counter_delta_tendsto_positive_limit",
+    "GRHChi4.Round3.counter_delta_bound_fails",
+    "GRHChi4.Round3.counterexample_scheme"
+  ],
+  "axiom_audit": [
+    [
+      "GRHChi4.Round3.weighted_cauchy_block_bound",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round3.weighted_block_gain_le_sum",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round3.nested_projection_block_gain_le_sum",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round3.nested_projection_block_gain_le_sum_between",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round3.step_bound_telescopes",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round3.step_bound_limit",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round3.tail_bound_cauchy_consequence",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round3.zero_limit_tail_bound_implies_delta_bound",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round3.counter_epsilon_pos",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round3.counter_initial_values",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round3.counter_epsilon_succ",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round3.counter_step_equality_and_positive_drop",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round3.counter_pairing_cauchy",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round3.counter_epsilon_tendsto_zero",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round3.counter_eta_tendsto_zero",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round3.counter_delta_tendsto_positive_limit",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round3.counter_delta_bound_fails",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.Round3.counterexample_scheme",
+      "propext, Classical.choice, Quot.sound"
+    ]
+  ],
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "readonly_import_sha256": {
+    "RelativeGain": "3afc4bab159141b27daa9938bacea1a0139e9cab255cf5005c5e2550eb3638f4",
+    "ProjectionGain": "7b25991c4b1d6626af3a384394b5d7a7591e12c7aa682c7be4d1d68778ccb62a",
+    "NestedProjection": "0a0ecf87cba478f8d9076f3723a78080da1a00e0371f11b865706b1b3630e2a4",
+    "TailGain": "df437f90963a0722a536111f28948a3d6bfb7201fc03773303a760157cd53485"
+  },
+  "scope": "Weighted finite Cauchy-Schwarz and actual nested-projection blocking loss; step-bound telescoping and limits; scalar counterexample with positive limiting residual. No GRH proof."
+}

@@ -1,0 +1,14 @@
+contour edge 2 segments 787 seconds 0.6269437420000941
+contour edge 3 segments 813 seconds 0.7029380189999301
+contour edge 4 segments 3743 seconds 3.2300277680001273
+contour count 203 winding [203.0000000000000000000000000000000 +/- 1.42e-32]
+grid denominator 8 sign changes 203
+refined 25 of 203 seconds 4.329453321000074
+refined 50 of 203 seconds 4.791675471999952
+refined 75 of 203 seconds 5.314305916999956
+refined 100 of 203 seconds 5.908925288000091
+refined 125 of 203 seconds 6.572516878999977
+refined 150 of 203 seconds 7.3008941000000505
+refined 175 of 203 seconds 8.092591589999984
+refined 200 of 203 seconds 8.918655502000092
+PASSED 203 positive zeros; finite B1H [0.16353982611238798793966 +/- 6.14e-24] seconds 9.027219491000096

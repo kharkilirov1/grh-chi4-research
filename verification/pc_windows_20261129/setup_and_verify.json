@@ -1,0 +1,26 @@
+{
+  "started_utc": "2026-11-28T17:05:27.055791+00:00",
+  "status": "PASSED",
+  "setup_evidence": "verification/pc_windows_attempt3_20261129/setup_and_verify.json",
+  "setup_evidence_sha256": "d5cdca696850daf238a00afde42ae65ef092317d9c65a1f489c4129f79e382d3",
+  "verified_setup_step": {
+    "command": [
+      "C:\\Users\\Kharki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "scripts/bootstrap.py",
+      "--setup"
+    ],
+    "exit_code": 0
+  },
+  "steps": [
+    {
+      "command": [
+        "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\.venv\\Scripts\\python.exe",
+        "scripts/verify_project.py",
+        "--output",
+        "verification/pc_windows_20261129"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "finished_utc": "2026-11-28T17:08:38.305236+00:00"
+}

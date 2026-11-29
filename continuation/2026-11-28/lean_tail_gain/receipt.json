@@ -1,0 +1,51 @@
+{
+  "status": "PASSED",
+  "checked_at_utc": "2026-11-28T16:06:17.261440+00:00",
+  "lean_version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "mathlib_revision": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "source": "/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/lean/GRHChi4/TailGain.lean",
+  "source_sha256": "df437f90963a0722a536111f28948a3d6bfb7201fc03773303a760157cd53485",
+  "compile_command": [
+    "/workspace/scratch/bb8c6d6944ab/.tools/lean-4.19.0-linux/bin/lean",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/lean",
+    "-o",
+    "/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/lean/.lake/build/lib/lean/GRHChi4/TailGain.olean",
+    "/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/lean/GRHChi4/TailGain.lean"
+  ],
+  "compile_exit_code": 0,
+  "audit_command": [
+    "/workspace/scratch/bb8c6d6944ab/.tools/lean-4.19.0-linux/bin/lean",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/continuation/2026-11-28/lean_tail_gain/AuditTailGain.lean"
+  ],
+  "audit_exit_code": 0,
+  "theorem_count": 5,
+  "axioms": [
+    [
+      "GRHChi4.inner_sq_eq_capturedGain_mul_norm_sq",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.finite_relativeGain_inner_sum_bound",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.nested_projection_energy_antitone",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.nested_projection_tail_gain_bound",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "GRHChi4.nested_projection_tail_gain_bound_between",
+      "propext, Classical.choice, Quot.sound"
+    ]
+  ],
+  "dependency_proof_receipt": "continuation/2026-11-28/lean_projection/receipt.json",
+  "dependency_receipt_sha256": "c2f8cab65d6c6880bc362f526ade76683c3ef92754a9e78952b9d885dd9d0bbd",
+  "scope": "Finite tail Cauchy-Schwarz bound for actual nested orthogonal projections; no assumption of an unproved recurrence; no limiting correlation or divergence conclusion."
+}

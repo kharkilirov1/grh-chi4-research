@@ -1,0 +1,44 @@
+{
+  "upstream_repository": "https://github.com/lsernau/grh-lean",
+  "requested_ref": "72fead1",
+  "resolved_commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+  "retrieved_date_utc": "2026-11-29",
+  "retrieval_source": "GitHub REST API through authenticated gh CLI; public repository resources",
+  "license_spdx": "Apache-2.0",
+  "repository_wide_license_granted": false,
+  "upstream_tree_check": {
+    "recursive": true,
+    "truncated": false,
+    "entry_count": 1950,
+    "notice_paths": ["grh-compact/NOTICE", "grh/NOTICE"]
+  },
+  "copies": [
+    {
+      "path": "Apache-2.0-grh-lean.txt",
+      "upstream_path": "LICENSE",
+      "url": "https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/LICENSE",
+      "git_blob_sha1": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "NOTICE-grh-compact.txt",
+      "upstream_path": "grh-compact/NOTICE",
+      "url": "https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh-compact/NOTICE",
+      "git_blob_sha1": "fa2198fa11ad92110c4607c19e28838d81888b87",
+      "bytes": 1393,
+      "sha256": "146f6416635b279d0d75ca9c74d54d43b7d96aa296a6c803463294e5d7868a67"
+    },
+    {
+      "path": "NOTICE-grh.txt",
+      "upstream_path": "grh/NOTICE",
+      "url": "https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/NOTICE",
+      "git_blob_sha1": "cb3b006e6e0ffa63a987479f7fdd0ce5863608cb",
+      "bytes": 1200,
+      "sha256": "addbc1704aa68328c99cae493118f6f18d8f3b83af8facdb9f150dce81e1a65c"
+    }
+  ],
+  "historical_per_file_provenance": "research/2026-11-28/push/arithmetic/source_provenance.json",
+  "historical_provenance_unchanged": true,
+  "byte_verification": "Each decoded copy was checked against the upstream size and Git blob SHA-1; SHA-256 is recorded above."
+}

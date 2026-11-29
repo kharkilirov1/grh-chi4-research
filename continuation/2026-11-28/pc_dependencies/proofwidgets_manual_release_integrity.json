@@ -1,0 +1,1367 @@
+{
+  "archive_sha256": "fc6fa33a1272b7e2ec38a2b6427ea7645557e79a9338828ace91bf7403449f8e",
+  "verified_regular_files": 272,
+  "verified_js_files": 19,
+  "files": [
+    {
+      "name": "./lib/lean/ProofWidgets.olean",
+      "size": 19336,
+      "sha256": "0e2045dfd38b5a3fda52f747a782dd3d80a713b18697f74bb56c3efdc32129e0"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets.ilean.hash",
+      "size": 18,
+      "sha256": "790bbdaf7d65c301452f6e8bc3427a367ea1da68b6839771d12706940d37db26"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets.trace",
+      "size": 416,
+      "sha256": "e751c41359423876b6075f79b26daea25ef0d2771d350db112c7374776a53802"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets.ilean",
+      "size": 53,
+      "sha256": "2ac109e397c39debbbe1f09852ee65a8ec26b8408bb64061ef7c3736190ab74b"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Util.trace",
+      "size": 435,
+      "sha256": "13d99f3ae0bbb7f66ab9c4e342eb4705ca1574af443fd3adfa0b98c870c2d5ed"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Presentation/Expr.olean.hash",
+      "size": 19,
+      "sha256": "f8d56163d8e848a9d19b01c6b52e493e5337e0eda114c9e3b00911933dddb12e"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Presentation/Expr.olean",
+      "size": 624192,
+      "sha256": "e39ed3007905bd539f499403a61b4ad100545802f770f50e7cfeff1475fefbc4"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Presentation/Expr.trace",
+      "size": 488,
+      "sha256": "06d257ba1b6e4707bd2eab0ad2c8d16e171204e57d85c7ab864c5886863fa48c"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Presentation/Expr.ilean",
+      "size": 15462,
+      "sha256": "e616b37265d6e256b852213eb707f1a727c9c8fc683de6741a38ff6706620e42"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Presentation/Expr.ilean.hash",
+      "size": 19,
+      "sha256": "e614839d2340a8b86aa381c8bb1c84d4eebcd475fbd6383f6df8083f374474ed"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Util.ilean.hash",
+      "size": 19,
+      "sha256": "73af5f552e46f6fb0fe26e64c40423a799ded895086f93dae0ca26f389728487"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/Basic.olean",
+      "size": 339176,
+      "sha256": "2766fe02b392b01d88bc7258925599a6b055676a76b7ee71eb738a6f8ab79ecc"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/FilterDetails.olean",
+      "size": 205360,
+      "sha256": "90b184e24a49c1a06b4812be0e5673b9f5b31a8a533d560abb6a483b557d6f38"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/InteractiveSvg.olean",
+      "size": 1220488,
+      "sha256": "1c8683b1c89b1af6496ba52b4f02047913264eebfe7f68ed117dca70cff7ce35"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/GraphDisplay.olean.hash",
+      "size": 19,
+      "sha256": "b410b8bcf48cafd3d4eae4ce2951306523a0434770e77553d11cd36a0b9cf346"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/GraphDisplay.ilean",
+      "size": 21899,
+      "sha256": "fac3e5d7fa3fa0f6c251add746fe3aa8e7dcc0fb409ce479226847ef8ba65fd7"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/Basic.ilean.hash",
+      "size": 19,
+      "sha256": "187996e6a9f40ca3330ef4c2aaded0d50446268e8defc8bdda5ce96ffd72caa8"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/HtmlDisplay.ilean.hash",
+      "size": 20,
+      "sha256": "2e8f1f511ffd162b21f076603d662464cd9846e8c3c48e51704bb9cacf011636"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/MakeEditLink.olean",
+      "size": 198664,
+      "sha256": "2813ce73a3eefc36be635e0c184b17f0986e91e9cb3e4e2e86b7ff4f657229b3"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/PenroseDiagram.ilean.hash",
+      "size": 19,
+      "sha256": "8d1e36b46b596e6691425792c0e958000e482fd38d494996da37dd5ca91d9ad9"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/HtmlDisplay.olean",
+      "size": 247880,
+      "sha256": "8088f77abbc3dbd58928c8b2916de5d29cd42692b9fd7911d4ce5e1b36e099ce"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/Recharts.olean",
+      "size": 1154504,
+      "sha256": "b962d49021ecfcb482bb4ffb15b88560c9138932ebb9e7fe578a6fa667906a1a"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/FilterDetails.ilean.hash",
+      "size": 19,
+      "sha256": "f06d25eca945c3cbbfd4da1ad89001ef48d2e434820deaa8f90683fc265fa12e"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/PenroseDiagram.trace",
+      "size": 516,
+      "sha256": "75e3b9f794fe0fb870af5db9555c004cf575d124db7b29d774a6c7b6c3cd6169"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/Recharts.ilean",
+      "size": 14751,
+      "sha256": "850bda49be09dfba8c2f6fa43941fdc9e664e06ff81b2e3c1b5dd1b2cbce5bfc"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/Recharts.olean.hash",
+      "size": 18,
+      "sha256": "1ebb929073a824ade80f34b62b072c12a730669d976787fe951583815c3733f4"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/OfRpcMethod.ilean",
+      "size": 9789,
+      "sha256": "a7c5249edc5a8010be4d62ebd3b44035e2454b0aebf307aaae454027dadd4d81"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/HtmlDisplay.trace",
+      "size": 504,
+      "sha256": "dfe034b711c52f8e03033343c8cf7bf79f22503e9abb5b8702e11a3d2b7e92d8"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/Recharts.trace",
+      "size": 492,
+      "sha256": "3a87317fae13c43b327c33db403859b6b1db985dfd3d8dd0c78d6d8d3a3dda1f"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/OfRpcMethod.olean.hash",
+      "size": 20,
+      "sha256": "a7f62042dd4ec74a13cfffd3d300616e40f3b0e68400975cee94d6135dd57ca0"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/OfRpcMethod.ilean.hash",
+      "size": 20,
+      "sha256": "2d9e0b3ab00226becfb3ad56c6d0dfe0edc5e878fb9b6cf1453c00376637f870"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/PenroseDiagram.olean",
+      "size": 3175288,
+      "sha256": "065b6fd53b43478cecf05f03aa87f143da121c204391081026a9cd2271a020d4"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/InteractiveSvg.olean.hash",
+      "size": 20,
+      "sha256": "70e5de286a516113efd0c903656f3e0329e686e3865b888715c82b9723befc9d"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/MakeEditLink.trace",
+      "size": 507,
+      "sha256": "963aaea22e2a60444084819adc48476536750ba87cd9d37c5908c9611a301f18"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/Basic.ilean",
+      "size": 7788,
+      "sha256": "3be917e01c16161e3d9f950db7011ecb99105dbfce02a9e348a6ba3daa34d5a6"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/OfRpcMethod.trace",
+      "size": 503,
+      "sha256": "fc10fb3f0c10f2a944470d6496c1229079840058e3166591e8d0762c7e290587"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/FilterDetails.olean.hash",
+      "size": 19,
+      "sha256": "d5b52cbe05cfb64b72022264ad116e005be6a6286e6e67cb63916dfa76a28f4a"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/InteractiveSvg.trace",
+      "size": 515,
+      "sha256": "7f0b650ff3a3b9c950e19be10b6f34f1a87f021dbd0615136829e1d07ac12a95"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/OfRpcMethod.olean",
+      "size": 271992,
+      "sha256": "dec1cd93f9391a6f005b7f6eb6ddb196e8929f9f70584a83598dd45a660f1457"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/InteractiveSvg.ilean.hash",
+      "size": 19,
+      "sha256": "ced227e541b71b1d20fb4b5ec90fb2ce8fd43f18292797ef53c0a1fe5c682a6d"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/MakeEditLink.ilean.hash",
+      "size": 20,
+      "sha256": "b9162f37bbfa1ad8fe97ddfa11421c924de505f8f8461f4d51f79be2a6eed0cd"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/HtmlDisplay.ilean",
+      "size": 10116,
+      "sha256": "67c04c1df903304703fc2a5ed5493f2b85c05e99a8cbfd946fd10abb96570761"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/PenroseDiagram.olean.hash",
+      "size": 20,
+      "sha256": "ee71ec66a5d5dd144380247f207ebf914595b2b947d93b054807a39bd1a32325"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/GraphDisplay.ilean.hash",
+      "size": 19,
+      "sha256": "47240380091b3143d3324bcb2b8aac77c2c131bf927a33991690f1f9d4139d80"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/GraphDisplay.trace",
+      "size": 508,
+      "sha256": "febb141d5747eccd5504d38cedb5be7641c3621af50f77d6aa7d4dcf0e29a954"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/GraphDisplay.olean",
+      "size": 1420312,
+      "sha256": "150210311af14c5c6600784416869d181544b189a38bb54cd9b7c7197c44ef83"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/FilterDetails.trace",
+      "size": 512,
+      "sha256": "37062f23069afa7c14274967bfba95d9b5b5839d315a7c8607d63350af6128ca"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/FilterDetails.ilean",
+      "size": 2161,
+      "sha256": "fb9f6e167a98d5b38a838f9923f13d10876fd8fd1758892b9b263456234f79e3"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/Basic.trace",
+      "size": 479,
+      "sha256": "4c1f5c96b19ad58b69a65ef34246a4732cb6cb494f447428a4ee7f67c6992459"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/Recharts.ilean.hash",
+      "size": 20,
+      "sha256": "e838430f8be514a9d7a25bbbdda700baaabef85551c7bc37cc51b007d502d000"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/MakeEditLink.ilean",
+      "size": 9776,
+      "sha256": "aed41b6dbe804fba0315e17a76966d41c2611ad4c0a4dbf0a38662ed5493a2f2"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/Basic.olean.hash",
+      "size": 20,
+      "sha256": "511999f33eca2374f165d8c220c95f0f1db5703b0c67ae0c9943776ea15e2d90"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/MakeEditLink.olean.hash",
+      "size": 20,
+      "sha256": "0814ab92145f893961b3a1b054dda5488ae89a6ad1ddd81d686970f0d90ebe07"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/InteractiveSvg.ilean",
+      "size": 18182,
+      "sha256": "3b6f9d394ecbe5c37671cc06b32567b3dd245b5a6b9b187dcc5df989e6c61d5e"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/HtmlDisplay.olean.hash",
+      "size": 20,
+      "sha256": "27093609372eeacd2569bcce27e00ae535a91ae78539bd5b22aafcff40136ae8"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/Panel/GoalTypePanel.trace",
+      "size": 535,
+      "sha256": "74bc67974fe2fb3179780acb790fd5ccd4ca58b5b384da529f6773207c55cf77"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/Panel/Basic.olean",
+      "size": 353688,
+      "sha256": "37d8ddd935759ea69b654704746d7e3a89d08df7508cc609a89c3699aadd9c9a"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/Panel/GoalTypePanel.olean.hash",
+      "size": 19,
+      "sha256": "e7d539bfe12f5db0f418ac290caf50788b6077de060db1a1adab1a1de8a5ca97"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/Panel/SelectionPanel.olean.hash",
+      "size": 19,
+      "sha256": "d4b1683679b2b75ffb417db5174aec258f396a493f8a8177d1e77a36b8f63e2d"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/Panel/Basic.ilean.hash",
+      "size": 20,
+      "sha256": "6c1b8fb96706906057ee65b1144d7b0cce010f2478e8e65f6a2c0d1592e31321"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/Panel/GoalTypePanel.olean",
+      "size": 29800,
+      "sha256": "e1bbf407abdc076c4e37ae5461093b3a992f94db376db2db97133c767c1628fb"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/Panel/SelectionPanel.ilean.hash",
+      "size": 20,
+      "sha256": "1b3a09111f2ce3afbac995068536e264f084f0910fa5c063ee15b200d9eddf55"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/Panel/GoalTypePanel.ilean",
+      "size": 757,
+      "sha256": "b89173c8daa8dd7a5a1f502e254a22f7a146e57d996b88d59fdcd356c352cf87"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/Panel/SelectionPanel.olean",
+      "size": 537872,
+      "sha256": "3a1c49319c0d597ac581aab3964229dcc0beeb082821435e70b4a34a89915107"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/Panel/SelectionPanel.ilean",
+      "size": 8030,
+      "sha256": "bcf5b4aeb88a87a47b8781ae5cbc078973fee0e0022b90bbf625b020effc3b57"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/Panel/GoalTypePanel.ilean.hash",
+      "size": 19,
+      "sha256": "11b2082abf6d9060d90e37eea81fbad3a2098e70bf7559539c2ba6e36ffd8d44"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/Panel/Basic.ilean",
+      "size": 4604,
+      "sha256": "b0d5b1a08edf533730f70144a40d35445190c32732bd2db7e3e562babf8e5eef"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/Panel/Basic.trace",
+      "size": 503,
+      "sha256": "a10b7d9a166e2c51d2a3b12ae13dceeeb72154ad9247e4cd75e99977f5fedb28"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/Panel/Basic.olean.hash",
+      "size": 20,
+      "sha256": "83011616c7cb3e02e14aefecd2cef3fbd8a7be3657c5fe81f2dd7f812a8d74f8"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/Panel/SelectionPanel.trace",
+      "size": 540,
+      "sha256": "1f86a654990561ba9692b9518bdd2dde9c8b7d092a1d800646af32fa2c67f177"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Component/PenroseDiagram.ilean",
+      "size": 11057,
+      "sha256": "4ae747513ddd3921f47b7991066e0da6045910f5e53b0d3db3e9a2f96b6e4e72"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Cancellable.olean",
+      "size": 515088,
+      "sha256": "f5bfefa78ff4850e690823745398e53486c3b3bb59eaeef6ec93629f80ee21e3"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Cancellable.trace",
+      "size": 463,
+      "sha256": "f7503d5067fd85fc76f57d3b5bb49339e4c9e240cea5bf732df7e4118f12245d"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Data/Svg.olean.hash",
+      "size": 20,
+      "sha256": "5508c3a8e98d7200effde81a228d820e6959c5fc1c7a81d99d7968754cdb3d02"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Data/Svg.olean",
+      "size": 1546328,
+      "sha256": "6e010b081c7b56efea95e27b544040ea8a77f69a8c202377d9654ffabdd297ed"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Data/Html.olean",
+      "size": 1866232,
+      "sha256": "c01da80b7f94651119ce1fd7a5a771b5ac6aad76fa3869e793eab1857071eaa7"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Data/Html.ilean",
+      "size": 29916,
+      "sha256": "68a95e849cf3c16b2f1fff2cd44b6ab6f75d124eb0064976607dd8f9ea7116b5"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Data/Svg.ilean",
+      "size": 36065,
+      "sha256": "04f4c7ca46e1ee294c6d17fded4abfffe624e3b3ae63ce2a82cb8e40034ec5be"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Data/Svg.trace",
+      "size": 452,
+      "sha256": "f903fe885f71c7d3131ba8c770feb60d36e0b4c40cb90033d4984387e5b48320"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Data/Html.trace",
+      "size": 456,
+      "sha256": "62ecb6daacb30f5e1c43740b80b204ca624616ff5e78e8e092ea8ba4598850ea"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Data/Html.olean.hash",
+      "size": 19,
+      "sha256": "01e0c66742c6cc29dceb05c111a98e88ac5a80a408a7864dedbf269e8a0ed063"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Data/Svg.ilean.hash",
+      "size": 19,
+      "sha256": "7441d15f4a42547bb00b6a41b74d201ebb32bad2c5619aa48d5cea99ca7b7e95"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Data/Html.ilean.hash",
+      "size": 20,
+      "sha256": "1cac8ec441029e115ca096dd5758871bf0b8982f415e11a3a328b03f27eba617"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/ExprPresentation.ilean.hash",
+      "size": 19,
+      "sha256": "380999c84ba47c7cb6bc242211b18d62fabf35a88fc9337b5d125c89736c38d3"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Conv.ilean.hash",
+      "size": 19,
+      "sha256": "24e201efd3c6a82874e3a95a90967130252a4bebe48a91151d158e55da5867a2"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/RbTree.olean.hash",
+      "size": 20,
+      "sha256": "486f46d7fdd347a61699940c9d57c41aac99e3806449bfbe74c08fc9f2389bc4"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Euclidean.ilean",
+      "size": 28594,
+      "sha256": "276ccb5763099f92bbe5b78592e4b142d25a9741ffbfdcea2bd36170ac5321bf"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Macro.ilean.hash",
+      "size": 20,
+      "sha256": "fb21527ea9c0e7cbef44bcae00953de6467521f550d999a17eefdc0e76939204"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/InteractiveSvg.olean",
+      "size": 163816,
+      "sha256": "98c8c07205098ef7bbcf9172342452654e406c6ce49b652c48b9e98e4f58b0f1"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Dynkin.ilean.hash",
+      "size": 20,
+      "sha256": "475ca5c6d733cef631b1a87645ad6aeaf458ce9981e63aa5f1a380541c0d1a4b"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/ExprPresentation.olean.hash",
+      "size": 20,
+      "sha256": "a917990fc7b88cf6273a274d3f474a3f0a52a53f8dcceec345a73ca1d6fc91b8"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Jsx.olean.hash",
+      "size": 19,
+      "sha256": "e2331b0a2eb49c2cc597b9b19c2198336359d738e1b75ddb2776cfcd2d81f6e7"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Conv.olean.hash",
+      "size": 20,
+      "sha256": "7892addcd51650de69e010955ff04bcc2de816f29ba5a8b0e6dc9421d9581230"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Conv.trace",
+      "size": 458,
+      "sha256": "d0ddcf15aad1d4ad78439203dadeb33a26f360ff561f28dae1f1b7c8df046b6f"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/ExprPresentation.ilean",
+      "size": 2143,
+      "sha256": "59e4fa6d05970fef59332f140f5501f4be892a579573eda2d6f1ca4ac3cdcb95"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Conv.olean",
+      "size": 1485472,
+      "sha256": "1d6662086a1ad43786fb1bce0bc4ab0f89865207b1140609834270eca405cdd4"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Rubiks.olean",
+      "size": 940344,
+      "sha256": "19c4165c98015760fb75ce782358309b338f69a8d685e6b5601f12ac88cd7f68"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Euclidean.olean",
+      "size": 1089480,
+      "sha256": "1c359873cd8fd426f6f2a360b0f9aea98a6ea95e5c9ce3cb7b35cb4b526b6d51"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/RbTree.ilean.hash",
+      "size": 20,
+      "sha256": "91c130a9ddef429f7da80b8ef5f9f623e1cb20b7b33d305d66fecf45ace2eda0"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Rubiks.ilean",
+      "size": 1502,
+      "sha256": "176608047eb3e3f5496b24f1abaaaae2fc218ddc0586b1e86566df5e8f76ef71"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Svg.olean.hash",
+      "size": 20,
+      "sha256": "549bf74e8aed39ef3cc483b67778c1f68bfc7541800043636ae740790bf92444"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Plot.ilean.hash",
+      "size": 19,
+      "sha256": "5bc354e84077cc8ccbb3447d62b2070b523520adeb018efe8a866b4511a463b8"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/SelectInsertConv.ilean",
+      "size": 21754,
+      "sha256": "cea93c7bef820adf0a02e128eed5798d5599117cabcbc97a26335c5a52ac2c43"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Svg.olean",
+      "size": 190864,
+      "sha256": "8ba1a208a76860b1829fe58d79181f0090cdd9a637b3cbac199b02c42cad8133"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/ExprPresentation.trace",
+      "size": 507,
+      "sha256": "f0dbd4a1a82a6b415b7fb6b8ed31b1bfb4aa9f0670cc19378e57e304eff19fb2"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/SelectInsertConv.ilean.hash",
+      "size": 20,
+      "sha256": "61516b7efa1a02e59268cd97c9fd530beef3e5be9276818a02814a35d661d462"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/LazyComputation.olean.hash",
+      "size": 20,
+      "sha256": "7786227d84d584900be3d94ed01b31f7a9cb6827204a367f82ac61e3e4ae4596"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Jsx.ilean",
+      "size": 2149,
+      "sha256": "a2f62c4494bff5d0f33d9f6d8c381494b01b4500e4130996d264d05f33fa2fdd"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Macro.trace",
+      "size": 464,
+      "sha256": "55632dceb314c63c10d0906317f3133ef5d1937a78916d820f0b49946e684ff6"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Euclidean.ilean.hash",
+      "size": 20,
+      "sha256": "028b3d247431884f4f9a0632a11d6bbdadb681b2b139f8bd45c49a7fbf8cf7fd"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Plot.olean",
+      "size": 302584,
+      "sha256": "2ef99fc5384ac1408e0862aeaed9e7751a8014d4cebda9e3d12f78797d32cba5"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/RbTree.ilean",
+      "size": 17696,
+      "sha256": "c03070909202b03abb5898d16e5f4814231e987cb695b52578603faf6829c19f"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Dynkin.olean",
+      "size": 256240,
+      "sha256": "8058a61aaa10c50309744605fc9336ee4d415536a0b5d3c6ef3ac1eff4bda6ef"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Macro.olean",
+      "size": 125936,
+      "sha256": "bbdb58e30af7e6baf0322096a641eaa50a2f8926018748c69a0db9b2196c0b92"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Venn.olean",
+      "size": 468024,
+      "sha256": "780f0d3c3bfaf8496f0cf6e53486d2140606fc140d4024a070061b533ba0a63a"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Jsx.ilean.hash",
+      "size": 20,
+      "sha256": "d90fdb6479db4ad303965a407c44201cd92b82b0c8178ac5fdfa9f46fced27ad"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Svg.ilean",
+      "size": 10737,
+      "sha256": "6c954b9e0ced4d15ac29055c17994fdf5ab43e15795382d5c416653931ea7ad4"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Graph/ExprGraph.trace",
+      "size": 502,
+      "sha256": "0e94872f853d9fe3e57e317dcabdab8dd5aa6427210ec4602429ba16b66fc68f"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Graph/ExprGraph.ilean.hash",
+      "size": 19,
+      "sha256": "429ee9a5746fec42e0bbaf6317fba89ab14dd446f12f4abc9510a5e652b0d939"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Graph/Basic.olean",
+      "size": 75016,
+      "sha256": "889089c9484c2593cf1392e9a62e67a01246f825cfad1af2e43d638a63d8a7e3"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Graph/MVarGraph.ilean.hash",
+      "size": 20,
+      "sha256": "b55e6cb809bfa60aa7b14623f1eba0e457633d5d4174a4845f8cd99b571db42a"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Graph/MVarGraph.olean.hash",
+      "size": 19,
+      "sha256": "2d2bbecadb9e058e4e90df6098a023c7b2d022a77be4245eb6a54dba8782774a"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Graph/Basic.ilean.hash",
+      "size": 20,
+      "sha256": "1fa9b55963f9d4527a3dc64cc76e2ea75c7310248db118f6bf52beecc43df6b3"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Graph/ExprGraph.ilean",
+      "size": 13133,
+      "sha256": "ff0b1ee002f95cf5060a55433dda14b13c8cf8a50d5ad573ece663603856deff"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Graph/MVarGraph.trace",
+      "size": 504,
+      "sha256": "6d9a892b47904f2d38dc832230f407a8b5506608ba83eced77847bc10c3fc58e"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Graph/Basic.ilean",
+      "size": 6277,
+      "sha256": "563a972840d8a26b533fe317a81bc318aebdb3b7b8d0582051589ff2e95e2e4f"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Graph/MVarGraph.ilean",
+      "size": 23400,
+      "sha256": "7b74cd75f5a068f36af766128a5d8dfa068be8b18ff24700313094cfa3a1329e"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Graph/Basic.trace",
+      "size": 488,
+      "sha256": "eefa67b0c7ba9d0bf0a215bf5586d9d82e4ca72abc0a9aaf1b83ea02cdcdae2e"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Graph/ExprGraph.olean.hash",
+      "size": 19,
+      "sha256": "ac11d38942f15789bef285f5ed40d4936caeb415d635d6a43a8fe6e30e0d65c3"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Graph/ExprGraph.olean",
+      "size": 512008,
+      "sha256": "6898c41f6b3f169a29a15cc91fb5c1b0d2924a89154cacf363f6409bf6eee84c"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Graph/MVarGraph.olean",
+      "size": 1163944,
+      "sha256": "414ba9ccff1cf13918da7af6e990dfbcc28336d70e3362535b03a4fa7b197bac"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Graph/Basic.olean.hash",
+      "size": 19,
+      "sha256": "40ff5eeb0426f44835ca714f1d4c031c3e81609f1458ef945cdf3ded397ed069"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Svg.trace",
+      "size": 455,
+      "sha256": "9d524cbdd58e2f46eb20ac7fc32e6e63929565075bdca69b29d2cdd6c38c6420"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Plot.trace",
+      "size": 459,
+      "sha256": "cd0bf11eca2a2ebac02cc82c922eebf1d4f3d9aaeaec94d89b67b25ca778092c"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Plot.olean.hash",
+      "size": 19,
+      "sha256": "7efc374d7f2dddb860de506d7b05e201771bb1df8b2f3610b5125af38fac4d8d"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Euclidean.trace",
+      "size": 480,
+      "sha256": "dd0a3fd1fca36cb54e70b993900be0913c53c785f66130aa4a2edb815d46c265"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/RbTree.olean",
+      "size": 1714336,
+      "sha256": "4930c6d5de5f151d8ecd0c1d03dd4c2729827df29c7dd6409104bbb8e9549a1f"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Venn.trace",
+      "size": 460,
+      "sha256": "92bbc2f1759e1b4cc2ddc33b192d731431baae81e4ea96455e9d13bd5f26f984"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Dynkin.trace",
+      "size": 468,
+      "sha256": "d9694ac3ce1fb930d33ca5d73c00170075016033ff545625893264495f22b9a0"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/InteractiveSvg.olean.hash",
+      "size": 17,
+      "sha256": "71fcbf1026332845ced6b02733df52af91a1ec6fd945a50485b39eae625c5793"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/SelectInsertConv.trace",
+      "size": 507,
+      "sha256": "1b15663e4b71a6eab21f1a93d9860d8d0b4a5344da22ed69f607960d610fe54f"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Jsx.olean",
+      "size": 90144,
+      "sha256": "ae7d4462fb7e9a5518be6a915654e12e57fd67c8a01b32ea31bf072a78c90d95"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Rubiks.olean.hash",
+      "size": 19,
+      "sha256": "17d6c2d824158e6c71709ea5e5df7a053aad5aa25efdaddca6dd08307ed3988f"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/SelectInsertConv.olean",
+      "size": 863744,
+      "sha256": "ee1c4d8c6c3716bd10cf516764dd386ae309ec5842032f6b4d95142c1724da82"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Rubiks.trace",
+      "size": 468,
+      "sha256": "1e3702da7738d7a9d1e6001f4f00167e62f5d60af536b80a21e112eb724870ad"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Conv.ilean",
+      "size": 68448,
+      "sha256": "91772ae19e35ba0577289f7d38a0fa2822d7b526b2f11edbd893cda3f427a2ec"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/RbTree.trace",
+      "size": 467,
+      "sha256": "6494949d4ac5b2c4529121443d98e63b67b9f6e804bcefe2938bc86e83d21817"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/InteractiveSvg.trace",
+      "size": 500,
+      "sha256": "82b7856d5e68b92f27a38326db74df2ca278ea6bdccb0d6c51f590f35e68e091"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Venn.ilean.hash",
+      "size": 19,
+      "sha256": "568d135bb13accd708352bacf160ddbc32a74295773dafbb14e6e75f608658c2"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/InteractiveSvg.ilean.hash",
+      "size": 19,
+      "sha256": "6e94c6c50b1a11502eb9acc2ca3908eb5a26c35e610af87ace65b54167a41505"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Jsx.trace",
+      "size": 456,
+      "sha256": "47fd0b2ce5aae67dac5aa6c91237a7baeb98c4877568a86e5996af91c89b2e40"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Venn.olean.hash",
+      "size": 19,
+      "sha256": "e2de2d39d790c3ad57eadac3f779b135a3c37d818914d043cc8ca6a62aa2c0d3"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Svg.ilean.hash",
+      "size": 19,
+      "sha256": "7863dd405bdb1f3a739931bb06300fdcaac36b08d59cdc878c88e9b9eb657ea3"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/LazyComputation.trace",
+      "size": 504,
+      "sha256": "ede17610fbe5e6094e0bf1e32f40619296a41dba0dcc2d2af213e05c5689f03c"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Venn.ilean",
+      "size": 14592,
+      "sha256": "78e314019be9c6f041bc4bf24297f0ff1a3c113911310d317d7fc419245e112a"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/ExprPresentation.olean",
+      "size": 51224,
+      "sha256": "6b764950e09ba99c1ee5fed1213cd68bf7193d46cb783b3caf87e0d0090fb182"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Rubiks.ilean.hash",
+      "size": 20,
+      "sha256": "3578d73d1a07ae2f6581b20d337e00d4b9eebdabbaaaeb90a130eba39c14fafd"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/LazyComputation.ilean",
+      "size": 5900,
+      "sha256": "b592e426c2247aa630c9c20b32826e35148d9e7b352ba6d50ad0fdc7ae69760e"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/LazyComputation.olean",
+      "size": 252472,
+      "sha256": "f7a0a29df8fc9b67f3b4e9fc0c228c6b7e3f85deb2be1a6357b26c37e62d627b"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Macro.olean.hash",
+      "size": 20,
+      "sha256": "d7c82a76d0d27f8c4fc3692a990836f2bfc8436f111fcd2ca0e15d1b482b9365"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/LazyComputation.ilean.hash",
+      "size": 20,
+      "sha256": "d204e773c5e3807b386ba6e1ae90e2ca6e0f5e470e12c0c32afd11ca0c6e85dc"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Dynkin.olean.hash",
+      "size": 20,
+      "sha256": "dc86fd49372e6dec8639be935748b549d8159f05349be4b0f371d14fddd9e058"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Macro.ilean",
+      "size": 3150,
+      "sha256": "58f747269289682bc053d21607612fba0f955567942f67a87542a90cd14dd4a6"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Plot.ilean",
+      "size": 7353,
+      "sha256": "a2a2b948a7b0477b217c8304cd5c8c7b60e4c1b7960e62d926af1328d5a718b1"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/InteractiveSvg.ilean",
+      "size": 8538,
+      "sha256": "76854c6967492cb9929e1025f45fb259e456be8ff9efee1386e9a8ed4dfe80cd"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/SelectInsertConv.olean.hash",
+      "size": 20,
+      "sha256": "aad4c1a97e85345484259dad7e280fc962de75d0450dbbce9a29a296a433f552"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Dynkin.ilean",
+      "size": 6775,
+      "sha256": "5b2515e06ca14151bf31d22fbc4fa1a14a5114ae8ee679b76739d3acc7312afc"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Demos/Euclidean.olean.hash",
+      "size": 20,
+      "sha256": "7fd29e8d2f9ff02ec9436669dccd2a758c6ad697c2ce74e822f9d61f33b3e85a"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Util.olean",
+      "size": 287592,
+      "sha256": "a695a1cbb9ed02bab61377c341623151af1e444761edc6737652fc90ef2a5404"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Cancellable.ilean.hash",
+      "size": 20,
+      "sha256": "e0d8760e8cb4753b4f20621fa6e43575f23919d83e15570bf845cabf47fa0ae2"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Compat.trace",
+      "size": 444,
+      "sha256": "4bc1d0fb6c0db5ba2212d64d05445b719230e4de6c5a2f3771fbcec650e24a84"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Cancellable.ilean",
+      "size": 14191,
+      "sha256": "3af799d0cf4a0d52848b4ea08947068b655e9c2c1b2fa39d061fa290927a0e34"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Util.olean.hash",
+      "size": 19,
+      "sha256": "f6e9bc51fed8487569137ee1cd89e9e3944743c8392a7816b4c791ec123657e4"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Compat.ilean.hash",
+      "size": 19,
+      "sha256": "6859b86f129aff9d2e0d4fa83319de63f09576f98a805f704f2afbc4ff4a2646"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Compat.olean.hash",
+      "size": 19,
+      "sha256": "24dafe687321c0b913f555119493fcfb38a54622617a43f83dd09ff11cb80db8"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Cancellable.olean.hash",
+      "size": 20,
+      "sha256": "8fb144b63ccbb93223975797a425c4ecee84039d8ea1763fef40b9a711fa8112"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Compat.ilean",
+      "size": 4219,
+      "sha256": "357fcdce405cf0cf635f081bb2f53abc7b6e39b0f5e685570cb19576e52ab942"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Util.ilean",
+      "size": 8012,
+      "sha256": "b49e049219a286ddd9ba14fe2db86b7a2f194fcdbe5e3eb33d96cb3ae1e20dae"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets/Compat.olean",
+      "size": 132280,
+      "sha256": "fe75e437255e8ae13d5f31e7d2b45659c6527a92378bf6408b8d8d60743e87f9"
+    },
+    {
+      "name": "./lib/lean/ProofWidgets.olean.hash",
+      "size": 19,
+      "sha256": "798b8a14bdd9ab738bf256ad4607750f56567e3910512939d8403c08790a0710"
+    },
+    {
+      "name": "./js/index.js",
+      "size": 1143,
+      "sha256": "a5336c5425f7cbeefbb15b84ce8fecdbb0fe52b98cfc4ea1bc50a6c2c5a548a9"
+    },
+    {
+      "name": "./js/makeEditLink.js",
+      "size": 427,
+      "sha256": "ad9b49e146566a1552956e89525ff3784660da014027d06e9e5eda6df88ceb4d"
+    },
+    {
+      "name": "./js/filterDetails.js",
+      "size": 1562,
+      "sha256": "31e446fef2dd4a6153c219ebf91b59947aa9811e0a6cd7ce03b403ba0a3769cb"
+    },
+    {
+      "name": "./js/rubiks.js",
+      "size": 839014,
+      "sha256": "8026cb0e2485f26dcc4ae1067b5a9827dc893904c8697abf51ed4cedb5e2b073"
+    },
+    {
+      "name": "./js/penroseCanvas.js",
+      "size": 2662701,
+      "sha256": "f7709c9797a59f3791552ab074eda980c6831225cc1d42b36872941b014c197a"
+    },
+    {
+      "name": "./js/presentSelection.js",
+      "size": 3260,
+      "sha256": "c5b01c4664372e640bcead9ceb75f8a76ff4d45d02dd63a22b400d4cb8fcfd1f"
+    },
+    {
+      "name": "./js/goalTypePanel.js",
+      "size": 3208,
+      "sha256": "07da0623874c113da0d4b6fbb66176cda54857cbad8fe25eea371388cc5cb15c"
+    },
+    {
+      "name": "./js/penroseDisplay.js",
+      "size": 2664654,
+      "sha256": "2735b663ed7ccb521c18a8d0771b7b70ba28d9f3b9c0828509468843ad82eb39"
+    },
+    {
+      "name": "./js/exprPresentation.js",
+      "size": 2357,
+      "sha256": "f2e3ead7d8be112529fa18917b905a02d7993c306bf0b4d6c5e02b4be44aea7c"
+    },
+    {
+      "name": "./js/rbTree.js",
+      "size": 91742,
+      "sha256": "c0f8fbf000e2a05614083c0aa1082d2eda77a3ff7123d33fc8adcad16db0bae8"
+    },
+    {
+      "name": "./js/d3Graph.js",
+      "size": 113210,
+      "sha256": "a1d475925f84ee98c07ab7f47b66d723ce6fdbe1fe541358c562d9335d3dcb12"
+    },
+    {
+      "name": "./js/ofRpcMethod.js",
+      "size": 1881,
+      "sha256": "0dfe44a337580532de92f3815e13870a9e4d1a8ebd4cd292392ca7b4fbebe83a"
+    },
+    {
+      "name": "./js/animatedHtml.js",
+      "size": 1437,
+      "sha256": "8fae7654cd169cca8799fd54243df28cc66df5a6df6771ad8d5efb6ef4917669"
+    },
+    {
+      "name": "./js/htmlDisplay.js",
+      "size": 1139,
+      "sha256": "8847d96c30793801ca5561b3a7eea28ff1edd1be86776407bcfcf46e45236b92"
+    },
+    {
+      "name": "./js/cancellable.js",
+      "size": 388,
+      "sha256": "1fe9ff8a19369576cdb91fb71926694294e8a70d492193b03a877bc8334062e8"
+    },
+    {
+      "name": "./js/interactiveSvg.js",
+      "size": 2672,
+      "sha256": "29de79351db3cc2ccc36bfe73a2ed7698d87a5b1339d558787caacd7b39f13a8"
+    },
+    {
+      "name": "./js/htmlDisplayPanel.js",
+      "size": 1262,
+      "sha256": "7dbe9fa6a6ca34efba86eb9cc3f3156111e616591bddcd2a9190c37105f8b183"
+    },
+    {
+      "name": "./js/interactiveExpr.js",
+      "size": 443,
+      "sha256": "2f90d386b9207893de70dc589d8bdd375ea063d4d4e4f88371a9949cfa2f540e"
+    },
+    {
+      "name": "./js/lake.trace",
+      "size": 7182,
+      "sha256": "37380981568d4047ae48c2b08decaebf0fcccb24f5f040a10634a10f250f522d"
+    },
+    {
+      "name": "./js/recharts.js",
+      "size": 501995,
+      "sha256": "a46287b0ee37bb92d76e56ca605fc63439c3fe592256f4c5ad4eb388595f1451"
+    },
+    {
+      "name": "./ir/ProofWidgets/Cancellable.c.hash",
+      "size": 19,
+      "sha256": "1334cb9a8542a6bf072762284b3ceebfc6fed6582756e1a13c3cd0f83c0a0809"
+    },
+    {
+      "name": "./ir/ProofWidgets/Presentation/Expr.c.hash",
+      "size": 20,
+      "sha256": "06add019c54c8f8e98e54f84e38b4ca8fcf06f4fa6b4604a84eef9915204d331"
+    },
+    {
+      "name": "./ir/ProofWidgets/Presentation/Expr.c",
+      "size": 226237,
+      "sha256": "d4a07cdceb329535238ada716b14f83383ce0df9012e88dcb5081208019352bd"
+    },
+    {
+      "name": "./ir/ProofWidgets/Component/PenroseDiagram.c",
+      "size": 2890551,
+      "sha256": "0c67e9c598cc3eaac917875562949e946aa5dd7911800c69f504e4a9eb899132"
+    },
+    {
+      "name": "./ir/ProofWidgets/Component/Basic.c",
+      "size": 125229,
+      "sha256": "c2dfcf1331c2f4f9b5a58075429cf40ac8270105563f899d44ca9967d6b92fb5"
+    },
+    {
+      "name": "./ir/ProofWidgets/Component/Recharts.c",
+      "size": 878058,
+      "sha256": "3039775a708101a9a551c920eac488b3e72f61f6cca1468dc807fa8138b0ee95"
+    },
+    {
+      "name": "./ir/ProofWidgets/Component/MakeEditLink.c.hash",
+      "size": 20,
+      "sha256": "5a87d70eb9b408afea341994b85c66a7e88fd78179e11479edf6beca9a4aa960"
+    },
+    {
+      "name": "./ir/ProofWidgets/Component/HtmlDisplay.c.hash",
+      "size": 19,
+      "sha256": "5f529331c12da1cba3e7ec8bcd1d56c923456ba279113ae91dfb08d98db65f56"
+    },
+    {
+      "name": "./ir/ProofWidgets/Component/FilterDetails.c",
+      "size": 75292,
+      "sha256": "66298fe4565e64931e99ec6d8cf075d902ecdab3c6341cecc934f07ef1f32523"
+    },
+    {
+      "name": "./ir/ProofWidgets/Component/InteractiveSvg.c.hash",
+      "size": 20,
+      "sha256": "a641636130410cceca4734f79a95d6774f82941a1c48a806888885783054553c"
+    },
+    {
+      "name": "./ir/ProofWidgets/Component/InteractiveSvg.c",
+      "size": 512630,
+      "sha256": "612d8890dd20b43fce4de0cbc9b4cb98d26e4f4500e24bffe13adb0906cbfe9a"
+    },
+    {
+      "name": "./ir/ProofWidgets/Component/PenroseDiagram.c.hash",
+      "size": 17,
+      "sha256": "330798b7f53ea89fd4370e20a8e7e944dd08f5ae382f5cf68248fc1a02e609bd"
+    },
+    {
+      "name": "./ir/ProofWidgets/Component/GraphDisplay.c",
+      "size": 786532,
+      "sha256": "c16551e7864ab348d607ae00c599162a03c9161f54d40a501a56a93ca58aaf7d"
+    },
+    {
+      "name": "./ir/ProofWidgets/Component/Recharts.c.hash",
+      "size": 19,
+      "sha256": "5844fb6e0337c5cc6824b8e0d78c1f2043bc79d85b57d4cb2a621d1294cf2aa4"
+    },
+    {
+      "name": "./ir/ProofWidgets/Component/MakeEditLink.c",
+      "size": 65516,
+      "sha256": "66869a663a9697bc7cd369d7450e95b36cf8379ab5bfbf7328c6f71868f29687"
+    },
+    {
+      "name": "./ir/ProofWidgets/Component/Basic.c.hash",
+      "size": 20,
+      "sha256": "9c59fc3bd7b0c28421518fed6106a2be0cc82d033376de45d1c6d402b2d3e31f"
+    },
+    {
+      "name": "./ir/ProofWidgets/Component/OfRpcMethod.c.hash",
+      "size": 20,
+      "sha256": "ef8bfc3153582d27cef23ff6ecf5d56e77203efcf2d1839417555aca06323f36"
+    },
+    {
+      "name": "./ir/ProofWidgets/Component/FilterDetails.c.hash",
+      "size": 19,
+      "sha256": "926b32a80f4a8e1384d5d86682c90c574b4e3ebb0e7d952f905d7ac6a37019d5"
+    },
+    {
+      "name": "./ir/ProofWidgets/Component/HtmlDisplay.c",
+      "size": 92874,
+      "sha256": "904f4987a4837f124111df7e262dfbaa7680fec47dbf7174fe81bfebf70f62de"
+    },
+    {
+      "name": "./ir/ProofWidgets/Component/GraphDisplay.c.hash",
+      "size": 20,
+      "sha256": "f942764df378f3aaf5f8801b0072f520c46ebb71226b55aec98e7019e7f9c599"
+    },
+    {
+      "name": "./ir/ProofWidgets/Component/OfRpcMethod.c",
+      "size": 125804,
+      "sha256": "5f126af9460d735858bf9fbebb49e2ce334f425dfe9c84faa241483d63aecab3"
+    },
+    {
+      "name": "./ir/ProofWidgets/Component/Panel/GoalTypePanel.c.hash",
+      "size": 19,
+      "sha256": "48be6e56ecb395b98322e5e8bc7da94dd8f03d8c5727db38e5eca6d7ca8b0b2b"
+    },
+    {
+      "name": "./ir/ProofWidgets/Component/Panel/Basic.c",
+      "size": 123098,
+      "sha256": "28ece69f33859939878770942122222a3191509b15cc7b56ec76cc9d276b5129"
+    },
+    {
+      "name": "./ir/ProofWidgets/Component/Panel/SelectionPanel.c",
+      "size": 298204,
+      "sha256": "05f17600b81cd632fc7be3eedeba5b8ac5fa558758b88b4e7f0c93e3480867cc"
+    },
+    {
+      "name": "./ir/ProofWidgets/Component/Panel/Basic.c.hash",
+      "size": 18,
+      "sha256": "b3a36e8f8c5ae5e6d32ec3fc3982efee458368770debdffb6967eaa2f0899095"
+    },
+    {
+      "name": "./ir/ProofWidgets/Component/Panel/SelectionPanel.c.hash",
+      "size": 20,
+      "sha256": "536b1d4d8185bb26f4f2ffa069a3716302f425bc82b5f9fe95e1432ef1746ea8"
+    },
+    {
+      "name": "./ir/ProofWidgets/Component/Panel/GoalTypePanel.c",
+      "size": 7743,
+      "sha256": "dff7677bef96557b8f89af4a411b4e5bc4179314bf7ee03d90abacd46f8ba804"
+    },
+    {
+      "name": "./ir/ProofWidgets/Data/Svg.c.hash",
+      "size": 19,
+      "sha256": "d9674bb353f311aae113a2d4a23931cf51e75396650bbadbb2bd0567ecf716bc"
+    },
+    {
+      "name": "./ir/ProofWidgets/Data/Svg.c",
+      "size": 581161,
+      "sha256": "05ad6d97829f39f752c02225ce6fe4bdac029b2fd53b7e605b6920efd3aa34d6"
+    },
+    {
+      "name": "./ir/ProofWidgets/Data/Html.c.hash",
+      "size": 19,
+      "sha256": "fd2282d686a0905b987256e6f1e057beae003820b9893e87467acd42c0754b0b"
+    },
+    {
+      "name": "./ir/ProofWidgets/Data/Html.c",
+      "size": 593678,
+      "sha256": "023dc3b13dbd845283dfc31f6c6772594210ea3627b67e75e33254e2a329e885"
+    },
+    {
+      "name": "./ir/ProofWidgets/Cancellable.c",
+      "size": 168838,
+      "sha256": "15ec0c07b37e25a5062f97a26889d1fa9cbe41591aa2a1352842781c711b808b"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/Plot.c.hash",
+      "size": 19,
+      "sha256": "567ce8e52b92790250624f59b3b2236e860f9ad27b234f6d42d411568d09ab7b"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/Plot.c",
+      "size": 109156,
+      "sha256": "5fa13b9f48464767279b998b6fb3eb2f717e28d5fc7970421cf90aeb8c623f53"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/Euclidean.c",
+      "size": 407015,
+      "sha256": "f818115de0ba9bb097228c0f2e4b2353a02a0a9fd8b7e362adc8f6adc0b18d9a"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/ExprPresentation.c.hash",
+      "size": 20,
+      "sha256": "22223fcba1093329b998638c26ea24facec6df0fe7b93051d035771700d9aabc"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/Conv.c",
+      "size": 507952,
+      "sha256": "839156908da355a2f4a9c637fe567790833da7a0b8f65b8d8fd1e2f25608eabf"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/ExprPresentation.c",
+      "size": 11364,
+      "sha256": "723fc13374cc4bd8046f41d3fec02373ef8a157692416e8534bb1995ff5bbd34"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/Macro.c",
+      "size": 47378,
+      "sha256": "fa66b02b840a59c8485c4d36e05d9089f5877e643b1f7cb640d70072ee86b44f"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/Venn.c",
+      "size": 130723,
+      "sha256": "10608a82baac826fbbb9d2100427019028a20e36b56ea4b27baaa92146dcd14e"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/Euclidean.c.hash",
+      "size": 20,
+      "sha256": "753594e68c43a4883036c3cfc4475f800e0298a11d4bc1b5b81cacadada516fc"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/LazyComputation.c",
+      "size": 71605,
+      "sha256": "19252147bd8d332451280b945a724a9a6f30917685d6b57fe5f644db202d06c8"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/Dynkin.c",
+      "size": 84875,
+      "sha256": "8c5a6e9bf5fee87da38d35ec410566efb9c32e77c176f9efb1f717d17b553080"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/InteractiveSvg.c.hash",
+      "size": 19,
+      "sha256": "f898d29e27f1e3f31aeb9d08468fdc15343a7578a42bae36927fde43c7f4b21a"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/LazyComputation.c.hash",
+      "size": 19,
+      "sha256": "bf67da4f965c7f7d783f6b89bbe79c30572115a663fd4252592b8a1876f7de94"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/Graph/ExprGraph.c",
+      "size": 191075,
+      "sha256": "9720d039705975fcfae7f8aab6401215dab19c651ef25a05ac3c3acc8b5e2a58"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/Graph/Basic.c",
+      "size": 11318,
+      "sha256": "112067250c5e9bcd43f651a449b36c0fa53cff6c6016b87fc7e94efee4c3f7a1"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/Graph/MVarGraph.c.hash",
+      "size": 19,
+      "sha256": "5ace5ab6279e2025d7617d1261c8826fae506cf19a94c2802f8f3c24944111b2"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/Graph/MVarGraph.c",
+      "size": 336077,
+      "sha256": "fe568507c93b46719902e002bdcedddf513462319a2961f7b5941466d56fcebe"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/Graph/Basic.c.hash",
+      "size": 20,
+      "sha256": "3505365e05188b99e954851f6dd6ebd31d8e656390b747baf6d825e90ac09a85"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/Graph/ExprGraph.c.hash",
+      "size": 20,
+      "sha256": "c1e35c9a864c635bf06faff4eed63b0b574ab51d4ee9017afede7636383173c0"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/InteractiveSvg.c",
+      "size": 54069,
+      "sha256": "bf77d678abfd7306eb4a089c5e6e0b27d8899ca6bbba2f486c6507c0710d20c4"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/Jsx.c",
+      "size": 33788,
+      "sha256": "d61562cb84dbb00587feee7cd8858b7fdd656c8c26999dc81869384951934632"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/Svg.c.hash",
+      "size": 20,
+      "sha256": "616f077c2d9bdd0297f77ffc77d389ed3edd4069ca32225c975ef7109c938a05"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/Rubiks.c.hash",
+      "size": 19,
+      "sha256": "3fcf59f2250a03e9b2ced7403ac445aa334a07a2704f8c8429d4a8e45442583f"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/Macro.c.hash",
+      "size": 19,
+      "sha256": "18b1a5e394c8b7e0f0760b81edd25c152fe2c02d69c47dfde06c4225f2b4bac5"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/Venn.c.hash",
+      "size": 19,
+      "sha256": "2132f6e2483505aa27ebe898c295c033aef84078d41b2d006b30457372a408cd"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/Jsx.c.hash",
+      "size": 20,
+      "sha256": "649b4e7370194a8e5bbf864656cae3de7429bf87add6e48a1f451cbc21d25407"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/Conv.c.hash",
+      "size": 20,
+      "sha256": "ccf03870ab064a867df949466b4863b20e52d0554377b79d9d6f49bb04f74108"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/Svg.c",
+      "size": 124314,
+      "sha256": "6a9e8ee4bd14e4fc0615a47df722898297fdddf39942309252baeabbbe491e76"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/Rubiks.c",
+      "size": 883754,
+      "sha256": "8b6567dc54484c33b07e11a4ca8b1dc81024135f4823d235dac1f6227999bca2"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/SelectInsertConv.c.hash",
+      "size": 19,
+      "sha256": "9170f06ce8e8790b0af13f766c2e666df8f57e50e26fa69cb7a2ad24717a86d2"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/Dynkin.c.hash",
+      "size": 20,
+      "sha256": "d2b6b4458edbbf2e0b1c8d26a5cd857a80af210a10ee1906445a2bfd36c05878"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/SelectInsertConv.c",
+      "size": 287254,
+      "sha256": "59bce93fce2b61c8cc5f3c1b2804a488fbda82ab33deb1692732ae2a634bc680"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/RbTree.c",
+      "size": 976280,
+      "sha256": "9d8d716e50793481f2971f0b6071e1983f691a5230cbea7a01d93d3faa2a3c69"
+    },
+    {
+      "name": "./ir/ProofWidgets/Demos/RbTree.c.hash",
+      "size": 20,
+      "sha256": "3718eb4745b5ef4a30d76721ff7e8a3f6eddbef37ea3a6d3c0632edce40b4f6e"
+    },
+    {
+      "name": "./ir/ProofWidgets/Util.c",
+      "size": 91410,
+      "sha256": "85e2b0a9699bae0f530c6f35551e5ab58a508c235343ed96561c768396e56b9b"
+    },
+    {
+      "name": "./ir/ProofWidgets/Compat.c",
+      "size": 23209,
+      "sha256": "07c582be8e25e39f492954d1c2ff1c3a5836ab4080d4393c27773afeeb4b27f4"
+    },
+    {
+      "name": "./ir/ProofWidgets/Util.c.hash",
+      "size": 19,
+      "sha256": "eaebce5ef8615ad893fe48287f62d1d6dfaf023438c34deb3be3827a8c736a26"
+    },
+    {
+      "name": "./ir/ProofWidgets/Compat.c.hash",
+      "size": 20,
+      "sha256": "69fe6e2ae1d904259bdc11f444e0d7d479cd0a74615f7a419baaf8faa3f2b62b"
+    },
+    {
+      "name": "./ir/ProofWidgets.c",
+      "size": 5231,
+      "sha256": "bdd55bc6d80ed8b76512c3e3d86da1a051a4f76cc4ffc341e3050132db0ba044"
+    },
+    {
+      "name": "./ir/ProofWidgets.c.hash",
+      "size": 19,
+      "sha256": "f61acbacd60f5df48634d1b573532c8e0f3d134d1c72e74b3e6403a141748edf"
+    }
+  ]
+}

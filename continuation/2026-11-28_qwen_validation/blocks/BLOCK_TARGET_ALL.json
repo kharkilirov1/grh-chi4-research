@@ -1,0 +1,3851 @@
+{
+  "schema_version": 1,
+  "assertion_status": "вычислено",
+  "grh_proved": false,
+  "input_file": "/workspace/scratch/a80973dbdd7b/GRH_Chi4_Research/continuation/2026-11-28_qwen_validation/inputs/antigravity/research/2026-11-29/spectral_and_blaschke_sync/high_k13_results.json",
+  "input_sha256": "9176ac03575d3876a92a92dd14d4c42456cc118327b3c5dfe2a1feff72653cdd",
+  "arithmetic": "Exact rational operations on decimal literals parsed from input JSON; decimal display 50 significant digits.",
+  "numeric_status": "diagnostic: source data have no certified error bounds",
+  "gamma_policy": "Recompute gamma from the same delta, eps, eta. Compare separately with rounded gamma_k in source.",
+  "denominator_policy": "All requested denominators strictly positive. No zero convention invoked.",
+  "scope": "91 finite blocks; no assertion about M>13, infinite sums, or GRH. gamma_13 unavailable and not used.",
+  "summary": {
+    "blocks": 91,
+    "passed": 91,
+    "failed": 0,
+    "source_gamma_comparisons_passed_with_tolerance": 91,
+    "single_step_equalities": 13,
+    "multistep_strict_inequalities": 78,
+    "minimum_multistep_margin": {
+      "assertion_status": "вычислено",
+      "K": 10,
+      "M": 12,
+      "N_K": 3072,
+      "N_M": 12288,
+      "c": {
+        "value": 0.039975207912878244,
+        "decimal": "0.039975207912878245523756371657684932769405401690532"
+      },
+      "sum_gamma": {
+        "value": 0.04070658801881728,
+        "decimal": "0.040706588018817280594607182810341664771108691397758"
+      },
+      "margin": {
+        "value": 0.0007313801059390351,
+        "decimal": "0.00073138010593903507085081115265673200170328970722637"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.9820328811247717,
+        "decimal": "0.98203288112477167692121538666579591342936367730416"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.04070658801881724,
+        "decimal": "0.040706588018817243"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -3.759460718281034e-17,
+        "decimal": "-3.7594607182810341664771108691397758208672687573868E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.0007313801059389975,
+        "decimal": "0.00073138010593899747624362834231506723059459830946816"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    "maximum_multistep_c_over_sum": {
+      "assertion_status": "вычислено",
+      "K": 10,
+      "M": 12,
+      "N_K": 3072,
+      "N_M": 12288,
+      "c": {
+        "value": 0.039975207912878244,
+        "decimal": "0.039975207912878245523756371657684932769405401690532"
+      },
+      "sum_gamma": {
+        "value": 0.04070658801881728,
+        "decimal": "0.040706588018817280594607182810341664771108691397758"
+      },
+      "margin": {
+        "value": 0.0007313801059390351,
+        "decimal": "0.00073138010593903507085081115265673200170328970722637"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.9820328811247717,
+        "decimal": "0.98203288112477167692121538666579591342936367730416"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.04070658801881724,
+        "decimal": "0.040706588018817243"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -3.759460718281034e-17,
+        "decimal": "-3.7594607182810341664771108691397758208672687573868E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.0007313801059389975,
+        "decimal": "0.00073138010593899747624362834231506723059459830946816"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    "maximum_abs_stored_gamma_difference": 9.130709630351501e-17,
+    "sum_gamma_0_13": {
+      "value": 0.4978396967965387,
+      "decimal": "0.49783969679653874888278257216688539076150874489808"
+    }
+  },
+  "steps": [
+    {
+      "k": 0,
+      "gamma": {
+        "value": 0.002798179300991789,
+        "decimal": "0.0027981793009917887837824018960287613577955472251507"
+      },
+      "source_gamma": {
+        "value": 0.002798179300991791,
+        "decimal": "0.002798179300991791"
+      },
+      "difference": {
+        "value": -2.2162175981039714e-18,
+        "decimal": "-2.2162175981039712386422044527748492566258529780468E-18"
+      }
+    },
+    {
+      "k": 1,
+      "gamma": {
+        "value": 0.000493559346488899,
+        "decimal": "0.00049355934648889896730032840435047129301177178100752"
+      },
+      "source_gamma": {
+        "value": 0.0004935593464888988,
+        "decimal": "0.0004935593464888988"
+      },
+      "difference": {
+        "value": 1.6730032840435048e-19,
+        "decimal": "1.6730032840435047129301177178100751970644310701966E-19"
+      }
+    },
+    {
+      "k": 2,
+      "gamma": {
+        "value": 0.010729769780221273,
+        "decimal": "0.010729769780221273214221851092937161875351567429982"
+      },
+      "source_gamma": {
+        "value": 0.010729769780221284,
+        "decimal": "0.010729769780221284"
+      },
+      "difference": {
+        "value": -1.0785778148907062e-17,
+        "decimal": "-1.0785778148907062838124648432570018195464286663625E-17"
+      }
+    },
+    {
+      "k": 3,
+      "gamma": {
+        "value": 0.05910653588542674,
+        "decimal": "0.059106535885426738942235028149402065582200657324087"
+      },
+      "source_gamma": {
+        "value": 0.05910653588542671,
+        "decimal": "0.05910653588542671"
+      },
+      "difference": {
+        "value": 2.8942235028149404e-17,
+        "decimal": "2.8942235028149402065582200657324087351119412093509E-17"
+      }
+    },
+    {
+      "k": 4,
+      "gamma": {
+        "value": 0.021236948133874282,
+        "decimal": "0.021236948133874281043519702569633653127141694259834"
+      },
+      "source_gamma": {
+        "value": 0.02123694813387434,
+        "decimal": "0.02123694813387434"
+      },
+      "difference": {
+        "value": -5.895648029743037e-17,
+        "decimal": "-5.8956480297430366346872858305740165508239206806219E-17"
+      }
+    },
+    {
+      "k": 5,
+      "gamma": {
+        "value": 0.062368766539303844,
+        "decimal": "0.062368766539303840352551885561197163373659173422399"
+      },
+      "source_gamma": {
+        "value": 0.06236876653930379,
+        "decimal": "0.06236876653930379"
+      },
+      "difference": {
+        "value": 5.03525518855612e-17,
+        "decimal": "5.0352551885561197163373659173422399262171372020083E-17"
+      }
+    },
+    {
+      "k": 6,
+      "gamma": {
+        "value": 0.06234933369151371,
+        "decimal": "0.062349333691513708344310843682856616322630415130706"
+      },
+      "source_gamma": {
+        "value": 0.06234933369151368,
+        "decimal": "0.06234933369151368"
+      },
+      "difference": {
+        "value": 2.834431084368286e-17,
+        "decimal": "2.8344310843682856616322630415130706261827935216695E-17"
+      }
+    },
+    {
+      "k": 7,
+      "gamma": {
+        "value": 0.04125010986878308,
+        "decimal": "0.041250109868783083542288322449667529006720081877417"
+      },
+      "source_gamma": {
+        "value": 0.0412501098687831,
+        "decimal": "0.0412501098687831"
+      },
+      "difference": {
+        "value": -1.6457711677550333e-17,
+        "decimal": "-1.6457711677550332470993279918122583179112596105869E-17"
+      }
+    },
+    {
+      "k": 8,
+      "gamma": {
+        "value": 0.0919280677368075,
+        "decimal": "0.091928067736807500607434741821881250046825149480226"
+      },
+      "source_gamma": {
+        "value": 0.09192806773680744,
+        "decimal": "0.09192806773680744"
+      },
+      "difference": {
+        "value": 6.060743474182188e-17,
+        "decimal": "6.0607434741821881250046825149480226305811261861075E-17"
+      }
+    },
+    {
+      "k": 9,
+      "gamma": {
+        "value": 0.06240476466194969,
+        "decimal": "0.062404764661949689843657682933052681214734699986943"
+      },
+      "source_gamma": {
+        "value": 0.06240476466194968,
+        "decimal": "0.06240476466194968"
+      },
+      "difference": {
+        "value": 9.843657682933053e-18,
+        "decimal": "9.8436576829330526812147346999869426522843288626986E-18"
+      }
+    },
+    {
+      "k": 10,
+      "gamma": {
+        "value": 0.02877801475329826,
+        "decimal": "0.028778014753298263287510879295333792077406248199735"
+      },
+      "source_gamma": {
+        "value": 0.028778014753298317,
+        "decimal": "0.028778014753298317"
+      },
+      "difference": {
+        "value": -5.371248912070467e-17,
+        "decimal": "-5.3712489120704666207922593751800265160976400658882E-17"
+      }
+    },
+    {
+      "k": 11,
+      "gamma": {
+        "value": 0.011928573265519018,
+        "decimal": "0.011928573265519017307096303515007872693702443198023"
+      },
+      "source_gamma": {
+        "value": 0.011928573265518926,
+        "decimal": "0.011928573265518926"
+      },
+      "difference": {
+        "value": 9.130709630351501e-17,
+        "decimal": "9.1307096303515007872693702443198023369649088232751E-17"
+      }
+    },
+    {
+      "k": 12,
+      "gamma": {
+        "value": 0.04246707383236067,
+        "decimal": "0.042467073832360664646872600795536372790329295582568"
+      },
+      "source_gamma": {
+        "value": 0.04246707383236074,
+        "decimal": "0.04246707383236074"
+      },
+      "difference": {
+        "value": -7.535312739920447e-17,
+        "decimal": "-7.5353127399204463627209670704417432359703410905433E-17"
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "assertion_status": "вычислено",
+      "K": 0,
+      "M": 1,
+      "N_K": 3,
+      "N_M": 6,
+      "c": {
+        "value": 0.002798179300991789,
+        "decimal": "0.0027981793009917887837824018960287613577955472251507"
+      },
+      "sum_gamma": {
+        "value": 0.002798179300991789,
+        "decimal": "0.0027981793009917887837824018960287613577955472251507"
+      },
+      "margin": {
+        "value": 0.0,
+        "decimal": "0"
+      },
+      "c_over_sum_gamma": {
+        "value": 1.0,
+        "decimal": "1"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": true,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.002798179300991791,
+        "decimal": "0.002798179300991791"
+      },
+      "source_gamma_rounding_difference": {
+        "value": 2.2162175981039714e-18,
+        "decimal": "2.2162175981039712386422044527748492566258529780468E-18"
+      },
+      "source_gamma_margin": {
+        "value": 2.2162175981039714e-18,
+        "decimal": "2.2162175981039712386422044527748492566258529780468E-18"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 0,
+      "M": 2,
+      "N_K": 3,
+      "N_M": 12,
+      "c": {
+        "value": 0.0011146249880846736,
+        "decimal": "0.0011146249880846736913450050518956836947561634344875"
+      },
+      "sum_gamma": {
+        "value": 0.0032917386474806878,
+        "decimal": "0.0032917386474806877510827303003792326508073190061583"
+      },
+      "margin": {
+        "value": 0.002177113659396014,
+        "decimal": "0.0021771136593960140597377252484835489560511555716707"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.33861284489816507,
+        "decimal": "0.33861284489816504087822277586742323583320871019630"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.00329173864748069,
+        "decimal": "0.0032917386474806898"
+      },
+      "source_gamma_rounding_difference": {
+        "value": 2.048917269699621e-18,
+        "decimal": "2.0489172696996207673491926809938417369194098710272E-18"
+      },
+      "source_gamma_margin": {
+        "value": 0.002177113659396016,
+        "decimal": "0.0021771136593960161086549949481043163052438365655125"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 0,
+      "M": 3,
+      "N_K": 3,
+      "N_M": 24,
+      "c": {
+        "value": 6.613624231391744e-05,
+        "decimal": "0.000066136242313917439585907637570184273430438945052289"
+      },
+      "sum_gamma": {
+        "value": 0.014021508427701961,
+        "decimal": "0.014021508427701960965304581393316394526158886436140"
+      },
+      "margin": {
+        "value": 0.013955372185388044,
+        "decimal": "0.013955372185388043525718673755746210252728447491088"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.004716770856354773,
+        "decimal": "0.0047167708563547726035582208883874660912798315368417"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.014021508427701973,
+        "decimal": "0.0140215084277019738"
+      },
+      "source_gamma_rounding_difference": {
+        "value": 1.2834695418606683e-17,
+        "decimal": "1.2834695418606683605473841113563859932383696534652E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.013955372185388056,
+        "decimal": "0.013955372185388056360414092362429815726569561054948"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 0,
+      "M": 4,
+      "N_K": 3,
+      "N_M": 48,
+      "c": {
+        "value": 0.00690385466492856,
+        "decimal": "0.0069038546649285600465322792677192000126284262816332"
+      },
+      "sum_gamma": {
+        "value": 0.0731280443131287,
+        "decimal": "0.073128044313128699907539609542718460108359543760227"
+      },
+      "margin": {
+        "value": 0.06622418964820014,
+        "decimal": "0.066224189648200139861007330274999260095731117478594"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.09440775737645576,
+        "decimal": "0.094407757376455764604564743982612595893149334041841"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.07312804431312868,
+        "decimal": "0.0731280443131286838"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -1.610753960954272e-17,
+        "decimal": "-1.6107539609542718460108359543760227418735715558857E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.06622418964820012,
+        "decimal": "0.066224189648200123753467720732280799987371573718367"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 0,
+      "M": 5,
+      "N_K": 3,
+      "N_M": 96,
+      "c": {
+        "value": 0.011162331509586522,
+        "decimal": "0.011162331509586522180269483821729388761124674303629"
+      },
+      "sum_gamma": {
+        "value": 0.09436499244700298,
+        "decimal": "0.094364992447002980951059312112352113235501238020062"
+      },
+      "margin": {
+        "value": 0.08320266093741646,
+        "decimal": "0.083202660937416458770789828290622724474376563716433"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.11828890375692534,
+        "decimal": "0.11828890375692533929840102228003564954466505935773"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.09436499244700303,
+        "decimal": "0.0943649924470030238"
+      },
+      "source_gamma_rounding_difference": {
+        "value": 4.284894068788765e-17,
+        "decimal": "4.2848940687887647886764498761979938089503491247362E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.0832026609374165,
+        "decimal": "0.083202660937416501619730516178270611238875325696371"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 0,
+      "M": 6,
+      "N_K": 3,
+      "N_M": 192,
+      "c": {
+        "value": 0.01895545532709419,
+        "decimal": "0.018955455327094193100612519816548533664514956587939"
+      },
+      "sum_gamma": {
+        "value": 0.15673375898630681,
+        "decimal": "0.15673375898630682130361119767354927660916041144246"
+      },
+      "margin": {
+        "value": 0.13777830365921262,
+        "decimal": "0.13777830365921262820299867785700074294464545485452"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.1209404754259116,
+        "decimal": "0.12094047542591161003320124632270113421554987713895"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.15673375898630681,
+        "decimal": "0.1567337589863068138"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -7.50361119767355e-18,
+        "decimal": "-7.5036111976735492766091604114424611726678807727208E-18"
+      },
+      "source_gamma_margin": {
+        "value": 0.13777830365921262,
+        "decimal": "0.13777830365921262069938748018345146633548504341206"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 0,
+      "M": 7,
+      "N_K": 3,
+      "N_M": 384,
+      "c": {
+        "value": 0.03118863108649,
+        "decimal": "0.031188631086490002016379703246103296773623650170632"
+      },
+      "sum_gamma": {
+        "value": 0.21908309267782053,
+        "decimal": "0.21908309267782052964792204135640589293179082657317"
+      },
+      "margin": {
+        "value": 0.18789446159133052,
+        "decimal": "0.18789446159133052763154233811030259615816717640254"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.1423598266085983,
+        "decimal": "0.14235982660859829814686593607282076194254101502148"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.2190830926778205,
+        "decimal": "0.2190830926778204938"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -3.58479220413564e-17,
+        "decimal": "-3.5847922041356405892931790826573167434495815989416E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.1878944615913305,
+        "decimal": "0.18789446159133049178362029675389670322637634982937"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 0,
+      "M": 8,
+      "N_K": 3,
+      "N_M": 768,
+      "c": {
+        "value": 0.03998627697981034,
+        "decimal": "0.039986276979810338893406371898677545769102668181228"
+      },
+      "sum_gamma": {
+        "value": 0.26033320254660364,
+        "decimal": "0.26033320254660361319021036380607342193851090845058"
+      },
+      "margin": {
+        "value": 0.22034692556679328,
+        "decimal": "0.22034692556679327429680399190739587616940824026936"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.15359653163200412,
+        "decimal": "0.15359653163200412573525092730895131238901096316728"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.2603332025466036,
+        "decimal": "0.2603332025466035938"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -1.9390210363806073e-17,
+        "decimal": "-1.9390210363806073421938510908450584255383219883547E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.22034692556679325,
+        "decimal": "0.22034692556679325490659362810132245423089733181877"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 0,
+      "M": 9,
+      "N_K": 3,
+      "N_M": 1536,
+      "c": {
+        "value": 0.05125916673167302,
+        "decimal": "0.051259166731673020074129632163974429990717551011920"
+      },
+      "sum_gamma": {
+        "value": 0.3522612702834111,
+        "decimal": "0.35226127028341111379764510562795467198533605793081"
+      },
+      "margin": {
+        "value": 0.3010021035517381,
+        "decimal": "0.30100210355173809372351547346398024199461850691889"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.14551462523947795,
+        "decimal": "0.14551462523947795356884469639398677373932972712407"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.35226127028341103,
+        "decimal": "0.3522612702834110338"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -7.999764510562796e-17,
+        "decimal": "-7.9997645105627954671985336057930810561194481744622E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.301002103551738,
+        "decimal": "0.30100210355173801372587036783602557000928244898808"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 0,
+      "M": 10,
+      "N_K": 3,
+      "N_M": 3072,
+      "c": {
+        "value": 0.06089346836171559,
+        "decimal": "0.060893468361715586823923496226020406567394515128876"
+      },
+      "sum_gamma": {
+        "value": 0.4146660349453608,
+        "decimal": "0.41466603494536080364130278856100735320007075791775"
+      },
+      "margin": {
+        "value": 0.3537725665836452,
+        "decimal": "0.35377256658364521681737929233498694663267624278888"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.14684942394604208,
+        "decimal": "0.14684942394604207536330498222964058997454082172577"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.4146660349453607,
+        "decimal": "0.4146660349453607138"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -8.9841302788561e-17,
+        "decimal": "-8.9841302788561007353200070757917753213478810607321E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.35377256658364514,
+        "decimal": "0.35377256658364512697607650377397959343260548487112"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 0,
+      "M": 11,
+      "N_K": 3,
+      "N_M": 6144,
+      "c": {
+        "value": 0.0657195135886371,
+        "decimal": "0.065719513588637107721647345719322914932118682273271"
+      },
+      "sum_gamma": {
+        "value": 0.4434440496986591,
+        "decimal": "0.44344404969865906692881366785634114527747700611749"
+      },
+      "margin": {
+        "value": 0.37772453611002194,
+        "decimal": "0.37772453611002195920716632213701823034535832384422"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.14820249281345999,
+        "decimal": "0.14820249281345997356268769642708191820913061643139"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.443444049698659,
+        "decimal": "0.4434440496986590308"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -3.612881366785634e-17,
+        "decimal": "-3.6128813667856341145277477006117488052502409948438E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.37772453611002194,
+        "decimal": "0.37772453611002192307835265428067708506788131772673"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 0,
+      "M": 12,
+      "N_K": 3,
+      "N_M": 12288,
+      "c": {
+        "value": 0.06774870877422202,
+        "decimal": "0.067748708774222027616615303337129527639627036381232"
+      },
+      "sum_gamma": {
+        "value": 0.4553726229641781,
+        "decimal": "0.45537262296417808423590997137134901797117944931551"
+      },
+      "margin": {
+        "value": 0.38762391418995606,
+        "decimal": "0.38762391418995605661929466803421949033155241293428"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.14877642035927022,
+        "decimal": "0.14877642035927022344162294981635149871682430632762"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.45537262296417796,
+        "decimal": "0.4553726229641779568"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -1.2743590997137135e-16,
+        "decimal": "-1.2743590997137134901797117944931551142215149818119E-16"
+      },
+      "source_gamma_margin": {
+        "value": 0.38762391418995595,
+        "decimal": "0.38762391418995592918338469666287047236037296361877"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 0,
+      "M": 13,
+      "N_K": 3,
+      "N_M": 24576,
+      "c": {
+        "value": 0.07371342140753447,
+        "decimal": "0.073713421407534465756989453282322388121235201839567"
+      },
+      "sum_gamma": {
+        "value": 0.4978396967965387,
+        "decimal": "0.49783969679653874888278257216688539076150874489808"
+      },
+      "margin": {
+        "value": 0.42412627538900427,
+        "decimal": "0.42412627538900428312579311888456300264027354305851"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.14806658023026292,
+        "decimal": "0.14806658023026291014974363670104584441127810478707"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.4978396967965387,
+        "decimal": "0.4978396967965386968"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -5.2082782572166886e-17,
+        "decimal": "-5.2082782572166885390761508744898079062448087275756E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.4241262753890042,
+        "decimal": "0.42412627538900423104301054671767761187876479816043"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 1,
+      "M": 2,
+      "N_K": 6,
+      "N_M": 12,
+      "c": {
+        "value": 0.000493559346488899,
+        "decimal": "0.00049355934648889896730032840435047129301177178100752"
+      },
+      "sum_gamma": {
+        "value": 0.000493559346488899,
+        "decimal": "0.00049355934648889896730032840435047129301177178100752"
+      },
+      "margin": {
+        "value": 0.0,
+        "decimal": "0"
+      },
+      "c_over_sum_gamma": {
+        "value": 1.0,
+        "decimal": "1"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": true,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.0004935593464888988,
+        "decimal": "0.0004935593464888988"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -1.6730032840435048e-19,
+        "decimal": "-1.6730032840435047129301177178100751970644310701966E-19"
+      },
+      "source_gamma_margin": {
+        "value": -1.6730032840435048e-19,
+        "decimal": "-1.6730032840435047129301177178100751970644310701966E-19"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 1,
+      "M": 3,
+      "N_K": 6,
+      "N_M": 24,
+      "c": {
+        "value": 0.006554815155521013,
+        "decimal": "0.0065548151555210128306259328972477492091762547862881"
+      },
+      "sum_gamma": {
+        "value": 0.011223329126710173,
+        "decimal": "0.011223329126710172181522179497287633168363339210989"
+      },
+      "margin": {
+        "value": 0.0046685139711891595,
+        "decimal": "0.0046685139711891593508962466000398839591870844247012"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.5840348332939236,
+        "decimal": "0.58403483329392362497314905231669441456907723919652"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.011223329126710183,
+        "decimal": "0.0112233291267101828"
+      },
+      "source_gamma_rounding_difference": {
+        "value": 1.0618477820502712e-17,
+        "decimal": "1.0618477820502712366831636660789010675757843556605E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.00466851397118917,
+        "decimal": "0.0046685139711891699693740671027522507908237452137119"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 1,
+      "M": 4,
+      "N_K": 6,
+      "N_M": 48,
+      "c": {
+        "value": 0.03381570826686729,
+        "decimal": "0.033815708266867294937107320454168444296308644100121"
+      },
+      "sum_gamma": {
+        "value": 0.07032986501213691,
+        "decimal": "0.070329865012136911123757207646689698750563996535077"
+      },
+      "margin": {
+        "value": 0.036514156745269616,
+        "decimal": "0.036514156745269616186649887192521254454255352434956"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.48081577095351563,
+        "decimal": "0.48081577095351564599396996874563451810274941309020"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.0703298650121369,
+        "decimal": "0.0703298650121368928"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -1.832375720764669e-17,
+        "decimal": "-1.8323757207646689698750563996535076675361568536903E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.036514156745269595,
+        "decimal": "0.036514156745269597862892679545831555703691355899879"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 1,
+      "M": 5,
+      "N_K": 6,
+      "N_M": 96,
+      "c": {
+        "value": 0.044953328283245095,
+        "decimal": "0.044953328283245096186790528973582497377461922850876"
+      },
+      "sum_gamma": {
+        "value": 0.09156681314601119,
+        "decimal": "0.091566813146011192167276910216323351877705690794911"
+      },
+      "margin": {
+        "value": 0.0466134848627661,
+        "decimal": "0.046613484862766095980486381242740854500243767944035"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.49093472557096784,
+        "decimal": "0.49093472557096785305674653265125607184608611571190"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.09156681314601123,
+        "decimal": "0.0915668131460112328"
+      },
+      "source_gamma_rounding_difference": {
+        "value": 4.0632723089783675e-17,
+        "decimal": "4.0632723089783676648122294309205088832877638269315E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.04661348486276614,
+        "decimal": "0.046613484862766136613209471026417502622538077149124"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 1,
+      "M": 6,
+      "N_K": 6,
+      "N_M": 192,
+      "c": {
+        "value": 0.0649678516128898,
+        "decimal": "0.064967851612889797913495330443966133831327877604469"
+      },
+      "sum_gamma": {
+        "value": 0.15393557968531504,
+        "decimal": "0.15393557968531503251982879577752051525136486421731"
+      },
+      "margin": {
+        "value": 0.08896772807242523,
+        "decimal": "0.088967728072425234606333465333554381420036986612841"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.4220457138349772,
+        "decimal": "0.42204571383497720050686639749107218768735531535851"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.15393557968531502,
+        "decimal": "0.1539355796853150228"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -9.71982879577752e-18,
+        "decimal": "-9.7198287957775205152513648642173104292937337507677E-18"
+      },
+      "source_gamma_margin": {
+        "value": 0.08896772807242523,
+        "decimal": "0.088967728072425224886504669556033866168672122395531"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 1,
+      "M": 7,
+      "N_K": 6,
+      "N_M": 384,
+      "c": {
+        "value": 0.09125817669483398,
+        "decimal": "0.091258176694833981033658191009134560148846942714215"
+      },
+      "sum_gamma": {
+        "value": 0.21628491337682873,
+        "decimal": "0.21628491337682874086413963946037713157399527934802"
+      },
+      "margin": {
+        "value": 0.12502673668199477,
+        "decimal": "0.12502673668199475983048144845124257142514833663380"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.4219350081798666,
+        "decimal": "0.42193500817986663348422544988596058703681353391209"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.2162849133768287,
+        "decimal": "0.2162849133768287028"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -3.8064139639460377e-17,
+        "decimal": "-3.8064139639460377131573995279348016691121668967463E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.1250267366819947,
+        "decimal": "0.12502673668199472176634180899086543985115305728578"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 1,
+      "M": 8,
+      "N_K": 6,
+      "N_M": 768,
+      "c": {
+        "value": 0.10840639985840833,
+        "decimal": "0.10840639985840833690632583531109438993893276160005"
+      },
+      "sum_gamma": {
+        "value": 0.25753502324561184,
+        "decimal": "0.25753502324561182440642796191004466058071536122543"
+      },
+      "margin": {
+        "value": 0.14912862338720348,
+        "decimal": "0.14912862338720348750010212659895027064178259962538"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.42093847466727224,
+        "decimal": "0.42093847466727222642816291563182796903849077683264"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.2575350232456118,
+        "decimal": "0.2575350232456118028"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -2.1606427961910043e-17,
+        "decimal": "-2.1606427961910044660580715361225433512009072861594E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.14912862338720348,
+        "decimal": "0.14912862338720346589367416468890561006106723839995"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 1,
+      "M": 9,
+      "N_K": 6,
+      "N_M": 1536,
+      "c": {
+        "value": 0.1316305375402514,
+        "decimal": "0.13163053754025139631506124743958961841595375842317"
+      },
+      "sum_gamma": {
+        "value": 0.34946309098241934,
+        "decimal": "0.34946309098241932501386270373192591062754051070566"
+      },
+      "margin": {
+        "value": 0.21783255344216793,
+        "decimal": "0.21783255344216792869880145629233629221158675228249"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.3766650640278158,
+        "decimal": "0.37666506402781580840640727904012163168787854583113"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.34946309098241923,
+        "decimal": "0.3494630909824192428"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -8.221386270373192e-17,
+        "decimal": "-8.2213862703731925910627540510705659817820334722669E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.21783255344216784,
+        "decimal": "0.21783255344216784648493875256041038158404624157683"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 1,
+      "M": 10,
+      "N_K": 6,
+      "N_M": 3072,
+      "c": {
+        "value": 0.14989729506204388,
+        "decimal": "0.14989729506204387126872820172133694867752237977963"
+      },
+      "sum_gamma": {
+        "value": 0.411867855644369,
+        "decimal": "0.41186785564436901485752038666497859184227521069260"
+      },
+      "margin": {
+        "value": 0.26197056058232515,
+        "decimal": "0.26197056058232514358879218494364164316475283091297"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.3639451173666586,
+        "decimal": "0.36394511736665857190765660383344092256960618367687"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.4118678556443689,
+        "decimal": "0.4118678556443689228"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -9.205752038666498e-17,
+        "decimal": "-9.2057520386664978591842275210692602470104663585368E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.26197056058232504,
+        "decimal": "0.26197056058232505153127179827866305132247762022037"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 1,
+      "M": 11,
+      "N_K": 6,
+      "N_M": 6144,
+      "c": {
+        "value": 0.1585258261930558,
+        "decimal": "0.15852582619305579313169994383262819002385400926553"
+      },
+      "sum_gamma": {
+        "value": 0.4406458703976673,
+        "decimal": "0.44064587039766727814503126596031238391968145889234"
+      },
+      "margin": {
+        "value": 0.2821200442046115,
+        "decimal": "0.28212004420461148501333132212768419389582744962680"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.3597578846024175,
+        "decimal": "0.35975788460241747952985995553589434725421909613223"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.4406458703976672,
+        "decimal": "0.4406458703976672398"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -3.834503126596031e-17,
+        "decimal": "-3.8345031265960312383919681458892337309128262926485E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.28212004420461145,
+        "decimal": "0.28212004420461144666830005616737180997614599073447"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 1,
+      "M": 12,
+      "N_K": 6,
+      "N_M": 12288,
+      "c": {
+        "value": 0.1620502399332564,
+        "decimal": "0.16205023993325639825146601657299819402066466648224"
+      },
+      "sum_gamma": {
+        "value": 0.4525744436631863,
+        "decimal": "0.45257444366318629545212756947532025661338390209036"
+      },
+      "margin": {
+        "value": 0.2905242037299299,
+        "decimal": "0.29052420372992989720066155290232206259271923560812"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.358063169943058,
+        "decimal": "0.35806316994305798889108680227704290480817743419925"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.45257444366318617,
+        "decimal": "0.4525744436631861658"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -1.296521275694753e-16,
+        "decimal": "-1.2965212756947532025661338390209036067877735115924E-16"
+      },
+      "source_gamma_margin": {
+        "value": 0.29052420372992976,
+        "decimal": "0.29052420372992976754853398342700180597933533351776"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 1,
+      "M": 13,
+      "N_K": 6,
+      "N_M": 24576,
+      "c": {
+        "value": 0.17273872003871188,
+        "decimal": "0.17273872003871187261896830807593810120408722263457"
+      },
+      "sum_gamma": {
+        "value": 0.495041517495547,
+        "decimal": "0.49504151749554696009900017027085662940371319767293"
+      },
+      "margin": {
+        "value": 0.3223027974568351,
+        "decimal": "0.32230279745683508748003186219491852819962597503836"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.34893784447132903,
+        "decimal": "0.34893784447132902699088871686339387902529758690764"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.4950415174955469,
+        "decimal": "0.4950415174955469058"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -5.4299000170270854e-17,
+        "decimal": "-5.4299000170270856629403713197672928319073940253803E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.32230279745683504,
+        "decimal": "0.32230279745683503318103169192406189879591277736543"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 2,
+      "M": 3,
+      "N_K": 12,
+      "N_M": 24,
+      "c": {
+        "value": 0.010729769780221273,
+        "decimal": "0.010729769780221273214221851092937161875351567429982"
+      },
+      "sum_gamma": {
+        "value": 0.010729769780221273,
+        "decimal": "0.010729769780221273214221851092937161875351567429982"
+      },
+      "margin": {
+        "value": 0.0,
+        "decimal": "0"
+      },
+      "c_over_sum_gamma": {
+        "value": 1.0,
+        "decimal": "1"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": true,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.010729769780221284,
+        "decimal": "0.010729769780221284"
+      },
+      "source_gamma_rounding_difference": {
+        "value": 1.0785778148907062e-17,
+        "decimal": "1.0785778148907062838124648432570018195464286663625E-17"
+      },
+      "source_gamma_margin": {
+        "value": 1.0785778148907062e-17,
+        "decimal": "1.0785778148907062838124648432570018195464286663625E-17"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 2,
+      "M": 4,
+      "N_K": 12,
+      "N_M": 48,
+      "c": {
+        "value": 0.05440464475801472,
+        "decimal": "0.054404644758014722598514295734963071355383326757932"
+      },
+      "sum_gamma": {
+        "value": 0.06983630566564801,
+        "decimal": "0.069836305665648012156456879242339227457552224754069"
+      },
+      "margin": {
+        "value": 0.01543166090763329,
+        "decimal": "0.015431660907633289557942583507376156102168897996137"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.7790309673378955,
+        "decimal": "0.77903096733789549406605165985385620078913223600176"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.069836305665648,
+        "decimal": "0.069836305665647994"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -1.815645687924234e-17,
+        "decimal": "-1.8156456879242339227457552224754069155655125429884E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.015431660907633272,
+        "decimal": "0.015431660907633271401485704265036928644616673242068"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 2,
+      "M": 5,
+      "N_K": 12,
+      "N_M": 96,
+      "c": {
+        "value": 0.06993557893996477,
+        "decimal": "0.069935578939964771980512389999468548395962443965619"
+      },
+      "sum_gamma": {
+        "value": 0.09107325379952229,
+        "decimal": "0.091073253799522293199976581811972880584693919013904"
+      },
+      "margin": {
+        "value": 0.02113767485955752,
+        "decimal": "0.021137674859557521219464191812504332188731475048285"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.7679046923470259,
+        "decimal": "0.76790469234702587593083728338965918922073114265627"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.09107325379952233,
+        "decimal": "0.091073253799522334"
+      },
+      "source_gamma_rounding_difference": {
+        "value": 4.0800023418188026e-17,
+        "decimal": "4.0800023418188027119415306080986096352584081376335E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.021137674859557563,
+        "decimal": "0.021137674859557562019487610000531451604037556034381"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 2,
+      "M": 6,
+      "N_K": 12,
+      "N_M": 192,
+      "c": {
+        "value": 0.09999466348574648,
+        "decimal": "0.099994663485746477311857568200504736184045325005504"
+      },
+      "sum_gamma": {
+        "value": 0.15344202033882615,
+        "decimal": "0.15344202033882613355252846737317004395835309243630"
+      },
+      "margin": {
+        "value": 0.05344735685307966,
+        "decimal": "0.053447356853079656240670899172665307774307767430799"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.6516771824624129,
+        "decimal": "0.65167718246241295085735038788180026532296957959324"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.15344202033882612,
+        "decimal": "0.153442020338826124"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -9.55252846737317e-18,
+        "decimal": "-9.5525284673731700439583530924363029095872906437480E-18"
+      },
+      "source_gamma_margin": {
+        "value": 0.05344735685307965,
+        "decimal": "0.053447356853079646688142431799495263815954674994496"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 2,
+      "M": 7,
+      "N_K": 12,
+      "N_M": 384,
+      "c": {
+        "value": 0.13511985035717058,
+        "decimal": "0.13511985035717059749148207029584215431106320001438"
+      },
+      "sum_gamma": {
+        "value": 0.21579135403033983,
+        "decimal": "0.21579135403033984189683931105602666028098350756701"
+      },
+      "margin": {
+        "value": 0.08067150367316925,
+        "decimal": "0.080671503673169244405357240760184505969920307552632"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.6261597039618789,
+        "decimal": "0.62615970396187889469893662679925350012933438185689"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.2157913540303398,
+        "decimal": "0.215791354030339804"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -3.7896839311056025e-17,
+        "decimal": "-3.7896839311056026660280983507567009171415225860443E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.0806715036731692,
+        "decimal": "0.080671503673169206508517929704157845688936799985623"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 2,
+      "M": 8,
+      "N_K": 12,
+      "N_M": 768,
+      "c": {
+        "value": 0.1569045621183575,
+        "decimal": "0.15690456211835749317167221081338264823227351340381"
+      },
+      "sum_gamma": {
+        "value": 0.2570414638991229,
+        "decimal": "0.25704146389912292543912763350569418928770358944443"
+      },
+      "margin": {
+        "value": 0.10013690178076544,
+        "decimal": "0.10013690178076543226745542269231154105543007604062"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.6104251031652053,
+        "decimal": "0.61042510316520525193358230879697568135818437584824"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.2570414638991229,
+        "decimal": "0.257041463899122904"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -2.1439127633505695e-17,
+        "decimal": "-2.1439127633505694189287703589444425992302629754574E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.10013690178076541,
+        "decimal": "0.10013690178076541082832778918661735176772648659619"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 2,
+      "M": 9,
+      "N_K": 12,
+      "N_M": 1536,
+      "c": {
+        "value": 0.18899052148625436,
+        "decimal": "0.18899052148625435478268731734323891472643194288776"
+      },
+      "sum_gamma": {
+        "value": 0.3489695316359304,
+        "decimal": "0.34896953163593042604656237532757543933452873892465"
+      },
+      "margin": {
+        "value": 0.15997901014967608,
+        "decimal": "0.15997901014967607126387505798433652460809679603689"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.5415673987361813,
+        "decimal": "0.54156739873618126326180333634574358555569612086534"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.34896953163593036,
+        "decimal": "0.348969531635930344"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -8.204656237532757e-17,
+        "decimal": "-8.2046562375327575439334528738924652298113891615649E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.159979010149676,
+        "decimal": "0.15997901014967598921731268265676108527356805711224"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 2,
+      "M": 10,
+      "N_K": 12,
+      "N_M": 3072,
+      "c": {
+        "value": 0.21279047694511535,
+        "decimal": "0.21279047694511534788302446338151832745946472633833"
+      },
+      "sum_gamma": {
+        "value": 0.41137429629788014,
+        "decimal": "0.41137429629788011589022005826062812054926343891159"
+      },
+      "margin": {
+        "value": 0.19858381935276476,
+        "decimal": "0.19858381935276476800719559487910979308979871257326"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.5172673131503377,
+        "decimal": "0.51726731315033766887462295077206659588850622971707"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.41137429629788,
+        "decimal": "0.411374296297880024"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -9.189022005826063e-17,
+        "decimal": "-9.1890220058260628120549263438911594950398220478348E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.19858381935276467,
+        "decimal": "0.19858381935276467611697553661848167254053527366167"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 2,
+      "M": 11,
+      "N_K": 12,
+      "N_M": 6144,
+      "c": {
+        "value": 0.22354354075860117,
+        "decimal": "0.22354354075860117597082970142040273469584112601871"
+      },
+      "sum_gamma": {
+        "value": 0.44015231105117836,
+        "decimal": "0.44015231105117837917773093755596191262666968711133"
+      },
+      "margin": {
+        "value": 0.2166087702925772,
+        "decimal": "0.21660877029257720320690123613555917793082856109262"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.5078776940298941,
+        "decimal": "0.50787769402989416263647917529941655707282157914072"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.44015231105117836,
+        "decimal": "0.440152311051178341"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -3.817773093755596e-17,
+        "decimal": "-3.8177730937555961912626669687111329789421819819466E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.21660877029257716,
+        "decimal": "0.21660877029257716502917029857959726530415887398129"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 2,
+      "M": 12,
+      "N_K": 12,
+      "N_M": 12288,
+      "c": {
+        "value": 0.22783706226584263,
+        "decimal": "0.22783706226584262102893667252453177288866519924608"
+      },
+      "sum_gamma": {
+        "value": 0.4520808843166974,
+        "decimal": "0.45208088431669739648482724107096978532037213030935"
+      },
+      "margin": {
+        "value": 0.22424382205085477,
+        "decimal": "0.22424382205085477545589056854643801243170693106327"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.5039741120888344,
+        "decimal": "0.50397411208883437733379216762551083222931692515742"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.45208088431669724,
+        "decimal": "0.452080884316697267"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -1.2948482724107098e-16,
+        "decimal": "-1.2948482724107096978532037213030935315907090805222E-16"
+      },
+      "source_gamma_margin": {
+        "value": 0.22424382205085464,
+        "decimal": "0.22424382205085464597106332747546822711133480075392"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 2,
+      "M": 13,
+      "N_K": 12,
+      "N_M": 24576,
+      "c": {
+        "value": 0.24136055225027492,
+        "decimal": "0.24136055225027492918769254178447812477550259876123"
+      },
+      "sum_gamma": {
+        "value": 0.49454795814905805,
+        "decimal": "0.49454795814905806113169984186650615811070142589192"
+      },
+      "margin": {
+        "value": 0.25318740589878314,
+        "decimal": "0.25318740589878313194400730008202803333519882713069"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.48804276364543847,
+        "decimal": "0.48804276364543844924610332785725538605563603049413"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.494547958149058,
+        "decimal": "0.494547958149058007"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -5.413169984186651e-17,
+        "decimal": "-5.4131699841866506158110701425891920799367497146783E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.2531874058987831,
+        "decimal": "0.25318740589878307781230745821552187522449740123877"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 3,
+      "M": 4,
+      "N_K": 24,
+      "N_M": 48,
+      "c": {
+        "value": 0.05910653588542674,
+        "decimal": "0.059106535885426738942235028149402065582200657324087"
+      },
+      "sum_gamma": {
+        "value": 0.05910653588542674,
+        "decimal": "0.059106535885426738942235028149402065582200657324087"
+      },
+      "margin": {
+        "value": 0.0,
+        "decimal": "0"
+      },
+      "c_over_sum_gamma": {
+        "value": 1.0,
+        "decimal": "1"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": true,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.05910653588542671,
+        "decimal": "0.05910653588542671"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -2.8942235028149404e-17,
+        "decimal": "-2.8942235028149402065582200657324087351119412093509E-17"
+      },
+      "source_gamma_margin": {
+        "value": -2.8942235028149404e-17,
+        "decimal": "-2.8942235028149402065582200657324087351119412093509E-17"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 3,
+      "M": 5,
+      "N_K": 24,
+      "N_M": 96,
+      "c": {
+        "value": 0.07750938563582321,
+        "decimal": "0.077509385635823212869394791920002719970512522242260"
+      },
+      "sum_gamma": {
+        "value": 0.08034348401930103,
+        "decimal": "0.080343484019301019985754730719035718709342351583922"
+      },
+      "margin": {
+        "value": 0.002834098383477807,
+        "decimal": "0.0028340983834778071163599387990329987388298293416617"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.9647252242285514,
+        "decimal": "0.96472522422855140356868028414065180351420930923702"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.08034348401930105,
+        "decimal": "0.08034348401930105"
+      },
+      "source_gamma_rounding_difference": {
+        "value": 3.0014245269280967e-17,
+        "decimal": "3.0014245269280964281290657648416078157119794712710E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.0028340983834778373,
+        "decimal": "0.0028340983834778371306052080799972800294874777577398"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 3,
+      "M": 6,
+      "N_K": 24,
+      "N_M": 192,
+      "c": {
+        "value": 0.11836575547186523,
+        "decimal": "0.11836575547186522699780967005528486659592187125761"
+      },
+      "sum_gamma": {
+        "value": 0.14271225055860487,
+        "decimal": "0.14271225055860486033830661628023288208300152500632"
+      },
+      "margin": {
+        "value": 0.024346495086739632,
+        "decimal": "0.024346495086739633340496946224948015487079653748712"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.8294015055368934,
+        "decimal": "0.82940150553689339795982539534689610097668774647695"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.14271225055860484,
+        "decimal": "0.14271225055860484"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -2.0338306616280233e-17,
+        "decimal": "-2.0338306616280232882083001525006321105051577307373E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.02434649508673961,
+        "decimal": "0.024346495086739613002190329944715133404078128742391"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 3,
+      "M": 7,
+      "N_K": 24,
+      "N_M": 384,
+      "c": {
+        "value": 0.16045734142163637,
+        "decimal": "0.16045734142163637674214613425231333968555975582996"
+      },
+      "sum_gamma": {
+        "value": 0.20506158425011856,
+        "decimal": "0.20506158425011856868261745996308949840563194013703"
+      },
+      "margin": {
+        "value": 0.044604242828482195,
+        "decimal": "0.044604242828482191940471325710776158720072184307072"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.7824836719583844,
+        "decimal": "0.78248367195838436854362864857111899634798226860875"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.20506158425011853,
+        "decimal": "0.20506158425011852"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -4.868261745996309e-17,
+        "decimal": "-4.8682617459963089498405631940137027366879512524069E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.044604242828482146,
+        "decimal": "0.044604242828482143257853865747686660314440244170045"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 3,
+      "M": 8,
+      "N_K": 24,
+      "N_M": 768,
+      "c": {
+        "value": 0.1856404375692208,
+        "decimal": "0.18564043756922081301077128887700386668423463703643"
+      },
+      "sum_gamma": {
+        "value": 0.24631169411890166,
+        "decimal": "0.24631169411890165222490578241275702741235202201444"
+      },
+      "margin": {
+        "value": 0.06067125654968084,
+        "decimal": "0.060671256549680839214134493535753160728117384978014"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.7536809741546696,
+        "decimal": "0.75368097415466965175151024127835246024962054748483"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.2463116941189016,
+        "decimal": "0.24631169411890162"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -3.222490578241276e-17,
+        "decimal": "-3.2224905782412757027412352022014444187766916418199E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.06067125654968081,
+        "decimal": "0.060671256549680806989228711122996133315765362963569"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 3,
+      "M": 9,
+      "N_K": 24,
+      "N_M": 1536,
+      "c": {
+        "value": 0.2268785334907959,
+        "decimal": "0.22687853349079588846647508600925100093387418919218"
+      },
+      "sum_gamma": {
+        "value": 0.33823976185570914,
+        "decimal": "0.33823976185570915283234052423463827745917717149467"
+      },
+      "margin": {
+        "value": 0.11136122836491326,
+        "decimal": "0.11136122836491326436586543822538727652530298230249"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.6707624563299591,
+        "decimal": "0.67076245632995913572865239590102804580126043975966"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.3382397618557091,
+        "decimal": "0.33823976185570906"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -9.283234052423464e-17,
+        "decimal": "-9.2832340524234638277459177171494670493578178279274E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.11136122836491318,
+        "decimal": "0.11136122836491317153352491399074899906612581080782"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 3,
+      "M": 10,
+      "N_K": 24,
+      "N_M": 3072,
+      "c": {
+        "value": 0.2558413371017909,
+        "decimal": "0.25584133710179088542852036810396605572279669083862"
+      },
+      "sum_gamma": {
+        "value": 0.40064452651765886,
+        "decimal": "0.40064452651765884267599820716769095867391187148161"
+      },
+      "margin": {
+        "value": 0.14480318941586795,
+        "decimal": "0.14480318941586795724747783906372490295111518064299"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.6385743974228846,
+        "decimal": "0.63857439742288454952225409937967258355766696943632"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.40064452651765875,
+        "decimal": "0.40064452651765874"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -1.026759982071677e-16,
+        "decimal": "-1.0267599820716769095867391187148161314586250714197E-16"
+      },
+      "source_gamma_margin": {
+        "value": 0.14480318941586787,
+        "decimal": "0.14480318941586785457147963189603394427720330916138"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 3,
+      "M": 11,
+      "N_K": 24,
+      "N_M": 6144,
+      "c": {
+        "value": 0.2683681867468271,
+        "decimal": "0.26836818674682712712122746368809536992147636502287"
+      },
+      "sum_gamma": {
+        "value": 0.4294225412709571,
+        "decimal": "0.42942254127095710596350908646302475075131811968135"
+      },
+      "margin": {
+        "value": 0.16105435452412997,
+        "decimal": "0.16105435452412997884228162277492938082984175465848"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.6249513263848255,
+        "decimal": "0.62495132638482553331064831010643703526790209868653"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.4294225412709571,
+        "decimal": "0.429422541270957057"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -4.8963509086463026e-17,
+        "decimal": "-4.8963509086463024750751318119681347984886106483091E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.16105435452412992,
+        "decimal": "0.16105435452412992987877253631190463007852363497713"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 3,
+      "M": 12,
+      "N_K": 24,
+      "N_M": 12288,
+      "c": {
+        "value": 0.2732580180766714,
+        "decimal": "0.27325801807667139458255730049039908436001590138510"
+      },
+      "sum_gamma": {
+        "value": 0.44135111453647613,
+        "decimal": "0.44135111453647612327060538997803262344502056287937"
+      },
+      "margin": {
+        "value": 0.16809309645980472,
+        "decimal": "0.16809309645980472868804808948763353908500466149427"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.6191397485506691,
+        "decimal": "0.61913974855066912217504204070653898118221725192784"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.44135111453647596,
+        "decimal": "0.441351114536475983"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -1.4027060538997802e-16,
+        "decimal": "-1.4027060538997803262344502056287937135453519471584E-16"
+      },
+      "source_gamma_margin": {
+        "value": 0.16809309645980458,
+        "decimal": "0.16809309645980458841744269950960091563998409861490"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 3,
+      "M": 13,
+      "N_K": 24,
+      "N_M": 24576,
+      "c": {
+        "value": 0.28937285720933364,
+        "decimal": "0.28937285720933364226673058878075160112216034850532"
+      },
+      "sum_gamma": {
+        "value": 0.4838181883688368,
+        "decimal": "0.48381818836883678791747799077356899623534985846194"
+      },
+      "margin": {
+        "value": 0.19444533115950313,
+        "decimal": "0.19444533115950314565074740199281739511318950995661"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.5981024776785189,
+        "decimal": "0.59810247767851886865051177210320361520544026358342"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.4838181883688367,
+        "decimal": "0.483818188368836723"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -6.491747799077357e-17,
+        "decimal": "-6.4917477990773568996235349858461938994831783810408E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.19444533115950308,
+        "decimal": "0.19444533115950308073326941121924839887783965149468"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 4,
+      "M": 5,
+      "N_K": 48,
+      "N_M": 96,
+      "c": {
+        "value": 0.021236948133874282,
+        "decimal": "0.021236948133874281043519702569633653127141694259834"
+      },
+      "sum_gamma": {
+        "value": 0.021236948133874282,
+        "decimal": "0.021236948133874281043519702569633653127141694259834"
+      },
+      "margin": {
+        "value": 0.0,
+        "decimal": "0"
+      },
+      "c_over_sum_gamma": {
+        "value": 1.0,
+        "decimal": "1"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": true,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.02123694813387434,
+        "decimal": "0.02123694813387434"
+      },
+      "source_gamma_rounding_difference": {
+        "value": 5.895648029743037e-17,
+        "decimal": "5.8956480297430366346872858305740165508239206806219E-17"
+      },
+      "source_gamma_margin": {
+        "value": 5.895648029743037e-17,
+        "decimal": "5.8956480297430366346872858305740165508239206806219E-17"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 4,
+      "M": 6,
+      "N_K": 48,
+      "N_M": 192,
+      "c": {
+        "value": 0.07065653154356168,
+        "decimal": "0.070656531543561675391611797226820713379361755077559"
+      },
+      "sum_gamma": {
+        "value": 0.08360571467317812,
+        "decimal": "0.083605714673178121396071588130830816500800867682234"
+      },
+      "margin": {
+        "value": 0.012949183129616446,
+        "decimal": "0.012949183129616446004459790904010103121439112604675"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.845116052410581,
+        "decimal": "0.84511605241058091876582690006654911299982997353596"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.08360571467317814,
+        "decimal": "0.08360571467317813"
+      },
+      "source_gamma_rounding_difference": {
+        "value": 8.603928411869168e-18,
+        "decimal": "8.6039284118691691834991991323177662460678347861357E-18"
+      },
+      "source_gamma_margin": {
+        "value": 0.012949183129616454,
+        "decimal": "0.012949183129616454608388202773179286620638244922441"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 4,
+      "M": 7,
+      "N_K": 48,
+      "N_M": 384,
+      "c": {
+        "value": 0.11879216601867951,
+        "decimal": "0.11879216601867950045126197931452998929095721199353"
+      },
+      "sum_gamma": {
+        "value": 0.14595504836469184,
+        "decimal": "0.14595504836469182974038243181368743282343128281294"
+      },
+      "margin": {
+        "value": 0.02716288234601233,
+        "decimal": "0.027162882346012329289120452499157443532474070819408"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.8138955613365181,
+        "decimal": "0.81389556133651806938442817787622203930606025453739"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.1459550483646918,
+        "decimal": "0.14595504836469181"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -1.9740382431813686e-17,
+        "decimal": "-1.9740382431813687432823431282812940015760100430560E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.02716288234601231,
+        "decimal": "0.027162882346012309548738020685470010709042788006468"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 4,
+      "M": 8,
+      "N_K": 48,
+      "N_M": 768,
+      "c": {
+        "value": 0.1474232548840241,
+        "decimal": "0.14742325488402409885861700063709591116545503502163"
+      },
+      "sum_gamma": {
+        "value": 0.18720515823347492,
+        "decimal": "0.18720515823347491328267075426335496183015136469036"
+      },
+      "margin": {
+        "value": 0.039781903349450816,
+        "decimal": "0.039781903349450814424053753626259050664696329668727"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.7874956880203248,
+        "decimal": "0.78749568802032479995874112412619287034458744000439"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.18720515823347492,
+        "decimal": "0.18720515823347491"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -3.282670754263355e-18,
+        "decimal": "-3.2826707542633549618301513646903568366475043246906E-18"
+      },
+      "source_gamma_margin": {
+        "value": 0.03978190334945081,
+        "decimal": "0.039781903349450811141382999362904088834544964978370"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 4,
+      "M": 9,
+      "N_K": 48,
+      "N_M": 1536,
+      "c": {
+        "value": 0.1972543813355683,
+        "decimal": "0.19725438133556830451410650546237416235397685873291"
+      },
+      "sum_gamma": {
+        "value": 0.2791332259702824,
+        "decimal": "0.27913322597028241389010549608523621187697651417058"
+      },
+      "margin": {
+        "value": 0.0818788446347141,
+        "decimal": "0.081878844634714109375998990622862049522999655437675"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.7066675084985001,
+        "decimal": "0.70666750849850012856934232968478444372629304916510"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.27913322597028234,
+        "decimal": "0.27913322597028235"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -6.389010549608523e-17,
+        "decimal": "-6.3890105496085236211876976514170583142458766185766E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.08187884463471405,
+        "decimal": "0.081878844634714045485893494537625837646023141267092"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 4,
+      "M": 10,
+      "N_K": 48,
+      "N_M": 3072,
+      "c": {
+        "value": 0.2313870851841773,
+        "decimal": "0.23138708518417730748987350937872181521605587091690"
+      },
+      "sum_gamma": {
+        "value": 0.3415379906322321,
+        "decimal": "0.34153799063223210373376317901828889309171121415753"
+      },
+      "margin": {
+        "value": 0.1101509054480548,
+        "decimal": "0.11015090544805479624388966963956707787565534324063"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.6774856429759077,
+        "decimal": "0.67748564297590769970214495591805385832938684225277"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.341537990632232,
+        "decimal": "0.34153799063223203"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -7.373376317901829e-17,
+        "decimal": "-7.3733763179018288893091711214157525794743095048464E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.11015090544805473,
+        "decimal": "0.11015090544805472251012649062127818478394412908310"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 4,
+      "M": 11,
+      "N_K": 48,
+      "N_M": 6144,
+      "c": {
+        "value": 0.2457777745003403,
+        "decimal": "0.24577777450034031132218630684017881538976847185096"
+      },
+      "sum_gamma": {
+        "value": 0.3703160053855304,
+        "decimal": "0.37031600538553036702127405831362268516911746235726"
+      },
+      "margin": {
+        "value": 0.12453823088519006,
+        "decimal": "0.12453823088519005569908775147344386977934899050630"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.6636974122802627,
+        "decimal": "0.66369741228026264858497488819952740534684576176658"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.37031600538553033,
+        "decimal": "0.370316005385530347"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -2.002127405831362e-17,
+        "decimal": "-2.0021274058313622685169117462357260633766694389582E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.12453823088519003,
+        "decimal": "0.12453823088519003567781369315982118461023152814904"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 4,
+      "M": 12,
+      "N_K": 48,
+      "N_M": 12288,
+      "c": {
+        "value": 0.25132240019085844,
+        "decimal": "0.25132240019085846019511279855298927663622811991173"
+      },
+      "sum_gamma": {
+        "value": 0.3822445786510494,
+        "decimal": "0.38224457865104938432837036182863055786281990555528"
+      },
+      "margin": {
+        "value": 0.1309221784601909,
+        "decimal": "0.13092217846019092413325756327564128122659178564355"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.6574910782980401,
+        "decimal": "0.65749107829804010579785761143268683868686117575439"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.38224457865104927,
+        "decimal": "0.382244578651049273"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -1.1132837036182863e-16,
+        "decimal": "-1.1132837036182863055786281990555528400341578262233E-16"
+      },
+      "source_gamma_margin": {
+        "value": 0.1309221784601908,
+        "decimal": "0.13092217846019081280488720144701072336377188008827"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 4,
+      "M": 13,
+      "N_K": 48,
+      "N_M": 24576,
+      "c": {
+        "value": 0.2701403036462327,
+        "decimal": "0.27014030364623271903695735624763738147736869561753"
+      },
+      "sum_gamma": {
+        "value": 0.42471165248341003,
+        "decimal": "0.42471165248341004897524296262416693065314920113785"
+      },
+      "margin": {
+        "value": 0.15457134883717732,
+        "decimal": "0.15457134883717732993828560637652954917578050552032"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.6360557852996154,
+        "decimal": "0.63605578529961537460781430403773792615300183502252"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.42471165248341003,
+        "decimal": "0.424711652483410013"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -3.597524296262417e-17,
+        "decimal": "-3.5975242962624166930653149201137851643712371716899E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.1545713488371773,
+        "decimal": "0.15457134883717729396304264375236261852263130438247"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 5,
+      "M": 6,
+      "N_K": 96,
+      "N_M": 192,
+      "c": {
+        "value": 0.062368766539303844,
+        "decimal": "0.062368766539303840352551885561197163373659173422399"
+      },
+      "sum_gamma": {
+        "value": 0.062368766539303844,
+        "decimal": "0.062368766539303840352551885561197163373659173422399"
+      },
+      "margin": {
+        "value": 0.0,
+        "decimal": "0"
+      },
+      "c_over_sum_gamma": {
+        "value": 1.0,
+        "decimal": "1"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": true,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.06236876653930379,
+        "decimal": "0.06236876653930379"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -5.03525518855612e-17,
+        "decimal": "-5.0352551885561197163373659173422399262171372020083E-17"
+      },
+      "source_gamma_margin": {
+        "value": -5.03525518855612e-17,
+        "decimal": "-5.0352551885561197163373659173422399262171372020083E-17"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 5,
+      "M": 7,
+      "N_K": 96,
+      "N_M": 384,
+      "c": {
+        "value": 0.11039699937021565,
+        "decimal": "0.11039699937021564593447615018818661900641998385027"
+      },
+      "sum_gamma": {
+        "value": 0.12471810023081754,
+        "decimal": "0.12471810023081754869686272924405377969628958855311"
+      },
+      "margin": {
+        "value": 0.014321100860601902,
+        "decimal": "0.014321100860601902762386579055867160689869604702835"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.8851722337487691,
+        "decimal": "0.88517223374876911022585236213902295413415325157586"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.12471810023081747,
+        "decimal": "0.12471810023081747"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -7.869686272924405e-17,
+        "decimal": "-7.8696862729244053779696289588553105523999307236778E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.014321100860601824,
+        "decimal": "0.014321100860601824065523849811813380993580016149729"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 5,
+      "M": 8,
+      "N_K": 96,
+      "N_M": 768,
+      "c": {
+        "value": 0.14083736788434975,
+        "decimal": "0.14083736788434976244785000875786529853795688716170"
+      },
+      "sum_gamma": {
+        "value": 0.16596821009960064,
+        "decimal": "0.16596821009960063223915105169372130870300967043052"
+      },
+      "margin": {
+        "value": 0.02513084221525087,
+        "decimal": "0.025130842215250869791301042935856010165052783268823"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.8485803865681905,
+        "decimal": "0.84858038656819049527566172122702920313691982473020"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.16596821009960058,
+        "decimal": "0.16596821009960057"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -6.223915105169372e-17,
+        "decimal": "-6.2239151051693721308703009670430522344886711130909E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.025130842215250807,
+        "decimal": "0.025130842215250807552149991242134701462043112838300"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 5,
+      "M": 9,
+      "N_K": 96,
+      "N_M": 1536,
+      "c": {
+        "value": 0.19755222518798207,
+        "decimal": "0.19755222518798208442827510380853134083347085121714"
+      },
+      "sum_gamma": {
+        "value": 0.2578962778364081,
+        "decimal": "0.25789627783640813284658579351560255874983481991075"
+      },
+      "margin": {
+        "value": 0.06034405264842605,
+        "decimal": "0.060344052648426048418310689707071217916363968693612"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.766014255208816,
+        "decimal": "0.76601425520881610669859017772106872619619318288489"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.257896277836408,
+        "decimal": "0.25789627783640801"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -1.228465857935156e-16,
+        "decimal": "-1.2284658579351560255874983481991074865069797299198E-16"
+      },
+      "source_gamma_margin": {
+        "value": 0.060344052648425926,
+        "decimal": "0.060344052648425925571724896191468659166529148782864"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 5,
+      "M": 10,
+      "N_K": 96,
+      "N_M": 3072,
+      "c": {
+        "value": 0.2353722889889915,
+        "decimal": "0.23537228898899151262006137506810872688207734417741"
+      },
+      "sum_gamma": {
+        "value": 0.32030104249835784,
+        "decimal": "0.32030104249835782269024347644865523996456951989769"
+      },
+      "margin": {
+        "value": 0.08492875350936631,
+        "decimal": "0.084928753509366310070182101380546513082492175720278"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.7348470899535029,
+        "decimal": "0.73484708995350292010780335989309803060133633500487"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.32030104249835767,
+        "decimal": "0.32030104249835769"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -1.3269024347644865e-16,
+        "decimal": "-1.3269024347644865523996456951989769130298230185468E-16"
+      },
+      "source_gamma_margin": {
+        "value": 0.08492875350936618,
+        "decimal": "0.084928753509366177379938624931891273117922655822586"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 5,
+      "M": 11,
+      "N_K": 96,
+      "N_M": 6144,
+      "c": {
+        "value": 0.2509804607524371,
+        "decimal": "0.25098046075243705501180407073659769548406910841497"
+      },
+      "sum_gamma": {
+        "value": 0.3490790572516561,
+        "decimal": "0.34907905725165608597775435574398903204197576809743"
+      },
+      "margin": {
+        "value": 0.09809859649921904,
+        "decimal": "0.098098596499219030965950285007391336557906659682453"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.718978854613732,
+        "decimal": "0.71897885461373195630852008571285854419981028498787"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.349079057251656,
+        "decimal": "0.349079057251656007"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -7.897775435574399e-17,
+        "decimal": "-7.8977754355743989032041975768097426142005901195800E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.09809859649921895,
+        "decimal": "0.098098596499218951988195929263402304515930891585027"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 5,
+      "M": 12,
+      "N_K": 96,
+      "N_M": 12288,
+      "c": {
+        "value": 0.2569344973101432,
+        "decimal": "0.25693449731014317970129557290619097895659637204995"
+      },
+      "sum_gamma": {
+        "value": 0.3610076305171751,
+        "decimal": "0.36100763051717510328485065925899690473567821129545"
+      },
+      "margin": {
+        "value": 0.10407313320703192,
+        "decimal": "0.10407313320703192358355508635280592577908183924550"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.7117148658106256,
+        "decimal": "0.71171486581062558280644001871442473238210430355088"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.36100763051717494,
+        "decimal": "0.361007630517174933"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -1.70284850659259e-16,
+        "decimal": "-1.7028485065925899690473567821129544951165498942855E-16"
+      },
+      "source_gamma_margin": {
+        "value": 0.10407313320703175,
+        "decimal": "0.10407313320703175329870442709380902104340362795005"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 5,
+      "M": 13,
+      "N_K": 96,
+      "N_M": 24576,
+      "c": {
+        "value": 0.2776592994283384,
+        "decimal": "0.27765929942833838824583366716365967524983159692145"
+      },
+      "sum_gamma": {
+        "value": 0.40347470434953575,
+        "decimal": "0.40347470434953576793172326005453327752600750687802"
+      },
+      "margin": {
+        "value": 0.1258154049211974,
+        "decimal": "0.12581540492119737968588959289087360227617590995656"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.688170277926019,
+        "decimal": "0.68817027792601902914631094625586206271872723733516"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.4034747043495357,
+        "decimal": "0.403474704349535673"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -9.493172326005453e-17,
+        "decimal": "-9.4931723260054533277526007506878017151951578523118E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.12581540492119728,
+        "decimal": "0.12581540492119728475416633283634032475016840307855"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 6,
+      "M": 7,
+      "N_K": 192,
+      "N_M": 384,
+      "c": {
+        "value": 0.06234933369151371,
+        "decimal": "0.062349333691513708344310843682856616322630415130706"
+      },
+      "sum_gamma": {
+        "value": 0.06234933369151371,
+        "decimal": "0.062349333691513708344310843682856616322630415130706"
+      },
+      "margin": {
+        "value": 0.0,
+        "decimal": "0"
+      },
+      "c_over_sum_gamma": {
+        "value": 1.0,
+        "decimal": "1"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": true,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.06234933369151368,
+        "decimal": "0.06234933369151368"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -2.834431084368286e-17,
+        "decimal": "-2.8344310843682856616322630415130706261827935216695E-17"
+      },
+      "source_gamma_margin": {
+        "value": -2.834431084368286e-17,
+        "decimal": "-2.8344310843682856616322630415130706261827935216695E-17"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 6,
+      "M": 8,
+      "N_K": 192,
+      "N_M": 768,
+      "c": {
+        "value": 0.09953969720037448,
+        "decimal": "0.099539697200374473583130524708278278802521707313830"
+      },
+      "sum_gamma": {
+        "value": 0.1035994435602968,
+        "decimal": "0.10359944356029679188659916613252414532935049700812"
+      },
+      "margin": {
+        "value": 0.004059746359922318,
+        "decimal": "0.0040597463599223183034686414242458665268287896942930"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.9608130485994408,
+        "decimal": "0.96081304859944087585568109545336170594810488584348"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.10359944356029678,
+        "decimal": "0.10359944356029678"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -1.1886599166132524e-17,
+        "decimal": "-1.1886599166132524145329350497008123082715339110826E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.004059746359922307,
+        "decimal": "0.0040597463599223064168694752917217211974782926861700"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 6,
+      "M": 9,
+      "N_K": 192,
+      "N_M": 1536,
+      "c": {
+        "value": 0.16268383472518952,
+        "decimal": "0.16268383472518951548930325408154950308270900860928"
+      },
+      "sum_gamma": {
+        "value": 0.1955275112971043,
+        "decimal": "0.19552751129710429249403390795440539537617564648835"
+      },
+      "margin": {
+        "value": 0.032843676571914775,
+        "decimal": "0.032843676571914777004730653872855892293466637879065"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.8320252922259683,
+        "decimal": "0.83202529222596829202906967924581335489190028822949"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.19552751129710422,
+        "decimal": "0.19552751129710422"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -7.24940339079544e-17,
+        "decimal": "-7.2494033907954405395376175646488349388526600971901E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.032843676571914705,
+        "decimal": "0.032843676571914704510696745918450496917290991390716"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 6,
+      "M": 10,
+      "N_K": 192,
+      "N_M": 3072,
+      "c": {
+        "value": 0.2065880888483881,
+        "decimal": "0.20658808884838811058274394014069845725548549621760"
+      },
+      "sum_gamma": {
+        "value": 0.257932275959054,
+        "decimal": "0.25793227595905398233769159088745807659091034647529"
+      },
+      "margin": {
+        "value": 0.05134418711066587,
+        "decimal": "0.051344187110665871754947650746759619335424850257687"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.8009392701252456,
+        "decimal": "0.80093927012524552795296021599811798584961025120045"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.2579322759590539,
+        "decimal": "0.2579322759590539"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -8.233769159088746e-17,
+        "decimal": "-8.2337691590887458076590910346475292040810929834600E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.05134418711066579,
+        "decimal": "0.051344187110665789417256059859301542744514503782395"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 6,
+      "M": 11,
+      "N_K": 192,
+      "N_M": 6144,
+      "c": {
+        "value": 0.2250644621605323,
+        "decimal": "0.22506446216053230123280350187673662089702097932760"
+      },
+      "sum_gamma": {
+        "value": 0.28671029071235227,
+        "decimal": "0.28671029071235224562520247018279186866831659467503"
+      },
+      "margin": {
+        "value": 0.061645828551819944,
+        "decimal": "0.061645828551819944392398968306055247771295615347430"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.7849891317167009,
+        "decimal": "0.78498913171670096131894576881632336917055751054584"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.2867102907123522,
+        "decimal": "0.286710290712352217"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -2.862520247018279e-17,
+        "decimal": "-2.8625202470182791868668316594675026879834529175718E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.061645828551819916,
+        "decimal": "0.061645828551819915767196498123263379102979020672403"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 6,
+      "M": 12,
+      "N_K": 192,
+      "N_M": 12288,
+      "c": {
+        "value": 0.23217845344645724,
+        "decimal": "0.23217845344645724543400637455483473909998766442461"
+      },
+      "sum_gamma": {
+        "value": 0.29863886397787126,
+        "decimal": "0.29863886397787126293229877369779974136201903787305"
+      },
+      "margin": {
+        "value": 0.06646041053141402,
+        "decimal": "0.066460410531414017498292399142965002262031373448439"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.7774555875073961,
+        "decimal": "0.77745558750739607592323524423639758434353110551053"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.29863886397787115,
+        "decimal": "0.298638863977871143"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -1.199322987736978e-16,
+        "decimal": "-1.1993229877369779974136201903787305024948361740847E-16"
+      },
+      "source_gamma_margin": {
+        "value": 0.0664604105314139,
+        "decimal": "0.066460410531413897565993625445165260900012335575389"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 6,
+      "M": 13,
+      "N_K": 192,
+      "N_M": 24576,
+      "c": {
+        "value": 0.2563737809551504,
+        "decimal": "0.25637378095515039192457087609704214222071707179306"
+      },
+      "sum_gamma": {
+        "value": 0.3411059378102319,
+        "decimal": "0.34110593781023192757917137449333611415234833345562"
+      },
+      "margin": {
+        "value": 0.08473215685508154,
+        "decimal": "0.084732156855081535654600498396293971931631261662554"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.751595772858634,
+        "decimal": "0.75159577285863394433079844038121309253416666601990"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.3411059378102319,
+        "decimal": "0.341105937810231883"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -4.4579171374493335e-17,
+        "decimal": "-4.4579171374493336114152348333455617889780206503035E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.0847321568550815,
+        "decimal": "0.084732156855081491075429123902957857779282928206936"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 7,
+      "M": 8,
+      "N_K": 384,
+      "N_M": 768,
+      "c": {
+        "value": 0.04125010986878308,
+        "decimal": "0.041250109868783083542288322449667529006720081877417"
+      },
+      "sum_gamma": {
+        "value": 0.04125010986878308,
+        "decimal": "0.041250109868783083542288322449667529006720081877417"
+      },
+      "margin": {
+        "value": 0.0,
+        "decimal": "0"
+      },
+      "c_over_sum_gamma": {
+        "value": 1.0,
+        "decimal": "1"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": true,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.0412501098687831,
+        "decimal": "0.0412501098687831"
+      },
+      "source_gamma_rounding_difference": {
+        "value": 1.6457711677550333e-17,
+        "decimal": "1.6457711677550332470993279918122583179112596105869E-17"
+      },
+      "source_gamma_margin": {
+        "value": 1.6457711677550333e-17,
+        "decimal": "1.6457711677550332470993279918122583179112596105869E-17"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 7,
+      "M": 9,
+      "N_K": 384,
+      "N_M": 1536,
+      "c": {
+        "value": 0.11313140302937855,
+        "decimal": "0.11313140302937854141904037865117975542995515727465"
+      },
+      "sum_gamma": {
+        "value": 0.1331781776055906,
+        "decimal": "0.13317817760559058414972306427154877905354523135764"
+      },
+      "margin": {
+        "value": 0.020046774576212043,
+        "decimal": "0.020046774576212042730682685620369023623590074082991"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.8494740284284344,
+        "decimal": "0.84947402842843439975189278754235845115598944287009"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.13317817760559053,
+        "decimal": "0.13317817760559054"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -4.4149723064271547e-17,
+        "decimal": "-4.4149723064271548779053545231357643126698665755206E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.020046774576211998,
+        "decimal": "0.020046774576211998580959621348820244570044842725348"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 7,
+      "M": 10,
+      "N_K": 384,
+      "N_M": 3072,
+      "c": {
+        "value": 0.16224594052569902,
+        "decimal": "0.16224594052569901385121209606030191610055354402973"
+      },
+      "sum_gamma": {
+        "value": 0.19558294226754028,
+        "decimal": "0.19558294226754027399338074720460146026827993134459"
+      },
+      "margin": {
+        "value": 0.03333700174184126,
+        "decimal": "0.033337001741841260142168651144299544167726387314860"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.8295505663462247,
+        "decimal": "0.82955056634622475430182940664641136213139515556162"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.19558294226754022,
+        "decimal": "0.19558294226754022"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -5.3993380747204604e-17,
+        "decimal": "-5.3993380747204601460268279931344585778982994617905E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.033337001741841205,
+        "decimal": "0.033337001741841206148787903939698083899446455970274"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 7,
+      "M": 11,
+      "N_K": 384,
+      "N_M": 6144,
+      "c": {
+        "value": 0.1823313746813265,
+        "decimal": "0.18233137468132652254321741997179594202609741876507"
+      },
+      "sum_gamma": {
+        "value": 0.22436095702083853,
+        "decimal": "0.22436095702083853728089162649993525234568617954432"
+      },
+      "margin": {
+        "value": 0.04202958233951201,
+        "decimal": "0.042029582339512014737674206528139310319588760779251"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.8126698027250422,
+        "decimal": "0.81266980272504218531246853645655735288085806852500"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.22436095702083853,
+        "decimal": "0.224360957020838537"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -2.8089162649993526e-19,
+        "decimal": "-2.8089162649993525234568617954432061800659395902210E-19"
+      },
+      "source_gamma_margin": {
+        "value": 0.04202958233951201,
+        "decimal": "0.042029582339512014456782580028204057973902581234930"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 7,
+      "M": 12,
+      "N_K": 384,
+      "N_M": 12288,
+      "c": {
+        "value": 0.18998982165250078,
+        "decimal": "0.18998982165250077151584082116876927644608441873847"
+      },
+      "sum_gamma": {
+        "value": 0.23628953028635755,
+        "decimal": "0.23628953028635755458798793001494312503938862274234"
+      },
+      "margin": {
+        "value": 0.04629970863385678,
+        "decimal": "0.046299708633856783072147108846173848593304204003874"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.8040551835803029,
+        "decimal": "0.80405518358030292494123446769894704085860710375264"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.23628953028635746,
+        "decimal": "0.236289530286357463"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -9.158798793001494e-17,
+        "decimal": "-9.1587987930014943125039388622742343987655682191773E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.04629970863385669,
+        "decimal": "0.046299708633856691484159178831230723553915581261530"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 7,
+      "M": 13,
+      "N_K": 384,
+      "N_M": 24576,
+      "c": {
+        "value": 0.21685364712868008,
+        "decimal": "0.21685364712868007921170619090513128547880253604402"
+      },
+      "sum_gamma": {
+        "value": 0.2787566041187182,
+        "decimal": "0.27875660411871821923486053081047949782971791832491"
+      },
+      "margin": {
+        "value": 0.06190295699003814,
+        "decimal": "0.061902956990038140023154339905348212350915382280895"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.7779318729120599,
+        "decimal": "0.77793187291205984333754693781590855257700972295737"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.2787566041187182,
+        "decimal": "0.278756604118718203"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -1.623486053081048e-17,
+        "decimal": "-1.6234860530810479497829717918324911627952271286340E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.06190295699003812,
+        "decimal": "0.061902956990038123788293809094868714521197463955984"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 8,
+      "M": 9,
+      "N_K": 768,
+      "N_M": 1536,
+      "c": {
+        "value": 0.0919280677368075,
+        "decimal": "0.091928067736807500607434741821881250046825149480226"
+      },
+      "sum_gamma": {
+        "value": 0.0919280677368075,
+        "decimal": "0.091928067736807500607434741821881250046825149480226"
+      },
+      "margin": {
+        "value": 0.0,
+        "decimal": "0"
+      },
+      "c_over_sum_gamma": {
+        "value": 1.0,
+        "decimal": "1"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": true,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.09192806773680744,
+        "decimal": "0.09192806773680744"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -6.060743474182188e-17,
+        "decimal": "-6.0607434741821881250046825149480226305811261861075E-17"
+      },
+      "source_gamma_margin": {
+        "value": -6.060743474182188e-17,
+        "decimal": "-6.0607434741821881250046825149480226305811261861075E-17"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 8,
+      "M": 10,
+      "N_K": 768,
+      "N_M": 3072,
+      "c": {
+        "value": 0.14238160700945948,
+        "decimal": "0.14238160700945947079946007644221285629222047514695"
+      },
+      "sum_gamma": {
+        "value": 0.1543328323987572,
+        "decimal": "0.15433283239875719045109242475493393126155984946717"
+      },
+      "margin": {
+        "value": 0.01195122538929772,
+        "decimal": "0.011951225389297719651632348312721074969339374320217"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.9225620031490204,
+        "decimal": "0.92256200314902041327683803666637580644965615615575"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.1543328323987571,
+        "decimal": "0.15433283239875712"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -7.045109242475494e-17,
+        "decimal": "-7.0451092424754933931261559849467168958095590723774E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.011951225389297649,
+        "decimal": "0.011951225389297649200539923557787143707779524853048"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 8,
+      "M": 11,
+      "N_K": 768,
+      "N_M": 6144,
+      "c": {
+        "value": 0.16238299627463826,
+        "decimal": "0.16238299627463826781976827170726141405805087660536"
+      },
+      "sum_gamma": {
+        "value": 0.18311084715205544,
+        "decimal": "0.18311084715205545373860330405026772333896609766690"
+      },
+      "margin": {
+        "value": 0.020727850877417187,
+        "decimal": "0.020727850877417185918835032343006309280915221061539"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.8868016220786485,
+        "decimal": "0.88680162207864859474146799125235536831399607143253"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.18311084715205544,
+        "decimal": "0.183110847152055437"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -1.673860330405027e-17,
+        "decimal": "-1.6738603304050267723338966097666903797119190064891E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.02072785087741717,
+        "decimal": "0.020727850877417169180231728292738585941949123394635"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 8,
+      "M": 12,
+      "N_K": 768,
+      "N_M": 12288,
+      "c": {
+        "value": 0.1699917012991062,
+        "decimal": "0.16999170129910621151514603654309082378926645527063"
+      },
+      "sum_gamma": {
+        "value": 0.19503942041757447,
+        "decimal": "0.19503942041757447104569960756527559603266854086493"
+      },
+      "margin": {
+        "value": 0.02504771911846826,
+        "decimal": "0.025047719118468259530553571022184772243402085594297"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.8715761200231126,
+        "decimal": "0.87157612002311263138719129225181573471850945613943"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.19503942041757436,
+        "decimal": "0.195039420417574363"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -1.0804569960756528e-16,
+        "decimal": "-1.0804569960756527559603266854086492716676827829764E-16"
+      },
+      "source_gamma_margin": {
+        "value": 0.02504771911846815,
+        "decimal": "0.025047719118468151484853963456909176210733544729370"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 8,
+      "M": 13,
+      "N_K": 768,
+      "N_M": 24576,
+      "c": {
+        "value": 0.1992428123842122,
+        "decimal": "0.19924281238421220166089620209477866899519264324070"
+      },
+      "sum_gamma": {
+        "value": 0.23750649424993514,
+        "decimal": "0.23750649424993513569257220836081196882299783644749"
+      },
+      "margin": {
+        "value": 0.03826368186572293,
+        "decimal": "0.038263681865722934031676006266033299827805193206790"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.8388941658771784,
+        "decimal": "0.83889416587717839193347042647703382628191779756360"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.2375064942499351,
+        "decimal": "0.237506494249935103"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -3.269257220836081e-17,
+        "decimal": "-3.2692572208360811968822997836447494807064867392209E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.038263681865722904,
+        "decimal": "0.038263681865722901339103797905221331004807356759295"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 9,
+      "M": 10,
+      "N_K": 1536,
+      "N_M": 3072,
+      "c": {
+        "value": 0.06240476466194969,
+        "decimal": "0.062404764661949689843657682933052681214734699986943"
+      },
+      "sum_gamma": {
+        "value": 0.06240476466194969,
+        "decimal": "0.062404764661949689843657682933052681214734699986943"
+      },
+      "margin": {
+        "value": 0.0,
+        "decimal": "0"
+      },
+      "c_over_sum_gamma": {
+        "value": 1.0,
+        "decimal": "1"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": true,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.06240476466194968,
+        "decimal": "0.06240476466194968"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -9.843657682933053e-18,
+        "decimal": "-9.8436576829330526812147346999869426522843288626986E-18"
+      },
+      "source_gamma_margin": {
+        "value": -9.843657682933053e-18,
+        "decimal": "-9.8436576829330526812147346999869426522843288626986E-18"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 9,
+      "M": 11,
+      "N_K": 1536,
+      "N_M": 6144,
+      "c": {
+        "value": 0.08795193690526223,
+        "decimal": "0.087951936905262228211227201807866725252671412932640"
+      },
+      "sum_gamma": {
+        "value": 0.09118277941524795,
+        "decimal": "0.091182779415247953131168562228386473292140948186677"
+      },
+      "margin": {
+        "value": 0.003230842509985725,
+        "decimal": "0.0032308425099857249199413604205197480394695352540376"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.964567404824628,
+        "decimal": "0.96456740482462798924736858067441054978296578793565"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.091182779415248,
+        "decimal": "0.091182779415247997"
+      },
+      "source_gamma_rounding_difference": {
+        "value": 4.386883143777161e-17,
+        "decimal": "4.3868831437771613526707859051813322508692071796184E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.0032308425099857687,
+        "decimal": "0.0032308425099857687887727981921332747473285870673601"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 9,
+      "M": 12,
+      "N_K": 1536,
+      "N_M": 12288,
+      "c": {
+        "value": 0.09780591686932841,
+        "decimal": "0.097805916869328404274830597222436043382019835983054"
+      },
+      "sum_gamma": {
+        "value": 0.10311135268076697,
+        "decimal": "0.10311135268076697043826486574339434598584339138470"
+      },
+      "margin": {
+        "value": 0.005305435811438566,
+        "decimal": "0.0053054358114385661634342685209583026038235554016471"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.9485465404778055,
+        "decimal": "0.94854654047780548541404037116954874945655228102734"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.10311135268076692,
+        "decimal": "0.103111352680766923"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -4.74382648657434e-17,
+        "decimal": "-4.7438264865743394345985843391384700860957016436567E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.005305435811438519,
+        "decimal": "0.0053054358114385187251694027775639566179801640169462"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 9,
+      "M": 13,
+      "N_K": 1536,
+      "N_M": 24576,
+      "c": {
+        "value": 0.13190211789435813,
+        "decimal": "0.13190211789435813307080752865073330958410819707362"
+      },
+      "sum_gamma": {
+        "value": 0.14557842651312763,
+        "decimal": "0.14557842651312763508513746653893071877617268696727"
+      },
+      "margin": {
+        "value": 0.013676308618769503,
+        "decimal": "0.013676308618769502014329937888197409192064489893645"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.9060553892060632,
+        "decimal": "0.90605538920606322499569076236112462525613362495814"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.14557842651312766,
+        "decimal": "0.145578426513127663"
+      },
+      "source_gamma_rounding_difference": {
+        "value": 2.791486253346107e-17,
+        "decimal": "2.7914862533461069281223827313032731498746394468866E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.01367630861876953,
+        "decimal": "0.013676308618769529929192471349266690415891802926377"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 10,
+      "M": 11,
+      "N_K": 3072,
+      "N_M": 6144,
+      "c": {
+        "value": 0.02877801475329826,
+        "decimal": "0.028778014753298263287510879295333792077406248199735"
+      },
+      "sum_gamma": {
+        "value": 0.02877801475329826,
+        "decimal": "0.028778014753298263287510879295333792077406248199735"
+      },
+      "margin": {
+        "value": 0.0,
+        "decimal": "0"
+      },
+      "c_over_sum_gamma": {
+        "value": 1.0,
+        "decimal": "1"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": true,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.028778014753298317,
+        "decimal": "0.028778014753298317"
+      },
+      "source_gamma_rounding_difference": {
+        "value": 5.371248912070467e-17,
+        "decimal": "5.3712489120704666207922593751800265160976400658882E-17"
+      },
+      "source_gamma_margin": {
+        "value": 5.371248912070467e-17,
+        "decimal": "5.3712489120704666207922593751800265160976400658882E-17"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 10,
+      "M": 12,
+      "N_K": 3072,
+      "N_M": 12288,
+      "c": {
+        "value": 0.039975207912878244,
+        "decimal": "0.039975207912878245523756371657684932769405401690532"
+      },
+      "sum_gamma": {
+        "value": 0.04070658801881728,
+        "decimal": "0.040706588018817280594607182810341664771108691397758"
+      },
+      "margin": {
+        "value": 0.0007313801059390351,
+        "decimal": "0.00073138010593903507085081115265673200170328970722637"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.9820328811247717,
+        "decimal": "0.98203288112477167692121538666579591342936367730416"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.04070658801881724,
+        "decimal": "0.040706588018817243"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -3.759460718281034e-17,
+        "decimal": "-3.7594607182810341664771108691397758208672687573868E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.0007313801059389975,
+        "decimal": "0.00073138010593899747624362834231506723059459830946816"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 10,
+      "M": 13,
+      "N_K": 3072,
+      "N_M": 24576,
+      "c": {
+        "value": 0.07728191038266335,
+        "decimal": "0.077281910382663350542475895487614192596053953252072"
+      },
+      "sum_gamma": {
+        "value": 0.08317366185117794,
+        "decimal": "0.083173661851177945241479783605878037561437986980326"
+      },
+      "margin": {
+        "value": 0.005891751468514595,
+        "decimal": "0.0058917514685145946990038881182638449653840337282534"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.9291632550811979,
+        "decimal": "0.92916325508119788413037308245496369561112341751539"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.08317366185117799,
+        "decimal": "0.083173661851177983"
+      },
+      "source_gamma_rounding_difference": {
+        "value": 3.775852021639412e-17,
+        "decimal": "3.7758520216394121962438562013019674151030723331565E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.005891751468514632,
+        "decimal": "0.0058917514685146324575241045123858074039460467479275"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 11,
+      "M": 12,
+      "N_K": 6144,
+      "N_M": 12288,
+      "c": {
+        "value": 0.011928573265519018,
+        "decimal": "0.011928573265519017307096303515007872693702443198023"
+      },
+      "sum_gamma": {
+        "value": 0.011928573265519018,
+        "decimal": "0.011928573265519017307096303515007872693702443198023"
+      },
+      "margin": {
+        "value": 0.0,
+        "decimal": "0"
+      },
+      "c_over_sum_gamma": {
+        "value": 1.0,
+        "decimal": "1"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": true,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.011928573265518926,
+        "decimal": "0.011928573265518926"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -9.130709630351501e-17,
+        "decimal": "-9.1307096303515007872693702443198023369649088232751E-17"
+      },
+      "source_gamma_margin": {
+        "value": -9.130709630351501e-17,
+        "decimal": "-9.1307096303515007872693702443198023369649088232751E-17"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 11,
+      "M": 13,
+      "N_K": 6144,
+      "N_M": 24576,
+      "c": {
+        "value": 0.051560746759236886,
+        "decimal": "0.051560746759236884040216124298750851626770088788221"
+      },
+      "sum_gamma": {
+        "value": 0.05439564709787968,
+        "decimal": "0.054395647097879681953968904310544245484031738780591"
+      },
+      "margin": {
+        "value": 0.002834900338642798,
+        "decimal": "0.0028349003386427979137527800117933938572616499923697"
+      },
+      "c_over_sum_gamma": {
+        "value": 0.9478836912530579,
+        "decimal": "0.94788369125305798478714210559474715553708750070007"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": false,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.05439564709787967,
+        "decimal": "0.054395647097879666"
+      },
+      "source_gamma_rounding_difference": {
+        "value": -1.5953968904310545e-17,
+        "decimal": "-1.5953968904310544245484031738780591009945677327318E-17"
+      },
+      "source_gamma_margin": {
+        "value": 0.002834900338642782,
+        "decimal": "0.0028349003386427819597838757012491483732299112117787"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    },
+    {
+      "assertion_status": "вычислено",
+      "K": 12,
+      "M": 13,
+      "N_K": 12288,
+      "N_M": 24576,
+      "c": {
+        "value": 0.04246707383236067,
+        "decimal": "0.042467073832360664646872600795536372790329295582568"
+      },
+      "sum_gamma": {
+        "value": 0.04246707383236067,
+        "decimal": "0.042467073832360664646872600795536372790329295582568"
+      },
+      "margin": {
+        "value": 0.0,
+        "decimal": "0"
+      },
+      "c_over_sum_gamma": {
+        "value": 1.0,
+        "decimal": "1"
+      },
+      "tail_inequality_holds_on_decimal_input": true,
+      "exact_equality_on_decimal_input": true,
+      "sum_gamma_as_stored_in_source": {
+        "value": 0.04246707383236074,
+        "decimal": "0.04246707383236074"
+      },
+      "source_gamma_rounding_difference": {
+        "value": 7.535312739920447e-17,
+        "decimal": "7.5353127399204463627209670704417432359703410905433E-17"
+      },
+      "source_gamma_margin": {
+        "value": 7.535312739920447e-17,
+        "decimal": "7.5353127399204463627209670704417432359703410905433E-17"
+      },
+      "source_gamma_comparison_tolerance": 1e-13,
+      "source_gamma_inequality_holds_with_tolerance": true
+    }
+  ]
+}

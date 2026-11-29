@@ -1,0 +1,45 @@
+{
+  "assertion_status": "вычислено",
+  "grh_proved": false,
+  "status": "PASSED",
+  "baseline_sha256": "b9f6c29eec3cbbb1b2bcd3cb245ce0b79d35d957d58f3dbdc7e624aaa3fb9ce8",
+  "roots": [
+    {
+      "root": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research",
+      "protected_files": 1548,
+      "changed": [],
+      "missing": [],
+      "registry_grh_proved": false,
+      "source_manifests": {
+        "inventory/SOURCE_MANIFEST.json": {
+          "sha256": "114f8bc2ce608e61e8ace52d9292b13c83346e9884baf98b10413cd0a6171f6f",
+          "unchanged": true
+        },
+        "inventory/SOURCE_SHA256SUMS.txt": {
+          "sha256": "620384c5e294dc540b095cb7014c5c6ba4ce6a4a2b93af5eec7391982cbad351",
+          "unchanged": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "root": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Antigravity",
+      "protected_files": 1222,
+      "changed": [],
+      "missing": [],
+      "registry_grh_proved": false,
+      "source_manifests": {
+        "inventory/SOURCE_MANIFEST.json": {
+          "sha256": "114f8bc2ce608e61e8ace52d9292b13c83346e9884baf98b10413cd0a6171f6f",
+          "unchanged": true
+        },
+        "inventory/SOURCE_SHA256SUMS.txt": {
+          "sha256": "620384c5e294dc540b095cb7014c5c6ba4ce6a4a2b93af5eec7391982cbad351",
+          "unchanged": true
+        }
+      },
+      "passed": true
+    }
+  ],
+  "protected_files_checked": 2770
+}

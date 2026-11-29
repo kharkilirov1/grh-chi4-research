@@ -1,0 +1,495 @@
+{
+  "status": "PASS",
+  "target": "Suzuki differential operator D_{a,pi} = i d/dx on H(T_a) for chi_4 at c=10",
+  "certified_full_positivity_input": {
+    "c": 10,
+    "q": 4,
+    "a": "(1/2) log 10",
+    "even_lower_bound": "2e-10",
+    "odd_lower_bound": "1.8e-7",
+    "global_lower_bound": "2e-10"
+  },
+  "reference_L_chi4_zeros": [
+    "6.0209489046975966549",
+    "10.243770304166554552",
+    "12.988098012312422507",
+    "16.342607104587222195",
+    "18.291993196123534839",
+    "21.450611343983460497",
+    "23.278376520459531532"
+  ],
+  "suzuki_riesz_spectral_function": [
+    {
+      "status": "PASS",
+      "method": "Suzuki Riesz-vector spectral function W_N(a, pi; z) with residual-certified IVT enclosures",
+      "c": 10,
+      "q": 4,
+      "N": 20,
+      "lambda_shift": "0",
+      "dps": 90,
+      "certified_even_lam_min_lower": "0.0000000002",
+      "certified_odd_lam_min_lower": "0.00000018",
+      "solver_l2_error_even_upper": "1/10000000000",
+      "solver_l2_error_odd_upper": "1/10000000000",
+      "F_N_at_zero_nonzero": true,
+      "enclosures": [
+        {
+          "index": 1,
+          "certified_interval_W_N": [
+            "1204189780962681354465294179/200000000000000000000000000",
+            "1204189780962681354465294219/200000000000000000000000000"
+          ],
+          "midpoint_20d": "6.0209489048134067723",
+          "reference_gamma_k": "6.0209489046975966549",
+          "diff_t_minus_gamma": "1.1581012e-10",
+          "monotone_upper_holds": true,
+          "ivt_sign_change": "PASS"
+        },
+        {
+          "index": 2,
+          "certified_interval_W_N": [
+            "40975081295197286058603123/4000000000000000000000000",
+            "204875406475986430293015619/20000000000000000000000000"
+          ],
+          "midpoint_20d": "10.243770323799321515",
+          "reference_gamma_k": "10.243770304166554552",
+          "diff_t_minus_gamma": "1.9632767e-8",
+          "monotone_upper_holds": true,
+          "ivt_sign_change": "PASS"
+        },
+        {
+          "index": 3,
+          "certified_interval_W_N": [
+            "259761968709612703670837853/20000000000000000000000000",
+            "259761968709612703670837857/20000000000000000000000000"
+          ],
+          "midpoint_20d": "12.988098435480635184",
+          "reference_gamma_k": "12.988098012312422507",
+          "diff_t_minus_gamma": "4.2316821e-7",
+          "monotone_upper_holds": true,
+          "ivt_sign_change": "PASS"
+        },
+        {
+          "index": 4,
+          "certified_interval_W_N": [
+            "1634262503894110160225294413/100000000000000000000000000",
+            "1634262503894110160225294433/100000000000000000000000000"
+          ],
+          "midpoint_20d": "16.342625038941101602",
+          "reference_gamma_k": "16.342607104587222195",
+          "diff_t_minus_gamma": "1.7934354e-5",
+          "monotone_upper_holds": true,
+          "ivt_sign_change": "PASS"
+        },
+        {
+          "index": 5,
+          "certified_interval_W_N": [
+            "1829210349468910018846220621/100000000000000000000000000",
+            "1829210349468910018846220641/100000000000000000000000000"
+          ],
+          "midpoint_20d": "18.292103494689100188",
+          "reference_gamma_k": "18.291993196123534839",
+          "diff_t_minus_gamma": "0.00011029857",
+          "monotone_upper_holds": true,
+          "ivt_sign_change": "PASS"
+        },
+        {
+          "index": 6,
+          "certified_interval_W_N": [
+            "536305717403253331004500163/25000000000000000000000000",
+            "67038214675406666375562521/3125000000000000000000000"
+          ],
+          "midpoint_20d": "21.45222869613013324",
+          "reference_gamma_k": "21.450611343983460497",
+          "diff_t_minus_gamma": "0.0016173521",
+          "monotone_upper_holds": true,
+          "ivt_sign_change": "PASS"
+        },
+        {
+          "index": 7,
+          "certified_interval_W_N": [
+            "1164282880509056850847340731/50000000000000000000000000",
+            "1164282880509056850847340741/50000000000000000000000000"
+          ],
+          "midpoint_20d": "23.285657610181137017",
+          "reference_gamma_k": "23.278376520459531532",
+          "diff_t_minus_gamma": "0.0072810897",
+          "monotone_upper_holds": true,
+          "ivt_sign_change": "PASS"
+        }
+      ],
+      "seconds": 0.8195785170000818
+    },
+    {
+      "status": "PASS",
+      "method": "Suzuki Riesz-vector spectral function W_N(a, pi; z) with residual-certified IVT enclosures",
+      "c": 10,
+      "q": 4,
+      "N": 30,
+      "lambda_shift": "0",
+      "dps": 90,
+      "certified_even_lam_min_lower": "0.0000000002",
+      "certified_odd_lam_min_lower": "0.00000018",
+      "solver_l2_error_even_upper": "1/10000000000",
+      "solver_l2_error_odd_upper": "1/10000000000",
+      "F_N_at_zero_nonzero": true,
+      "enclosures": [
+        {
+          "index": 1,
+          "certified_interval_W_N": [
+            "6020948904798605553054600509/1000000000000000000000000000",
+            "6020948904798605553054600709/1000000000000000000000000000"
+          ],
+          "midpoint_20d": "6.0209489047986055531",
+          "reference_gamma_k": "6.0209489046975966549",
+          "diff_t_minus_gamma": "1.010089e-10",
+          "monotone_upper_holds": true,
+          "ivt_sign_change": "PASS"
+        },
+        {
+          "index": 2,
+          "certified_interval_W_N": [
+            "1024377032133083619934935197/100000000000000000000000000",
+            "1024377032133083619934935217/100000000000000000000000000"
+          ],
+          "midpoint_20d": "10.243770321330836199",
+          "reference_gamma_k": "10.243770304166554552",
+          "diff_t_minus_gamma": "1.7164282e-8",
+          "monotone_upper_holds": true,
+          "ivt_sign_change": "PASS"
+        },
+        {
+          "index": 3,
+          "certified_interval_W_N": [
+            "16235122979002384017432253/1250000000000000000000000",
+            "64940491916009536069729013/5000000000000000000000000"
+          ],
+          "midpoint_20d": "12.988098383201907214",
+          "reference_gamma_k": "12.988098012312422507",
+          "diff_t_minus_gamma": "3.7088948e-7",
+          "monotone_upper_holds": true,
+          "ivt_sign_change": "PASS"
+        },
+        {
+          "index": 4,
+          "certified_interval_W_N": [
+            "1634262289512812287362448551/100000000000000000000000000",
+            "1634262289512812287362448571/100000000000000000000000000"
+          ],
+          "midpoint_20d": "16.342622895128122874",
+          "reference_gamma_k": "16.342607104587222195",
+          "diff_t_minus_gamma": "1.5790541e-5",
+          "monotone_upper_holds": true,
+          "ivt_sign_change": "PASS"
+        },
+        {
+          "index": 5,
+          "certified_interval_W_N": [
+            "5716278335383547486090527/312500000000000000000000",
+            "91460453366136759777448433/5000000000000000000000000"
+          ],
+          "midpoint_20d": "18.292090673227351955",
+          "reference_gamma_k": "18.291993196123534839",
+          "diff_t_minus_gamma": "9.7477104e-5",
+          "monotone_upper_holds": true,
+          "ivt_sign_change": "PASS"
+        },
+        {
+          "index": 6,
+          "certified_interval_W_N": [
+            "53630133275763914516653237/2500000000000000000000000",
+            "4290410662061113161332259/200000000000000000000000"
+          ],
+          "midpoint_20d": "21.452053310305565807",
+          "reference_gamma_k": "21.450611343983460497",
+          "diff_t_minus_gamma": "0.0014419663",
+          "monotone_upper_holds": true,
+          "ivt_sign_change": "PASS"
+        },
+        {
+          "index": 7,
+          "certified_interval_W_N": [
+            "2328491336795055612064968939/100000000000000000000000000",
+            "2328491336795055612064968959/100000000000000000000000000"
+          ],
+          "midpoint_20d": "23.284913367950556121",
+          "reference_gamma_k": "23.278376520459531532",
+          "diff_t_minus_gamma": "0.0065368475",
+          "monotone_upper_holds": true,
+          "ivt_sign_change": "PASS"
+        }
+      ],
+      "seconds": 1.327468127999964
+    },
+    {
+      "status": "PASS",
+      "method": "Suzuki Riesz-vector spectral function W_N(a, pi; z) with residual-certified IVT enclosures",
+      "c": 10,
+      "q": 4,
+      "N": 40,
+      "lambda_shift": "0",
+      "dps": 90,
+      "certified_even_lam_min_lower": "0.0000000002",
+      "certified_odd_lam_min_lower": "0.00000018",
+      "solver_l2_error_even_upper": "1/10000000000",
+      "solver_l2_error_odd_upper": "1/10000000000",
+      "F_N_at_zero_nonzero": true,
+      "enclosures": [
+        {
+          "index": 1,
+          "certified_interval_W_N": [
+            "3010474452398395670778893417/500000000000000000000000000",
+            "3010474452398395670778893517/500000000000000000000000000"
+          ],
+          "midpoint_20d": "6.0209489047967913416",
+          "reference_gamma_k": "6.0209489046975966549",
+          "diff_t_minus_gamma": "9.9194687e-11",
+          "monotone_upper_holds": true,
+          "ivt_sign_change": "PASS"
+        },
+        {
+          "index": 2,
+          "certified_interval_W_N": [
+            "1024377032103126064784341059/100000000000000000000000000",
+            "1024377032103126064784341079/100000000000000000000000000"
+          ],
+          "midpoint_20d": "10.243770321031260648",
+          "reference_gamma_k": "10.243770304166554552",
+          "diff_t_minus_gamma": "1.6864706e-8",
+          "monotone_upper_holds": true,
+          "ivt_sign_change": "PASS"
+        },
+        {
+          "index": 3,
+          "certified_interval_W_N": [
+            "1298809837691609928270195899/100000000000000000000000000",
+            "1298809837691609928270195919/100000000000000000000000000"
+          ],
+          "midpoint_20d": "12.988098376916099283",
+          "reference_gamma_k": "12.988098012312422507",
+          "diff_t_minus_gamma": "3.6460368e-7",
+          "monotone_upper_holds": true,
+          "ivt_sign_change": "PASS"
+        },
+        {
+          "index": 4,
+          "certified_interval_W_N": [
+            "16342622641056253809079567/1000000000000000000000000",
+            "20428278301320317261349459/1250000000000000000000000"
+          ],
+          "midpoint_20d": "16.342622641056253809",
+          "reference_gamma_k": "16.342607104587222195",
+          "diff_t_minus_gamma": "1.5536469e-5",
+          "monotone_upper_holds": true,
+          "ivt_sign_change": "PASS"
+        },
+        {
+          "index": 5,
+          "certified_interval_W_N": [
+            "457302229215905481508589/25000000000000000000000",
+            "91460445843181096301717801/5000000000000000000000000"
+          ],
+          "midpoint_20d": "18.29208916863621926",
+          "reference_gamma_k": "18.291993196123534839",
+          "diff_t_minus_gamma": "9.5972513e-5",
+          "monotone_upper_holds": true,
+          "ivt_sign_change": "PASS"
+        },
+        {
+          "index": 6,
+          "certified_interval_W_N": [
+            "536300827341107571637062841/25000000000000000000000000",
+            "268150413670553785818531423/12500000000000000000000000"
+          ],
+          "midpoint_20d": "21.452033093644302865",
+          "reference_gamma_k": "21.450611343983460497",
+          "diff_t_minus_gamma": "0.0014217497",
+          "monotone_upper_holds": true,
+          "ivt_sign_change": "PASS"
+        },
+        {
+          "index": 7,
+          "certified_interval_W_N": [
+            "2328482856350758371953795919/100000000000000000000000000",
+            "2328482856350758371953795939/100000000000000000000000000"
+          ],
+          "midpoint_20d": "23.28482856350758372",
+          "reference_gamma_k": "23.278376520459531532",
+          "diff_t_minus_gamma": "0.006452043",
+          "monotone_upper_holds": true,
+          "ivt_sign_change": "PASS"
+        }
+      ],
+      "seconds": 1.963215572000081
+    },
+    {
+      "status": "PASS",
+      "method": "Suzuki Riesz-vector spectral function W_N(a, pi; z) with residual-certified IVT enclosures",
+      "c": 10,
+      "q": 4,
+      "N": 40,
+      "lambda_shift": "0.0000000001",
+      "dps": 90,
+      "certified_even_lam_min_lower": "0.0000000001",
+      "certified_odd_lam_min_lower": "0.00000017",
+      "solver_l2_error_even_upper": "1/10000000000",
+      "solver_l2_error_odd_upper": "1/10000000000",
+      "F_N_at_zero_nonzero": true,
+      "enclosures": [
+        {
+          "index": 1,
+          "certified_interval_W_N": [
+            "6020948908176245621411081639/1000000000000000000000000000",
+            "6020948908176245621411081839/1000000000000000000000000000"
+          ],
+          "midpoint_20d": "6.0209489081762456214",
+          "reference_gamma_k": "6.0209489046975966549",
+          "diff_t_minus_gamma": "3.478649e-9",
+          "monotone_upper_holds": true,
+          "ivt_sign_change": "PASS"
+        },
+        {
+          "index": 2,
+          "certified_interval_W_N": [
+            "32011782804062147814324019/3125000000000000000000000",
+            "256094262432497182514592157/25000000000000000000000000"
+          ],
+          "midpoint_20d": "10.243770497299887301",
+          "reference_gamma_k": "10.243770304166554552",
+          "diff_t_minus_gamma": "1.9313333e-7",
+          "monotone_upper_holds": true,
+          "ivt_sign_change": "PASS"
+        },
+        {
+          "index": 3,
+          "certified_interval_W_N": [
+            "259762012287255555870407053/20000000000000000000000000",
+            "259762012287255555870407057/20000000000000000000000000"
+          ],
+          "midpoint_20d": "12.988100614362777794",
+          "reference_gamma_k": "12.988098012312422507",
+          "diff_t_minus_gamma": "2.6020504e-6",
+          "monotone_upper_holds": true,
+          "ivt_sign_change": "PASS"
+        },
+        {
+          "index": 4,
+          "certified_interval_W_N": [
+            "1634267795094113371622044631/100000000000000000000000000",
+            "1634267795094113371622044651/100000000000000000000000000"
+          ],
+          "midpoint_20d": "16.342677950941133716",
+          "reference_gamma_k": "16.342607104587222195",
+          "diff_t_minus_gamma": "7.0846354e-5",
+          "monotone_upper_holds": true,
+          "ivt_sign_change": "PASS"
+        },
+        {
+          "index": 5,
+          "certified_interval_W_N": [
+            "182923450953995494790909823/10000000000000000000000000",
+            "7316938038159819791636393/400000000000000000000000"
+          ],
+          "midpoint_20d": "18.292345095399549479",
+          "reference_gamma_k": "18.291993196123534839",
+          "diff_t_minus_gamma": "0.00035189928",
+          "monotone_upper_holds": true,
+          "ivt_sign_change": "PASS"
+        },
+        {
+          "index": 6,
+          "certified_interval_W_N": [
+            "1072721265924670510808381213/50000000000000000000000000",
+            "1072721265924670510808381223/50000000000000000000000000"
+          ],
+          "midpoint_20d": "21.454425318493410216",
+          "reference_gamma_k": "21.450611343983460497",
+          "diff_t_minus_gamma": "0.0038139745",
+          "monotone_upper_holds": true,
+          "ivt_sign_change": "PASS"
+        },
+        {
+          "index": 7,
+          "certified_interval_W_N": [
+            "1164655424696608513305236627/50000000000000000000000000",
+            "1164655424696608513305236637/50000000000000000000000000"
+          ],
+          "midpoint_20d": "23.293108493932170266",
+          "reference_gamma_k": "23.278376520459531532",
+          "diff_t_minus_gamma": "0.014731973",
+          "monotone_upper_holds": true,
+          "ivt_sign_change": "PASS"
+        }
+      ],
+      "seconds": 1.936419732000104
+    }
+  ],
+  "dirichlet_galerkin_generalized_pencil": {
+    "status": "PASS",
+    "method": "Symmetrized Dirichlet Galerkin generalized eigenvalue pencil B x = z M x on V_{0,N}",
+    "c": 10,
+    "q": 4,
+    "N": 25,
+    "dim": 50,
+    "lambda_shift": "0",
+    "dps": 70,
+    "certified_M_ev_spd": true,
+    "certified_T_od_spd": true,
+    "enclosures": [
+      {
+        "index": 1,
+        "certified_pencil_interval": [
+          "598464159/100000000",
+          "598464359/100000000"
+        ],
+        "midpoint": 5.984642588202865,
+        "reference_gamma_k": "6.0209489047",
+        "diff_mu_minus_gamma": -0.03630631649473148,
+        "negative_pivots_lo": 25,
+        "negative_pivots_hi": 26,
+        "status": "PASS"
+      },
+      {
+        "index": 2,
+        "certified_pencil_interval": [
+          "1015707563/100000000",
+          "1015707763/100000000"
+        ],
+        "midpoint": 10.157076632409614,
+        "reference_gamma_k": "10.2437703042",
+        "diff_mu_minus_gamma": -0.0866936717569402,
+        "negative_pivots_lo": 26,
+        "negative_pivots_hi": 27,
+        "status": "PASS"
+      },
+      {
+        "index": 3,
+        "certified_pencil_interval": [
+          "257710617/20000000",
+          "257710657/20000000"
+        ],
+        "midpoint": 12.885531851081986,
+        "reference_gamma_k": "12.9880980123",
+        "diff_mu_minus_gamma": -0.10256616123043649,
+        "negative_pivots_lo": 27,
+        "negative_pivots_hi": 28,
+        "status": "PASS"
+      }
+    ],
+    "seconds": 1.841885750000074
+  },
+  "rigor_boundary": {
+    "strictly_certified": [
+      "Strict positivity of full continuum T_a = Q_10 - lambda*I on L^2(-a, a) for lambda in {0, 1e-10}",
+      "Interval LDL positivity of finite Gram matrices T_{a,N}^{even}, T_{a,N}^{odd}, M_ev",
+      "Residual-certified L2 error bounds for Riesz vectors c_even, c_odd",
+      "IVT sign-change interval enclosures of width 2e-25 for zeros of W_N(a, pi; z)",
+      "Interval LDL inertia enclosures of width 2e-6 for generalized eigenvalues of the truncated Dirichlet pencil (B, M)"
+    ],
+    "galerkin_or_conditional_not_yet_continuum_certified": [
+      "Continuum truncation error |t_{a,N,k} - t_{a,k}| as N -> inf for fixed a",
+      "Convergence t_{a,k} -> gamma_k as a -> inf (proved conditionally under GRH by Suzuki arXiv:2610.32704 Theorem 1.1 for zeta; analogous for L(s, chi_4))"
+    ]
+  },
+  "total_seconds": 8.349776891000147
+}

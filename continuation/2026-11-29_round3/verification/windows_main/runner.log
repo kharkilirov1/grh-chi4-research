@@ -1,0 +1,25 @@
+RUN C:\Users\Kharki\Desktop\GRH_Chi4_Research\.venv\Scripts\python.exe inventory/verify_source_manifest.py
+PASSED verification/round3_final/source_integrity.log
+RUN C:\Users\Kharki\Desktop\GRH_Chi4_Research\.venv\Scripts\python.exe C:\Users\Kharki\Desktop\GRH_Chi4_Research\tickets\validate_tickets.py
+PASSED verification/round3_final/tickets.log
+RUN C:\Users\Kharki\Desktop\GRH_Chi4_Research\.tools\lean-4.19.0-windows\bin\lake.EXE env lean --version
+PASSED verification/round3_final/lean_version.log
+RUN C:\Users\Kharki\Desktop\GRH_Chi4_Research\.tools\lean-4.19.0-windows\bin\lake.EXE build
+PASSED verification/round3_final/lean_build.log
+RUN C:\Users\Kharki\Desktop\GRH_Chi4_Research\.tools\lean-4.19.0-windows\bin\lake.EXE env lean -DwarningAsError=true Audit.lean
+PASSED verification/round3_final/lean_axioms.log
+RUN C:\Users\Kharki\Desktop\GRH_Chi4_Research\.venv\Scripts\python.exe C:\Users\Kharki\Desktop\GRH_Chi4_Research\verification\round3_final\numerical_work\verify_constructive_clearing.py
+PASSED verification/round3_final/model_00.log
+RUN C:\Users\Kharki\Desktop\GRH_Chi4_Research\.venv\Scripts\python.exe C:\Users\Kharki\Desktop\GRH_Chi4_Research\verification\round3_final\numerical_work\spectral\verify_push.py
+PASSED verification/round3_final/model_01.log
+RUN C:\Users\Kharki\Desktop\GRH_Chi4_Research\.venv\Scripts\python.exe C:\Users\Kharki\Desktop\GRH_Chi4_Research\verification\round3_final\numerical_work\arithmetic\finite_group_rank_model.py
+PASSED verification/round3_final/model_02.log
+RUN C:\Users\Kharki\Desktop\GRH_Chi4_Research\.venv\Scripts\python.exe C:\Users\Kharki\Desktop\GRH_Chi4_Research\verification\round3_final\numerical_work\arithmetic\phase_bridge.py
+PASSED verification/round3_final/model_03.log
+RUN C:\Users\Kharki\Desktop\GRH_Chi4_Research\.venv\Scripts\python.exe C:\Users\Kharki\Desktop\GRH_Chi4_Research\verification\round3_final\numerical_work\theta\verify_pick_failure.py
+PASSED verification/round3_final/model_04.log
+{
+  "status": "PASSED",
+  "report": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\verification\\round3_final\\status.json",
+  "scope": "Conditional lemmas, source integrity and finite models; GRH not proved"
+}

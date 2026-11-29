@@ -1,0 +1,18 @@
+COMMAND ['init']
+Initialized empty Git repository in C:/Users/Kharki/Desktop/GRH_Chi4_Research/continuation/2026-11-28/pc_dependencies/staging/LeanSearchClient/.git/
+
+COMMAND ['remote', 'add', 'origin', 'https://github.com/leanprover-community/LeanSearchClient']
+
+COMMAND ['fetch', '--depth=1', '--no-tags', 'origin', '25078369972d295301f5a1e53c3e5850cf6d9d4c']
+From https://github.com/leanprover-community/LeanSearchClient
+ * branch            25078369972d295301f5a1e53c3e5850cf6d9d4c -> FETCH_HEAD
+
+COMMAND ['checkout', '--detach', '25078369972d295301f5a1e53c3e5850cf6d9d4c']
+HEAD is now at 2507836 fix: changed for LeanSearchClient's new protocol
+
+COMMAND ['rev-parse', 'HEAD']
+25078369972d295301f5a1e53c3e5850cf6d9d4c
+
+COMMAND ['rev-parse', '--is-shallow-repository']
+true
+

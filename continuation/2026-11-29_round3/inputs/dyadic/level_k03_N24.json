@@ -1,0 +1,469 @@
+{
+  "status": "\u0432\u044b\u0447\u0438\u0441\u043b\u0435\u043d\u043e; finite diagnostic, not interval certified",
+  "grh_proved": false,
+  "family": "dyadic",
+  "k": 3,
+  "N": 24,
+  "delta": "0.042349829800865166794",
+  "epsilon": "0.13645035076016326305",
+  "eta": "0.051116085802169094457",
+  "cos2_q_r": "0.45215657994104058404",
+  "coefficient_precision": "longdouble decimal strings; matrix float64; not certified digits",
+  "coefficients": {
+    "projection_1": [
+      "0.17152200919313493798",
+      "-0.00037217961378552933667",
+      "0.27539846368473531817",
+      "0.035666767163522205557",
+      "-0.23115535348791337692",
+      "0.07546650393724787675",
+      "0.05204928882982384545",
+      "0.5411211885768967746",
+      "0.027128837190833713313",
+      "-0.018848491351017210507",
+      "0.023843514002979175936",
+      "0.029203972185293364975",
+      "0.03595407110393130181",
+      "0.06377206713697658021",
+      "-0.051069133082908665557",
+      "0.0137733110324216462385",
+      "0.04486638227038441199",
+      "0.046778582502537736856",
+      "0.014391929818867892504",
+      "0.029566865154585917697",
+      "0.063502568482262975546",
+      "0.036227984585329286835",
+      "0.0734877352680943788",
+      "0.68168306064687256794"
+    ],
+    "projection_H12": [
+      "-0.030188954446449273419",
+      "0.02384969187891795964",
+      "-0.14659378071059822955",
+      "-0.2788810912934093254",
+      "-0.68671778340270503335",
+      "-0.15278287450950446515",
+      "-0.44629589520362973962",
+      "0.5580137303545795184",
+      "0.21225277524658673047",
+      "0.10916992960724878525",
+      "0.115784598664299394864",
+      "-0.048942550282725433464",
+      "-0.008280517327167024756",
+      "0.19338784294216893335",
+      "-0.077462833186066055984",
+      "0.030560642370747518304",
+      "0.014390725462510595916",
+      "-0.02925731359584322373",
+      "0.046318617865763312364",
+      "0.07920796259086233427",
+      "-0.1138636540564695028",
+      "0.045434905832632386486",
+      "0.07711400435621345708",
+      "0.75171376759100813614"
+    ],
+    "lambda_9_10_longdouble": [
+      "0.15436980827382144424",
+      "-0.0003349616524069768201",
+      "0.24785861731626178668",
+      "0.032100090447169984503",
+      "-0.2080398181391220382",
+      "0.0679198535435230877",
+      "0.0468443599468414621",
+      "0.48700906971920709617",
+      "0.024415953471750342407",
+      "-0.016963642215915489013",
+      "0.021459162602681257953",
+      "0.026283574966764028217",
+      "0.032358663993538171822",
+      "0.057394860423278921826",
+      "-0.04596221977461779809",
+      "0.01239597992917948148",
+      "0.040379744043345970724",
+      "0.042100724252283962564",
+      "0.012952736836981103278",
+      "0.026610178639127325713",
+      "0.0571523116340366791",
+      "0.032605186126796357896",
+      "0.066138961741284940534",
+      "0.61351475458218531113"
+    ],
+    "lambda_1_3_longdouble": [
+      "0.057174003064378312802",
+      "-0.00012405987126184323557",
+      "0.09179948789491177283",
+      "0.011888922387840735268",
+      "-0.077051784495971125756",
+      "0.025155501312415958737",
+      "0.017349762943274615541",
+      "0.18037372952563225783",
+      "0.009042945730277904727",
+      "-0.0062828304503390703285",
+      "0.0079478380009930586915",
+      "0.009734657395097788249",
+      "0.011984690367977100757",
+      "0.021257355712325526714",
+      "-0.017023044360969555292",
+      "0.004591103677473882198",
+      "0.014955460756794803686",
+      "0.015592860834179245939",
+      "0.0047973099396226307466",
+      "0.009855621718195305628",
+      "0.021167522827420992224",
+      "0.012075994861776428826",
+      "0.024495911756031459566",
+      "0.22722768688229085603"
+    ],
+    "lambda_9_10_binary64": [
+      "0.15436980827382144818",
+      "-0.0003349616524069770033",
+      "0.24785861731626179304",
+      "0.032100090447169985062",
+      "-0.20803981813912204351",
+      "0.067919853543523089867",
+      "0.046844359946841463378",
+      "0.48700906971920710737",
+      "0.02441595347175034326",
+      "-0.01696364221591548893",
+      "0.02145916260268125818",
+      "0.026283574966764028715",
+      "0.0323586639935381727",
+      "0.05739486042327892365",
+      "-0.045962219774617799384",
+      "0.012395979929179481081",
+      "0.040379744043345972025",
+      "0.0421007242522839642",
+      "0.012952736836981102976",
+      "0.026610178639127327123",
+      "0.05715231163403667983",
+      "0.032605186126796359122",
+      "0.06613896174128494209",
+      "0.6135147545821853261"
+    ],
+    "lambda_1_3_binary64": [
+      "0.05717400306437830957",
+      "-0.00012405987126184323833",
+      "0.09179948789491176787",
+      "0.011888922387840734184",
+      "-0.0770517844959711211",
+      "0.025155501312415957241",
+      "0.017349762943274614484",
+      "0.18037372952563224788",
+      "0.009042945730277904187",
+      "-0.006282830450339069835",
+      "0.007947838000993058275",
+      "0.009734657395097787517",
+      "0.0119846903679771001026",
+      "0.021257355712325525535",
+      "-0.017023044360969554011",
+      "0.004591103677473881517",
+      "0.014955460756794803085",
+      "0.015592860834179244801",
+      "0.0047973099396226306195",
+      "0.0098556217181953052615",
+      "0.021167522827420990945",
+      "0.012075994861776428245",
+      "0.024495911756031458264",
+      "0.22722768688229084323"
+    ]
+  },
+  "twins": [
+    {
+      "label": "lambda_9_10_longdouble",
+      "lambda_working_longdouble": "0.9",
+      "lambda_binary64_hex": "0x1.ccccccccccccdp-1",
+      "lambda_binary64_integer_ratio": [
+        8106479329266893,
+        9007199254740992
+      ],
+      "delta_direct_longdouble": "0.22430336213870078518",
+      "delta_direct_binary64_hex": "0x1.cb5f8fa626052p-3",
+      "delta_direct_print17": "0.22430336213870078",
+      "delta_direct_print_longdouble": "2.24303362138700785179e-01",
+      "max_coefficient_difference_from_scaled_base": "1.3755815063409837506e-18",
+      "variants": {
+        "working_longdouble_identity": {
+          "value": "0.22430336213870078518",
+          "raw_longdouble_difference": "0.0",
+          "binary64_hex": "0x1.cb5f8fa626052p-3",
+          "same_binary64_bits": true,
+          "print17": "0.22430336213870078",
+          "same_print17": true,
+          "same_longdouble_print": true
+        },
+        "working_longdouble_expanded": {
+          "value": "0.22430336213870078515",
+          "raw_longdouble_difference": "2.710505431213761085e-20",
+          "binary64_hex": "0x1.cb5f8fa626052p-3",
+          "same_binary64_bits": true,
+          "print17": "0.22430336213870078",
+          "same_print17": true,
+          "same_longdouble_print": false
+        },
+        "binary64_identity": {
+          "value": "0.2243033621387007237",
+          "raw_longdouble_difference": "6.147426317992810141e-17",
+          "binary64_hex": "0x1.cb5f8fa626050p-3",
+          "same_binary64_bits": false,
+          "print17": "0.22430336213870072",
+          "same_print17": false,
+          "same_longdouble_print": false
+        },
+        "binary64_expanded": {
+          "value": "0.2243033621387007237",
+          "raw_longdouble_difference": "6.147426317992810141e-17",
+          "binary64_hex": "0x1.cb5f8fa626050p-3",
+          "same_binary64_bits": false,
+          "print17": "0.22430336213870072",
+          "same_print17": false,
+          "same_longdouble_print": false
+        }
+      }
+    },
+    {
+      "label": "lambda_1_3_longdouble",
+      "lambda_working_longdouble": "0.33333333333333333334",
+      "lambda_binary64_hex": "0x1.5555555555555p-2",
+      "lambda_binary64_integer_ratio": [
+        6004799503160661,
+        18014398509481984
+      ],
+      "delta_direct_longdouble": "0.89359442553342946297",
+      "delta_direct_binary64_hex": "0x1.c98535631ba43p-1",
+      "delta_direct_print17": "0.89359442553342949",
+      "delta_direct_print_longdouble": "8.93594425533429462965e-01",
+      "max_coefficient_difference_from_scaled_base": "3.9132922163148675665e-19",
+      "variants": {
+        "working_longdouble_identity": {
+          "value": "0.89359442553342946297",
+          "raw_longdouble_difference": "0.0",
+          "binary64_hex": "0x1.c98535631ba43p-1",
+          "same_binary64_bits": true,
+          "print17": "0.89359442553342949",
+          "same_print17": true,
+          "same_longdouble_print": true
+        },
+        "working_longdouble_expanded": {
+          "value": "0.89359442553342946297",
+          "raw_longdouble_difference": "0.0",
+          "binary64_hex": "0x1.c98535631ba43p-1",
+          "same_binary64_bits": true,
+          "print17": "0.89359442553342949",
+          "same_print17": true,
+          "same_longdouble_print": true
+        },
+        "binary64_identity": {
+          "value": "0.8935944255334294928",
+          "raw_longdouble_difference": "-2.9815559743351371935e-17",
+          "binary64_hex": "0x1.c98535631ba43p-1",
+          "same_binary64_bits": true,
+          "print17": "0.89359442553342949",
+          "same_print17": true,
+          "same_longdouble_print": false
+        },
+        "binary64_expanded": {
+          "value": "0.89359442553342938176",
+          "raw_longdouble_difference": "8.120674271916428211e-17",
+          "binary64_hex": "0x1.c98535631ba42p-1",
+          "same_binary64_bits": false,
+          "print17": "0.89359442553342938",
+          "same_print17": false,
+          "same_longdouble_print": false
+        }
+      }
+    },
+    {
+      "label": "lambda_9_10_binary64",
+      "lambda_working_longdouble": "0.9000000000000000222",
+      "lambda_binary64_hex": "0x1.ccccccccccccdp-1",
+      "lambda_binary64_integer_ratio": [
+        8106479329266893,
+        9007199254740992
+      ],
+      "delta_direct_longdouble": "0.2243033621387007469",
+      "delta_direct_binary64_hex": "0x1.cb5f8fa626051p-3",
+      "delta_direct_print17": "0.22430336213870075",
+      "delta_direct_print_longdouble": "2.24303362138700746907e-01",
+      "max_coefficient_difference_from_scaled_base": "1.7618285302889447053e-18",
+      "variants": {
+        "working_longdouble_identity": {
+          "value": "0.22430336213870074685",
+          "raw_longdouble_difference": "5.42101086242752217e-20",
+          "binary64_hex": "0x1.cb5f8fa626051p-3",
+          "same_binary64_bits": true,
+          "print17": "0.22430336213870075",
+          "same_print17": true,
+          "same_longdouble_print": false
+        },
+        "working_longdouble_expanded": {
+          "value": "0.22430336213870074684",
+          "raw_longdouble_difference": "6.7762635780344027125e-20",
+          "binary64_hex": "0x1.cb5f8fa626051p-3",
+          "same_binary64_bits": true,
+          "print17": "0.22430336213870075",
+          "same_print17": true,
+          "same_longdouble_print": false
+        },
+        "binary64_identity": {
+          "value": "0.2243033621387007237",
+          "raw_longdouble_difference": "2.3201926491189794888e-17",
+          "binary64_hex": "0x1.cb5f8fa626050p-3",
+          "same_binary64_bits": false,
+          "print17": "0.22430336213870072",
+          "same_print17": false,
+          "same_longdouble_print": false
+        },
+        "binary64_expanded": {
+          "value": "0.2243033621387007237",
+          "raw_longdouble_difference": "2.3201926491189794888e-17",
+          "binary64_hex": "0x1.cb5f8fa626050p-3",
+          "same_binary64_bits": false,
+          "print17": "0.22430336213870072",
+          "same_print17": false,
+          "same_longdouble_print": false
+        }
+      }
+    },
+    {
+      "label": "lambda_1_3_binary64",
+      "lambda_working_longdouble": "0.33333333333333331483",
+      "lambda_binary64_hex": "0x1.5555555555555p-2",
+      "lambda_binary64_integer_ratio": [
+        6004799503160661,
+        18014398509481984
+      ],
+      "delta_direct_longdouble": "0.8935944255334294748",
+      "delta_direct_binary64_hex": "0x1.c98535631ba43p-1",
+      "delta_direct_print17": "0.89359442553342949",
+      "delta_direct_print_longdouble": "8.93594425533429474783e-01",
+      "max_coefficient_difference_from_scaled_base": "3.4135427774348303664e-19",
+      "variants": {
+        "working_longdouble_identity": {
+          "value": "0.8935944255334294748",
+          "raw_longdouble_difference": "0.0",
+          "binary64_hex": "0x1.c98535631ba43p-1",
+          "same_binary64_bits": true,
+          "print17": "0.89359442553342949",
+          "same_print17": true,
+          "same_longdouble_print": true
+        },
+        "working_longdouble_expanded": {
+          "value": "0.8935944255334294748",
+          "raw_longdouble_difference": "0.0",
+          "binary64_hex": "0x1.c98535631ba43p-1",
+          "same_binary64_bits": true,
+          "print17": "0.89359442553342949",
+          "same_print17": true,
+          "same_longdouble_print": true
+        },
+        "binary64_identity": {
+          "value": "0.8935944255334294928",
+          "raw_longdouble_difference": "-1.7997756063259373605e-17",
+          "binary64_hex": "0x1.c98535631ba43p-1",
+          "same_binary64_bits": true,
+          "print17": "0.89359442553342949",
+          "same_print17": true,
+          "same_longdouble_print": false
+        },
+        "binary64_expanded": {
+          "value": "0.89359442553342938176",
+          "raw_longdouble_difference": "9.302454639925628044e-17",
+          "binary64_hex": "0x1.c98535631ba42p-1",
+          "same_binary64_bits": false,
+          "print17": "0.89359442553342938",
+          "same_print17": false,
+          "same_longdouble_print": false
+        }
+      }
+    }
+  ],
+  "residuals": [
+    {
+      "iteration": 0,
+      "maximum_absolute_by_rhs": [
+        "8.863352760068998748e-17",
+        "1.0175237388776459113e-16",
+        "1.386423528065838795e-16",
+        "4.064402894105034747e-17",
+        "1.0785101110799555357e-16",
+        "3.6361430359732604956e-17"
+      ]
+    },
+    {
+      "iteration": 1,
+      "maximum_absolute_by_rhs": [
+        "5.42101086242752217e-20",
+        "5.42101086242752217e-20",
+        "5.42101086242752217e-20",
+        "1.3552527156068805425e-20",
+        "5.42101086242752217e-20",
+        "2.710505431213761085e-20"
+      ]
+    },
+    {
+      "iteration": 2,
+      "maximum_absolute_by_rhs": [
+        "5.42101086242752217e-20",
+        "5.42101086242752217e-20",
+        "5.42101086242752217e-20",
+        "2.710505431213761085e-20",
+        "5.42101086242752217e-20",
+        "2.710505431213761085e-20"
+      ]
+    }
+  ],
+  "generator": {
+    "seconds": 0.010012684999310295,
+    "max_diagonal_error_before_exact_replacement": 1.1102230246251565e-16,
+    "max_fft_imaginary_part": 3.2766998990673022e-18,
+    "matrix_bytes": 4608
+  },
+  "factorization_and_initial_solve_seconds": 0.0071858539995446336,
+  "strict_upper_sha256": "53b232c2eea9c46a38d36cde6ff9cfb5e9f415c287540f13ecdb72ed537a5be1",
+  "strict_upper_bitwise_preserved": true,
+  "peak_parent_rss_kib": 50456,
+  "workers": 1,
+  "blas_threads": 4,
+  "block_size": 24,
+  "blas_libraries": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 4,
+      "prefix": "libscipy_openblas",
+      "filepath": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 4,
+      "prefix": "libscipy_openblas",
+      "filepath": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 9,
+      "prefix": "libgomp",
+      "filepath": "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0",
+      "version": null
+    }
+  ],
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "longdouble_mantissa_bits": 63,
+  "source_sha256": {
+    "round2_solver.py": "58a9fdbec945409aa4ed36b489e1e442591646b8b0696fdd15e69ccd61991c5a",
+    "fft_gram_solver.py": "0e48cf747c502aac631bc137cab2a0b2c59bf794c4d2ccbddd15f4911d258ede",
+    "blocked_native.py": "c0f2ec8acaced1d4827a35e5a9fbd522ff2e2ccf6cfb759b542a5bbb247e6f1c",
+    "independent_kernels.cpp": "f1e98154ed2cfa1a30d21b836794af5e4a227d7648b91020f0d0da953d42364f",
+    "independent_kernels.so": "75b8df33e16dc19e597f6e707223a6fe2ab382aba4240f4acce2cb839731dee5"
+  },
+  "elapsed_seconds": 0.02336571600062598
+}

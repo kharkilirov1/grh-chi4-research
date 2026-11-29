@@ -1,0 +1,14 @@
+{"phase": "begin", "family": "dyadic", "k": 2, "N": 12}
+{"phase": "FFT Gram", "N": 12, "q": 1, "seconds": 0.0007060690004436765}
+{"phase": "FFT Gram", "N": 12, "q": 2, "seconds": 0.0009759160002431599}
+{"phase": "FFT Gram", "N": 12, "q": 3, "seconds": 0.0012950359996466432}
+{"phase": "FFT Gram", "N": 12, "q": 4, "seconds": 0.0015475569998670835}
+{"phase": "FFT Gram", "N": 12, "q": 5, "seconds": 0.0018773930005409056}
+{"phase": "FFT Gram", "N": 12, "q": 6, "seconds": 0.0022053649990994018}
+{"phase": "FFT Gram", "N": 12, "q": 7, "seconds": 0.0025452650006627664}
+{"phase": "FFT Gram", "N": 12, "q": 8, "seconds": 0.0028213519999553682}
+{"phase": "FFT Gram", "N": 12, "q": 9, "seconds": 0.003239646999645629}
+{"phase": "FFT Gram", "N": 12, "q": 10, "seconds": 0.0035894020002160687}
+{"phase": "FFT Gram", "N": 12, "q": 11, "seconds": 0.003886299000441795}
+{"phase": "FFT Gram", "N": 12, "q": 12, "seconds": 0.004289611999411136}
+{"phase": "saved", "file": "dyadic/level_k02_N12.json", "delta": "0.04732654423970408537", "epsilon": "0.16855904545658516758", "eta": "0.05515401708670348755", "seconds": 0.014451435999944806}

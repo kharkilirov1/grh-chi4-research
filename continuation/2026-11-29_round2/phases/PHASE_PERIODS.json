@@ -1,0 +1,67 @@
+{
+  "assertion_status": "вычислено",
+  "grh_proved": false,
+  "numeric_status": "diagnostic; no interval certificate",
+  "hypothesis_status": "предположение: either phase law for the actual gamma sequence",
+  "formula": "T=1/abs(m*t1*log(r)/(2*pi)-nearest_integer)",
+  "root_near_6_02": [
+    {
+      "precision": 80,
+      "real": "0.5",
+      "imaginary": "6.020948904697596654902511521612085868864033963006196158347297132892492",
+      "residual": "0.0"
+    },
+    {
+      "precision": 120,
+      "real": "0.5",
+      "imaginary": "6.020948904697596654902511521612085868864033963006196158347297132892492",
+      "residual": "0.0"
+    }
+  ],
+  "rows": [
+    {
+      "ratio": 2,
+      "phase_multiplier": 1,
+      "phase_per_step": "4.17340375758662997154934963130794237440586083971913545057277",
+      "cycles_per_step": "0.664217837538202250286572902220655226730066316790975671615223",
+      "nearest_integer_frequency": 1,
+      "signed_alias_frequency": "-0.335782162461797749713427097779344773269933683209024328384777",
+      "sampled_period_steps": "2.97812126966026950322987417784996089671669745608287184113484"
+    },
+    {
+      "ratio": 2,
+      "phase_multiplier": 2,
+      "phase_per_step": "8.34680751517325994309869926261588474881172167943827090114554",
+      "cycles_per_step": "1.32843567507640450057314580444131045346013263358195134323045",
+      "nearest_integer_frequency": 1,
+      "signed_alias_frequency": "0.328435675076404500573145804441310453460132633581951343230447",
+      "sampled_period_steps": "3.0447362326500263674687996760185255595399583211485960378354"
+    },
+    {
+      "ratio": 3,
+      "phase_multiplier": 1,
+      "phase_per_step": "6.61468845614357492376764572558978894212581537416935242917776",
+      "cycles_per_step": "1.05276036480814768349234218011406257253639036927143425878993",
+      "nearest_integer_frequency": 1,
+      "signed_alias_frequency": "0.0527603648081476834923421801140625725363903692714342587899314",
+      "sampled_period_steps": "18.9536217885584424282309987304098797468268846271052220068189"
+    },
+    {
+      "ratio": 3,
+      "phase_multiplier": 2,
+      "phase_per_step": "13.2293769122871498475352914511795778842516307483387048583555",
+      "cycles_per_step": "2.10552072961629536698468436022812514507278073854286851757986",
+      "nearest_integer_frequency": 2,
+      "signed_alias_frequency": "0.105520729616295366984684360228125145072780738542868517579863",
+      "sampled_period_steps": "9.47681089427922121411549936520493987341344231355261100340947"
+    }
+  ],
+  "ratio3_sample_count": 8,
+  "ratio3_gamma_indices": [
+    0,
+    7
+  ],
+  "first_to_last_gamma_index_span": 7,
+  "model_fitting_performed": false,
+  "scope": "Frequency aliasing identities and numeric periods; the supplied t1 label is not a proof of a zero ordering or a gamma asymptotic."
+}

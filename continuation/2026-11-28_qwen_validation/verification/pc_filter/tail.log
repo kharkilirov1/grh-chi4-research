@@ -1,0 +1,1 @@
+{"real": "TRUE", "twins": [{"lambda": "0.3", "truth": "TRUE"}, {"lambda": "0.5", "truth": "TRUE"}, {"lambda": "0.7", "truth": "TRUE"}, {"lambda": "0.9", "truth": "TRUE"}], "decision": "REJECT", "grh_proved": false, "output": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\continuation\\2026-11-28_qwen_validation\\verification\\pc_filter\\tail.json"}

@@ -1,0 +1,290 @@
+[
+  {
+    "c": "25.21",
+    "sector": "odd",
+    "N": 463,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 14667840,
+    "A_and_E_estimate_700bit_bytes": 95340960,
+    "estimated_cholesky_dot_products": 16435111
+  },
+  {
+    "c": "25.21",
+    "sector": "even",
+    "N": 99,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 830016,
+    "A_and_E_estimate_700bit_bytes": 5395104,
+    "estimated_cholesky_dot_products": 156849
+  },
+  {
+    "c": "27.7",
+    "sector": "odd",
+    "N": 629,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 26609216,
+    "A_and_E_estimate_700bit_bytes": 172959904,
+    "estimated_cholesky_dot_products": 41278754
+  },
+  {
+    "c": "27.7",
+    "sector": "even",
+    "N": 133,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 1404480,
+    "A_and_E_estimate_700bit_bytes": 9129120,
+    "estimated_cholesky_dot_products": 383306
+  },
+  {
+    "c": "28.0",
+    "sector": "odd",
+    "N": 651,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 28456512,
+    "A_and_E_estimate_700bit_bytes": 184967328,
+    "estimated_cholesky_dot_products": 45770725
+  },
+  {
+    "c": "28.0",
+    "sector": "even",
+    "N": 138,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 1501440,
+    "A_and_E_estimate_700bit_bytes": 9759360,
+    "estimated_cholesky_dot_products": 428536
+  },
+  {
+    "c": "30.3",
+    "sector": "odd",
+    "N": 853,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 48313920,
+    "A_and_E_estimate_700bit_bytes": 314040480,
+    "estimated_cholesky_dot_products": 103078226
+  },
+  {
+    "c": "30.3",
+    "sector": "even",
+    "N": 180,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 2442240,
+    "A_and_E_estimate_700bit_bytes": 15874560,
+    "estimated_cholesky_dot_products": 955860
+  },
+  {
+    "c": "32.6",
+    "sector": "odd",
+    "N": 1133,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 84476480,
+    "A_and_E_estimate_700bit_bytes": 549097120,
+    "estimated_cholesky_dot_products": 241761806
+  },
+  {
+    "c": "32.6",
+    "sector": "even",
+    "N": 238,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 4112640,
+    "A_and_E_estimate_700bit_bytes": 26732160,
+    "estimated_cholesky_dot_products": 2218636
+  },
+  {
+    "c": "35.0",
+    "sector": "odd",
+    "N": 1468,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 140928000,
+    "A_and_E_estimate_700bit_bytes": 916032000,
+    "estimated_cholesky_dot_products": 526185516
+  },
+  {
+    "c": "35.0",
+    "sector": "even",
+    "N": 308,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 6702080,
+    "A_and_E_estimate_700bit_bytes": 43563520,
+    "estimated_cholesky_dot_products": 4822356
+  },
+  {
+    "c": "37.3",
+    "sector": "odd",
+    "N": 1844,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 221398016,
+    "A_and_E_estimate_700bit_bytes": 1439087104,
+    "estimated_cholesky_dot_products": 1043337044
+  },
+  {
+    "c": "37.3",
+    "sector": "even",
+    "N": 386,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 10326272,
+    "A_and_E_estimate_700bit_bytes": 67120768,
+    "estimated_cholesky_dot_products": 9511040
+  },
+  {
+    "c": "39.6",
+    "sector": "odd",
+    "N": 2314,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 347433216,
+    "A_and_E_estimate_700bit_bytes": 2258315904,
+    "estimated_cholesky_dot_products": 2062412664
+  },
+  {
+    "c": "39.6",
+    "sector": "even",
+    "N": 484,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 15983616,
+    "A_and_E_estimate_700bit_bytes": 103893504,
+    "estimated_cholesky_dot_products": 18779684
+  },
+  {
+    "c": "42.0",
+    "sector": "odd",
+    "N": 2904,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 545673216,
+    "A_and_E_estimate_700bit_bytes": 3546875904,
+    "estimated_cholesky_dot_products": 4077460904
+  },
+  {
+    "c": "42.0",
+    "sector": "even",
+    "N": 607,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 24823872,
+    "A_and_E_estimate_700bit_bytes": 161355168,
+    "estimated_cholesky_dot_products": 37090735
+  },
+  {
+    "c": "44.7",
+    "sector": "odd",
+    "N": 3791,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 927551552,
+    "A_and_E_estimate_700bit_bytes": 6029085088,
+    "estimated_cholesky_dot_products": 9073322535
+  },
+  {
+    "c": "44.7",
+    "sector": "even",
+    "N": 791,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 41663552,
+    "A_and_E_estimate_700bit_bytes": 270813088,
+    "estimated_cholesky_dot_products": 82173035
+  },
+  {
+    "c": "47.4",
+    "sector": "odd",
+    "N": 4854,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 1517865216,
+    "A_and_E_estimate_700bit_bytes": 9866123904,
+    "estimated_cholesky_dot_products": 19049325604
+  },
+  {
+    "c": "47.4",
+    "sector": "even",
+    "N": 1012,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 67617792,
+    "A_and_E_estimate_700bit_bytes": 439515648,
+    "estimated_cholesky_dot_products": 172227220
+  },
+  {
+    "c": "50.1",
+    "sector": "odd",
+    "N": 6244,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 2507990016,
+    "A_and_E_estimate_700bit_bytes": 16301935104,
+    "estimated_cholesky_dot_products": 40553537444
+  },
+  {
+    "c": "50.1",
+    "sector": "even",
+    "N": 1301,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 110990912,
+    "A_and_E_estimate_700bit_bytes": 721440928,
+    "estimated_cholesky_dot_products": 366166450
+  },
+  {
+    "c": "52.8",
+    "sector": "odd",
+    "N": 7863,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 3973016640,
+    "A_and_E_estimate_700bit_bytes": 25824608160,
+    "estimated_cholesky_dot_products": 80993070011
+  },
+  {
+    "c": "52.8",
+    "sector": "even",
+    "N": 1638,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 175069440,
+    "A_and_E_estimate_700bit_bytes": 1137951360,
+    "estimated_cholesky_dot_products": 731130036
+  },
+  {
+    "c": "55.5",
+    "sector": "odd",
+    "N": 9931,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 6332323392,
+    "A_and_E_estimate_700bit_bytes": 41160102048,
+    "estimated_cholesky_dot_products": 163191107845
+  },
+  {
+    "c": "55.5",
+    "sector": "even",
+    "N": 2068,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 277939200,
+    "A_and_E_estimate_700bit_bytes": 1806604800,
+    "estimated_cholesky_dot_products": 1471872116
+  },
+  {
+    "c": "58.2",
+    "sector": "odd",
+    "N": 12267,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 9655797312,
+    "A_and_E_estimate_700bit_bytes": 62762682528,
+    "estimated_cholesky_dot_products": 307579670805
+  },
+  {
+    "c": "58.2",
+    "sector": "even",
+    "N": 2553,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 422368320,
+    "A_and_E_estimate_700bit_bytes": 2745394080,
+    "estimated_cholesky_dot_products": 2770069676
+  },
+  {
+    "c": "61.0",
+    "sector": "odd",
+    "N": 15226,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 14868371712,
+    "A_and_E_estimate_700bit_bytes": 96644416128,
+    "estimated_cholesky_dot_products": 588194083400
+  },
+  {
+    "c": "61.0",
+    "sector": "even",
+    "N": 3169,
+    "K_reference": 32,
+    "A_and_E_struct_bytes": 649214016,
+    "A_and_E_estimate_700bit_bytes": 4219891104,
+    "estimated_cholesky_dot_products": 5299125744
+  }
+]

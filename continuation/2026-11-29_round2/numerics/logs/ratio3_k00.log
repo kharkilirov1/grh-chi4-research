@@ -1,0 +1,5 @@
+{"phase": "begin", "family": "ratio3", "k": 0, "N": 3}
+{"phase": "FFT Gram", "N": 3, "q": 1, "seconds": 0.0006366970010276418}
+{"phase": "FFT Gram", "N": 3, "q": 2, "seconds": 0.000937479000640451}
+{"phase": "FFT Gram", "N": 3, "q": 3, "seconds": 0.001329566001004423}
+{"phase": "saved", "file": "ratio3/level_k00_N3.json", "delta": "0.057231177329740182363", "epsilon": "0.32777548921273948375", "eta": "0.051967071215781594567", "seconds": 0.011221570999623509}

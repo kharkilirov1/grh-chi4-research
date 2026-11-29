@@ -1,0 +1,25 @@
+{
+  "assertion_status": "вычислено",
+  "grh_proved": false,
+  "canonical_input": "continuation/2026-11-28_qwen_validation/inputs/antigravity/research/2026-11-29/spectral_and_blaschke_sync/high_k13_results.json",
+  "versions": [
+    {
+      "path": "continuation/2026-11-28_qwen_validation/inputs/antigravity/research/2026-11-29/spectral_and_blaschke_sync/high_k13_results.json",
+      "bytes": 10724,
+      "sha256": "9176ac03575d3876a92a92dd14d4c42456cc118327b3c5dfe2a1feff72653cdd"
+    },
+    {
+      "path": "continuation/2026-11-28_qwen_validation/inputs/scratch_version/high_k13_results.json",
+      "bytes": 10619,
+      "sha256": "6b48c67fbb2f132a3aabd19d96452ffdb4e467e06894ba132e190d78c753b62a"
+    }
+  ],
+  "levels_identical": true,
+  "steps_identical": true,
+  "differing_top_level_keys": [
+    "date",
+    "grh_proved",
+    "max_N",
+    "numerical_status"
+  ]
+}

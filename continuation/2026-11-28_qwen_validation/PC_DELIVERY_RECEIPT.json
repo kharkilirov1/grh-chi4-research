@@ -1,0 +1,13 @@
+{
+  "assertion_status": "вычислено",
+  "grh_proved": false,
+  "delivery_status": "PASSED",
+  "directory": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\continuation\\2026-11-28_qwen_validation",
+  "archive": "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\continuation\\2026-11-28_qwen_validation\\GRH_Chi4_Qwen_Validation_2026-11-28.zip",
+  "archive_bytes": 518214,
+  "archive_sha256": "7cbcf32fbdbc5fc4667b0193c357c830be553dfd4ecc7058c4d6cfcd04e29d2a",
+  "verified_payload_files": 115,
+  "manifest_included": true,
+  "original_integrity_status": "PASSED",
+  "original_files_preserved": 2571
+}

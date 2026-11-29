@@ -1,0 +1,52 @@
+[62s] components ready; B=4723032279737612169537155890671/1000000000000000000000000000000 beta=0.399872
+[62s] head 700, tails r=358
+[63s] HH sums ready
+[63s] HH block assembled
+[66s] tail columns 25/358
+[69s] tail columns 50/358
+[70s] tail columns 75/358
+[72s] tail columns 100/358
+[74s] tail columns 125/358
+[76s] tail columns 150/358
+[78s] tail columns 175/358
+[80s] tail columns 200/358
+[82s] tail columns 225/358
+[84s] tail columns 250/358
+[86s] tail columns 275/358
+[88s] tail columns 300/358
+[90s] tail columns 325/358
+[91s] tail columns 350/358
+[92s] tail columns ready
+[98s] tail-tail blocks ready
+[123s] Schur blocks ready (dimV=1058)
+[123s] inertia at s0=5.71e-38: undecided: undecided pivot 32: [+/- 5.39]
+[124s] old Euclidean inertia at s0=5.71e-38: undecided: undecided pivot 32: [+/- 5.39]
+{
+  "kind": "chi4",
+  "sector": "odd",
+  "c": "125/4",
+  "M": 700,
+  "K": 1400,
+  "Z": 2800,
+  "J": 80,
+  "tails": "echo2",
+  "r": 358,
+  "dps": 80,
+  "step": 3,
+  "theta_L": "2.9",
+  "B_upper": "4723032279737612169537155890671/1000000000000000000000000000000",
+  "beta": "[0.39987176 +/- 1.99e-9]",
+  "betaZ": "[1.7850957 +/- 3.00e-8]",
+  "eta": "[1.5335e-49 +/- 1.34e-54]",
+  "engine": "cert7",
+  "leaf": 256,
+  "threads": 2,
+  "inverse_compression": "constrained",
+  "odd_g": "half",
+  "negative_pivots_at_s0": "undecided: undecided pivot 32: [+/- 5.39]",
+  "s0": "5.71e-38",
+  "comparison_euclidean_negative_at_s0": "undecided: undecided pivot 32: [+/- 5.39]",
+  "status": "FAIL",
+  "seconds": 124.0
+}
+

@@ -1,0 +1,12 @@
+{
+  "started_utc": "2026-11-29T02:26:33.025311+00:00",
+  "command": [
+    "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\.venv\\Scripts\\python.exe",
+    "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\scripts\\verify_project.py",
+    "--output",
+    "verification/round3_final"
+  ],
+  "grh_proved": false,
+  "returncode": 0,
+  "finished_utc": "2026-11-29T02:28:03.483300+00:00"
+}

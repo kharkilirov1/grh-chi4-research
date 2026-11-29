@@ -1,0 +1,138 @@
+Ran check Desktop for GRH files
+Ran locate GRH project files and zip archive
+Ran inspect Downloads and rh-lean-chimera files
+Analyzed OpenTickets.lean:L1-71
+Analyzed candidate_bench.py:L1-190
+Created check_gamma.py
+Ran search GRH_anatomy_updated_full.md for terms
+Ran run exact gamma_k script and search GRH anatomy doc
+Checked task Run exact gamma_k script and search GRH anatomy doc
+Ran list files in weil_chi4_project.tar.gz
+Created fast_gamma_high_k.py
+Ran run fast gamma_k analysis up to k=7 and check C compilers · Exited with code 1
+Created gamma_quad.c
+Ran compile and run 128-bit quad precision gamma_k solver up to k=7
+Analyzed GRH_anatomy_updated_full.md:L260-330
+Analyzed GRH_anatomy_updated_full.md:L4430-4500
+Created gamma_ld.c
+Ran compile and run 80-bit gamma_k solver up to k=10 (N=3072)
+Analyzed GRH_anatomy_updated_full.md:L4800-4950
+Analyzed GRH_anatomy_updated_full.md:L4951-5160
+Checked task Compile and run 80-bit gamma_k solver up to k=10 (N=3072)
+Checked task Compile and run 80-bit gamma_k solver up to k=10 (N=3072)
+Checked task Compile and run 80-bit gamma_k solver up to k=10 (N=3072)
+Checked task Compile and run 80-bit gamma_k solver up to k=10 (N=3072)
+Created burnol_zeros.py
+Ran compute Burnol zero-sum constants for chi_4 and chi_12
+Checked task Compute Burnol zero-sum constants for chi_4 and chi_12
+Analyzed task-51.log:L1-8
+Created burnol_exact.py
+Ran verify exact Burnol spectral constants without B'(rho) factor
+Checked task Verify exact Burnol spectral constants without B'(rho) factor
+Created check_sec3.py
+Ran verify exact algebraic identity for Section 3 averaging norm
+Created verify_all_laws.py
+Ran compute exact B_11 and zero-sum constants up to T=300
+Checked task Compute exact B_11 and zero-sum constants up to T=300
+Killing task Compute exact B_11 and zero-sum constants up to T=300
+Created verify_fast.py
+Ran run fast verification of exact B_11 and Blaschke isometry
+Checked task Run fast verification of exact B_11 and Blaschke isometry
+
+**Итог проверки и анализа.** Прямое 128/80-битное вычисление матриц Грама вплоть до $N_{10}=3072$ ($k=0\dots9$) полностью подтверждает численную жизнеспособность леммы $\mathcal C$: величина $(k+1)\gamma_k$ выходит на плато $0.33\text{--}0.83$, а одно направление $h_k$ в $1536$-мерном приращении $V_{3072}\ominus V_{1536}$ захватывает **$66.4\%$** всего шагового падения остатка $\delta_9-\delta_{10}$. Одновременно аналитическое разложение через пространство Харди $H^2(\Pi_+)$ даёт:
+1. **безусловную хвостовую оценку Коши–Буняковского**, сводящую импликацию $\operatorname{GRH}(\chi_4)\Rightarrow(\mathcal C)$ к невырожденности предельного угла между $(I-P_k)1$ и $(I-P_k)H_{12}$ (предсказанный по нулям $L(s,\chi_4)$ предел $\cos^2\angle \approx 0.438$ совпадает с матричным счётом $0.453$ при $N=3072$);
+2. **точное структурное препятствие (изометрический контрпример Бляшке)**: любая попытка доказать $(\mathcal C)$ через оценку числителя $g_k$ снизу отдельно от $\delta_k$, либо только через матрицу Грама $M^{(N_k)}$, очистку знаменателей и однородные неравенства Коши–Буняковского без точной с точностью до $1+o(1)$ привязки к архимедовой константе $L(1,\chi_4)=\pi/4$, **принципиально невозможна** — построен явный изометрически возмущённый двойник в $L^2(0,1)$ с **той же самой** матрицей Грама $M^{(N_k)}$ и $\widetilde g_k=\lambda_0^2 g_k \asymp k^{-2}$, в котором $\sum_k \widetilde\gamma_k < \infty$.
+
+Ниже приведены точные формулировки, доказательства и привязанные к вычислениям свидетельства. Все проверочные скрипты сохранены в [gamma_quad.c](file:///C:/Users/Kharki/.gemini/antigravity/brain/a3af6fcf-05cd-423c-9308-ca980eb6b0df/scratch/gamma_quad.c), [gamma_ld.c](file:///C:/Users/Kharki/.gemini/antigravity/brain/a3af6fcf-05cd-423c-9308-ca980eb6b0df/scratch/gamma_ld.c), [verify_all_laws.py](file:///C:/Users/Kharki/.gemini/antigravity/brain/a3af6fcf-05cd-423c-9308-ca980eb6b0df/scratch/verify_all_laws.py) и [verify_fast.py](file:///C:/Users/Kharki/.gemini/antigravity/brain/a3af6fcf-05cd-423c-9308-ca980eb6b0df/scratch/verify_fast.py).
+
+---
+
+### 1. Точная редукция скалярных произведений, обусловленность и счёт до $N_{10}=3072$
+
+**[доказано]** Так как $\mathbf 1_{(0,1]}$, $H_{12}(x)=T_{12}(1/x)$ и все $G_a(x)=S(a/x)$ при $0<a\le1$ тождественно равны нулю при $x>1$, их спаривания в $L^2((0,1),dx)$ совпадают со спариваниями в $L^2((0,\infty),dx)$ и выражаются в конечном виде через дигамма-функцию $\psi$ от рациональных аргументов:
+- $\|1\|_2^2 = 1$, $\langle 1, G_a\rangle = \frac{\pi}{4}a$, $\|H_{12}\|_2^2 = \frac{\pi}{2\sqrt3}$, $\langle 1, H_{12}\rangle = L(1,\chi_{12}) = \frac{\log(2+\sqrt3)}{\sqrt3}$;
+- $M^{(N)}_{j,\ell} = \langle G_{j/N}, G_{\ell/N}\rangle = \frac{\min(j,\ell)}{N}\,\Phi\!\left(\frac{\max(j,\ell)}{\min(j,\ell)}\right)$, где при взаимно простых $p\ge q\ge1$ функция $u\mapsto S(u)S(\frac{p}{q}u)$ периодична на $[0,\infty)$ с периодом $T=4q$ и имеет не более $2(p+q)$ скачков на периоде.
+
+**[доказано: равномерная нижняя оценка пивотов Холецкого]** На каждой ячейке $\left(\frac{j-1}{N},\frac{j}{N}\right]$ при $j\ge2$ функции $G_{1/N},\dots,G_{(j-1)/N}$ тождественно равны нулю, тогда как $G_{j/N}(x)=S(j/(Nx))\equiv 1$ (поскольку $\frac{j}{Nx}\in[1,\frac{j}{j-1}]\subset[1,3)$). Следовательно, квадраты диагональных элементов разложения Холецкого $M^{(N)}=LL^T$ удовлетворяют точной оценке:
+$$L_{1,1}^2 = \frac{\pi}{4N}, \qquad L_{j,j}^2 = \operatorname{dist}^2\!\big(G_{j/N},\operatorname{span}_{1\le\ell<j} G_{\ell/N}\big) \ge \frac{1}{N} > \frac{\pi}{4N} \quad (2\le j\le N).$$
+Система линейно невырождена и имеет число обусловленности $O(N)$ (в отличие от экспоненциально плохо обусловленных матриц Баэса-Дуарте для сетки $\{1/n\}$).
+
+**[вычислено: 128-bit `__float128` для $k\le7$, совпадение с 40-значным `mpmath` до $10^{-18}$; 80-bit `long double` для $k\le10$]** Обозначим $u_k=(P_{k+1}-P_k)1$ и $r_k=(I-P_k)H_{12}$. Тогда $\gamma_k = \frac{\delta_k-\delta_{k+1}}{\delta_k}\cos^2\angle(u_k,h_k)$, где $\cos^2\angle(u_k,h_k) = \frac{g_k}{\delta_k-\delta_{k+1}}$ — доля всего шагового улучшения на $V_{N_{k+1}}\ominus V_{N_k}$, захватываемая одним вектором $h_k$:
+
+| $k$ | $N_k\to N_{k+1}$ | $\delta_k$ | $\epsilon_k$ | $\eta_k$ | $\gamma_k$ | $(k+1)\gamma_k$ | $\sum_{j\le k}\gamma_j$ | $\frac{\delta_k-\delta_{k+1}}{\delta_k}$ | $\frac{g_k}{\delta_k-\delta_{k+1}}$ | $\cos^2\angle(q_k,r_k)$ |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0 | $3\to 6$ | 0.05723118 | 0.32777549 | 0.05196707 | 0.00279818 | 0.00280 | 0.00280 | 0.10482 | 0.02670 | 0.14396 |
+| 1 | $6\to 12$ | 0.05123214 | 0.21431624 | 0.05622967 | 0.00049356 | 0.00099 | 0.00329 | 0.07623 | 0.00647 | 0.28796 |
+| 2 | $12\to 24$ | 0.04732654 | 0.16855905 | 0.05515402 | 0.01072977 | 0.03219 | 0.01402 | 0.10516 | 0.10204 | 0.38133 |
+| 3 | $24\to 48$ | 0.04234983 | 0.13645035 | 0.05111609 | 0.05910654 | 0.23643 | 0.07313 | 0.13126 | 0.45030 | 0.45216 |
+| 4 | $48\to 96$ | 0.03679097 | 0.10777363 | 0.04264365 | 0.02123695 | 0.10619 | 0.09437 | 0.08864 | 0.23959 | 0.45862 |
+| 5 | $96\to 192$ | 0.03352986 | 0.09774768 | 0.03984480 | 0.06236877 | 0.37421 | 0.15673 | 0.14613 | 0.42681 | 0.48440 |
+| 6 | $192\to 384$ | 0.02863022 | 0.09037804 | 0.03591905 | 0.06234933 | 0.43645 | 0.21908 | 0.09641 | 0.64673 | 0.49861 |
+| 7 | $384\to 768$ | 0.02587008 | 0.07535605 | 0.03074069 | 0.04125011 | 0.33000 | 0.26033 | 0.09379 | 0.43983 | 0.48474 |
+| 8 | $768\to 1536$ | 0.02344380 | 0.06524625 | 0.02745609 | 0.09192807 | 0.82735 | 0.35226 | 0.13117 | **0.70081** | 0.49283 |
+| 9 | $1536\to 3072$ | 0.02036858 | 0.05940585 | 0.02390829 | 0.06240476 | 0.62405 | 0.41467 | 0.09400 | **0.66390** | 0.47240 |
+| 10 | $3072$ | 0.01845398 | 0.05280128 | 0.02101087 | — | — | — | — | — | 0.45306 |
+
+**[доказано: арифметическая причина выравнивания в $x$-пространстве]** Полная мультипликативность $\chi_4$ (включая чётные $n$, где $\chi_4(2)=0$) даёт поточечное тождество обращения Мёбиуса на $(0,1]$:
+$$1 = \sum_{d=1}^\infty \mu(d)\chi_4(d)\,G_{1/d}, \qquad H_{12} = (G_1 + G_{1/3}) + 2\sum_{d>1} c_{12/4}(d)\,G_{1/d},$$
+где $\sum_{d\ge1} c_{12/4}(d)d^{-s} = \frac{L(s,\chi_{12})}{L(s,\chi_4)} = (1+3^{-s})\prod_{p\equiv 2\pmod 3,\ p\ge5}\frac{1-\chi_4(p)p^{-s}}{1+\chi_4(p)p^{-s}}$. Так как $G_1 = G_{N_k/N_k}$ и $G_{1/3} = G_{2^k/(3\cdot2^k)}$ уже лежат в $V_{N_0}$, слагаемое $G_1+G_{1/3}$ аннулируется оператором $I-P_k$ при всех $k\ge0$:
+$$q_k = (I-P_k)\!\left(-G_{1/5} + G_{1/7} + G_{1/11} - G_{1/13} - G_{1/15} - \dots\right), \qquad \tfrac12 r_k = (I-P_k)\!\left(-G_{1/5} + G_{1/11} - G_{1/15} - \dots\right).$$
+Затравка $H_{12}$ удваивает все компоненты с простыми делителями $p\equiv 2\pmod 3$ ($5,11,17,23,\dots$) и зануляет простые $p\equiv 1\pmod 3$ ($7,13,19,\dots$).
+
+---
+
+### 2. Хвостовое неравенство Коши–Буняковского и спектральный закон Бюрноля (к границе 2 из п. 2.5)
+
+В п. 2.5 отмечено, что истинность $\operatorname{GRH}(\chi_4)$ сама по себе не гарантирует расходимость $\sum\gamma_k$ для фиксированной $H_{12}$. Следующая элементарная лемма сводит обратную импликацию к оценке угла между полными остатками $q_K$ и $r_K$.
+
+**[доказано: безусловная гильбертова оценка хвоста]** Пусть $V_0\subset V_1\subset\dots\subset H$ — любая возрастающая цепь замкнутых подпространств и $1, H_{12} \in \overline{\bigcup_k V_k}$ (при $\operatorname{GRH}(\chi_4)$ это выполнено автоматически, так как сжатия $(D_b f)(x)=f(x/b)\mathbf 1_{x\le b}$ переводят $V$ в себя, откуда $1\in V \Rightarrow \mathbf 1_{(0,b]}=D_b 1\in V \Rightarrow V=L^2(0,1)$). Тогда при всех $K\ge0$ с $\delta_K,\epsilon_K>0$:
+$$\boxed{ \sum_{k=K}^\infty \gamma_k \ge \frac{|\eta_K|^2}{\delta_K\epsilon_K} = \cos^2\angle(q_K, r_K). }$$
+*Доказательство.* При любом $k$ справедливо $|\eta_k-\eta_{k+1}| = \sqrt{\delta_k\gamma_k(\epsilon_k-\epsilon_{k+1})}$ (включая случай $h_k=0$, где обе части равны нулю). Поскольку $\delta_k\le\delta_K$ при $k\ge K$, по неравенству Коши–Буняковского для любого $M>K$:
+$$|\eta_K-\eta_M| \le \sum_{k=K}^{M-1}\sqrt{\delta_k\gamma_k(\epsilon_k-\epsilon_{k+1})} \le \sqrt{\delta_K}\left(\sum_{k=K}^{M-1}\gamma_k\right)^{1/2}\left(\epsilon_K-\epsilon_M\right)^{1/2}.$$
+Переход к пределу $M\to\infty$ ($\eta_M\to0$, $\epsilon_M\to0$) даёт искомое неравенство. $\blacksquare$
+
+**Следствие.** Если при $\operatorname{GRH}(\chi_4)$ выполнено $\limsup_{K\to\infty}\frac{|\eta_K|^2}{\delta_K\epsilon_K} > 0$, то хвост ряда $\sum_{k=K}^\infty\gamma_k$ не стремится к нулю при $K\to\infty$, а значит **$\sum_{k=0}^\infty\gamma_k = \infty$**.
+
+**[выведено + вычислено: спектральные константы в $H^2(\Pi_+)$]** Преобразование Меллина $\widehat f(s)=\int_0^1 f(x)x^{s-1}\,dx$ задаёт унитарный изоморфизм Пэли–Винера $L^2(0,1)\xrightarrow{\sim} H^2(\Pi_+)$ ($\Pi_+=\{\Re s>1/2\}$), переводящий $G_a$ в $a^s B(s)$, где $B(s)=\frac{L(s,\chi_4)}{s}$. В отличие от разреженной сетки Баэса-Дуарте $\{1/n\}$, сетка $\{j/N_k : 1\le j\le N_k\}$ имеет равномерный шаг $1/N_k$ на всём отрезке $[1/N_k,1]$, поэтому дискретные проекции выходят на непрерывную асимптотику Бюрноля — Балазара — Ландро — Сайаса для пространств Сонина $V_{[1/N,1]}$. В локальной экстремальной задаче около простого критического нуля $\rho=\frac12+it$ множитель $|B'(\rho)|^2$ в норме $\|F\cdot B\|_{H^2}^2$ сокращается при перенормировке целой функции $F\in PW_{[0,\log N]}$, что даёт три абсолютно сходящихся спектральных ряда (так как $\sum_\rho \frac{\log^2|\rho|}{|\rho|^2}<\infty$):
+$$(\log N_k)\,\delta_k \to B_{1,1} = \sum_{\beta(\rho)=0}\frac{1}{|\rho|^2} = 2\!\left(\log 2 - \frac12\log\pi - \frac{\gamma}{2} + \frac{4L'(1,\chi_4)}{\pi}\right) = 0.1555679799\dots,$$
+$$(\log N_k)\,\epsilon_k \to B_{H,H} = \sum_{\beta(\rho)=0}\frac{|L(\rho,\chi_{12})|^2}{|\rho|^2} \approx 0.4243, \qquad (\log N_k)\,\eta_k \to B_{1,H} = \sum_{\beta(\rho)=0}\frac{\overline{L(\rho,\chi_{12})}}{|\rho|^2} \approx 0.1701$$
+(вычислено по всем $203$ парам нулей с $|\Im\rho|<300$, проверенным по формуле Римана — фон Мангольдта $203=203$, плюс точный остаток $B_{1,1}$). Сопоставление с матричным счётом при $N_{10}=3072$ ($\log N_{10}=8.030$):
+- $(\log N_{10})\delta_{10} = \mathbf{0.1482}$ против $B_{1,1} = \mathbf{0.1556}$;
+- $(\log N_{10})\epsilon_{10} = \mathbf{0.4240}$ против $B_{H,H} \approx \mathbf{0.4243}$;
+- $(\log N_{10})\eta_{10} = \mathbf{0.1687}$ против $B_{1,H} \approx \mathbf{0.1701}$;
+- $\cos^2\angle(q_{10},r_{10}) = \mathbf{0.4531}$ против $\dfrac{B_{1,H}^2}{B_{1,1}B_{H,H}} \approx \mathbf{0.4383}$.
+
+*(Калибровка статуса: хвостовая лемма и точная формула для $B_{1,1}$ доказаны строго; предельный переход от равномерной дискретной сетки $V_{N_k}$ к константам $B_{1,1},B_{H,H},B_{1,H}$ при $\operatorname{GRH}(\chi_4)$ и простоте нулей — аналитический вывод на уровне теории Бюрноля, численно подтверждённый до $N=3072$, но не выписанный здесь как отдельная теорема дискретизации.)*
+
+---
+
+### 3. Главное структурное препятствие: изометрический двойник Бляшке
+
+Почему доказательство $(\mathcal C)$ не удаётся получить из оценки числителя $g_k$ или из арифметической очистки конечных проекций? Разложим $1 = P_V 1 \oplus q_\infty$, где $V=\overline{\bigcup_k V_{N_k}}$ и $q_\infty=(I-P_V)1\in V^\perp$. Так как $h_k\in V$, выполнено **$\langle q_\infty, h_k\rangle = 0$ тождественно**. Поэтому числитель $|\langle q_k,h_k\rangle|^2 = |\eta_k-\eta_{k+1}|^2$ и абсолютный выигрыш $g_k = \frac{|\eta_k-\eta_{k+1}|^2}{\epsilon_k-\epsilon_{k+1}}$ **вообще не зависят от $q_\infty$**: даже при нарушении $\operatorname{GRH}(\chi_4)$ величина $g_k$ убывает с тем же порядком $\Theta(k^{-2})$ (за счёт критических нулей на $\Re s=1/2$, бесконечность которых безусловна), а различие между $\gamma_k\asymp k^{-1}$ (расходимость) и $\gamma_k\asymp k^{-2}$ (сходимость) целиком сидит в знаменателе $\delta_k = \|(P_V-P_k)1\|_2^2 + \|q_\infty\|_2^2$.
+
+Это делает возможным явное контрмоделирование в самом $L^2(0,1)$:
+
+**[доказано + проверено квадратурами до $10^{-12}$ в `verify_fast.py`]** Для любого вещественного $\rho_0\in(\frac12,1)$ определим вещественный оператор Вольтерра $T_{\rho_0}:L^2(0,1)\to L^2(0,1)$:
+$$(T_{\rho_0}f)(x) = f(x) - (2\rho_0-1)x^{\rho_0-1}\int_x^1 y^{-\rho_0}f(y)\,dy.$$
+Его образ Меллина равен $\widehat{T_{\rho_0}f}(s) = b_{\rho_0}(s)\widehat f(s)$, где $b_{\rho_0}(s)=\frac{s-\rho_0}{s+\rho_0-1}$ — фактор Бляшке с $|b_{\rho_0}(\frac12+it)|\equiv 1$. Следовательно, $T_{\rho_0}$ — **изометрия** ($\langle T_{\rho_0}f,T_{\rho_0}g\rangle = \langle f,g\rangle$) с образом $\{\phi_{\rho_0}\}^\perp$, где $\phi_{\rho_0}(x)=\sqrt{2\rho_0-1}\,x^{\rho_0-1}$, $\|\phi_{\rho_0}\|_2=1$. Так как $\langle 1,f\rangle = \widehat f(1)$, для любой $f\in L^2(0,1)$ имеем $\langle 1,T_{\rho_0}f\rangle = \lambda_0\langle 1,f\rangle$, где $\lambda_0 = \frac{1-\rho_0}{\rho_0}\in(0,1)$.
+
+Положим $\widetilde G_a = T_{\rho_0}G_a$ и $\widetilde H_{12} = T_{\rho_0}H_{12}$ (при сохранении целевого вектора $1$). Тогда при **всех** $k\ge0$:
+1. Матрица Грама $M^{(N_k)}$, вектор спариваний $\langle \widetilde G_{j/N_k},\widetilde H_{12}\rangle$, норма $\|\widetilde H_{12}\|_2$ и ошибки $\widetilde\epsilon_k = \epsilon_k$ **совпадают с исходными тождественно**.
+2. Вектор спариваний с единицей равен $\widetilde v_1^{(N_k)} = \lambda_0 v_1^{(N_k)}$, а $\langle 1,\widetilde H_{12}\rangle = \lambda_0\langle 1,H_{12}\rangle$.
+3. Абсолютный выигрыш равен $\widetilde g_k = \lambda_0^2 g_k \asymp k^{-2}$ (тот же порядок убывания!).
+4. При этом $\widetilde\delta_k = (1-\lambda_0^2)+\lambda_0^2\delta_k \ge 1-\lambda_0^2 > 0$, откуда
+   $$\sum_{k=0}^\infty \widetilde\gamma_k \le \frac{\lambda_0^2}{1-\lambda_0^2}\,\delta_0 < \infty \qquad \forall\,\lambda_0\in(0,1).$$
+   Более того, $\sum_{k=0}^\infty \frac{\|P_{\widetilde W_k}\widetilde q_k\|_2^2}{\widetilde\delta_k} \le \frac{\lambda_0^2}{1-\lambda_0^2} < \infty$ остаётся конечной и при невозмущённой $\widetilde H_{12}=H_{12}$, и для **любого** семейства затравок $H_\psi$.
+
+**Три жёстких следствия для стратегии доказательства:**
+1. **Невозможность раздельной оценки $g_k$ и $\delta_k$ (п. 2.4).** Даже при истинной $\operatorname{GRH}(\chi_4)$ величина $g_k$ имеет порядок $(\log N_k)^{-2}$ (в счёте $(\log N_k)^2 g_k \in [0.038, 0.095]$ при $k=5\dots9$, асимптотическое среднее $\frac{B_{1,H}^2\log 2}{B_{H,H}}\approx 0.047$). Поэтому неравенство $g_k \ge \frac{c'\delta_k}{\log N_k}$ **ложно**, пока заранее не установлено $\delta_k = O((\log N_k)^{-1})$ — но сама оценка $\delta_k = O((\log N_k)^{-1})$ уже влечёт $\delta_k\to0$ без участия $H_{12}$.
+2. **Чувствительность к точной константе $(\pi/4)^2$ в п. 2.5.** Пусть $u=(j/N_k)_{j=1}^{N_k}$; тогда $\delta_k = 1 - (\frac{\pi}{4})^2 u^T (M^{(N_k)})^{-1} u$. Подмена коэффициента $(\frac{\pi}{4})^2$ на сколь угодно близкое $\lambda_0^2(\frac{\pi}{4})^2$ ($\lambda_0 < 1$) реализуется изометрией $T_{\rho_0}$ в $L^2(0,1)$ и разрушает $(\mathcal C)$. Значит, никакое рассуждение, инвариантное относительно ортогональных/изометрических вращений в $L^2(0,1)$ или теряющее хотя бы множитель $1-\varepsilon$ в архимедовой норме, не может доказать $(\mathcal C)$.
+3. **Единственный нециклический тип оценки для $(\mathcal C)$.** Чтобы $h_k$ (или семейство $W_k$) работало не вхолостую, неравенство должно быть **обратным доминированием** вида $\|q_k\|_2^2 \le C(k+1)\frac{|\langle q_k,h_k\rangle|^2}{\|h_k\|_2^2}$, существенным образом использующим поточечную $\{0,1\}$-ступенчатость $G_a(x)=S(a/x)$ в $x$-пространстве — именно то свойство, которое разрушается оператором Вольтерра $T_{\rho_0}$.
+
+---
+
+### 4. Диагностика альтернативных узлов ($\mathcal M$, `ClearsProjection`, У4)
+
+- **Раздел 3 (условие $\mathcal M$).** **[доказано]** Формула $\|EG_{2/q}-G_{2/q}\|_2 = \frac{\pi}{4\sqrt2}\frac{2}{q}$ выполняется как **точное равенство** при каждом нечётном $q\ge3$: каждый скачок $x_r = \frac{2}{q(2r+1)} = \frac{2}{2m_r+1}$ является точным гармоническим центром ячейки $I_{m_r}=(\frac{1}{m_r+1},\frac{1}{m_r}]$, где интеграл дисперсии индикатора равен $\frac{L_1 L_2}{L} = \frac{1}{(2m_r+1)^2} = \frac{1}{q^2(2r+1)^2}$ тождественно. Разрыв между $\|EG_a-G_a\|_2 = \Theta(a)$ и $|\mathcal M(EG_a-G_a)(\rho)| = \Theta(a^{\sigma+2})$ возникает потому, что нулевое среднее на $I_m$ при интегрировании с гладкой $x^{\rho-1}$ даёт выигрыш $m^{-2}\asymp a^2$, тогда как оценка через $L^2$-норму по Коши–Буняковскому теряет высокочастотное сокращение ($t\sim 1/a$) и требует поточечного гашения скачков $\mathbf 1_{(0,1/m]}$ на границах ячеек вплоть до $m\gg q^5$ (что через $\mathbf 1_{(0,1/m]} = \sum_d \mu(d)\chi_4(d)G_{1/(md)}$ возвращает задачу к обращению Мёбиуса для $\beta(s)^{-1}$).
+- **Раздел 4 (`ClearsProjection`).** Изометрия Бляшке $T_{\rho_0}$ объясняет разрыв раздела 4 концептуально: оператор очистки знаменателей матрицы проекции строится по рациональной/целочисленной структуре конечных комбинаций и матрицы $M^{(N_k)}$, которая у $G_a$ и $T_{\rho_0}G_a$ **одинакова**. Без глобальной формулы произведения, сводящей $p$-адическую цену очистки и архимедову высоту с **точным главным коэффициентом $1$** (как в сокращении $h_{\mathrm{main}}$ в схеме Альпёге, где любой множитель $>1$ в бюджете разрушает вывод), оценка определителя очистки не может отделить $\lambda_0=1$ от $\lambda_0<1$.
+- **Раздел 5 (альтернативный У4).** В контексте проверенного досье по `FillingTheorem.lean` (`ramifiedColumns_fill_rows`) условие $\sum_\pi r_\pi\operatorname{rank}\kappa_\pi \ge (1-4/b^2)d_R$ при бюджете $|T_{\mathrm{tr}}|\dim(\mathrm{Column})\le 5d_R\log(1+b^2)$ является корректным конечномерным интерфейсом замены аналитического второго момента с константой $1+9b^{-4}$, но, как верно зафиксировано в п. 5, относится к автоморфной схеме на $U(2,1)$/тета-подъёмах и не переносится напрямую в модель дилатаций $L^2(0,1)$ без отдельного моста типа Зигеля–Вейля.

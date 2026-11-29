@@ -1,0 +1,9 @@
+{
+  "status": "FAILED",
+  "ticket_count": 0,
+  "grh_proved": null,
+  "errors": [
+    "Expecting value: line 1 column 1 (char 0)"
+  ],
+  "scope": "Register consistency and available closure evidence; no automatic mathematical promotion"
+}

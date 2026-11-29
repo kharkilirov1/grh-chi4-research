@@ -1,0 +1,91 @@
+{"phase": "FFT Gram", "N": 12288, "q": 1536, "seconds": 1.2198956709999038}
+{"phase": "FFT Gram", "N": 12288, "q": 3072, "seconds": 4.053947787000652}
+{"phase": "FFT Gram", "N": 12288, "q": 4608, "seconds": 8.350495205999323}
+{"phase": "FFT Gram", "N": 12288, "q": 6144, "seconds": 13.969577563999337}
+{"phase": "FFT Gram", "N": 12288, "q": 7680, "seconds": 21.67528470400066}
+{"phase": "FFT Gram", "N": 12288, "q": 9216, "seconds": 31.02164145700044}
+{"phase": "FFT Gram", "N": 12288, "q": 10752, "seconds": 42.58336861200041}
+{"phase": "FFT Gram", "N": 12288, "q": 12288, "seconds": 57.07703983799911}
+{
+  "N": 12288,
+  "status": "diagnostic finite full Gram; not an interval certificate",
+  "grh_proved": false,
+  "delta": 0.0163649403941075,
+  "epsilon": 0.04724740225704666,
+  "eta": 0.018986738982539435,
+  "extended_strings": {
+    "delta": "0.01636494039410750067",
+    "epsilon": "0.047247402257046661276",
+    "eta": "0.018986738982539433406"
+  },
+  "cos2_q_r": 0.4662387835653645,
+  "generator": {
+    "seconds": 57.86292834699998,
+    "max_diagonal_error_before_exact_replacement": 2.220446049250313e-15,
+    "max_fft_imaginary_part": 2.463778181215068e-14,
+    "matrix_bytes": 1207959552
+  },
+  "cross_seconds": 2.6408329569985654,
+  "cholesky_seconds": 3.709787216999757,
+  "total_seconds": 65.62080502999925,
+  "residual_checks": [
+    {
+      "iteration": 0,
+      "max_abs_residual": 6.600080725005508e-16
+    },
+    {
+      "iteration": 1,
+      "max_abs_residual": 2.236166980751353e-18
+    },
+    {
+      "iteration": 2,
+      "max_abs_residual": 1.9244588561617704e-18
+    }
+  ],
+  "mixed_rhs_reciprocity_error": 4.336808689942018e-19,
+  "min_N_pivot_sq_jge2": 1.3012902845685732,
+  "in_place_factor_pointer_verified": true,
+  "workers": 4,
+  "blas_threads": 4,
+  "peak_parent_rss_kib": 1271104,
+  "peak_single_child_rss_kib": 1264040,
+  "blas_libraries_during_factorization": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 4,
+      "prefix": "libscipy_openblas",
+      "filepath": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 4,
+      "prefix": "libscipy_openblas",
+      "filepath": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 9,
+      "prefix": "libgomp",
+      "filepath": "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0",
+      "version": null
+    }
+  ],
+  "lapack_functions": [
+    "dpotrf",
+    "dpotrs"
+  ],
+  "longdouble_mantissa_bits": 63,
+  "source_sha256": {
+    "fft_gram_solver.py": "0e48cf747c502aac631bc137cab2a0b2c59bf794c4d2ccbddd15f4911d258ede",
+    "independent_kernels.cpp": "f1e98154ed2cfa1a30d21b836794af5e4a227d7648b91020f0d0da953d42364f"
+  }
+}

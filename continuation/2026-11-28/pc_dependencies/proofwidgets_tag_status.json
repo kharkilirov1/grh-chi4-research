@@ -1,0 +1,14 @@
+{
+  "status": "FAILED",
+  "started_utc": "2026-11-28T16:36:47.989235+00:00",
+  "manifest_sha256": "e9b47cf13749d94646d6c55fd59563d1b329f93cd0a9934654e7b675f7e98e90",
+  "tag": "v0.0.57",
+  "expected_commit": "c4919189477c3221e6a204008998b0d724f49904",
+  "proofwidgets_tag_fetch.log_exit_code": 0,
+  "tag_commit": "c4919189477c3221e6a204008998b0d724f49904",
+  "head": "c4919189477c3221e6a204008998b0d724f49904",
+  "tag_verified": true,
+  "proofwidgets_release.log_exit_code": 1,
+  "error": "proofwidgets_release.log failed with exit 1",
+  "finished_utc": "2026-11-28T16:39:07.017293+00:00"
+}

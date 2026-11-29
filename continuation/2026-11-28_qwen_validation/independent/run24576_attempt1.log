@@ -1,0 +1,8 @@
+{"phase": "FFT Gram", "N": 24576, "q": 3072, "seconds": 4.063732329999766}
+{"phase": "FFT Gram", "N": 24576, "q": 6144, "seconds": 14.16554454099969}
+{"phase": "FFT Gram", "N": 24576, "q": 9216, "seconds": 31.125930771999265}
+{"phase": "FFT Gram", "N": 24576, "q": 12288, "seconds": 55.971091572999285}
+{"phase": "FFT Gram", "N": 24576, "q": 15360, "seconds": 90.16801126299833}
+{"phase": "FFT Gram", "N": 24576, "q": 18432, "seconds": 130.26618680499996}
+{"phase": "FFT Gram", "N": 24576, "q": 21504, "seconds": 180.2644549559991}
+{"phase": "FFT Gram", "N": 24576, "q": 24576, "seconds": 238.3627016369992}

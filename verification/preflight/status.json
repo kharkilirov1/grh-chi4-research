@@ -1,0 +1,93 @@
+{
+  "started_utc": "2026-11-28T15:21:55.795487+00:00",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "mathematical_scope": "Conditional lemmas, source integrity and finite models; GRH not proved",
+  "checks": {
+    "source_integrity": {
+      "status": "passed",
+      "returncode": 0,
+      "log": "verification/preflight/source_integrity.log"
+    },
+    "lean_source": {
+      "status": "passed",
+      "files": [
+        {
+          "path": "lean/Audit.lean",
+          "sha256": "8db4b906ff1e4301f0676c1c7dc383c5aa77926fb8a3d45af31f1657bab1000a"
+        },
+        {
+          "path": "lean/GRHChi4/FiniteChecks.lean",
+          "sha256": "78463d64a0de02f0c89eae91827fe5654ddafc08d191a6e1775bbf3f3a8fbdc9"
+        },
+        {
+          "path": "lean/GRHChi4/Obligations.lean",
+          "sha256": "c3f71379abd2f787dbc80e37261c9b1fba06093810f800c317afdbf0eeeb7e09"
+        },
+        {
+          "path": "lean/GRHChi4/ProjectionGain.lean",
+          "sha256": "2a31b068d107daf26ca74b65d09edb7183fa0f2640b43e032a948b48d31f301d"
+        },
+        {
+          "path": "lean/GRHChi4/RelativeGain.lean",
+          "sha256": "2724b2d9dd3e92c593c337aa194703cd3cfcd9e9f2595e5d7ac3ce20aa994b67"
+        },
+        {
+          "path": "lean/GRHChi4.lean",
+          "sha256": "1b2c83489c1cf110143057b256c8642e3170529df3be46100b55c4804b208a76"
+        }
+      ],
+      "theorem_count": 26,
+      "expected_theorems": [
+        "GRHChi4.absolute_gain_sum_le",
+        "GRHChi4.capturedGain_le_energy",
+        "GRHChi4.capturedGain_nonneg",
+        "GRHChi4.capturedGain_zero_left",
+        "GRHChi4.capturedGain_zero_right",
+        "GRHChi4.constant_residual_does_not_vanish",
+        "GRHChi4.energy_mul_relativeGain",
+        "GRHChi4.energy_step_of_admissible",
+        "GRHChi4.hilbert_residuals_vanish_of_relative_gain_unbounded",
+        "GRHChi4.partialGain_nonneg",
+        "GRHChi4.partialGain_succ",
+        "GRHChi4.partialGain_zero",
+        "GRHChi4.projection_gain_identity",
+        "GRHChi4.reciprocal_residual_recurrence",
+        "GRHChi4.relativeGain_le_one",
+        "GRHChi4.relativeGain_nonneg",
+        "GRHChi4.relativeGain_zero_left",
+        "GRHChi4.residual_antitone",
+        "GRHChi4.residual_decay_of_chi12_obligations",
+        "GRHChi4.residual_eventually_small_of_gain_unbounded",
+        "GRHChi4.residual_le_inverse_partial_gain",
+        "GRHChi4.residual_product_bound",
+        "GRHChi4.residual_tendsto_zero_of_gain_unbounded",
+        "GRHChi4.residual_weighted_sum_bound",
+        "GRHChi4.zero_gain_is_not_unbounded",
+        "GRHChi4.zero_gain_satisfies_contraction"
+      ],
+      "failures": []
+    },
+    "ticket_consistency": {
+      "status": "passed",
+      "returncode": 0,
+      "log": "verification/preflight/tickets.log"
+    },
+    "lean_build": {
+      "status": "not_run",
+      "reason": "source-only requested"
+    },
+    "numerical_models": {
+      "status": "not_run",
+      "reason": "explicitly skipped"
+    }
+  },
+  "finished_utc": "2026-11-28T15:21:56.159648+00:00",
+  "status": "PARTIAL",
+  "failures": [],
+  "blocked": [],
+  "skipped": [
+    "lean_build",
+    "numerical_models"
+  ]
+}
