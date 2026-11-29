@@ -12,7 +12,16 @@ Arithmetic candidates, numerical experiments, interval certificates, and Lean le
 
 [Русский](README.md) · [Current status](docs/RESEARCH_STATUS.md) · [Exact obligations](docs/MISSING_LINK_SPEC.md) · [Roadmap](docs/ROADMAP.md) · [Formal boundary](docs/FORMAL_BOUNDARY.md)
 
-## Latest result and constructive next task
+## Latest audit: first response to the constructive task
+
+**[Paper proofs; not formalized in Lean]** The exact weighted-variance representation removes the separate remainder in the coordinate-tail estimate. The cutoff at $\lceil D^{3/2}\rceil$ now has a uniform constant $11700/49<239$ instead of the earlier 2203.
+
+- [Independent first-response audit](continuation/2026-11-29_variance_scale_audit/AUDIT_RU.md): accepted identities, repaired scale-average proofs, quantifier checks and the remaining target.
+- [Reproducible code and evidence](continuation/2026-11-29_variance_scale_audit/README.md): six finite scales, Laplace-kernel checks and a counterexample to one lattice-counting estimate.
+- A separate unsigned-model limit is proved, with coefficient $0.000270577633129112\ldots$. This does not settle the fixed signed family.
+- **[Current self-contained Qwen task](continuation/2026-11-29_cholesky_audit/QWEN_NEXT_TASK_RU.md)** remains unchanged; the requested uniform bound is still unproved.
+
+## Previous result and constructive task
 
 **[Paper proof; not yet formalized in Lean]** The smoothed witness norm has an exact Haar-coordinate sum-of-squares representation. Its coordinate tail beyond $\lceil D^{3/2}\rceil$ is unconditionally $O(\log^{-2}D)$. The remaining finite sum still requires a uniform upper bound.
 

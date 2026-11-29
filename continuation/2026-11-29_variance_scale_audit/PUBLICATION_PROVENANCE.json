@@ -1,0 +1,77 @@
+{
+  "base_commit": "101b7c80e6b9cb4589d809f3943a80028ebd6ce8",
+  "original_numeric_json_preserved": true,
+  "files": [
+    {
+      "source_artifact": "first_answer_scale_audit/SCALE_AUDIT_RU.md",
+      "published_file": "SCALE_AUDIT_RU.md",
+      "original_sha256": "76b28ff694a977648a3e812fd32073d48cc6e57bbee56879a0178c698de629d3",
+      "published_sha256": "76b28ff694a977648a3e812fd32073d48cc6e57bbee56879a0178c698de629d3",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "first_answer_numeric_audit/EXPECTATIONS.md",
+      "published_file": "NUMERIC_EXPECTATIONS.md",
+      "original_sha256": "1abc920382d197b33beef12bc376c200511ad069bc80ab2602c243b9077a84f3",
+      "published_sha256": "6ff50fcee8ee25e9b4941561b9972099527ce2cd201a5e01f9b864525a40761f",
+      "adaptations": [
+        "Whitespace and expectation-note link formatting; mathematical content preserved"
+      ]
+    },
+    {
+      "source_artifact": "first_answer_numeric_audit/check_first_answer_numbers.py",
+      "published_file": "check_first_answer_numbers.py",
+      "original_sha256": "8a2f461ba41cbd44ec60414af222a97fcf0d8388ba954e5bd72c179bacf5cdb0",
+      "published_sha256": "d16f4fefacebeeddddab4406ed96b20c534524b5332594df0c8305e07ecbd366",
+      "adaptations": [
+        "Read renamed NUMERIC_EXPECTATIONS.md for fresh provenance"
+      ]
+    },
+    {
+      "source_artifact": "first_answer_numeric_audit/first_answer_numeric_checks.json",
+      "published_file": "first_answer_numeric_checks.json",
+      "original_sha256": "0d5ef77e9c9d4826af6392073f27a3aff80847a656bd54017c6f7c9f64c7cead",
+      "published_sha256": "0d5ef77e9c9d4826af6392073f27a3aff80847a656bd54017c6f7c9f64c7cead",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "first_answer_numeric_audit/NUMERIC_AND_UNSIGNED_PROFILE_AUDIT_RU.md",
+      "published_file": "NUMERIC_AND_UNSIGNED_PROFILE_AUDIT_RU.md",
+      "original_sha256": "43bd4549d5a4172751b66e6d5d726f7273e40f679abe6c22a25c1947b06d81cc",
+      "published_sha256": "9b7435d133e27a1252b905a2807e357cf9e8736de7ef3772284a17557248f65a",
+      "adaptations": [
+        "Whitespace and expectation-note link formatting; mathematical content preserved"
+      ]
+    },
+    {
+      "source_artifact": "first_answer_kernel_audit/EXPECTATIONS.md",
+      "published_file": "KERNEL_EXPECTATIONS.md",
+      "original_sha256": "20c5bf0ea829ce71c9b4bf9c99d8ee6469a5c9a2358f80e5edc952462106a323",
+      "published_sha256": "20c5bf0ea829ce71c9b4bf9c99d8ee6469a5c9a2358f80e5edc952462106a323",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "first_answer_kernel_audit/check_laplace_kernel.py",
+      "published_file": "check_laplace_kernel.py",
+      "original_sha256": "e23c86b26d42216644a81b7e8239ce55a77dec10c9c4d100e7f1832037a89baf",
+      "published_sha256": "e23c86b26d42216644a81b7e8239ce55a77dec10c9c4d100e7f1832037a89baf",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "first_answer_kernel_audit/laplace_kernel_checks.json",
+      "published_file": "laplace_kernel_checks.json",
+      "original_sha256": "83b99371a53fc1a20f698980b4e356084383420a4ecf0a60cd00e7fbac6543f5",
+      "published_sha256": "83b99371a53fc1a20f698980b4e356084383420a4ecf0a60cd00e7fbac6543f5",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "first_answer_kernel_audit/KERNEL_AND_PHASE_AUDIT_RU.md",
+      "published_file": "KERNEL_AND_PHASE_AUDIT_RU.md",
+      "original_sha256": "56e9b6a8ceadf78caffefcdad83e146a5efb07dbfad3b82959754f609f88b5e8",
+      "published_sha256": "0b5d3a35d0f9df01d81d09f9938b0fcaa7fb5c2531367b2537398769497a810d",
+      "adaptations": [
+        "Whitespace and expectation-note link formatting; mathematical content preserved"
+      ]
+    }
+  ]
+}

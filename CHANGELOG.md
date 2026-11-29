@@ -2,6 +2,14 @@
 
 Changes to scientific status must cite the corresponding evidence and must not be inferred from a successful build.
 
+## 2026-11-29 — First-response variance and scale audit
+
+- Accept the exact weighted-variance tail identity and sharpen its uniform constant to 11700/49 after treating the two smallest cutoffs separately.
+- Repair the scale-average proof, the sparse-subsequence logarithm and the all-cutoff estimate; distinguish a sufficient damped-average condition from an unproved equivalence.
+- Justify the Laplace-kernel reconstruction by Abel regularization and preserve a concrete counterexample to the stated close-fraction count.
+- Reproduce the six energy experiments and derive the unsigned limiting profile with its actual coefficient. Correct the comparison of old and new tail majorants.
+- Add manifest verification and isolated fresh recomputation of the two new diagnostic scripts to the existing required CI jobs. The original fixed-weight target remains open.
+
 ## 2026-11-29 — Haar-coordinate truncation and constructive task
 
 - Publish the audited sum-of-squares factorization and the unconditional coordinate-tail estimate beyond $\lceil D^{3/2}\rceil$, including an explicit uniform bound.
