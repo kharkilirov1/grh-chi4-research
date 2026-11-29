@@ -1,0 +1,16 @@
+{
+  "status": "PASSED",
+  "timestamp_utc": "2026-11-29T05:59:55.399252+00:00",
+  "scope": "Heuristic credential and publication-size review; not a guarantee of absence of secrets; not a mathematical result",
+  "grh_proved": false,
+  "file_count": 1919,
+  "file_bytes": 102607688,
+  "largest_file_bytes": 19386768,
+  "bundled_histories_scanned": 2,
+  "counts": {
+    "bytes_scanned": 162251958,
+    "archive_entries": 387,
+    "git_history_objects": 2220
+  },
+  "findings": []
+}

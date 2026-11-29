@@ -1,0 +1,471 @@
+{
+  "started_utc": "2026-11-29T06:12:00.272083+00:00",
+  "grh_proved": false,
+  "scope": "Isolated round-2 geometry/arithmetic and round-3 audit modules; no GRH or gain-divergence proof",
+  "formal_build": "EXECUTED",
+  "checks": {
+    "core_build": {
+      "status": "PASSED",
+      "returncode": 0,
+      "command": [
+        "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\.tools\\lean-4.19.0-windows\\bin\\lake.exe",
+        "build"
+      ],
+      "log": "verification/publication/continuation/core_build.log"
+    }
+  },
+  "suites": {
+    "round2_geometry": {
+      "source_check": {
+        "status": "PASSED",
+        "source": "continuation/2026-11-29_round2/lean_geometry/BlockProjectionGeometry.lean",
+        "audit": "continuation/2026-11-29_round2/lean_geometry/AuditGeometry.lean",
+        "source_sha256": "dbdbf9478d04aea78d87275fc4d53b890ad747bb44c0ddbd758db843a8df1852",
+        "audit_sha256": "4a34a3ebb586a880c993dcb9a3ad90ea30dea5a72fb85da54c74b9e31f596c4d",
+        "theorem_count": 15,
+        "expected_theorems": [
+          "GRHChi4.Round2.projection_pairing_sq_le_drop",
+          "GRHChi4.Round2.projection_drop_of_star",
+          "GRHChi4.Round2.nested_projection_drop_of_star",
+          "GRHChi4.Round2.target_pairing_eq_residual_pairing",
+          "GRHChi4.Round2.nested_projection_drop_of_target_star",
+          "GRHChi4.Round2.projection_energy_antitone",
+          "GRHChi4.Round2.coefficient_le_log_drop",
+          "GRHChi4.Round2.block_sum_le_log_terminal",
+          "GRHChi4.Round2.block_sum_le_log_positive_lower",
+          "GRHChi4.Round2.block_coefficients_summable_and_tsum_le",
+          "GRHChi4.Round2.block_coefficients_summable_of_positive_limit",
+          "GRHChi4.Round2.nested_projection_block_log_budget",
+          "GRHChi4.Round2.nested_projection_target_block_budget_of_positive_limit",
+          "GRHChi4.Round2.zero_direction_counterexample",
+          "GRHChi4.Round2.real_log_zero_denominator"
+        ],
+        "mathlib_imports": [
+          "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+          "Mathlib.Topology.Algebra.InfiniteSum.Real",
+          "Mathlib.Topology.Order.MonotoneConvergence"
+        ],
+        "failures": []
+      },
+      "compile": {
+        "status": "PASSED",
+        "returncode": 0,
+        "command": [
+          "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\.tools\\lean-4.19.0-windows\\bin\\lean.exe",
+          "--root=C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Public\\verification\\publication\\continuation\\round2_geometry",
+          "-j",
+          "2",
+          "-DautoImplicit=false",
+          "-DwarningAsError=true",
+          "-o",
+          "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Public\\verification\\publication\\continuation\\round2_geometry\\BlockProjectionGeometry.olean",
+          "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Public\\verification\\publication\\continuation\\round2_geometry\\BlockProjectionGeometry.lean"
+        ],
+        "log": "verification/publication/continuation/round2_geometry/compile.log"
+      },
+      "audit_run": {
+        "status": "PASSED",
+        "returncode": 0,
+        "command": [
+          "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\.tools\\lean-4.19.0-windows\\bin\\lean.exe",
+          "--root=C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Public\\verification\\publication\\continuation\\round2_geometry",
+          "-j",
+          "2",
+          "-DautoImplicit=false",
+          "-DwarningAsError=true",
+          "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Public\\verification\\publication\\continuation\\round2_geometry\\AuditGeometry.lean"
+        ],
+        "log": "verification/publication/continuation/round2_geometry/axioms.log"
+      },
+      "axioms": {
+        "status": "PASSED",
+        "checked_theorem_count": 15,
+        "dependencies": {
+          "GRHChi4.Round2.projection_pairing_sq_le_drop": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round2.projection_drop_of_star": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round2.nested_projection_drop_of_star": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round2.target_pairing_eq_residual_pairing": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round2.nested_projection_drop_of_target_star": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round2.projection_energy_antitone": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round2.coefficient_le_log_drop": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round2.block_sum_le_log_terminal": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round2.block_sum_le_log_positive_lower": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round2.block_coefficients_summable_and_tsum_le": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round2.block_coefficients_summable_of_positive_limit": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round2.nested_projection_block_log_budget": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round2.nested_projection_target_block_budget_of_positive_limit": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round2.zero_direction_counterexample": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round2.real_log_zero_denominator": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "missing": [],
+        "unexpected": [],
+        "forbidden": {}
+      },
+      "status": "PASSED"
+    },
+    "round2_arithmetic": {
+      "source_check": {
+        "status": "PASSED",
+        "source": "continuation/2026-11-29_round2/arithmetic/ArithmeticConvolution.lean",
+        "audit": "continuation/2026-11-29_round2/arithmetic/AuditArithmetic.lean",
+        "source_sha256": "cd4eb236c355fd324dae48c4a0a29b759b584fc3741197109c3c309642cf8449",
+        "audit_sha256": "45ca8cc81c23b4a1bcaa51fdfd580c8fe9a547ec52035b68aa1fcff62e47a6a1",
+        "theorem_count": 13,
+        "expected_theorems": [
+          "GRHChi4.Round2.chiFour_mul",
+          "GRHChi4.Round2.chiThree_mul",
+          "GRHChi4.Round2.chiFour_isMultiplicative",
+          "GRHChi4.Round2.chiThree_isMultiplicative",
+          "GRHChi4.Round2.chiTwelve_isMultiplicative",
+          "GRHChi4.Round2.chiTwelve_residue_formula",
+          "GRHChi4.Round2.quotientCoefficient_isMultiplicative",
+          "GRHChi4.Round2.quotientCoefficient_squarefree",
+          "GRHChi4.Round2.arithmeticCoefficient_isMultiplicative",
+          "GRHChi4.Round2.arithmeticCoefficient_squarefree",
+          "GRHChi4.Round2.moebius_twentyFive",
+          "GRHChi4.Round2.arithmeticCoefficient_twentyFive",
+          "GRHChi4.Round2.arithmeticCoefficient_twentyFive_ne_unrestricted_product"
+        ],
+        "mathlib_imports": [
+          "Mathlib.NumberTheory.ArithmeticFunction",
+          "Mathlib.Tactic.IntervalCases",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.Ring"
+        ],
+        "failures": []
+      },
+      "compile": {
+        "status": "PASSED",
+        "returncode": 0,
+        "command": [
+          "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\.tools\\lean-4.19.0-windows\\bin\\lean.exe",
+          "--root=C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Public\\verification\\publication\\continuation\\round2_arithmetic",
+          "-j",
+          "2",
+          "-DautoImplicit=false",
+          "-DwarningAsError=true",
+          "-o",
+          "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Public\\verification\\publication\\continuation\\round2_arithmetic\\ArithmeticConvolution.olean",
+          "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Public\\verification\\publication\\continuation\\round2_arithmetic\\ArithmeticConvolution.lean"
+        ],
+        "log": "verification/publication/continuation/round2_arithmetic/compile.log"
+      },
+      "audit_run": {
+        "status": "PASSED",
+        "returncode": 0,
+        "command": [
+          "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\.tools\\lean-4.19.0-windows\\bin\\lean.exe",
+          "--root=C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Public\\verification\\publication\\continuation\\round2_arithmetic",
+          "-j",
+          "2",
+          "-DautoImplicit=false",
+          "-DwarningAsError=true",
+          "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Public\\verification\\publication\\continuation\\round2_arithmetic\\AuditArithmetic.lean"
+        ],
+        "log": "verification/publication/continuation/round2_arithmetic/axioms.log"
+      },
+      "axioms": {
+        "status": "PASSED",
+        "checked_theorem_count": 13,
+        "dependencies": {
+          "GRHChi4.Round2.chiFour_mul": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round2.chiThree_mul": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round2.chiFour_isMultiplicative": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round2.chiThree_isMultiplicative": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round2.chiTwelve_isMultiplicative": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round2.chiTwelve_residue_formula": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round2.quotientCoefficient_isMultiplicative": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round2.quotientCoefficient_squarefree": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round2.arithmeticCoefficient_isMultiplicative": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round2.arithmeticCoefficient_squarefree": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round2.moebius_twentyFive": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round2.arithmeticCoefficient_twentyFive": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round2.arithmeticCoefficient_twentyFive_ne_unrestricted_product": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "missing": [],
+        "unexpected": [],
+        "forbidden": {}
+      },
+      "status": "PASSED"
+    },
+    "round3_audit": {
+      "source_check": {
+        "status": "PASSED",
+        "source": "continuation/2026-11-29_round3/lean_audit/Round3Audit.lean",
+        "audit": "continuation/2026-11-29_round3/lean_audit/AuditRound3.lean",
+        "source_sha256": "799962c7ce55d418c5e47160595bcbf0502ad5cb53f6379057c980670f1c85df",
+        "audit_sha256": "8509300683181f1b6ecc654e5748e2f1622e6c92929d40b5d6df0b472051a340",
+        "theorem_count": 18,
+        "expected_theorems": [
+          "GRHChi4.Round3.weighted_cauchy_block_bound",
+          "GRHChi4.Round3.weighted_block_gain_le_sum",
+          "GRHChi4.Round3.nested_projection_block_gain_le_sum",
+          "GRHChi4.Round3.nested_projection_block_gain_le_sum_between",
+          "GRHChi4.Round3.step_bound_telescopes",
+          "GRHChi4.Round3.step_bound_limit",
+          "GRHChi4.Round3.tail_bound_cauchy_consequence",
+          "GRHChi4.Round3.zero_limit_tail_bound_implies_delta_bound",
+          "GRHChi4.Round3.counter_epsilon_pos",
+          "GRHChi4.Round3.counter_initial_values",
+          "GRHChi4.Round3.counter_epsilon_succ",
+          "GRHChi4.Round3.counter_step_equality_and_positive_drop",
+          "GRHChi4.Round3.counter_pairing_cauchy",
+          "GRHChi4.Round3.counter_epsilon_tendsto_zero",
+          "GRHChi4.Round3.counter_eta_tendsto_zero",
+          "GRHChi4.Round3.counter_delta_tendsto_positive_limit",
+          "GRHChi4.Round3.counter_delta_bound_fails",
+          "GRHChi4.Round3.counterexample_scheme"
+        ],
+        "mathlib_imports": [
+          "Mathlib.Analysis.SpecificLimits.Basic",
+          "Mathlib.Topology.Order.Basic"
+        ],
+        "failures": []
+      },
+      "compile": {
+        "status": "PASSED",
+        "returncode": 0,
+        "command": [
+          "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\.tools\\lean-4.19.0-windows\\bin\\lean.exe",
+          "--root=C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Public\\verification\\publication\\continuation\\round3_audit",
+          "-j",
+          "2",
+          "-DautoImplicit=false",
+          "-DwarningAsError=true",
+          "-o",
+          "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Public\\verification\\publication\\continuation\\round3_audit\\Round3Audit.olean",
+          "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Public\\verification\\publication\\continuation\\round3_audit\\Round3Audit.lean"
+        ],
+        "log": "verification/publication/continuation/round3_audit/compile.log"
+      },
+      "audit_run": {
+        "status": "PASSED",
+        "returncode": 0,
+        "command": [
+          "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research\\.tools\\lean-4.19.0-windows\\bin\\lean.exe",
+          "--root=C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Public\\verification\\publication\\continuation\\round3_audit",
+          "-j",
+          "2",
+          "-DautoImplicit=false",
+          "-DwarningAsError=true",
+          "C:\\Users\\Kharki\\Desktop\\GRH_Chi4_Research_Public\\verification\\publication\\continuation\\round3_audit\\AuditRound3.lean"
+        ],
+        "log": "verification/publication/continuation/round3_audit/axioms.log"
+      },
+      "axioms": {
+        "status": "PASSED",
+        "checked_theorem_count": 18,
+        "dependencies": {
+          "GRHChi4.Round3.weighted_cauchy_block_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round3.weighted_block_gain_le_sum": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round3.nested_projection_block_gain_le_sum": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round3.nested_projection_block_gain_le_sum_between": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round3.step_bound_telescopes": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round3.step_bound_limit": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round3.tail_bound_cauchy_consequence": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round3.zero_limit_tail_bound_implies_delta_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round3.counter_epsilon_pos": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round3.counter_initial_values": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round3.counter_epsilon_succ": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round3.counter_step_equality_and_positive_drop": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round3.counter_pairing_cauchy": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round3.counter_epsilon_tendsto_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round3.counter_eta_tendsto_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round3.counter_delta_tendsto_positive_limit": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round3.counter_delta_bound_fails": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GRHChi4.Round3.counterexample_scheme": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "missing": [],
+        "unexpected": [],
+        "forbidden": {}
+      },
+      "status": "PASSED"
+    }
+  },
+  "theorem_count": 46,
+  "lean_version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "mathlib_revision": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "checker_sha256": "5d27d559f30ba461dfc5728eb6ae799e4d818aa3e3fe9e098739a1382dc3b515",
+  "source_unchanged_during_check": true,
+  "mathlib_revision_after": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "status": "PASSED",
+  "finished_utc": "2026-11-29T06:15:14.629817+00:00"
+}

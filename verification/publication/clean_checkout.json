@@ -1,0 +1,13 @@
+{
+  "timestamp_utc": "2026-11-29T06:13:23.652852+00:00",
+  "source_commit": "501d70ff29124efc6df350b180652f8978642dbb",
+  "clone_method": "git clone --no-hardlinks",
+  "status": "PASSED",
+  "manifest_check": {
+    "scope": "Imported historical source snapshot; no mathematical or Lean proof status implied",
+    "files_expected": 1134,
+    "bytes_read": 32964958,
+    "passed": true,
+    "failures": []
+  }
+}
