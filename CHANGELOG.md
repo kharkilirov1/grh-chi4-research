@@ -2,6 +2,14 @@
 
 Changes to scientific status must cite the corresponding evidence and must not be inferred from a successful build.
 
+## 2026-11-29 — Haar-coordinate truncation and constructive task
+
+- Publish the audited sum-of-squares factorization and the unconditional coordinate-tail estimate beyond $\lceil D^{3/2}\rceil$, including an explicit uniform bound.
+- Preserve the exact distinction between coordinate variance and physical tail energy, correct the boundary-mean conditions, and replace inconsistent diagnostic table entries with reproducible calculations.
+- Save the follow-up analytical audits covering the positive-part correction, kernel and diagonal formulas, and the precise scope of cited conditional results.
+- Add a self-contained Russian task focused on constructing the remaining upper bound with fixed weights and unchanged quantifiers, following the user's requested research style.
+- Add source-integrity and fresh finite-calculation checks for both new packages. The new paper arguments are not Lean-formalized; the main arithmetic targets remain open.
+
 ## 2026-11-29 — Multi-angle audit and smoothed witnesses
 
 - Publish the independent Qwen A/B, Antigravity round-4 and multi-angle audits in separate continuation directories.

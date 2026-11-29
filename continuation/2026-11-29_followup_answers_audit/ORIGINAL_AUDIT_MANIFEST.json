@@ -1,0 +1,31 @@
+{
+  "source_kind": "Intermediate analytical audit in the same research session",
+  "source_directory": "followup_answers_audit",
+  "date": "2026-11-29",
+  "files": {
+    "K_DIAGONAL_EXPECTATIONS.md": {
+      "sha256": "f5ecce047c6ee32057934901c7aa591d8a574b6436dc45e8573beefbcf97e702",
+      "bytes": 2982
+    },
+    "K_DIAGONAL_REVIEW_RU.md": {
+      "sha256": "0ef55a28e6a6f851f002f8823f26f76e17b20b58f21197c7eb61689700cc6580",
+      "bytes": 14972
+    },
+    "QUANTITATIVE_AUDIT_RU.md": {
+      "sha256": "9e0883cbc3435013bbcb49dcbd39871e268fde4b3af077515155354952fda65b",
+      "bytes": 7825
+    },
+    "SPARSE_CORE_AND_LITERATURE_AUDIT.md": {
+      "sha256": "db564c594bcb33f17cc4641e308de5b4fe42ab2b482d338f02dd303f4fa6b2f6",
+      "bytes": 10014
+    },
+    "check_kernel_diagonal.py": {
+      "sha256": "ea370c3e3085209f323604dc9ce4df32819a8c021aae57c364c537a956c64e95",
+      "bytes": 4703
+    },
+    "kernel_diagonal_checks.json": {
+      "sha256": "9acda061caf096c9349e7a41b6fd44e21cb1f395dbfee878e370232d8283f130",
+      "bytes": 13906
+    }
+  }
+}

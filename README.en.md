@@ -12,9 +12,19 @@ Arithmetic candidates, numerical experiments, interval certificates, and Lean le
 
 [Русский](README.md) · [Current status](docs/RESEARCH_STATUS.md) · [Exact obligations](docs/MISSING_LINK_SPEC.md) · [Roadmap](docs/ROADMAP.md) · [Formal boundary](docs/FORMAL_BOUNDARY.md)
 
-## Latest audit and next task
+## Latest result and constructive next task
 
-- [Independent multi-angle review (Russian)](continuation/2026-11-29_multiview_audit/MULTIVIEW_REVIEW_RU.md) and **[ready-to-forward Qwen task](continuation/2026-11-29_multiview_audit/QWEN_NEXT_TASK_RU.md)**.
+**[Paper proof; not yet formalized in Lean]** The smoothed witness norm has an exact Haar-coordinate sum-of-squares representation. Its coordinate tail beyond $\lceil D^{3/2}\rceil$ is unconditionally $O(\log^{-2}D)$. The remaining finite sum still requires a uniform upper bound.
+
+- **[Self-contained next task for Qwen (Russian)](continuation/2026-11-29_cholesky_audit/QWEN_NEXT_TASK_RU.md)**: construct and test mechanisms for the stated bound, repair unsuccessful attempts, and retain the fixed weights and original quantifiers.
+- [Complete Cholesky/Haar audit](continuation/2026-11-29_cholesky_audit/CHOLESKY_AUDIT_RU.md), [reproducible code and corrected data](continuation/2026-11-29_cholesky_audit/README.md).
+- [Follow-up audit of the preceding analytical answers](continuation/2026-11-29_followup_answers_audit/README.md).
+
+The coordinate tail measures local variance. The physical small-$x$ energy also contains a square of the local mean. The new numerical checks are finite diagnostics; they do not prove the remaining bound.
+
+## Previous multi-angle audit
+
+- [Independent multi-angle review (Russian)](continuation/2026-11-29_multiview_audit/MULTIVIEW_REVIEW_RU.md) and [previous Qwen task](continuation/2026-11-29_multiview_audit/QWEN_NEXT_TASK_RU.md).
 - [Reproducible code and evidence](continuation/2026-11-29_multiview_audit/README.md): all integer cutoffs 2–10000 for the smoothed reciprocal witness; full floating Gram calculations and separate Arb certificates at selected small cutoffs.
 - [Qwen A/B audit](continuation/2026-11-29_qwen_ab_audit/AB_AUDIT_RU.md) and [Antigravity round-4 audit](continuation/2026-11-29_round4_audit/ROUND4_AUDIT_RU.md).
 

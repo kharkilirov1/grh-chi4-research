@@ -1,0 +1,67 @@
+{
+  "source_kind": "Intermediate analytical audit in the same research session",
+  "source_directory": "cholesky_followup_audit",
+  "date": "2026-11-29",
+  "files": {
+    "CHOLESKY_EXPECTATIONS.md": {
+      "sha256": "7cd23c9178de249be0105bc328dd8cbf13024149caae504c86d4524c98d9915d",
+      "bytes": 1256
+    },
+    "CHOLESKY_TAIL_REVIEW_RU.md": {
+      "sha256": "019692324bef9c9f9bdf02985dbd8dc2a3f0a0ad43302ce41d1603dcfd37d829",
+      "bytes": 8869
+    },
+    "FOURIER_SIEVE_EXPECTATIONS.md": {
+      "sha256": "ab2bd768c3e3210a273eefee27cb48ffefb3df736cfd166df5dfe2e73ed07ef5",
+      "bytes": 1394
+    },
+    "FOURIER_SIEVE_REVIEW.md": {
+      "sha256": "09bd3ea2d9ecf78ac20db932ebccbbf7667e79a875f0dac71893e4b75d03b508",
+      "bytes": 7749
+    },
+    "ROOT_NUMERIC_EXPECTATIONS.md": {
+      "sha256": "393f924d6af239ea844e133b2e25c5825304f8ac781645eefe0e63f47922312a",
+      "bytes": 986
+    },
+    "TWO_CONDITIONS_AUDIT_RU.md": {
+      "sha256": "de226de2ecdf3afaf000976a188af940c1fe6c760329861300eec374411f0288",
+      "bytes": 9825
+    },
+    "TWO_CONDITIONS_EXPECTATIONS.md": {
+      "sha256": "c2759897bb233ff670a85e15a099a0737d3409903ff40c22f479020c600aea94",
+      "bytes": 1197
+    },
+    "check_cholesky_tail.py": {
+      "sha256": "1e1037576db0e11c2f0a3c2c215ef808f4c860d171a00d8495e83383aeb63927",
+      "bytes": 2763
+    },
+    "check_fourier_sieve.py": {
+      "sha256": "2223dd7a3cb254e2517ad3cbf007cee1840a5278a79f07386fd47cdfa9ef4616",
+      "bytes": 3323
+    },
+    "check_two_conditions.py": {
+      "sha256": "ee497e99ea19b28b6fef19e07273a095c2a27b297cdcac50dbce6d230a63136c",
+      "bytes": 2904
+    },
+    "cholesky_tail_checks.json": {
+      "sha256": "3bf523d99e60c737e67373772310d85ea4bffc737ef819653ebc1706e726a8c7",
+      "bytes": 4039
+    },
+    "fourier_sieve_checks.json": {
+      "sha256": "a9bf7af8810a42f70e36d9ad94ad8e968f8d07739a92650eb6e3e22e48ca74a1",
+      "bytes": 1734
+    },
+    "root_numeric_checks.json": {
+      "sha256": "5018487385d9dcd30f25f1f2bb6cc61259b6b5c6ff1d9af33e04959ab69780bb",
+      "bytes": 5956
+    },
+    "root_numeric_checks.py": {
+      "sha256": "ae55e63ddc7adee7dc5f7cc29518ed1ab0e5aa197ca469503c89d1ed7d087d82",
+      "bytes": 3323
+    },
+    "two_conditions_checks.json": {
+      "sha256": "ace99ede2a4ad5605d69f2a45977b3b215011314f35c9790a215e59888afef8b",
+      "bytes": 6783
+    }
+  }
+}
