@@ -1,0 +1,140 @@
+{
+  "status": "PASSED_EXACT_RATIONAL_CONSTANTS",
+  "scope": "Exact rational endpoint arithmetic for the separate analytic boundary-square proof.",
+  "original_user_zip_verified": false,
+  "full_joint_energy_bounded_subsequence_proved": false,
+  "analytic_infinite_range_machine_verified": false,
+  "expectations_sha256": "ee324e0e3a79ccad0fba29d3f45ef9a9a63338e10d0d898e203aabe4053ecca3",
+  "script_sha256": "a0b4709d9e3f56bb1e4f73ea225a60efcbc3d38fb2facaadafebd1d34f9f1868",
+  "polynomial_identity_verified": true,
+  "certificates": [
+    {
+      "name": "exp2_upper_below_10",
+      "left_exact": "5431/735",
+      "relation": "<",
+      "right_exact": "10",
+      "passed": true,
+      "interpretation": "The geometric bound for the positive Taylor tail proves log(10)>2."
+    },
+    {
+      "name": "exp12_over_5_lower_above_10",
+      "left_exact": "166093/15625",
+      "relation": ">",
+      "right_exact": "10",
+      "passed": true,
+      "interpretation": "This proves log(10)<12/5 and repairs the omitted delta endpoint input."
+    },
+    {
+      "name": "exp9_over_8_lower_above_3",
+      "left_exact": "100331/32768",
+      "relation": ">",
+      "right_exact": "3",
+      "passed": true,
+      "interpretation": "This proves log(3)<9/8."
+    },
+    {
+      "name": "exp10_lower_above_20000",
+      "left_exact": "34374418261/1702701",
+      "relation": ">",
+      "right_exact": "20000",
+      "passed": true,
+      "interpretation": "Positive Taylor terms suffice; no rounding of exp(10) is used."
+    },
+    {
+      "name": "pi_lower_integral_polynomial_above_3",
+      "left_exact": "135904/45045",
+      "relation": ">",
+      "right_exact": "3",
+      "passed": true,
+      "interpretation": "1/(1+x^2) exceeds its eight-term alternating polynomial on (0,1)."
+    },
+    {
+      "name": "pi_upper_integral_identity_rational_part",
+      "left_exact": "22/7",
+      "relation": "=",
+      "right_exact": "22/7",
+      "passed": true,
+      "interpretation": "Integral x^4(1-x)^4/(1+x^2) dx on (0,1) is 22/7-pi and is positive."
+    },
+    {
+      "name": "pi_squared_upper_below_10",
+      "left_exact": "484/49",
+      "relation": "<",
+      "right_exact": "10",
+      "passed": true,
+      "interpretation": "The previous positive-integral identity proves pi<22/7."
+    },
+    {
+      "name": "C_shift_majorant_below_5",
+      "left_exact": "44/9",
+      "relation": "<",
+      "right_exact": "5",
+      "passed": true,
+      "interpretation": "Uses pi>3 in 4/pi+32/pi^2."
+    },
+    {
+      "name": "harmonic_prime_strict_upper_endpoint",
+      "left_exact": "3",
+      "relation": "=",
+      "right_exact": "3",
+      "passed": true,
+      "interpretation": "The actual B0 is strictly smaller because log(3)<9/8 and pi>3."
+    },
+    {
+      "name": "V_boundary_functional_below_25",
+      "left_exact": "32696/1323",
+      "relation": "<",
+      "right_exact": "25",
+      "passed": true,
+      "interpretation": "Majorizes (4/pi)[B0(1+pi^2/4)+512/(21pi)]."
+    },
+    {
+      "name": "V_functional_displayed_fraction",
+      "left_exact": "32696/1323",
+      "relation": "=",
+      "right_exact": "32696/1323",
+      "passed": true,
+      "interpretation": "Checks the fraction displayed in the supplied proof."
+    },
+    {
+      "name": "delta10_squared_below_1_over_4096",
+      "left_exact": "3/12500",
+      "relation": "<",
+      "right_exact": "1/4096",
+      "passed": true,
+      "interpretation": "Uses log(10)<12/5; monotonicity then gives delta(T)<1/64 for T>=10."
+    },
+    {
+      "name": "u10_squared_below_1_over_16",
+      "left_exact": "3/50",
+      "relation": "<",
+      "right_exact": "1/16",
+      "passed": true,
+      "interpretation": "Uses pi^2<10 and log(10)<12/5, so u(10)<1/4."
+    },
+    {
+      "name": "v10_squared_below_one_quarter",
+      "left_exact": "48001/400000",
+      "relation": "<",
+      "right_exact": "1/4",
+      "passed": true,
+      "interpretation": "Uses 1<sqrt(log(10))<2 and exp(10)>20000."
+    },
+    {
+      "name": "normalized_boundary_norm_below_16",
+      "left_exact": "63/4",
+      "relation": "<",
+      "right_exact": "16",
+      "passed": true,
+      "interpretation": "Combines the three monotone component bounds."
+    },
+    {
+      "name": "normalized_boundary_square_below_256",
+      "left_exact": "3969/16",
+      "relation": "<",
+      "right_exact": "256",
+      "passed": true,
+      "interpretation": "This is arithmetic supporting the paper theorem, not a formal proof of all analytic steps."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-29",
+  "base_commit": "0753db3be01eea056838ce8b30bcf5e192ff66ad",
+  "input": "User-pasted joint-energy response; editorial record in INPUT_CLAIMS_RU.md",
+  "original_user_archive_available": false,
+  "original_user_code_checked": false,
+  "infinite_uniform_bound_proved": false,
+  "new_lean_declarations": false,
+  "literature_priority_assessed": false,
+  "imported_independent_audit_artifacts": [
+    {
+      "source_artifact": "boundary_square_audit/BOUNDARY_AUDIT_RU.md",
+      "published_file": "boundary/BOUNDARY_AUDIT_RU.md",
+      "original_sha256": "5608bf6c90fb980826c5f9f9dd35b8768d93b198723554a7507b86432112cebf",
+      "published_sha256": "5608bf6c90fb980826c5f9f9dd35b8768d93b198723554a7507b86432112cebf",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "boundary_square_audit/EXPECTATIONS.md",
+      "published_file": "boundary/EXPECTATIONS.md",
+      "original_sha256": "ee324e0e3a79ccad0fba29d3f45ef9a9a63338e10d0d898e203aabe4053ecca3",
+      "published_sha256": "ee324e0e3a79ccad0fba29d3f45ef9a9a63338e10d0d898e203aabe4053ecca3",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "boundary_square_audit/check_boundary_constants.py",
+      "published_file": "boundary/check_boundary_constants.py",
+      "original_sha256": "a0b4709d9e3f56bb1e4f73ea225a60efcbc3d38fb2facaadafebd1d34f9f1868",
+      "published_sha256": "a0b4709d9e3f56bb1e4f73ea225a60efcbc3d38fb2facaadafebd1d34f9f1868",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "boundary_square_audit/boundary_constants.json",
+      "published_file": "boundary/boundary_constants.json",
+      "original_sha256": "d6464e3ddc3ab30b5104c13803d90aa90cd2de35717639608d8b796aa669ba80",
+      "published_sha256": "d6464e3ddc3ab30b5104c13803d90aa90cd2de35717639608d8b796aa669ba80",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "joint_boundary_numeric_audit/NUMERIC_AUDIT_RU.md",
+      "published_file": "numeric/NUMERIC_AUDIT_RU.md",
+      "original_sha256": "c08b355a586b4ba1824f1b78cb7cb5e5954fd36b1708b47c55efe320f77ba4c1",
+      "published_sha256": "c08b355a586b4ba1824f1b78cb7cb5e5954fd36b1708b47c55efe320f77ba4c1",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "joint_boundary_numeric_audit/EXPECTATIONS.md",
+      "published_file": "numeric/EXPECTATIONS.md",
+      "original_sha256": "e1745cbf60cfa8df4cc258fabf0cf18c02eeb76fe970c65922cb387dc70b8e8d",
+      "published_sha256": "e1745cbf60cfa8df4cc258fabf0cf18c02eeb76fe970c65922cb387dc70b8e8d",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "joint_boundary_numeric_audit/check_joint_boundary.py",
+      "published_file": "numeric/check_joint_boundary.py",
+      "original_sha256": "a488d4687db231a8622675be1189e2873fe16645d023ec08f6df744a71979a29",
+      "published_sha256": "a488d4687db231a8622675be1189e2873fe16645d023ec08f6df744a71979a29",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "joint_boundary_numeric_audit/joint_boundary_numeric_checks.json",
+      "published_file": "numeric/joint_boundary_numeric_checks.json",
+      "original_sha256": "92fa78f453bea5ffade0e76185f0e08dc870d95c511059404a8d03e24dae59ed",
+      "published_sha256": "92fa78f453bea5ffade0e76185f0e08dc870d95c511059404a8d03e24dae59ed",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "discrete_average_audit/DISCRETE_AVERAGE_AUDIT_RU.md",
+      "published_file": "discrete/DISCRETE_AVERAGE_AUDIT_RU.md",
+      "original_sha256": "8ec5a61de2dcb0f1f669e99955a47297b0894ac9b566ef8dcfcebd49eeefe6e6",
+      "published_sha256": "8ec5a61de2dcb0f1f669e99955a47297b0894ac9b566ef8dcfcebd49eeefe6e6",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "discrete_average_audit/EXPECTATIONS.md",
+      "published_file": "discrete/EXPECTATIONS.md",
+      "original_sha256": "8813db10bb36b84eb7297a198e396fef41ec9b35ef24b32a9c9b185ec9cef964",
+      "published_sha256": "8813db10bb36b84eb7297a198e396fef41ec9b35ef24b32a9c9b185ec9cef964",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "discrete_average_audit/check_discrete_average.py",
+      "published_file": "discrete/check_discrete_average.py",
+      "original_sha256": "942409b127238489cb4afede5b3bb5db005da6200caf5e1e0970b6045fb4784d",
+      "published_sha256": "942409b127238489cb4afede5b3bb5db005da6200caf5e1e0970b6045fb4784d",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "discrete_average_audit/discrete_average_checks.json",
+      "published_file": "discrete/discrete_average_checks.json",
+      "original_sha256": "93554f6a6116d9818446446a54e320679e5ed8c41dba6837acc6ba344aefbf78",
+      "published_sha256": "93554f6a6116d9818446446a54e320679e5ed8c41dba6837acc6ba344aefbf78",
+      "adaptations": []
+    }
+  ],
+  "root_addition": "Exact all-window identity for I(D) through W_D; no new upper bound claimed."
+}

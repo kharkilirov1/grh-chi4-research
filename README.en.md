@@ -12,14 +12,23 @@ Arithmetic candidates, numerical experiments, interval certificates, and Lean le
 
 [Русский](README.md) · [Current status](docs/RESEARCH_STATUS.md) · [Exact obligations](docs/MISSING_LINK_SPEC.md) · [Roadmap](docs/ROADMAP.md) · [Formal boundary](docs/FORMAL_BOUNDARY.md)
 
-## Latest audit: second response and dual localization
+## Latest audit: the positive boundary square vanishes
+
+**[Paper proof; not formalized in Lean]** The bound $0\le\mathscr B(D)<256/\sqrt{\log\log D}\to0$ is independently verified for $\log D\ge10$. Together with the earlier exterior budget of 100, this leaves exactly the boundedness of the joint inner integral $\mathcal I(D_j)$ along one unbounded sequence.
+
+- [New independent audit](continuation/2026-11-29_joint_boundary_audit/AUDIT_RU.md): accepted boundary proof, the identity K = B with earlier coordinates, and the complete remaining functional.
+- **[Current self-contained Qwen task](continuation/2026-11-29_joint_boundary_audit/QWEN_NEXT_TASK_RU.md)**: the fixed target and an exact all-window formula through smoothed increments of U.
+- [Code and evidence](continuation/2026-11-29_joint_boundary_audit/README.md): 16 exact rational certificates, 69 high-precision finite cases, and four independently reproduced large examples through D = 1048576.
+- The full bounded-subsequence claim is still unproved. The discrete representation uses the same earlier coordinates; the scale average is an optional sufficient route.
+
+## Previous audit: second response and dual localization
 
 **[Paper proofs; not formalized in Lean]** The exact dual norm representation and the exterior-energy bound of 100 are independently verified for every integer cutoff with $\log D\ge10$, outside $0<t<\sqrt{\log\log D}/(\log D)^2$.
 
 - [Independent second-response audit](continuation/2026-11-29_dual_localization_audit/AUDIT_RU.md): accepted proofs, scope and the exact remaining target.
-- **[Current self-contained Qwen task](continuation/2026-11-29_dual_localization_audit/QWEN_NEXT_TASK_RU.md)**: bound the joint inner energy along one unbounded sequence with the original fixed coefficients.
+- **[Previous self-contained Qwen task](continuation/2026-11-29_dual_localization_audit/QWEN_NEXT_TASK_RU.md)**: bound the joint inner energy along one unbounded sequence with the original fixed coefficients.
 - [Code and evidence](continuation/2026-11-29_dual_localization_audit/README.md): exact rational identities, independently reproduced tables and a new Arb certificate of the positive derivative jump at n = 11.
-- The full norm is still uncontrolled: $\mathcal E(D)\le J(D)\le\mathcal E(D)+100$ is proved, while boundedness of $\mathcal E(D_j)$ remains open.
+- The inequality $\mathcal E(D)\le J(D)\le\mathcal E(D)+100$ is proved. The subsequent audit controls the boundary part of E; the remaining integral I still lacks a constant budget.
 
 ## Previous audit: first response to the constructive task
 

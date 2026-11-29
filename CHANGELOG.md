@@ -2,6 +2,15 @@
 
 Changes to scientific status must cite the corresponding evidence and must not be inferred from a successful build.
 
+## 2026-11-29 — Joint-energy boundary audit
+
+- Accept the unconditional vanishing bound for the positive boundary square, with constant 256; supply the elementary log(10) < 12/5 endpoint check.
+- Reduce the unchanged fixed-weight target to the joint inner integral on one unbounded integer subsequence.
+- Verify the alternative sine-basis derivation, identify K with the earlier B coordinates, and distinguish the new elementary tail from the stronger existing variance estimate at D squared.
+- Verify the exact scale average, diagonal error and real-to-integer transition; retain averaging as a sufficient route only.
+- Add an exact representation of the entire inner window through smoothed multiplicative increments of U, plus a self-contained follow-up task.
+- Publish 16 rational certificates, 69 high-precision finite cases and independent reproduction of four large boundary/window examples. Add isolated fresh checks to both existing required CI jobs. No full bounded-subsequence proof or new Lean declaration is claimed.
+
 ## 2026-11-29 — Second-response dual localization audit
 
 - Accept the exact dual norm identity and independently verify the unconditional exterior-energy constant 100 for every integer cutoff with log D at least 10.

@@ -15,7 +15,9 @@
 
 ## Последующие независимые аудиты
 
-- **[Второй ответ: двойственность и внешняя оценка 100](2026-11-29_dual_localization_audit/AUDIT_RU.md)** — последний аудит; [текущее самодостаточное задание](2026-11-29_dual_localization_audit/QWEN_NEXT_TASK_RU.md), [код и сертификаты](2026-11-29_dual_localization_audit/README.md).
+- **[Совместная энергия: исчезновение граничного квадрата](2026-11-29_joint_boundary_audit/AUDIT_RU.md)** — последний аудит; [текущее самодостаточное задание](2026-11-29_joint_boundary_audit/QWEN_NEXT_TASK_RU.md), [код и свидетельства](2026-11-29_joint_boundary_audit/README.md).
+
+- **[Второй ответ: двойственность и внешняя оценка 100](2026-11-29_dual_localization_audit/AUDIT_RU.md)** — предыдущий аудит; [предыдущее самодостаточное задание](2026-11-29_dual_localization_audit/QWEN_NEXT_TASK_RU.md), [код и сертификаты](2026-11-29_dual_localization_audit/README.md).
 
 - **[Первый ответ на конструктивное задание](2026-11-29_variance_scale_audit/AUDIT_RU.md)** — предыдущий аудит: точная дисперсия хвоста, исправления усреднения и беззнаковый предел; [код и данные](2026-11-29_variance_scale_audit/README.md).
 
