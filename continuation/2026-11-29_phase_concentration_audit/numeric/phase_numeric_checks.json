@@ -1,0 +1,160 @@
+{
+  "status": "PASSED_FINITE_DIAGNOSTICS",
+  "precision": "binary64",
+  "infinite_limit_machine_verified": false,
+  "uniform_phase_zero_bound_proved": false,
+  "tail_interval_certified": false,
+  "script_sha256": "91cbfafb427d353467ba269d94f4a065c93ff5a65742d8cc1693b68cc2a13e40",
+  "expectations_sha256": "3685c5fa1dc9adbd51e8edd6d3e881561756ce8c445b33f6fb853784ef5e212b",
+  "sieve_exact_convolution_cases": 5000,
+  "phase_cases": [
+    {
+      "D": 100,
+      "T": 4.605170185988092,
+      "delta": 0.05827116380578841,
+      "events": 59,
+      "phase_zero": 0.004591303451370676,
+      "periodic_energy": 0.834693123588383,
+      "spectral_truncations": [
+        {
+          "cutoff": 800,
+          "spectral_lower_approximation": 0.27988014113933674,
+          "unrepresented_periodic_energy": 0.0001860862542109043,
+          "analytic_tail_budget_evaluated_in_float64": 0.01860862542109043,
+          "diagnostic_upper_approximation": 0.29848876656042717
+        },
+        {
+          "cutoff": 1600,
+          "spectral_lower_approximation": 0.2837768285375325,
+          "unrepresented_periodic_energy": 9.303828408779857e-05,
+          "analytic_tail_budget_evaluated_in_float64": 0.009303828408779857,
+          "diagnostic_upper_approximation": 0.29308065694631236
+        }
+      ],
+      "reported_phase_zero": 0.004591303451370676,
+      "reported_partial_phase_average": 0.28377682853753283,
+      "zero_difference": 0.0,
+      "partial_mean_difference": 3.3306690738754696e-16,
+      "within_previous_T_ge_10_theorem_range": false,
+      "independent_rational_cell_zero": 0.004591303451370677,
+      "independent_cell_count": 55,
+      "independent_zero_residual": 8.673617379884035e-19
+    },
+    {
+      "D": 1000,
+      "T": 6.907755278982137,
+      "delta": 0.029134134913661305,
+      "events": 2926,
+      "phase_zero": 0.00604964391422457,
+      "periodic_energy": 0.8215026797763616,
+      "spectral_truncations": [
+        {
+          "cutoff": 8000,
+          "spectral_lower_approximation": 0.35041379827354674,
+          "unrepresented_periodic_energy": 1.311417148430749e-05,
+          "analytic_tail_budget_evaluated_in_float64": 0.01311417148430749,
+          "diagnostic_upper_approximation": 0.36352796975785423
+        },
+        {
+          "cutoff": 16000,
+          "spectral_lower_approximation": 0.35362030569050995,
+          "unrepresented_periodic_energy": 6.54153654022771e-06,
+          "analytic_tail_budget_evaluated_in_float64": 0.00654153654022771,
+          "diagnostic_upper_approximation": 0.36016184223073766
+        }
+      ],
+      "reported_phase_zero": 0.00604964391422457,
+      "reported_partial_phase_average": 0.35362030569051395,
+      "zero_difference": 0.0,
+      "partial_mean_difference": 3.9968028886505635e-15,
+      "within_previous_T_ge_10_theorem_range": false,
+      "independent_rational_cell_zero": 0.00604964391422458,
+      "independent_cell_count": 2490,
+      "independent_zero_residual": 1.0408340855860843e-17
+    },
+    {
+      "D": 22027,
+      "T": 10.000024252584158,
+      "delta": 0.015174205682360867,
+      "events": 746040,
+      "phase_zero": 0.006616019202707166,
+      "periodic_energy": 0.8157975598360508,
+      "spectral_truncations": [
+        {
+          "cutoff": 176216,
+          "spectral_lower_approximation": 0.4016310289456547,
+          "unrepresented_periodic_energy": 4.2629297503093966e-07,
+          "analytic_tail_budget_evaluated_in_float64": 0.009389955361006508,
+          "diagnostic_upper_approximation": 0.41102098430666123
+        },
+        {
+          "cutoff": 352432,
+          "spectral_lower_approximation": 0.40399708038660775,
+          "unrepresented_periodic_energy": 2.1282752804552274e-07,
+          "analytic_tail_budget_evaluated_in_float64": 0.004687951960258729,
+          "diagnostic_upper_approximation": 0.4086850323468665
+        }
+      ],
+      "reported_phase_zero": 0.006616019202707166,
+      "reported_partial_phase_average": 0.4039970803867272,
+      "zero_difference": 0.0,
+      "partial_mean_difference": 1.1945999744966684e-13,
+      "within_previous_T_ge_10_theorem_range": true
+    },
+    {
+      "D": 65536,
+      "T": 11.090354888959125,
+      "delta": 0.012611413494365205,
+      "events": 5489615,
+      "phase_zero": 0.006628320007189915,
+      "periodic_energy": 0.8148203971455207,
+      "spectral_truncations": [
+        {
+          "cutoff": 524288,
+          "spectral_lower_approximation": 0.41320038092149025,
+          "unrepresented_periodic_energy": 1.300680022575662e-07,
+          "analytic_tail_budget_evaluated_in_float64": 0.008524136595951859,
+          "diagnostic_upper_approximation": 0.4217245175174421
+        },
+        {
+          "cutoff": 1048576,
+          "spectral_lower_approximation": 0.4153484038334736,
+          "unrepresented_periodic_energy": 6.50519336176103e-08,
+          "analytic_tail_budget_evaluated_in_float64": 0.004263243521563709,
+          "diagnostic_upper_approximation": 0.4196116473550373
+        }
+      ],
+      "reported_phase_zero": 0.006628320007189915,
+      "reported_partial_phase_average": 0.4153484038347247,
+      "zero_difference": 0.0,
+      "partial_mean_difference": 1.251110326450089e-12,
+      "within_previous_T_ge_10_theorem_range": true
+    }
+  ],
+  "periodic_energy_checks": [
+    {
+      "D": 10,
+      "gcd_jordan_energy": 0.8897348486707274,
+      "rational_cell_energy": 0.8897348486707273,
+      "cells": 27,
+      "residual": 1.1102230246251565e-16
+    },
+    {
+      "D": 30,
+      "gcd_jordan_energy": 0.8526169688388116,
+      "rational_cell_energy": 0.8526169688388111,
+      "cells": 279,
+      "residual": 4.440892098500626e-16
+    },
+    {
+      "D": 100,
+      "gcd_jordan_energy": 0.834693123588383,
+      "rational_cell_energy": 0.8346931235883803,
+      "cells": 3415,
+      "residual": 2.6645352591003757e-15
+    }
+  ],
+  "comparison_tolerance": 2e-10,
+  "rational_cell_tolerance": 2e-11,
+  "periodic_energy_tolerance": 2e-12
+}

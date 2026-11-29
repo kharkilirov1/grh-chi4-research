@@ -1,0 +1,117 @@
+{
+  "status": "PASSED_FINITE_CONTROLS",
+  "precision_decimal_digits": 80,
+  "low_identity_tolerance": "1e-65",
+  "source_sha256": "91afc250a14ec488c17d7e295942be767bae175c1dcb576c9f8e337510881e79",
+  "expectations_sha256": "154ca0bf43240fd545b87a20d1fa0267c12ff18a4e9f6dc8d6dca02d86ca209f",
+  "infinite_exterior_limit_machine_proved": false,
+  "unknown_inner_energy_bounded": false,
+  "classical_prime_counting_constant_numerically_certified": false,
+  "cutoff_table_is_exterior_energy_measurement": false,
+  "low_frequency_identities": [
+    {
+      "N": 10,
+      "gram": "0.253796755028871564077696951826405793567626819040734468793505468244314141906",
+      "step_integral_with_endpoint": "0.253796755028871564077696951826405793567626819040734468793505468244314141906",
+      "absolute_residual": "1.58132969148458e-81"
+    },
+    {
+      "N": 25,
+      "gram": "0.564409969366695515522453470313093947013589190013939354959202273829590495637",
+      "step_integral_with_endpoint": "0.564409969366695515522453470313093947013589190013939354959202273829590495637",
+      "absolute_residual": "8.43375835458442e-81"
+    },
+    {
+      "N": 50,
+      "gram": "0.579417245395105356184663080118422815989831442506191384146777157558185382044",
+      "step_integral_with_endpoint": "0.579417245395105356184663080118422815989831442506191384146777157558185382044",
+      "absolute_residual": "4.21687917729221e-81"
+    },
+    {
+      "N": 100,
+      "gram": "0.695620499570173325046537927787242804646939933332792760961457460819646786",
+      "step_integral_with_endpoint": "0.695620499570173325046537927787242804646939933332792760961457460819646786",
+      "absolute_residual": "1.05421979432305e-81"
+    }
+  ],
+  "cutoff_majorants": [
+    {
+      "D": "22027",
+      "T": 10.000024252584158,
+      "N": 230,
+      "delta": 0.015174205682360867,
+      "low_energy_before_T_squared": 1.1570803337014743,
+      "low_squared_norm": 0.011570747212842576,
+      "high_squared_norm_majorant": 8.214931171528296,
+      "remainder_squared_norm_majorant": 0.04732080575438473,
+      "G_deleted_interval_majorant": 0.03744085179641599,
+      "g_minus_G_norm_majorant": 3.1912709892664086,
+      "exterior_energy_minus_one_absolute_majorant": 16.604193357262634
+    },
+    {
+      "D": "65536",
+      "T": 11.090354888959125,
+      "N": 295,
+      "delta": 0.012611413494365205,
+      "low_energy_before_T_squared": 0.8733861793438439,
+      "low_squared_norm": 0.007100933211426865,
+      "high_squared_norm_majorant": 7.883843609318395,
+      "remainder_squared_norm_majorant": 0.018720609938016528,
+      "G_deleted_interval_majorant": 0.031117415531986138,
+      "g_minus_G_norm_majorant": 3.02890861572108,
+      "exterior_energy_minus_one_absolute_majorant": 15.263222049363533
+    },
+    {
+      "D": "262144",
+      "T": 12.476649250079015,
+      "N": 392,
+      "delta": 0.010205554305413572,
+      "low_energy_before_T_squared": 0.8460382186278474,
+      "low_squared_norm": 0.005434931188263094,
+      "high_squared_norm_majorant": 7.516325121488154,
+      "remainder_squared_norm_majorant": 0.005646857674900874,
+      "G_deleted_interval_majorant": 0.02518119592206656,
+      "g_minus_G_norm_majorant": 2.890459275462621,
+      "exterior_energy_minus_one_absolute_majorant": 14.160854569955209
+    },
+    {
+      "D": "1048576",
+      "T": 13.862943611198906,
+      "N": 505,
+      "delta": 0.008437280677806868,
+      "low_energy_before_T_squared": 1.7472343318513386,
+      "low_squared_norm": 0.009091598352158586,
+      "high_squared_norm_majorant": 7.20766226498966,
+      "remainder_squared_norm_majorant": 0.0016730102430962002,
+      "G_deleted_interval_majorant": 0.020818155627727215,
+      "g_minus_G_norm_majorant": 2.8209612933803894,
+      "exterior_energy_minus_one_absolute_majorant": 13.620563361138865
+    },
+    {
+      "D": "4294967296",
+      "T": 22.18070977791825,
+      "N": 1524,
+      "delta": 0.0035782899873517504,
+      "low_energy_before_T_squared": 1.2611194790408673,
+      "low_squared_norm": 0.0025633349267750126,
+      "high_squared_norm_majorant": 6.107365658177771,
+      "remainder_squared_norm_majorant": 8.870538946051669e-07,
+      "G_deleted_interval_majorant": 0.008829076651885205,
+      "g_minus_G_norm_majorant": 2.522879714460614,
+      "exterior_energy_minus_one_absolute_majorant": 11.419510559209982
+    },
+    {
+      "D": "18446744073709551616",
+      "T": 44.3614195558365,
+      "N": 7463,
+      "delta": 0.0009895653740341491,
+      "low_energy_before_T_squared": 1.3440434790792832,
+      "low_squared_norm": 0.0006829712906441601,
+      "high_squared_norm_majorant": 4.960554410163556,
+      "remainder_squared_norm_majorant": 6.751366928114514e-16,
+      "G_deleted_interval_majorant": 0.0024416546926832685,
+      "g_minus_G_norm_majorant": 2.2533639558120098,
+      "exterior_energy_minus_one_absolute_majorant": 9.586818683669451
+    }
+  ]
+}

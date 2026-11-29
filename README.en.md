@@ -12,12 +12,21 @@ Arithmetic candidates, numerical experiments, interval certificates, and Lean le
 
 [Русский](README.md) · [Current status](docs/RESEARCH_STATUS.md) · [Exact obligations](docs/MISSING_LINK_SPEC.md) · [Roadmap](docs/ROADMAP.md) · [Formal boundary](docs/FORMAL_BOUNDARY.md)
 
-## Latest audit: the positive boundary square vanishes
+## Latest audit: phase averages and concentration
+
+**[Paper proofs; not formalized in Lean]** The truncated phase-averaged energy tends to $1/2$, with the elementary bound $|P(D)-1/2|<45/\log D$. The exterior energy tends to 1, so $J(D)=1+\mathcal I(D)+o(1)$ and the squared approximation error equals $\mathcal I(D)+o(1)$.
+
+- [Independent audit of the three claims](continuation/2026-11-29_phase_concentration_audit/AUDIT_RU.md): the phase average, the exterior limit and exact rational-shift identities.
+- **[Current self-contained Qwen task](continuation/2026-11-29_phase_concentration_audit/QWEN_NEXT_TASK_RU.md)**: bound the original phase-zero energy on one unbounded integer subsequence, with the original coefficients and quantifiers.
+- [Code and evidence](continuation/2026-11-29_phase_concentration_audit/README.md): 1802 exact scale-identity checks, independent average/exterior calculations, and reproduced phase diagnostics through D = 65536.
+- Averaging over two primes isolates the coefficient range $D/(pq)<n<D$ exactly. A bound for this projection does not control the whole energy; transfer from phase average to phase zero remains open. The full untruncated fractional energy diverges because the functions have jumps.
+
+## Previous audit: the positive boundary square vanishes
 
 **[Paper proof; not formalized in Lean]** The bound $0\le\mathscr B(D)<256/\sqrt{\log\log D}\to0$ is independently verified for $\log D\ge10$. Together with the earlier exterior budget of 100, this leaves exactly the boundedness of the joint inner integral $\mathcal I(D_j)$ along one unbounded sequence.
 
 - [New independent audit](continuation/2026-11-29_joint_boundary_audit/AUDIT_RU.md): accepted boundary proof, the identity K = B with earlier coordinates, and the complete remaining functional.
-- **[Current self-contained Qwen task](continuation/2026-11-29_joint_boundary_audit/QWEN_NEXT_TASK_RU.md)**: the fixed target and an exact all-window formula through smoothed increments of U.
+- **[Previous self-contained Qwen task](continuation/2026-11-29_joint_boundary_audit/QWEN_NEXT_TASK_RU.md)**: the fixed target and an exact all-window formula through smoothed increments of U.
 - [Code and evidence](continuation/2026-11-29_joint_boundary_audit/README.md): 16 exact rational certificates, 69 high-precision finite cases, and four independently reproduced large examples through D = 1048576.
 - The full bounded-subsequence claim is still unproved. The discrete representation uses the same earlier coordinates; the scale average is an optional sufficient route.
 

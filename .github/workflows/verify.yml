@@ -51,6 +51,8 @@ jobs:
         run: python scripts/verify_dual_localization.py --source-only --output verification/ci/dual_localization_sources
       - name: Verify joint-boundary package and exact endpoint certificate sources
         run: python scripts/verify_joint_boundary.py --source-only --output verification/ci/joint_boundary_sources
+      - name: Verify phase-concentration package and finite source evidence
+        run: python scripts/verify_phase_concentration.py --source-only --output verification/ci/phase_concentration_sources
       - name: Inspect publication payload and bundled history
         run: python scripts/audit_publication.py --output verification/ci/publication.json
       - name: Preserve source-check receipts
@@ -106,6 +108,8 @@ jobs:
         run: .venv/bin/python scripts/verify_dual_localization.py --output verification/ci/dual_localization
       - name: Recompute joint-boundary constants, discrete identities and numerical controls
         run: .venv/bin/python scripts/verify_joint_boundary.py --output verification/ci/joint_boundary
+      - name: Recompute phase averages, scale identities and exterior controls
+        run: .venv/bin/python scripts/verify_phase_concentration.py --output verification/ci/phase_concentration
       - name: Preserve proof and finite-model receipts
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2

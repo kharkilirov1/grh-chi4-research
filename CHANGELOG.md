@@ -2,6 +2,15 @@
 
 Changes to scientific status must cite the corresponding evidence and must not be inferred from a successful build.
 
+## 2026-11-29 — Phase concentration audit
+
+- Prove the truncated phase-average limit 1/2 with the elementary bound 45/log D, retaining the lower cutoff and distinguishing this quantity from the divergent full fractional seminorm.
+- Prove that the exterior energy tends to 1, with the standard fixed-modulus prime-number estimate stated and sourced; identify the remaining inner integral with the full squared approximation error up to o(1).
+- Verify rational phase averaging at prime and squarefree composite moduli. Derive the two-prime trapezoidal coefficient window and preserve the complementary component and cross term.
+- Document exact and generic concentration examples with their scopes; none is presented as a counterexample to the fixed arithmetic target.
+- Add a self-contained constructive task with the original coefficients and arbitrary sparse integer-subsequence goal, plus 1802 exact scale checks and independent numerical reconstructions.
+- Add source integrity and four isolated fresh calculations to the two existing required CI jobs. The full bounded-subsequence target and root tickets remain open; no new Lean declaration is claimed.
+
 ## 2026-11-29 — Joint-energy boundary audit
 
 - Accept the unconditional vanishing bound for the positive boundary square, with constant 256; supply the elementary log(10) < 12/5 endpoint check.

@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-29",
+  "base_commit": "8bb4e1999bb712275acfe609a722aabeff147eb1",
+  "input": "Previous assistant phase-concentration response; editorial record in INPUT_CLAIMS_RU.md",
+  "original_exploratory_script_available": false,
+  "large_experiment_independently_reconstructed": true,
+  "infinite_phase_zero_bound_proved": false,
+  "new_lean_declarations": false,
+  "literature_priority_assessed": false,
+  "primary_standard_input": {
+    "authors": "H. L. Montgomery and R. C. Vaughan",
+    "book": "Multiplicative Number Theory I: Classical Theory",
+    "theorem": "11.16",
+    "equation": "11.23",
+    "printed_page": 378,
+    "url": "https://personal.science.psu.edu/rcv4/personal/Publications/MNTI/15.0_pp_358_396_Primes_in_arithmetic_progressions_II.pdf",
+    "scope": "Standard unconditional fixed-character prime-sum bound for exterior convergence; not needed for the elementary phase mean."
+  },
+  "imported_independent_audit_artifacts": [
+    {
+      "source_artifact": "phase_average_audit/EXPECTATIONS.md",
+      "published_file": "average/EXPECTATIONS.md",
+      "original_sha256": "86ab928275aa11a1cf9a726e9a01df6fcbcb3173a1cc82bdb0e405309428debc",
+      "published_sha256": "86ab928275aa11a1cf9a726e9a01df6fcbcb3173a1cc82bdb0e405309428debc",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "phase_average_audit/PHASE_AVERAGE_AUDIT_RU.md",
+      "published_file": "average/PHASE_AVERAGE_AUDIT_RU.md",
+      "original_sha256": "e74e2888693ab20ed2fb5d6dfa1fa31d40b44d71523abc3324fe731bf5f8b67f",
+      "published_sha256": "e74e2888693ab20ed2fb5d6dfa1fa31d40b44d71523abc3324fe731bf5f8b67f",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "phase_average_audit/check_phase_average.py",
+      "published_file": "average/check_phase_average.py",
+      "original_sha256": "c77d90ba4a871e63bb53b40844255069e4a5b9a8ae7e9da4b055a8325f5d22b0",
+      "published_sha256": "c77d90ba4a871e63bb53b40844255069e4a5b9a8ae7e9da4b055a8325f5d22b0",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "phase_average_audit/phase_average_checks.json",
+      "published_file": "average/phase_average_checks.json",
+      "original_sha256": "1fddd9f303d42cdee4a4a5a4f4922198915e7111f49257dd0e0b0b080894002f",
+      "published_sha256": "1fddd9f303d42cdee4a4a5a4f4922198915e7111f49257dd0e0b0b080894002f",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "exterior_limit_audit/EXPECTATIONS.md",
+      "published_file": "exterior/EXPECTATIONS.md",
+      "original_sha256": "154ca0bf43240fd545b87a20d1fa0267c12ff18a4e9f6dc8d6dca02d86ca209f",
+      "published_sha256": "154ca0bf43240fd545b87a20d1fa0267c12ff18a4e9f6dc8d6dca02d86ca209f",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "exterior_limit_audit/EXTERIOR_LIMIT_AUDIT_RU.md",
+      "published_file": "exterior/EXTERIOR_LIMIT_AUDIT_RU.md",
+      "original_sha256": "91af9059f2a2bddf36c4865a04a5439fb4a5b70384acb44b589f647858bb7ad4",
+      "published_sha256": "91af9059f2a2bddf36c4865a04a5439fb4a5b70384acb44b589f647858bb7ad4",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "exterior_limit_audit/check_exterior_limit.py",
+      "published_file": "exterior/check_exterior_limit.py",
+      "original_sha256": "91afc250a14ec488c17d7e295942be767bae175c1dcb576c9f8e337510881e79",
+      "published_sha256": "91afc250a14ec488c17d7e295942be767bae175c1dcb576c9f8e337510881e79",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "exterior_limit_audit/exterior_limit_checks.json",
+      "published_file": "exterior/exterior_limit_checks.json",
+      "original_sha256": "82f9cdfce4610f41dea4fed2f5a77429203d0f329a931da60aec8ddf8a145a05",
+      "published_sha256": "82f9cdfce4610f41dea4fed2f5a77429203d0f329a931da60aec8ddf8a145a05",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "phase_scaling_audit/EXPECTATIONS.md",
+      "published_file": "scaling/EXPECTATIONS.md",
+      "original_sha256": "4d6e0a0ace091c73e5fc8758923be05ed43e84df13b4f1b8086c89ae7e07e7f2",
+      "published_sha256": "4d6e0a0ace091c73e5fc8758923be05ed43e84df13b4f1b8086c89ae7e07e7f2",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "phase_scaling_audit/PHASE_SCALING_AUDIT_RU.md",
+      "published_file": "scaling/PHASE_SCALING_AUDIT_RU.md",
+      "original_sha256": "81bda217f4b0c667249d07bce93701cc9f6d01e7c5c20a476d9673b6f46dda67",
+      "published_sha256": "328a856b9f85e3f90d6f3e3a08e8b656bc8e89f375178bbfaca01ab039eb46a6",
+      "adaptations": [
+        "Normalize Markdown math delimiters only."
+      ]
+    },
+    {
+      "source_artifact": "phase_scaling_audit/check_phase_scaling.py",
+      "published_file": "scaling/check_phase_scaling.py",
+      "original_sha256": "8c7f781828a07e5be00d2da4db1d95591c554d61fa04812ce5289b3fa1c7950b",
+      "published_sha256": "8c7f781828a07e5be00d2da4db1d95591c554d61fa04812ce5289b3fa1c7950b",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "phase_scaling_audit/phase_scaling_checks.json",
+      "published_file": "scaling/phase_scaling_checks.json",
+      "original_sha256": "9510eb7d468a20f87906cb2578fd8c98110c663f59fb6a1b450c270843f084c8",
+      "published_sha256": "9510eb7d468a20f87906cb2578fd8c98110c663f59fb6a1b450c270843f084c8",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "phase_numeric_audit/EXPECTATIONS.md",
+      "published_file": "numeric/EXPECTATIONS.md",
+      "original_sha256": "3685c5fa1dc9adbd51e8edd6d3e881561756ce8c445b33f6fb853784ef5e212b",
+      "published_sha256": "3685c5fa1dc9adbd51e8edd6d3e881561756ce8c445b33f6fb853784ef5e212b",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "phase_numeric_audit/PHASE_NUMERIC_AUDIT_RU.md",
+      "published_file": "numeric/PHASE_NUMERIC_AUDIT_RU.md",
+      "original_sha256": "04b18e5c83c81a59ce6e6dfd0393d1942045eb23a85b244ccf43d5f220712ed5",
+      "published_sha256": "04b18e5c83c81a59ce6e6dfd0393d1942045eb23a85b244ccf43d5f220712ed5",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "phase_numeric_audit/check_phase_numeric.py",
+      "published_file": "numeric/check_phase_numeric.py",
+      "original_sha256": "91cbfafb427d353467ba269d94f4a065c93ff5a65742d8cc1693b68cc2a13e40",
+      "published_sha256": "91cbfafb427d353467ba269d94f4a065c93ff5a65742d8cc1693b68cc2a13e40",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "phase_numeric_audit/phase_numeric_checks.json",
+      "published_file": "numeric/phase_numeric_checks.json",
+      "original_sha256": "fc366cce734d1ebd38bca4659a4508ed9be149caf22b63bc9bf46ba8b5c13e5e",
+      "published_sha256": "fc366cce734d1ebd38bca4659a4508ed9be149caf22b63bc9bf46ba8b5c13e5e",
+      "adaptations": []
+    }
+  ]
+}
