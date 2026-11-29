@@ -1,0 +1,200 @@
+{
+  "status": "PASSED",
+  "paper_all_D_bounds_formalized": false,
+  "full_target_proved": false,
+  "original_user_archive_verified": false,
+  "script_sha256": "bb64e0741e5205404fe5e996342243018bc75754e8eb247ede2d8028c0edcd9e",
+  "expectations_sha256": "30cadedeba98d5d371e6cd0060ea0cd65211402d81d440a3da4d61c01155b40a",
+  "rational_certificates": [
+    {
+      "name": "exp10_lower",
+      "left": "29687012153221/1349932311",
+      "relation": ">",
+      "right": "20000",
+      "passed": true
+    },
+    {
+      "name": "endpoint_ratio",
+      "left": "1/200",
+      "relation": "<",
+      "right": "16807/3200000",
+      "passed": true
+    },
+    {
+      "name": "endpoint_energy",
+      "left": "10510100501/142805000000",
+      "relation": "<",
+      "right": "3/40",
+      "passed": true
+    },
+    {
+      "name": "exp12over5_lower",
+      "left": "150577583/13671875",
+      "relation": ">",
+      "right": "10",
+      "passed": true
+    },
+    {
+      "name": "X_at_10",
+      "left": "12/5",
+      "relation": "<",
+      "right": "625/256",
+      "passed": true
+    },
+    {
+      "name": "diagonal_error",
+      "left": "8333/5040",
+      "relation": "<",
+      "right": "2",
+      "passed": true
+    },
+    {
+      "name": "phase_strip_constant",
+      "left": "1552/65",
+      "relation": "<",
+      "right": "24",
+      "passed": true
+    },
+    {
+      "name": "two_prime_divisor_bound",
+      "left": "8531/6912",
+      "relation": "<",
+      "right": "2",
+      "passed": true
+    },
+    {
+      "name": "C2_sign_rational",
+      "left": "691/58140",
+      "relation": "=",
+      "right": "691/58140",
+      "passed": true
+    }
+  ],
+  "exact_parity_cases": 2802,
+  "arithmetic_controls": {
+    "exact_mobius_convolution_cases": 5000,
+    "odd_squarefree_cases": 5000,
+    "minimum_margin_diagnostic": "0.9052847345693510857755178528389105556174",
+    "max_error_over_sqrtx_diagnostic": "0.5947152654306489142244821471610894443826"
+  },
+  "two_prime_checks": [
+    {
+      "P": 5,
+      "odd_primes": [
+        3,
+        5
+      ],
+      "direct": "-0.0157552460262446592699007828243637932029466659475159244359120668981795720684",
+      "via_norm": "-0.0157552460262446592699007828243637932029466659475159244359120668981795720684",
+      "identity_residual": "3.294436857e-83",
+      "kernel_route_max_residual": "2.635549486e-82",
+      "H_norm_squared": "0.130169399551342099774519397217464467445621395503199509356388368243719323497",
+      "C_div": "-0.00297096114433000158469523709442638993062639868319437326631794663579320648963"
+    },
+    {
+      "P": 7,
+      "odd_primes": [
+        3,
+        5,
+        7
+      ],
+      "direct": "-0.0190428976695316786954942043390475054270103845814598866818602179276215755258",
+      "via_norm": "-0.0190428976695316786954942043390475054270103845814598866818602179276215755258",
+      "identity_residual": "0.0",
+      "kernel_route_max_residual": "2.635549486e-82",
+      "H_norm_squared": "0.172880771630722933833104045740917288381221968591263866367940890269473158747",
+      "C_div": "-0.00188239361135015840655013661456982580517670781939372123338974605878091759811"
+    },
+    {
+      "P": 11,
+      "odd_primes": [
+        3,
+        5,
+        7,
+        11
+      ],
+      "direct": "-0.0112448762879345640333822759355611514318755932522910730386191384594658897362",
+      "via_norm": "-0.0112448762879345640333822759355611514318755932522910730386191384594658897362",
+      "identity_residual": "4.941655286e-83",
+      "kernel_route_max_residual": "2.635549486e-82",
+      "H_norm_squared": "0.294948560680933571237755163039724667082638608654570392009154835748382063683",
+      "C_div": "-0.000373590468941469990104980190168789251709139083742494661228855716892492486038"
+    },
+    {
+      "P": 17,
+      "odd_primes": [
+        3,
+        5,
+        7,
+        11,
+        13,
+        17
+      ],
+      "direct": "-0.0324221772535206429983476563635118678033154401251155359088696347983839129778",
+      "via_norm": "-0.0324221772535206429983476563635118678033154401251155359088696347983839129778",
+      "identity_residual": "0.0",
+      "kernel_route_max_residual": "2.635549486e-82",
+      "H_norm_squared": "0.203653726563276002715857480164642367261707543015471191570096030663047669375",
+      "C_div": "-0.00284733201739680560320111843041893975169064169125495999728451032445793479889"
+    }
+  ],
+  "C2_5_arb_certificate": {
+    "bits": 192,
+    "digamma_route": "[-0.015755246026244659269900782824363793202946665947515924436 +/- 4.19e-58]",
+    "cot_route": "[-0.015755246026244659269900782824363793202946665947515924436 +/- 1.97e-58]",
+    "threshold": "-691/58140",
+    "digamma_below_threshold": true,
+    "cot_below_threshold": true,
+    "overlap": true,
+    "scope": "Interval certificate for finite pair {3,5} only"
+  },
+  "window_diagonal_diagnostics": [
+    {
+      "D": 22027,
+      "T": 10.000024252584158,
+      "X": 65.90130784654131,
+      "H": 7487.980465403765,
+      "H_over_D": 0.33994554253433357,
+      "terminal_energy_float64": 3.992441141128974e-06,
+      "terminal_analytic_majorant_float64": 0.0658993172279325,
+      "local_diagonal_float64": 0.1473799670872077,
+      "local_diagonal_leading_float64": 0.20829245361465118,
+      "local_diagonal_residual_float64": -0.06091248652744349,
+      "local_diagonal_analytic_budget_float64": 1.5088236561565394,
+      "phase_strip_analytic_budget_float64": 0.784350097559467,
+      "phase_strip_coarse_budget_float64": 0.8158673233933083
+    },
+    {
+      "D": 100000,
+      "T": 11.512925464970229,
+      "X": 84.79453221156123,
+      "H": 26575.061437188644,
+      "H_over_D": 0.26575061437188646,
+      "terminal_energy_float64": 5.737909742577055e-07,
+      "terminal_analytic_majorant_float64": 0.043014745247229105,
+      "local_diagonal_float64": 0.21161170368963436,
+      "local_diagonal_leading_float64": 0.28321233651362704,
+      "local_diagonal_residual_float64": -0.07160063282399268,
+      "local_diagonal_analytic_budget_float64": 1.4401958581547516,
+      "phase_strip_analytic_budget_float64": 0.5127200688415626,
+      "phase_strip_coarse_budget_float64": 0.5539873218437247
+    },
+    {
+      "D": 1000000,
+      "T": 13.815510557964274,
+      "X": 117.78872609100033,
+      "H": 180362.71978199694,
+      "H_over_D": 0.18036271978199694,
+      "terminal_energy_float64": 1.3725499844883001e-07,
+      "terminal_analytic_majorant_float64": 0.027697159900781917,
+      "local_diagonal_float64": 0.3264163395802907,
+      "local_diagonal_leading_float64": 0.41157951459003544,
+      "local_diagonal_residual_float64": -0.08516317500974474,
+      "local_diagonal_analytic_budget_float64": 1.3656404622880916,
+      "phase_strip_analytic_budget_float64": 0.27813138743497895,
+      "phase_strip_coarse_budget_float64": 0.31332213576953505
+    }
+  ],
+  "numeric_precision": "mpmath 80 decimal digits; Arb 192 bits; large windows binary64",
+  "scope": "Exact finite identities, one finite interval certificate, and numerical diagnostic budgets; no infinite target proof"
+}

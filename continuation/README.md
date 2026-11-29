@@ -15,7 +15,9 @@
 
 ## Последующие независимые аудиты
 
-- **[Средняя энергия и концентрация по фазе](2026-11-29_phase_concentration_audit/AUDIT_RU.md)** — последний аудит: пределы 1/2 и 1, рациональные сдвиги, точные границы вывода; [текущее самодостаточное задание](2026-11-29_phase_concentration_audit/QWEN_NEXT_TASK_RU.md), [код и проверки](2026-11-29_phase_concentration_audit/README.md).
+- **[Второй ответ о локальной энергии: окна и корреляции](2026-11-29_local_energy_round2_audit/AUDIT_RU.md)** — последний аудит; [текущее самодостаточное задание](2026-11-29_local_energy_round2_audit/QWEN_NEXT_TASK_RU.md), [независимый код и сертификаты](2026-11-29_local_energy_round2_audit/README.md).
+
+- **[Средняя энергия и концентрация по фазе](2026-11-29_phase_concentration_audit/AUDIT_RU.md)** — предыдущий аудит: пределы 1/2 и 1, рациональные сдвиги, точные границы вывода; [предыдущее самодостаточное задание](2026-11-29_phase_concentration_audit/QWEN_NEXT_TASK_RU.md), [код и проверки](2026-11-29_phase_concentration_audit/README.md).
 
 - **[Совместная энергия: исчезновение граничного квадрата](2026-11-29_joint_boundary_audit/AUDIT_RU.md)** — предыдущий аудит; [предыдущее самодостаточное задание](2026-11-29_joint_boundary_audit/QWEN_NEXT_TASK_RU.md), [код и свидетельства](2026-11-29_joint_boundary_audit/README.md).
 

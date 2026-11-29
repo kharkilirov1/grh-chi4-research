@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-29",
+  "base_commit": "9ac4d8fb17ead3ed0748b66f5944bb622abe4739",
+  "input": "User-supplied local-energy second-response text; editorial record in INPUT_CLAIMS_RU.md",
+  "original_user_archive_verified": false,
+  "independent_recomputation": true,
+  "infinite_bounded_subsequence_proved": false,
+  "new_lean_declarations": false,
+  "literature_priority_assessed": false,
+  "prime_ratio_scope": "Full J and full Gram kernel, not an automatic transfer to the local I kernel.",
+  "new_analytical_results": [
+    "Terminal budget below 3/40",
+    "Local diagonal error below 2",
+    "Phase average of the remaining window tends to 1/2",
+    "Exact delay-operator factorization and explicit transformed arithmetic input",
+    "Failure of general relative coercivity already for each fixed T>log(3)"
+  ],
+  "imported_independent_audit_artifacts": [
+    {
+      "source_artifact": "local_energy_window_audit/EXPECTATIONS.md",
+      "published_file": "window/EXPECTATIONS.md",
+      "original_sha256": "30cadedeba98d5d371e6cd0060ea0cd65211402d81d440a3da4d61c01155b40a",
+      "published_sha256": "30cadedeba98d5d371e6cd0060ea0cd65211402d81d440a3da4d61c01155b40a",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "local_energy_window_audit/WINDOW_DIAGONAL_PAIR_AUDIT_RU.md",
+      "published_file": "window/WINDOW_DIAGONAL_PAIR_AUDIT_RU.md",
+      "original_sha256": "02e5a1d46648cf8f01530875d3436e29e59273833ef8b94cf7f7ad9433d70a2e",
+      "published_sha256": "02e5a1d46648cf8f01530875d3436e29e59273833ef8b94cf7f7ad9433d70a2e",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "local_energy_window_audit/check_window_and_pair.py",
+      "published_file": "window/check_window_and_pair.py",
+      "original_sha256": "bb64e0741e5205404fe5e996342243018bc75754e8eb247ede2d8028c0edcd9e",
+      "published_sha256": "bb64e0741e5205404fe5e996342243018bc75754e8eb247ede2d8028c0edcd9e",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "local_energy_window_audit/window_pair_checks.json",
+      "published_file": "window/window_pair_checks.json",
+      "original_sha256": "550607997499c190193c9917ad580ac2e04e30781c21c1f2b877589f87602896",
+      "published_sha256": "550607997499c190193c9917ad580ac2e04e30781c21c1f2b877589f87602896",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "local_energy_prime_audit/EXPECTATIONS.md",
+      "published_file": "primes/EXPECTATIONS.md",
+      "original_sha256": "43e3660c0b76ac9b99e59b52d86ca71a6a00c5911801be9611334a526ae14193",
+      "published_sha256": "43e3660c0b76ac9b99e59b52d86ca71a6a00c5911801be9611334a526ae14193",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "local_energy_prime_audit/PRIME_RATIO_AUDIT_RU.md",
+      "published_file": "primes/PRIME_RATIO_AUDIT_RU.md",
+      "original_sha256": "0f2fbd7f59e259eb4a2096433b53fcde4af7bc29727b842772a33ed345e71ce6",
+      "published_sha256": "b88d0d3e4dc0795f9fbe0089df0a67fa05f851ab8c420604519df69df04408f4",
+      "adaptations": [
+        "Normalize Markdown math delimiters only."
+      ]
+    },
+    {
+      "source_artifact": "local_energy_prime_audit/check_prime_ratios.py",
+      "published_file": "primes/check_prime_ratios.py",
+      "original_sha256": "937bc5714c4f2767dcf02af5003704901bf76a9bae57f3d780ebe4deec06663d",
+      "published_sha256": "937bc5714c4f2767dcf02af5003704901bf76a9bae57f3d780ebe4deec06663d",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "local_energy_prime_audit/prime_ratio_checks.json",
+      "published_file": "primes/prime_ratio_checks.json",
+      "original_sha256": "572089d05c0c15e2118b11b6d82daa537ffca0a9c22caabd7df320ac3a41c0f4",
+      "published_sha256": "572089d05c0c15e2118b11b6d82daa537ffca0a9c22caabd7df320ac3a41c0f4",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "local_energy_operator_audit/EXPECTATIONS.md",
+      "published_file": "operator/EXPECTATIONS.md",
+      "original_sha256": "96d985a780419154ff3b577bbd91eb688f14b94de1f072d1ac7b7aa5351e21b4",
+      "published_sha256": "96d985a780419154ff3b577bbd91eb688f14b94de1f072d1ac7b7aa5351e21b4",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "local_energy_operator_audit/OPERATOR_AUDIT_RU.md",
+      "published_file": "operator/OPERATOR_AUDIT_RU.md",
+      "original_sha256": "004814e9a9d2ab37d7d0b4d9d98d1ea193f7939625d8b2bbb53283375b25c0f8",
+      "published_sha256": "004814e9a9d2ab37d7d0b4d9d98d1ea193f7939625d8b2bbb53283375b25c0f8",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "local_energy_operator_audit/check_operator.py",
+      "published_file": "operator/check_operator.py",
+      "original_sha256": "e35281c7342cb6cd09c84c580e8f29faabb19dad53159bf9b286b04b70805e6c",
+      "published_sha256": "e35281c7342cb6cd09c84c580e8f29faabb19dad53159bf9b286b04b70805e6c",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "local_energy_operator_audit/operator_checks.json",
+      "published_file": "operator/operator_checks.json",
+      "original_sha256": "b3ee118a5407676d75f827c894f23768593be99f9dcc207deed7582cb7a2b904",
+      "published_sha256": "b3ee118a5407676d75f827c894f23768593be99f9dcc207deed7582cb7a2b904",
+      "adaptations": []
+    }
+  ]
+}

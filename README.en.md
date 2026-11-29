@@ -12,12 +12,21 @@ Arithmetic candidates, numerical experiments, interval certificates, and Lean le
 
 [Русский](README.md) · [Current status](docs/RESEARCH_STATUS.md) · [Exact obligations](docs/MISSING_LINK_SPEC.md) · [Roadmap](docs/ROADMAP.md) · [Formal boundary](docs/FORMAL_BOUNDARY.md)
 
-## Latest audit: phase averages and concentration
+## Latest audit: terminal window and prime-ratio correlations
+
+**[Paper proofs; not formalized in Lean]** The terminal local-energy window has a budget below 3/40, and the local diagonal error is improved to 2. The complete prime-ratio family in J has a positive linear coefficient k0, independently certified with Arb and an analytical infinite-tail bound.
+
+- [Independent second-response audit](continuation/2026-11-29_local_energy_round2_audit/AUDIT_RU.md): accepted arguments, improved constants, exact operator factorization and the remaining target.
+- **[Current self-contained Qwen task](continuation/2026-11-29_local_energy_round2_audit/QWEN_NEXT_TASK_RU.md)**: a constant budget for the original joint energy, or its equivalent remaining integral, on one unbounded integer subsequence.
+- [Code and evidence](continuation/2026-11-29_local_energy_round2_audit/README.md): two independent interval kernel routes, arithmetic checks and large-window reproduction through D = 1000000.
+- The remaining phase average still tends to 1/2 after removing the terminal window. Phase-zero control remains open. The prime-ratio result concerns the full J kernel and does not automatically transfer to the local kernel.
+
+## Previous audit: phase averages and concentration
 
 **[Paper proofs; not formalized in Lean]** The truncated phase-averaged energy tends to $1/2$, with the elementary bound $|P(D)-1/2|<45/\log D$. The exterior energy tends to 1, so $J(D)=1+\mathcal I(D)+o(1)$ and the squared approximation error equals $\mathcal I(D)+o(1)$.
 
 - [Independent audit of the three claims](continuation/2026-11-29_phase_concentration_audit/AUDIT_RU.md): the phase average, the exterior limit and exact rational-shift identities.
-- **[Current self-contained Qwen task](continuation/2026-11-29_phase_concentration_audit/QWEN_NEXT_TASK_RU.md)**: bound the original phase-zero energy on one unbounded integer subsequence, with the original coefficients and quantifiers.
+- **[Previous self-contained Qwen task](continuation/2026-11-29_phase_concentration_audit/QWEN_NEXT_TASK_RU.md)**: bound the original phase-zero energy on one unbounded integer subsequence, with the original coefficients and quantifiers.
 - [Code and evidence](continuation/2026-11-29_phase_concentration_audit/README.md): 1802 exact scale-identity checks, independent average/exterior calculations, and reproduced phase diagnostics through D = 65536.
 - Averaging over two primes isolates the coefficient range $D/(pq)<n<D$ exactly. A bound for this projection does not control the whole energy; transfer from phase average to phase zero remains open. The full untruncated fractional energy diverges because the functions have jumps.
 

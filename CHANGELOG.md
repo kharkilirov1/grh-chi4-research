@@ -2,6 +2,15 @@
 
 Changes to scientific status must cite the corresponding evidence and must not be inferred from a successful build.
 
+## 2026-11-29 — Local-energy second-response audit
+
+- Accept the terminal-window argument and sharpen its constant from 1/4 to 3/40; improve the local diagonal error from 8 to 2.
+- Independently certify the positive prime-ratio coefficient through two Arb kernel formulas with a proved infinite-tail budget; preserve the distinction between the full norm and the local kernel.
+- Prove that removing the terminal window changes the phase average by less than 24 D^(-1/5) (log D)^(-3/5), so the remaining average still tends to 1/2.
+- Verify the finite two-prime grouping and retain its positive norm and growing-cutoff obligations.
+- Verify the delay equation and operator obstructions; add exact inverse factorization, the explicit decaying transformed input, and a stronger fixed-window coercivity counterexample with its scope.
+- Publish a self-contained updated task and isolated fresh checks for all three audit programs. Required CI jobs are preserved, root tickets remain open, and no new Lean theorem is claimed.
+
 ## 2026-11-29 — Phase concentration audit
 
 - Prove the truncated phase-average limit 1/2 with the elementary bound 45/log D, retaining the lower cutoff and distinguishing this quantity from the divergent full fractional seminorm.
