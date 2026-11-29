@@ -1,0 +1,118 @@
+{
+  "date": "2026-11-29",
+  "source_commit": "7afb73765308c106e768cc434635bc8c37a9daf8",
+  "scope": "Published independent audit; editorial changes only; GRH not proved",
+  "original_manifest": "ORIGINAL_AUDIT_SHA256SUMS.txt",
+  "files": [
+    {
+      "path": "MULTIVIEW_REVIEW_RU.md",
+      "bytes": 33149,
+      "sha256": "faa309d6bb79a3acf9e2444ebc692da2539ad08a40a7bf086fea8cb82e4d128d"
+    },
+    {
+      "path": "ORIGINAL_AUDIT_SHA256SUMS.txt",
+      "bytes": 1633,
+      "sha256": "384239a52e5083d459d77e0d79368b876887ea7855543b65252637d26fded236"
+    },
+    {
+      "path": "PRE_REGISTERED_EXPECTATIONS.md",
+      "bytes": 1819,
+      "sha256": "e3885b3211d791d5bf639065de2777ee5bfea3610db3f7bad194e0cca523b32a"
+    },
+    {
+      "path": "PUBLICATION.md",
+      "bytes": 940,
+      "sha256": "639af17c8831756252619522d86fd109fe1c5a58feddc8866b0499e69ab2c8cf"
+    },
+    {
+      "path": "QWEN_NEXT_TASK_RU.md",
+      "bytes": 9013,
+      "sha256": "0a1f3e5fe36d3251b1418597b2f25590ee9c15d5b93c0c284a1972c29447fe37"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3938,
+      "sha256": "30f60df9f26bccebfd07633bf2e5249047bd5fd6bee557903b7fa329853069de"
+    },
+    {
+      "path": "analytic_review.md",
+      "bytes": 31540,
+      "sha256": "94eb7f11f5745de6a9ddd75a8f795a9d89287bd934b1e432ca1d2a1e72c6e8c7"
+    },
+    {
+      "path": "blaschke_review.md",
+      "bytes": 16461,
+      "sha256": "19ffdfe6960c10d77b5281e60a2c44e3c79057deb53d33b7841cefc790d2ec8c"
+    },
+    {
+      "path": "certify_witness.py",
+      "bytes": 3695,
+      "sha256": "be6e449fd789aa39d98a412ce51b39318be6e9253a2bbdae1eebe0a6335f9834"
+    },
+    {
+      "path": "input/GRH-003.md",
+      "bytes": 6185,
+      "sha256": "0457c5aabd85e0147032295910aea9efda58937370dfe2ed110e3d9d2f018a69"
+    },
+    {
+      "path": "input/GRH-019.md",
+      "bytes": 4969,
+      "sha256": "7beda6ab49615dedd3033c5d705376c0f2d798ed7167affd5a123dc40984c1b0"
+    },
+    {
+      "path": "input/README.md",
+      "bytes": 2979,
+      "sha256": "7f4803d25163fc6381745c1e92406e8e41be8cefa1f7811add20dc7e796b2355"
+    },
+    {
+      "path": "input/STATE.md",
+      "bytes": 10941,
+      "sha256": "624d7dd977eb46bb1be6266708e8bfefb67df847adadca76824529b4c5ba0ed1"
+    },
+    {
+      "path": "input/user_overview.md",
+      "bytes": 3178,
+      "sha256": "cfa5b172e20a60a91b3960f8c87a06d068a808248f6df9aafa32382e254f797d"
+    },
+    {
+      "path": "logic_literature.md",
+      "bytes": 37628,
+      "sha256": "8e9f3e52a925e27d864300e7d9368c0353b2cf79262a3d81270d72091e86f3f3"
+    },
+    {
+      "path": "plot_results.py",
+      "bytes": 3958,
+      "sha256": "ede6ebe181482fb443d989061c350db5db8675e15bcea70b970ab335cd6ea58f"
+    },
+    {
+      "path": "selected_metrics.json",
+      "bytes": 8317,
+      "sha256": "42f45960b12992c66bf9cf780fa0dac8649601c056cb4aaa139f6121a7aecf4d"
+    },
+    {
+      "path": "witness_certificates.json",
+      "bytes": 26271,
+      "sha256": "3876ee556dd831cc4a2d68bb7de678ebaae5434d848b0eec8476b469d192e9fd"
+    },
+    {
+      "path": "witness_norm.cpp",
+      "bytes": 4905,
+      "sha256": "d5a06e5ce54dd16a843a1625d358327e62b9b5dc723674d2f1d0ecb236448c69"
+    },
+    {
+      "path": "witness_norms_10000.csv",
+      "bytes": 2834900,
+      "sha256": "378cf37715f2ac12f2e74f8ecf380766e6e4c51d58109e3c745111ea5584bfe7"
+    },
+    {
+      "path": "witness_results.pdf",
+      "bytes": 62126,
+      "sha256": "e95ae4712514a9e38b25eeba26fb6d6111e91e754eb0bd0f4bb53e61ea9495ae"
+    },
+    {
+      "path": "witness_results.png",
+      "bytes": 285060,
+      "sha256": "06d3a05b7b007b21829671e9a6f632d51b1827ddd3acb1ee2dc597a5bf1b2542"
+    }
+  ]
+}

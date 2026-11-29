@@ -1,0 +1,128 @@
+{
+  "date": "2026-11-29",
+  "source_commit": "7afb73765308c106e768cc434635bc8c37a9daf8",
+  "scope": "Published independent audit; editorial changes only; GRH not proved",
+  "original_manifest": "ORIGINAL_AUDIT_MANIFEST.json",
+  "files": [
+    {
+      "path": "NEXT_TASK_RU.md",
+      "bytes": 9575,
+      "sha256": "9ee002375ef87f22fa420444377093932e20c730e368fcd56974aa06c5b1faa3"
+    },
+    {
+      "path": "ORIGINAL_AUDIT_MANIFEST.json",
+      "bytes": 3550,
+      "sha256": "c7f071c66b438166bfaca1bbeb7517b6375158569e828f17298895b3a9830a78"
+    },
+    {
+      "path": "PUBLICATION.md",
+      "bytes": 938,
+      "sha256": "5ffc43e718e6ca36191bb4996137d0d06316240b2eee85ed2f81a2b2991d222f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4748,
+      "sha256": "6b88402e2558c7d9fa1652bafcf1ae88698d7ae81481da15967296580615cf1b"
+    },
+    {
+      "path": "ROUND4_AUDIT_RU.md",
+      "bytes": 29060,
+      "sha256": "149afcc69275f502ae53dc5deb475d57fa823c720116dd5dec0332c772502d0c"
+    },
+    {
+      "path": "arithmetic_review.md",
+      "bytes": 18504,
+      "sha256": "3b1d26ada6ae0ede509bcd23de7b457a80dee7879b490b9a77483e41e5624525"
+    },
+    {
+      "path": "audit_metrics.json",
+      "bytes": 2819,
+      "sha256": "975fcb312806f14d23fb469a1b8dfce992bc05eb508a05b779ba8f59980ee059"
+    },
+    {
+      "path": "c_evaluator_spot_checks.json",
+      "bytes": 43200,
+      "sha256": "a487fbc8684caee9c0fb4692fe55f4c2fa73bae6d0d1101ec53253a250d22ca3"
+    },
+    {
+      "path": "centered_repair.md",
+      "bytes": 11609,
+      "sha256": "90c63bb1dc756960bd2aa41152c4a842003facdc64b6f5b198db03a24153941c"
+    },
+    {
+      "path": "certify_round4_k3.py",
+      "bytes": 6869,
+      "sha256": "a85dc01aa31374f29a52454ef8c8f726aec1ae80839fe42060a887ad44846b8f"
+    },
+    {
+      "path": "check_c_evaluator.py",
+      "bytes": 1962,
+      "sha256": "ffac8d82faa1494131e7cf04e53841bfa168aa486231b65c20454ed1486426db"
+    },
+    {
+      "path": "cross_gram_adapter.c",
+      "bytes": 557,
+      "sha256": "8c6cce8ee96f367bca13209bbf7a2dd3600faeadcf5e7b1a3f8f2a77377c4820"
+    },
+    {
+      "path": "finite_gain_reduction.md",
+      "bytes": 12149,
+      "sha256": "cdf5af53da4ce5e924e45f19ff36ea511b3c6a916238412b2a02a4d2a22669ff"
+    },
+    {
+      "path": "input/ARITHMETIC_TRUNCATION_REMAINDER.md",
+      "bytes": 37418,
+      "sha256": "90692986510ba2b0d9abc9615f0b5c4397a0b1be1b98853bc63b0e9e8bbc29c8"
+    },
+    {
+      "path": "input/GRH-003.md",
+      "bytes": 6185,
+      "sha256": "0457c5aabd85e0147032295910aea9efda58937370dfe2ed110e3d9d2f018a69"
+    },
+    {
+      "path": "input/GRH-021.md",
+      "bytes": 5163,
+      "sha256": "318b51a565d09656453b43bff0830566997bb68b4aafc79231fb497b42fa4600"
+    },
+    {
+      "path": "input/STATE.md",
+      "bytes": 10941,
+      "sha256": "624d7dd977eb46bb1be6266708e8bfefb67df847adadca76824529b4c5ba0ed1"
+    },
+    {
+      "path": "input/cross_gram_round4.c",
+      "bytes": 6218,
+      "sha256": "25cf673ac3ab7a967943433c4c0d101bac35a7850147d3434a85f722f798ae61"
+    },
+    {
+      "path": "input/round4_truncation_results.json",
+      "bytes": 18683,
+      "sha256": "01df94303ca269158f7955e7edb60025de7e8fb4c3afb9ba20122014a92fe3b1"
+    },
+    {
+      "path": "input/verify_round4_truncation.py",
+      "bytes": 9386,
+      "sha256": "7f87ecfe3737a0dffcfcc4115dc4bd1b01dd530c2809a7cf346fa30d0c7365fe"
+    },
+    {
+      "path": "logic_review.md",
+      "bytes": 18639,
+      "sha256": "3b9c4f234afa85de7779d91fe74e72086dbef9b7fd86732c2c2ae41d40848ba3"
+    },
+    {
+      "path": "periodic_review.md",
+      "bytes": 12731,
+      "sha256": "1fc595d4575e5537c4d903e3476ad801801e828a754938f59b75c7c1799cdbba"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 20,
+      "sha256": "4cef508304e84c21f73cf412712165dc26e40978cb784bc08a876948b559d90d"
+    },
+    {
+      "path": "round4_k3_certificate.json",
+      "bytes": 16782,
+      "sha256": "8c1e954f12e9f13b00cf7acf7a0e0d0b0c36f6fd9e740353c070498aa6beb175"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "source_commit": "7afb73765308c106e768cc434635bc8c37a9daf8",
+  "public_main_observed": "c2953c03b03303b6caee1dc19a72105824107bdf",
+  "source_worktree_observed_clean": true,
+  "date_Almaty": "2026-11-29",
+  "mathematical_review_formalized_in_Lean": false,
+  "full_1536_by_12288_matrix_recomputed": false,
+  "independent_intervals_k3_D": [
+    24,
+    96,
+    384
+  ],
+  "independent_R1_RH_max_observed_difference_from_original_float_approx": 1.975273981064506e-13,
+  "source_statistics_at_D16N": [
+    {
+      "k": 3,
+      "N": 24,
+      "D": 384,
+      "R1": 0.00012252448118167322,
+      "R1_mean": -5.741445884124055e-05,
+      "mean_R1_percent": -46.85958127511615,
+      "RH": 0.0004437901039620641,
+      "RH_mean": -6.382566080152414e-05,
+      "mean_RH_percent": -14.381947734233403,
+      "mean_over_sqrt_N_delta": -0.1314419098262196
+    },
+    {
+      "k": 4,
+      "N": 48,
+      "D": 768,
+      "R1": 9.613338066663838e-05,
+      "R1_mean": 7.764793425337107e-05,
+      "mean_R1_percent": 80.7710430184815,
+      "RH": 0.00021522893216645127,
+      "RH_mean": 0.00012845586979179244,
+      "mean_RH_percent": 59.68336528866329,
+      "mean_over_sqrt_N_delta": -0.034125746448375814
+    },
+    {
+      "k": 5,
+      "N": 96,
+      "D": 1536,
+      "R1": -0.0002971484294211936,
+      "R1_mean": -0.00036848448695202106,
+      "mean_R1_percent": 124.00687685604827,
+      "RH": 0.0004361190338215866,
+      "RH_mean": 0.00044316687253508297,
+      "mean_RH_percent": 101.61603556986225,
+      "mean_over_sqrt_N_delta": 0.13836848038039062
+    },
+    {
+      "k": 6,
+      "N": 192,
+      "D": 3072,
+      "R1": -0.0003053362143567665,
+      "R1_mean": -0.0002923938833199684,
+      "mean_R1_percent": 95.76128528872248,
+      "RH": 0.00024297888166298614,
+      "RH_mean": 0.00024353819288901423,
+      "mean_RH_percent": 100.23018923381328,
+      "mean_over_sqrt_N_delta": -0.1556260481400913
+    },
+    {
+      "k": 7,
+      "N": 384,
+      "D": 6144,
+      "R1": -0.00014055675291629313,
+      "R1_mean": -7.552670178765213e-05,
+      "mean_R1_percent": 53.73395459173074,
+      "RH": -0.0002002498762582088,
+      "RH_mean": -0.00011915549366198997,
+      "mean_RH_percent": 59.50340439079571,
+      "mean_over_sqrt_N_delta": 0.020208487742061455
+    },
+    {
+      "k": 8,
+      "N": 768,
+      "D": 12288,
+      "R1": -0.00023190501431926292,
+      "R1_mean": -0.00023602901217299705,
+      "mean_R1_percent": 101.77831336068337,
+      "RH": -0.0004885342083023906,
+      "RH_mean": -0.0002494723970873868,
+      "mean_RH_percent": 51.06549200603155,
+      "mean_over_sqrt_N_delta": 0.21047184168821068
+    }
+  ],
+  "odd_D3_intermediate_sum_rational": "5/12",
+  "odd_D3_intermediate_sum_exceeds_log2_over2": true,
+  "local_python_version": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]"
+}

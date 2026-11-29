@@ -12,6 +12,14 @@ Arithmetic candidates, numerical experiments, interval certificates, and Lean le
 
 [Русский](README.md) · [Current status](docs/RESEARCH_STATUS.md) · [Exact obligations](docs/MISSING_LINK_SPEC.md) · [Roadmap](docs/ROADMAP.md) · [Formal boundary](docs/FORMAL_BOUNDARY.md)
 
+## Latest audit and next task
+
+- [Independent multi-angle review (Russian)](continuation/2026-11-29_multiview_audit/MULTIVIEW_REVIEW_RU.md) and **[ready-to-forward Qwen task](continuation/2026-11-29_multiview_audit/QWEN_NEXT_TASK_RU.md)**.
+- [Reproducible code and evidence](continuation/2026-11-29_multiview_audit/README.md): all integer cutoffs 2–10000 for the smoothed reciprocal witness; full floating Gram calculations and separate Arb certificates at selected small cutoffs.
+- [Qwen A/B audit](continuation/2026-11-29_qwen_ab_audit/AB_AUDIT_RU.md) and [Antigravity round-4 audit](continuation/2026-11-29_round4_audit/ROUND4_AUDIT_RU.md).
+
+At D=10000, J ≈ 0.96468242749 and Q ≈ 0.01806146297. These are finite diagnostics. New analytical reductions are not Lean-formalized, their sufficient norm bounds remain open, and GRH is not proved.
+
 ## The open candidate
 
 Let $P_k$ project onto the χ₄ dilation space at $N_k=3\cdot2^k$, let $q_k=(I-P_k)1$, and set $h_k=(P_{k+1}-P_k)H_{12}$. The proposed sufficient arithmetic input is

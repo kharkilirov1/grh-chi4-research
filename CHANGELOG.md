@@ -2,6 +2,14 @@
 
 Changes to scientific status must cite the corresponding evidence and must not be inferred from a successful build.
 
+## 2026-11-29 — Multi-angle audit and smoothed witnesses
+
+- Publish the independent Qwen A/B, Antigravity round-4 and multi-angle audits in separate continuation directories.
+- Add the complete finite Gram dataset for D=2–10000, independent small-D Arb certificates, reproducible sources and the pre-registered conditional expectations.
+- Document the exact prime-power part of the error, corrected Blaschke scope and sufficient bounded/subpolynomial norm criteria; the required arithmetic bounds remain open.
+- Add a ready-to-forward Qwen task and update Russian/English navigation without changing historical scientific statuses.
+- Verify package hashes and re-run the complete floating calculation and small Arb certificates in CI on temporary copies.
+
 ## 2026-11-29 — Public research snapshot
 
 - Publish the unified research corpus and the recorded continuation rounds through round 3.

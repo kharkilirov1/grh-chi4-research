@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-29",
+  "source_commit": "c2953c03b03303b6caee1dc19a72105824107bdf",
+  "scope": "Published independent audit; editorial changes only; GRH not proved",
+  "original_manifest": "ORIGINAL_AUDIT_MANIFEST.json",
+  "files": [
+    {
+      "path": "AB_AUDIT_RU.md",
+      "bytes": 32976,
+      "sha256": "ff03d8f77cc88a673f0d5f73d379d610e5ce9cf1cd0d3e3b1c7123d7796ed958"
+    },
+    {
+      "path": "ORIGINAL_AUDIT_MANIFEST.json",
+      "bytes": 2857,
+      "sha256": "67a4fddfcd59197a799be7fdaaf068b130e437192b94d531884a837b604fdea9"
+    },
+    {
+      "path": "PUBLICATION.md",
+      "bytes": 938,
+      "sha256": "dbbfd94970040a2eee06849759e897d7799c9065e0d42848b7a64db508a5982a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5899,
+      "sha256": "9cd7de136baffc9d0c07014b471cb778464959831717f17c3539a1f0c6c2569d"
+    },
+    {
+      "path": "certify_projected_remainder.py",
+      "bytes": 4383,
+      "sha256": "69e697297122df3e0aedd97b32454f108080e663a734df1cbc4317e79fc69642"
+    },
+    {
+      "path": "check_finite.py",
+      "bytes": 5324,
+      "sha256": "33ec58a22a82cf2c485578d3ea8e188e7611c8c48d0d612dc6c08868361f2755"
+    },
+    {
+      "path": "critical_zero_recheck.json",
+      "bytes": 2569,
+      "sha256": "f85bc32878a423103ae0e81caf8cdcd25ddf99d79008dba46b626b67e1265b6b"
+    },
+    {
+      "path": "finite_audit.json",
+      "bytes": 14447,
+      "sha256": "cea2a1f10954d2f0e8eb5972db1d50a7bcb432020b5629edc1c709d69b82595a"
+    },
+    {
+      "path": "input/SIGN_TEST_SUMMARY.json",
+      "bytes": 14692,
+      "sha256": "c2a7a99233159fcb26fdac7370083fc0c8710f9afe4932929c4cb7a581faf1a6"
+    },
+    {
+      "path": "input/certify_counterexample_original.py",
+      "bytes": 2577,
+      "sha256": "f809e15f8ce74bb0357a4a417558556b02ccd9fb91257053fbd6fd8465b58b7c"
+    },
+    {
+      "path": "input/certify_zeros_T300_version.py",
+      "bytes": 8502,
+      "sha256": "e61e5b180d47a21224f31ef622f65287721dbd7e41e049c1dab1d12492d551e1"
+    },
+    {
+      "path": "input/dyadic_summary.json",
+      "bytes": 16418,
+      "sha256": "2fedb8cbb651268926db33d9424b10afadd3da91da76eb1921bcd50e993b4b88"
+    },
+    {
+      "path": "input/first_zero_certificate_excerpt.json",
+      "bytes": 1188,
+      "sha256": "3319f189cad68823890ecb90a8c92470b00379c5e5707fd385a4db9f2bd1ce21"
+    },
+    {
+      "path": "input/А.txt",
+      "bytes": 19065,
+      "sha256": "84c9d37623f08444d30d7ce4f5849526992f3f8328f8dbe3a3b17e4f83e1b092"
+    },
+    {
+      "path": "input/Б.txt",
+      "bytes": 8819,
+      "sha256": "63ee6f2c225515397ccb49ea930f8e4e737d68591bec5208247f7173682a7fc8"
+    },
+    {
+      "path": "projected_remainder_certificate.json",
+      "bytes": 24305,
+      "sha256": "9a792f932e4f0393cc18f5dcd09f061c7da1cdaefd93f0f1df8925948652c5bf"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 20,
+      "sha256": "4cef508304e84c21f73cf412712165dc26e40978cb784bc08a876948b559d90d"
+    },
+    {
+      "path": "theory_nonconvergence.md",
+      "bytes": 6485,
+      "sha256": "2ec4f572853c5ab4437c0311208ca5b2c1c4b0233d8ede71dd51fff2254ba606"
+    },
+    {
+      "path": "verify_zero_input.py",
+      "bytes": 1513,
+      "sha256": "ea5dd346b3d9ea2e31cf6d65f08ec425d4f70cc056f9da73bf911971f3dc65d4"
+    }
+  ]
+}
