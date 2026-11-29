@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-29",
+  "base_commit": "c1778d0b762d43b147da231b3034f0752ae2863d",
+  "input": "User-supplied arithmetic phase round 3 text; editorial record in INPUT_CLAIMS_RU.md",
+  "original_user_archive_verified": false,
+  "independent_recomputation": true,
+  "infinite_bounded_subsequence_proved": false,
+  "new_lean_declarations": false,
+  "literature_priority_assessed": false,
+  "correlation_scope": "Signed high-reduced-height correlations; inner energy remains open. Full-domain and exterior-domain consequences are separately stated.",
+  "new_analytical_results": [
+    "Group and low-height estimates hold on every measurable positive integration domain",
+    "Exact rational certificate G < 10, with the sharper upper enclosure G_star < 9.365158",
+    "Exact bridge from denominator groups to products I-pQ_p and finite frequency reconstruction",
+    "Exterior high-height correlations tend to 1; inner high-height correlations remain unbounded by the present proof",
+    "Improved joint phase-return range |h| <= log(D)/(12 D^(3/2))",
+    "Additive symmetric local-phase-average error below 1/8",
+    "Improved two-prime projection-return cost below 9/10 for pq >= D"
+  ],
+  "imported_independent_audit_artifacts": [
+    {
+      "source_artifact": "phase3_groups_audit/EXPECTATIONS.md",
+      "published_file": "groups/EXPECTATIONS.md",
+      "original_sha256": "5221fae84931934ef624770cd844b7c295ed6e02af04ea23e95e07c99b922743",
+      "published_sha256": "5221fae84931934ef624770cd844b7c295ed6e02af04ea23e95e07c99b922743",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "phase3_groups_audit/GROUPS_AUDIT_RU.md",
+      "published_file": "groups/GROUPS_AUDIT_RU.md",
+      "original_sha256": "717ccd7f054e798417cc466ddb9ca6401b7b26ffec156e97405bb8de48079a0c",
+      "published_sha256": "717ccd7f054e798417cc466ddb9ca6401b7b26ffec156e97405bb8de48079a0c",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "phase3_groups_audit/check_groups.py",
+      "published_file": "groups/check_groups.py",
+      "original_sha256": "a767447f1d6ca233c65bff326f733ef62beb41a72937920bf8ccf07b4180ed67",
+      "published_sha256": "a767447f1d6ca233c65bff326f733ef62beb41a72937920bf8ccf07b4180ed67",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "phase3_groups_audit/groups_checks.json",
+      "published_file": "groups/groups_checks.json",
+      "original_sha256": "39ffee02afebca3b554b20c5c6d8236dafffe54d5d41fa23da193bb2924ed847",
+      "published_sha256": "39ffee02afebca3b554b20c5c6d8236dafffe54d5d41fa23da193bb2924ed847",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "phase3_shifts_audit/EXPECTATIONS.md",
+      "published_file": "shifts/EXPECTATIONS.md",
+      "original_sha256": "f257106293846b5c0fd3f4ab68f28228146c8f6bc68e61d972571f20c2bf6c50",
+      "published_sha256": "f257106293846b5c0fd3f4ab68f28228146c8f6bc68e61d972571f20c2bf6c50",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "phase3_shifts_audit/PHASE_SHIFTS_AUDIT_RU.md",
+      "published_file": "shifts/PHASE_SHIFTS_AUDIT_RU.md",
+      "original_sha256": "5c881f329211818e41aab8d89e800e744914537a4a02b0e982cd7ae55b1a60c7",
+      "published_sha256": "5c881f329211818e41aab8d89e800e744914537a4a02b0e982cd7ae55b1a60c7",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "phase3_shifts_audit/check_phase_shifts.py",
+      "published_file": "shifts/check_phase_shifts.py",
+      "original_sha256": "1cede097f87da745dff9876a297b87a4edff87f4e727e643511fb91c9c4d2a3d",
+      "published_sha256": "1cede097f87da745dff9876a297b87a4edff87f4e727e643511fb91c9c4d2a3d",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "phase3_shifts_audit/phase_shift_checks.json",
+      "published_file": "shifts/phase_shift_checks.json",
+      "original_sha256": "2c9713bd6caf6a444b3b3ab80998490e20e731835b2065cbd247066518c37aef",
+      "published_sha256": "2c9713bd6caf6a444b3b3ab80998490e20e731835b2065cbd247066518c37aef",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "phase3_projection_audit/EXPECTATIONS.md",
+      "published_file": "projections/EXPECTATIONS.md",
+      "original_sha256": "ffd0015c6328cdf66824c92cb73add71270150bb917db06adf22fa46d27401ae",
+      "published_sha256": "ffd0015c6328cdf66824c92cb73add71270150bb917db06adf22fa46d27401ae",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "phase3_projection_audit/PROJECTION_AUDIT_RU.md",
+      "published_file": "projections/PROJECTION_AUDIT_RU.md",
+      "original_sha256": "c76bd4fc6af8ef91eee857fb56a3a9216611e3c12721384f60fab75b9cc1bed5",
+      "published_sha256": "c76bd4fc6af8ef91eee857fb56a3a9216611e3c12721384f60fab75b9cc1bed5",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "phase3_projection_audit/check_projections.py",
+      "published_file": "projections/check_projections.py",
+      "original_sha256": "a9290b7e7fcfce30e2816f649536cb3eb293b9f74bb3ba46784c28c7e1dbe1ae",
+      "published_sha256": "a9290b7e7fcfce30e2816f649536cb3eb293b9f74bb3ba46784c28c7e1dbe1ae",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "phase3_projection_audit/projection_checks.json",
+      "published_file": "projections/projection_checks.json",
+      "original_sha256": "83a01a10d6b3be6ad10764293e317dd3cc1da17c987b6a10aa51f28c71ef8ec2",
+      "published_sha256": "83a01a10d6b3be6ad10764293e317dd3cc1da17c987b6a10aa51f28c71ef8ec2",
+      "adaptations": []
+    }
+  ]
+}

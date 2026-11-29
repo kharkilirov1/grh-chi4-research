@@ -2,6 +2,15 @@
 
 Changes to scientific status must cite the corresponding evidence and must not be inferred from a successful build.
 
+## 2026-11-29 — Arithmetic phase round 3 audit
+
+- Accept exact denominator grouping and the vanishing low-reduced-height joint contribution; establish the same estimate on any measurable positive integration domain.
+- Add an independent rational certificate G < 10 with a sharper certified upper enclosure, without interpreting that enclosure as the value of G.
+- Derive the exact bridge to products I-pQ_p and finite frequency reconstruction; retain overlapping modes and distinguish inner, outer and full correlations.
+- Reproduce both large phase-one examples with outward fixed-point intervals and justify the unbounded integer sequence analytically.
+- Sharpen phase-return constants, prove the additive symmetric local-average error below 1/8, and reduce the large two-prime projection-return budget below 9/10.
+- Publish the unchanged self-contained target, three isolated fresh checks and source certificates. The high-height upper bound, phase-zero target and root tickets remain open; no new Lean declaration or literature-priority claim is made.
+
 ## 2026-11-29 — Local-energy second-response audit
 
 - Accept the terminal-window argument and sharpen its constant from 1/4 to 3/40; improve the local diagonal error from 8 to 2.

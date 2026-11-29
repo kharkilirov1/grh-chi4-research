@@ -12,12 +12,21 @@ Arithmetic candidates, numerical experiments, interval certificates, and Lean le
 
 [Русский](README.md) · [Current status](docs/RESEARCH_STATUS.md) · [Exact obligations](docs/MISSING_LINK_SPEC.md) · [Roadmap](docs/ROADMAP.md) · [Formal boundary](docs/FORMAL_BOUNDARY.md)
 
-## Latest audit: terminal window and prime-ratio correlations
+## Latest audit: denominator groups and joint correlations
+
+**[Paper proofs; not formalized in Lean]** Exact arithmetic-jump grouping gives O(1/log D) total individual group energy. Including correlations of reduced height at most floor(log D/log log D) still gives a vanishing contribution. An independent rational certificate sharpens the constant to G<10.
+
+- [Independent new-response audit](continuation/2026-11-29_arithmetic_phase_round3_audit/AUDIT_RU.md): proofs, the exact group/projection bridge, scope and remaining correlation sum.
+- **[Current self-contained Qwen task](continuation/2026-11-29_arithmetic_phase_round3_audit/QWEN_NEXT_TASK_RU.md)**: a constant budget for the original phase-zero energy on one unbounded integer subsequence, with unchanged coefficients.
+- [Code and evidence](continuation/2026-11-29_arithmetic_phase_round3_audit/README.md): exact log-vector identities, the rational G certificate and independent 160-bit outward phase certificates.
+- Groups share Fourier frequencies. Small individual energies do not bound their joint energy. The additive return from a small symmetric phase average costs less than 1/8; the large two-prime projection return costs less than 9/10. The local average, complementary projection and high-height correlations remain uncontrolled at the target scale.
+
+## Previous audit: terminal window and prime-ratio correlations
 
 **[Paper proofs; not formalized in Lean]** The terminal local-energy window has a budget below 3/40, and the local diagonal error is improved to 2. The complete prime-ratio family in J has a positive linear coefficient k0, independently certified with Arb and an analytical infinite-tail bound.
 
 - [Independent second-response audit](continuation/2026-11-29_local_energy_round2_audit/AUDIT_RU.md): accepted arguments, improved constants, exact operator factorization and the remaining target.
-- **[Current self-contained Qwen task](continuation/2026-11-29_local_energy_round2_audit/QWEN_NEXT_TASK_RU.md)**: a constant budget for the original joint energy, or its equivalent remaining integral, on one unbounded integer subsequence.
+- **[Previous self-contained Qwen task](continuation/2026-11-29_local_energy_round2_audit/QWEN_NEXT_TASK_RU.md)**: a constant budget for the original joint energy, or its equivalent remaining integral, on one unbounded integer subsequence.
 - [Code and evidence](continuation/2026-11-29_local_energy_round2_audit/README.md): two independent interval kernel routes, arithmetic checks and large-window reproduction through D = 1000000.
 - The remaining phase average still tends to 1/2 after removing the terminal window. Phase-zero control remains open. The prime-ratio result concerns the full J kernel and does not automatically transfer to the local kernel.
 
