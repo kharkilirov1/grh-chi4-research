@@ -2,6 +2,14 @@
 
 Changes to scientific status must cite the corresponding evidence and must not be inferred from a successful build.
 
+## 2026-11-29 — Second-response dual localization audit
+
+- Accept the exact dual norm identity and independently verify the unconditional exterior-energy constant 100 for every integer cutoff with log D at least 10.
+- Preserve the joint inner energy and its positive boundary square; add the exact smallest-cell contribution and retain the original bounded-subsequence target.
+- Verify the coherent-frequency counterexample, the complete geometric balance and a new two-route Arb certificate for the positive derivative jump at n = 11.
+- Reproduce the periodic and low-frequency tables; separately inspect the previously published diagnostic witness data through D = 10000.
+- Add a self-contained constructive follow-up task and isolated fresh finite checks to both existing required CI jobs. No infinite norm bound or new Lean theorem is claimed.
+
 ## 2026-11-29 — First-response variance and scale audit
 
 - Accept the exact weighted-variance tail identity and sharpen its uniform constant to 11700/49 after treating the two smallest cutoffs separately.

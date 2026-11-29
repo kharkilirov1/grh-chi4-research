@@ -12,14 +12,23 @@ Arithmetic candidates, numerical experiments, interval certificates, and Lean le
 
 [Русский](README.md) · [Current status](docs/RESEARCH_STATUS.md) · [Exact obligations](docs/MISSING_LINK_SPEC.md) · [Roadmap](docs/ROADMAP.md) · [Formal boundary](docs/FORMAL_BOUNDARY.md)
 
-## Latest audit: first response to the constructive task
+## Latest audit: second response and dual localization
+
+**[Paper proofs; not formalized in Lean]** The exact dual norm representation and the exterior-energy bound of 100 are independently verified for every integer cutoff with $\log D\ge10$, outside $0<t<\sqrt{\log\log D}/(\log D)^2$.
+
+- [Independent second-response audit](continuation/2026-11-29_dual_localization_audit/AUDIT_RU.md): accepted proofs, scope and the exact remaining target.
+- **[Current self-contained Qwen task](continuation/2026-11-29_dual_localization_audit/QWEN_NEXT_TASK_RU.md)**: bound the joint inner energy along one unbounded sequence with the original fixed coefficients.
+- [Code and evidence](continuation/2026-11-29_dual_localization_audit/README.md): exact rational identities, independently reproduced tables and a new Arb certificate of the positive derivative jump at n = 11.
+- The full norm is still uncontrolled: $\mathcal E(D)\le J(D)\le\mathcal E(D)+100$ is proved, while boundedness of $\mathcal E(D_j)$ remains open.
+
+## Previous audit: first response to the constructive task
 
 **[Paper proofs; not formalized in Lean]** The exact weighted-variance representation removes the separate remainder in the coordinate-tail estimate. The cutoff at $\lceil D^{3/2}\rceil$ now has a uniform constant $11700/49<239$ instead of the earlier 2203.
 
 - [Independent first-response audit](continuation/2026-11-29_variance_scale_audit/AUDIT_RU.md): accepted identities, repaired scale-average proofs, quantifier checks and the remaining target.
 - [Reproducible code and evidence](continuation/2026-11-29_variance_scale_audit/README.md): six finite scales, Laplace-kernel checks and a counterexample to one lattice-counting estimate.
 - A separate unsigned-model limit is proved, with coefficient $0.000270577633129112\ldots$. This does not settle the fixed signed family.
-- **[Current self-contained Qwen task](continuation/2026-11-29_cholesky_audit/QWEN_NEXT_TASK_RU.md)** remains unchanged; the requested uniform bound is still unproved.
+- **[Previous self-contained Qwen task](continuation/2026-11-29_cholesky_audit/QWEN_NEXT_TASK_RU.md)** preserves the original formulation; the requested uniform bound is still unproved.
 
 ## Previous result and constructive task
 

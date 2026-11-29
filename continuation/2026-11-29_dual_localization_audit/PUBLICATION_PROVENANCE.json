@@ -1,0 +1,101 @@
+{
+  "base_commit": "501c9b1093279cf7fab4d09e4faa70f9c305eb3b",
+  "input": "User-supplied second-response text; referenced original Markdown/ZIP unavailable",
+  "original_external_files_verified": false,
+  "original_numeric_json_preserved": true,
+  "new_lean_declarations": false,
+  "files": [
+    {
+      "source_artifact": "second_answer_duality_audit/DUALITY_AUDIT.md",
+      "published_file": "duality/DUALITY_AUDIT.md",
+      "adaptations": [
+        "Use GitHub-compatible Markdown math delimiters; mathematical content unchanged",
+        "State the existing period-4 scope explicitly in section 6 heading"
+      ],
+      "original_sha256": "13b9324394990509e1b18aa9bbaf10ddd7d4591aeda43d97d0aab50a882a89b0",
+      "published_sha256": "413d68da6865563abbeba710cba7152789d533472d32e2fbd5f93a2cd658834c"
+    },
+    {
+      "source_artifact": "second_answer_duality_audit/EXPECTATIONS.md",
+      "published_file": "duality/EXPECTATIONS.md",
+      "adaptations": [],
+      "original_sha256": "506b3c5e7b75eb998508ea52b7d18d02c713fe22748bb9446a8ae528358acb8c",
+      "published_sha256": "506b3c5e7b75eb998508ea52b7d18d02c713fe22748bb9446a8ae528358acb8c"
+    },
+    {
+      "source_artifact": "second_answer_duality_audit/check_duality.py",
+      "published_file": "duality/check_duality.py",
+      "adaptations": [],
+      "original_sha256": "77f9125a0d0a8e108be2bbd710d43d1473782effd44977092cc1ec3368e99624",
+      "published_sha256": "77f9125a0d0a8e108be2bbd710d43d1473782effd44977092cc1ec3368e99624"
+    },
+    {
+      "source_artifact": "second_answer_duality_audit/duality_checks.json",
+      "published_file": "duality/duality_checks.json",
+      "adaptations": [],
+      "original_sha256": "c35e1aa33b0e8656bb6038c78bd3af2ad3506d95c303c72d51147c99e0fd6971",
+      "published_sha256": "c35e1aa33b0e8656bb6038c78bd3af2ad3506d95c303c72d51147c99e0fd6971"
+    },
+    {
+      "source_artifact": "second_answer_geometry_audit/GEOMETRY_EXPECTATIONS.md",
+      "published_file": "geometry/GEOMETRY_EXPECTATIONS.md",
+      "adaptations": [],
+      "original_sha256": "c777782b21bbb4ac6dd5d152441e1180532f74a9beaad2afd678fade8bc278e2",
+      "published_sha256": "c777782b21bbb4ac6dd5d152441e1180532f74a9beaad2afd678fade8bc278e2"
+    },
+    {
+      "source_artifact": "second_answer_geometry_audit/GEOMETRY_AUDIT_RU.md",
+      "published_file": "geometry/GEOMETRY_AUDIT_RU.md",
+      "adaptations": [
+        "Use GitHub-compatible Markdown math delimiters; mathematical content unchanged"
+      ],
+      "original_sha256": "02ac9e54cf597e8f61fd9303ed8c2a3a59ecd1f778a15b7f3bf59fc6dcd912de",
+      "published_sha256": "36eebd5f5eb7579ada985a6a78903b2b5c315bd90f87a0f171f7d034fdd9e04c"
+    },
+    {
+      "source_artifact": "second_answer_geometry_audit/check_second_geometry.py",
+      "published_file": "geometry/check_second_geometry.py",
+      "adaptations": [],
+      "original_sha256": "a2b58e886270eeb933552fc29bc41f449a0842e0728a78288d9eea79940bfd2c",
+      "published_sha256": "a2b58e886270eeb933552fc29bc41f449a0842e0728a78288d9eea79940bfd2c"
+    },
+    {
+      "source_artifact": "second_answer_geometry_audit/second_geometry_checks.json",
+      "published_file": "geometry/second_geometry_checks.json",
+      "adaptations": [],
+      "original_sha256": "e2f632f4b4131d647de2fc7bbc7c4a2fc5dbdf09eb2d69ac597897b410f1a400",
+      "published_sha256": "e2f632f4b4131d647de2fc7bbc7c4a2fc5dbdf09eb2d69ac597897b410f1a400"
+    },
+    {
+      "source_artifact": "second_answer_constant_audit/MATH_REPORT.md",
+      "published_file": "constants/CONSTANT_AUDIT.md",
+      "adaptations": [
+        "Filename only",
+        "Use GitHub-compatible Markdown math delimiters; mathematical content unchanged"
+      ],
+      "original_sha256": "7e6dc14cd751f2e24613a15237b31bb193a4b380364fed6027c8b065018672f7",
+      "published_sha256": "553686261ed490ea772d1e575abc2dbdc79f17dbd08665f81863f589ffdc1b73"
+    },
+    {
+      "source_artifact": "second_answer_constant_audit/EXPECTATIONS.md",
+      "published_file": "constants/EXPECTATIONS.md",
+      "adaptations": [],
+      "original_sha256": "1e391c841ee7f6de36697c5e4fe7f9b2e06fb50100eb5a85c7aad9012dcaa6cb",
+      "published_sha256": "1e391c841ee7f6de36697c5e4fe7f9b2e06fb50100eb5a85c7aad9012dcaa6cb"
+    },
+    {
+      "source_artifact": "second_answer_constant_audit/check_second_constants.py",
+      "published_file": "constants/check_second_constants.py",
+      "adaptations": [],
+      "original_sha256": "e4943c9d95842b5d83fd8719499d1071474b972db6afc6894a2860760173aed1",
+      "published_sha256": "e4943c9d95842b5d83fd8719499d1071474b972db6afc6894a2860760173aed1"
+    },
+    {
+      "source_artifact": "second_answer_constant_audit/constant_audit_results.json",
+      "published_file": "constants/constant_audit_results.json",
+      "adaptations": [],
+      "original_sha256": "139bbd497656a4720634c3d637cca074639fc98b624438b793b8a4e1afe6c6ec",
+      "published_sha256": "139bbd497656a4720634c3d637cca074639fc98b624438b793b8a4e1afe6c6ec"
+    }
+  ]
+}

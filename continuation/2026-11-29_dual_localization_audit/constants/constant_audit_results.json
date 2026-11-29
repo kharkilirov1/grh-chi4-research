@@ -1,0 +1,202 @@
+{
+  "status": "PASS",
+  "scope": "Independent finite identity checks and exact arithmetic checks for the analytic constant proof; no claim of full-norm boundedness.",
+  "theorem_domain": "integer D >= ceil(exp(10)) = 22027",
+  "table_domain_note": "The supplied D <= 100 and N <= 400 tables test identities only; they do not sample the theorem's D-domain.",
+  "precision_note": "Binary64 and Decimal(precision=70) are not interval enclosures. Rational certificates are exact.",
+  "periodic_gram": [
+    {
+      "D": 10,
+      "gcd_sum_binary64": 0.8897348486707275,
+      "rational_jump_integral_binary64": 0.8897348486707274,
+      "absolute_route_difference_binary64": 1.1102230246251565e-16,
+      "supplied_value": 0.8897348486707274,
+      "jump_intervals_on_0_1": 7,
+      "gcd_sum_decimal70": "0.8897348486707274619846104078549373785002312843396389801370319254800204",
+      "rational_jump_integral_decimal70": "0.8897348486707274619846104078549373785002312843396389801370319254800201",
+      "absolute_route_difference_decimal70": "3E-70",
+      "passed": true
+    },
+    {
+      "D": 30,
+      "gcd_sum_binary64": 0.8526169688388118,
+      "rational_jump_integral_binary64": 0.8526169688388118,
+      "absolute_route_difference_binary64": 0.0,
+      "supplied_value": 0.8526169688388117,
+      "jump_intervals_on_0_1": 70,
+      "gcd_sum_decimal70": "0.8526169688388117623937531100206665662788543477620222530863281283547806",
+      "rational_jump_integral_decimal70": "0.8526169688388117623937531100206665662788543477620222530863281283547802",
+      "absolute_route_difference_decimal70": "4E-70",
+      "passed": true
+    },
+    {
+      "D": 100,
+      "gcd_sum_binary64": 0.834693123588383,
+      "rational_jump_integral_binary64": 0.834693123588383,
+      "absolute_route_difference_binary64": 0.0,
+      "supplied_value": 0.8346931235883828,
+      "jump_intervals_on_0_1": 854,
+      "gcd_sum_decimal70": "0.8346931235883829828606784520971676144156922773788681063540202032469072",
+      "rational_jump_integral_decimal70": "0.8346931235883829828606784520971676144156922773788681063540202032469090",
+      "absolute_route_difference_decimal70": "1.8E-69",
+      "passed": true
+    }
+  ],
+  "low_frequency_energy": [
+    {
+      "N": 10,
+      "double_kernel_binary64": 0.25379675502887145,
+      "step_integral_plus_boundary_binary64": 0.25379675502887156,
+      "boundary_binary64": 0.011321356601688152,
+      "absolute_route_difference_binary64": 1.1102230246251565e-16,
+      "supplied_value": 0.253796755028872,
+      "double_kernel_decimal70": "0.2537967550288715640776969518264057935676268190407344687935054682443143",
+      "step_integral_plus_boundary_decimal70": "0.2537967550288715640776969518264057935676268190407344687935054682443140",
+      "absolute_route_difference_decimal70": "3E-70",
+      "passed": true
+    },
+    {
+      "N": 100,
+      "double_kernel_binary64": 0.6956204995701722,
+      "step_integral_plus_boundary_binary64": 0.6956204995701734,
+      "boundary_binary64": 0.00012670853910054053,
+      "absolute_route_difference_binary64": 1.1102230246251565e-15,
+      "supplied_value": 0.695620499570173,
+      "double_kernel_decimal70": "0.6956204995701733250465379277872428046469399333327927609614574608196499",
+      "step_integral_plus_boundary_decimal70": "0.6956204995701733250465379277872428046469399333327927609614574608196464",
+      "absolute_route_difference_decimal70": "3.5E-69",
+      "passed": true
+    },
+    {
+      "N": 400,
+      "double_kernel_binary64": 0.8991835093356549,
+      "step_integral_plus_boundary_binary64": 0.8991835093356554,
+      "boundary_binary64": 0.05652295634564774,
+      "absolute_route_difference_binary64": 4.440892098500626e-16,
+      "supplied_value": 0.899183509335655,
+      "double_kernel_decimal70": "0.8991835093356553142894169025640506262057664958204651202240681033032861",
+      "step_integral_plus_boundary_decimal70": "0.8991835093356553142894169025640506262057664958204651202240681033032711",
+      "absolute_route_difference_decimal70": "1.50E-68",
+      "passed": true
+    }
+  ],
+  "component_diagnostics": [
+    {
+      "T": 10.0,
+      "N": 100,
+      "delta": 0.015174271293851465,
+      "harmonic_norm_bound": 1.0,
+      "low_frequency_squared_bound": 18.0,
+      "high_frequency_squared_bound_as_supplied": 17.778198622295697,
+      "remainder_squared_bound": 0.047322015537034585,
+      "triangle_squared_bound_using_these_values": 93.6365303906018,
+      "passed": true
+    },
+    {
+      "T": 10.1,
+      "N": 102,
+      "delta": 0.01490738437230828,
+      "harmonic_norm_bound": 1.0,
+      "low_frequency_squared_bound": 17.99823546711107,
+      "high_frequency_squared_bound_as_supplied": 17.77818394875187,
+      "remainder_squared_bound": 0.0434914004042522,
+      "triangle_squared_bound_using_these_values": 93.4585653015631,
+      "passed": true
+    },
+    {
+      "T": 12.0,
+      "N": 144,
+      "delta": 0.01094693519358378,
+      "harmonic_norm_bound": 1.0,
+      "low_frequency_squared_bound": 18.0,
+      "high_frequency_squared_bound_as_supplied": 17.77799680146183,
+      "remainder_squared_bound": 0.00854547834783186,
+      "triangle_squared_bound_using_these_values": 91.23074402177973,
+      "passed": true
+    },
+    {
+      "T": 20.0,
+      "N": 400,
+      "delta": 0.004327045956505713,
+      "harmonic_norm_bound": 1.0,
+      "low_frequency_squared_bound": 18.0,
+      "high_frequency_squared_bound_as_supplied": 17.777811998486612,
+      "remainder_squared_bound": 6.605103286455863e-06,
+      "triangle_squared_bound_using_these_values": 89.52159068008639,
+      "passed": true
+    },
+    {
+      "T": 50.0,
+      "N": 2500,
+      "delta": 0.0007911533864355908,
+      "harmonic_norm_bound": 1.0,
+      "low_frequency_squared_bound": 18.0,
+      "high_frequency_squared_bound_as_supplied": 17.77777892178132,
+      "remainder_squared_bound": 2.958188123424552e-18,
+      "triangle_squared_bound_using_these_values": 89.47288981812562,
+      "passed": true
+    },
+    {
+      "T": 100.0,
+      "N": 10000,
+      "delta": 0.0002145966026289347,
+      "harmonic_norm_bound": 1.0,
+      "low_frequency_squared_bound": 18.0,
+      "high_frequency_squared_bound_as_supplied": 17.77777786194668,
+      "remainder_squared_bound": 1.938730173536271e-39,
+      "triangle_squared_bound_using_these_values": 89.4728874079533,
+      "passed": true
+    }
+  ],
+  "exact_rational_certificates": [
+    {
+      "name": "e10_positive_Taylor_lower_gt_10000",
+      "left_exact": "34374418261/1702701",
+      "relation": ">",
+      "right_exact": "10000",
+      "left_float": 20188.170595424563,
+      "right_float": 10000.0,
+      "passed": true
+    },
+    {
+      "name": "e2_Taylor_plus_geometric_upper_lt_10",
+      "left_exact": "5431/735",
+      "relation": "<",
+      "right_exact": "10",
+      "left_float": 7.389115646258503,
+      "right_float": 10.0,
+      "passed": true
+    },
+    {
+      "name": "high_frequency_uniform_constant_lt_18",
+      "left_exact": "9601/540",
+      "relation": "<",
+      "right_exact": "18",
+      "left_float": 17.77962962962963,
+      "right_float": 18.0,
+      "passed": true
+    },
+    {
+      "name": "remainder_uniform_constant_lt_one_quarter",
+      "left_exact": "120003/1000000",
+      "relation": "<",
+      "right_exact": "1/4",
+      "left_float": 0.120003,
+      "right_float": 0.25,
+      "passed": true
+    },
+    {
+      "name": "sqrt18_lt_17_over_4",
+      "left_exact": "18",
+      "relation": "<",
+      "right_exact": "289/16",
+      "left_float": 18.0,
+      "right_float": 18.0625,
+      "passed": true
+    }
+  ],
+  "sha256": {
+    "EXPECTATIONS.md": "1e391c841ee7f6de36697c5e4fe7f9b2e06fb50100eb5a85c7aad9012dcaa6cb",
+    "check_second_constants.py": "e4943c9d95842b5d83fd8719499d1071474b972db6afc6894a2860760173aed1"
+  }
+}
