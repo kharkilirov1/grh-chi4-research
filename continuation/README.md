@@ -15,7 +15,9 @@
 
 ## Последующие независимые аудиты
 
-- **[Арифметические группы, фазы и проекции](2026-11-29_arithmetic_phase_round3_audit/AUDIT_RU.md)** — последний аудит; [текущее самодостаточное задание](2026-11-29_arithmetic_phase_round3_audit/QWEN_NEXT_TASK_RU.md), [код и сертификаты](2026-11-29_arithmetic_phase_round3_audit/README.md).
+- **[Граница частот и согласованность масштабов](2026-11-29_scale_boundary_audit/AUDIT_RU.md)** — последний аудит; [текущее самодостаточное задание](2026-11-29_scale_boundary_audit/QWEN_NEXT_TASK_RU.md). Совместные приращения, точный баланс в фазе 0, общий центрируемый профиль и улучшенный бюджет накопления; целевая ограниченность не доказана.
+
+- **[Арифметические группы, фазы и проекции](2026-11-29_arithmetic_phase_round3_audit/AUDIT_RU.md)** — предыдущий аудит; [предыдущее самодостаточное задание](2026-11-29_arithmetic_phase_round3_audit/QWEN_NEXT_TASK_RU.md), [код и сертификаты](2026-11-29_arithmetic_phase_round3_audit/README.md).
 
 - **[Второй ответ о локальной энергии: окна и корреляции](2026-11-29_local_energy_round2_audit/AUDIT_RU.md)** — предыдущий аудит; [предыдущее самодостаточное задание](2026-11-29_local_energy_round2_audit/QWEN_NEXT_TASK_RU.md), [независимый код и сертификаты](2026-11-29_local_energy_round2_audit/README.md).
 

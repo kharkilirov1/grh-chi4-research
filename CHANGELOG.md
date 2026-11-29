@@ -2,6 +2,15 @@
 
 Changes to scientific status must cite the corresponding evidence and must not be inferred from a successful build.
 
+## 2026-11-29 — Scale boundary and centered-increment audit
+
+- Accept the localized frequency test only in its proved direction, bounding arithmetic sums through energy; retain the unchanged sparse integer-subsequence target.
+- Accept $H_X\to A_0$ and joint scale increments; sharpen their phase-averaged energy budget to <8 without claiming phase-zero control.
+- Verify the exact phase-zero $\mathcal N+\mathcal M-\mathcal O$ balance, improve the low-height budget to $h^3+h^2R/4$, and bound the accumulated error by $h/(4\log T_N)+2/(3T_N)$, where $h=\log2$.
+- Identify scale remainders as differences of one common $L^2$ profile and prove exact centering without a value $V(0)$. A one-sided signed drift bound $\le AT+B$ would suffice but remains unproved.
+- Publish the [current audit](continuation/2026-11-29_scale_boundary_audit/AUDIT_RU.md) and [self-contained next task](continuation/2026-11-29_scale_boundary_audit/QWEN_NEXT_TASK_RU.md); retain a fixed dyadic chain and the square-root Cesàro criterion as sufficient routes only.
+- Keep root open tickets open. No new Lean declaration, verification of the originally supplied ZIP, or literature-priority claim is made.
+
 ## 2026-11-29 — Arithmetic phase round 3 audit
 
 - Accept exact denominator grouping and the vanishing low-reduced-height joint contribution; establish the same estimate on any measurable positive integration domain.

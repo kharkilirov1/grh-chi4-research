@@ -12,12 +12,22 @@ Arithmetic candidates, numerical experiments, interval certificates, and Lean le
 
 [Русский](README.md) · [Current status](docs/RESEARCH_STATUS.md) · [Exact obligations](docs/MISSING_LINK_SPEC.md) · [Roadmap](docs/ROADMAP.md) · [Formal boundary](docs/FORMAL_BOUNDARY.md)
 
-## Latest audit: denominator groups and joint correlations
+## Latest audit: frequency boundaries and scale consistency
+
+**[Paper proofs; not formalized in Lean]** The law $H_X\to A_0$, the joint scale increment and its phase-averaged budget <8 are accepted. The frequency test bounds an arithmetic sum by the energy; it does not provide the converse energy upper bound.
+
+- [Independent audit](continuation/2026-11-29_scale_boundary_audit/AUDIT_RU.md): the exact phase-zero balance $\mathcal N+\mathcal M-\mathcal O$, the improved low-reduced-height budget $h^3+h^2R/4$ and the explicit accumulated error $h/(4\log T_N)+2/(3T_N)$, with $h=\log2$.
+- **[Current self-contained Qwen task](continuation/2026-11-29_scale_boundary_audit/QWEN_NEXT_TASK_RU.md)**: bound the unchanged joint energy on one unbounded, possibly arbitrarily sparse, integer subsequence using the original coefficients.
+- Remainders at different scales are differences of one common $L^2$ profile. Exact centering is proved without assigning a value to $V(0)$. A one-sided signed energy-drift bound $\le AT+B$ is sufficient but unproved. A fixed doubling chain and the Cesàro mean of square roots of increment energies are sufficient routes only.
+
+The target bound and root open tickets remain open. This audit claims no new Lean declaration, verification of the originally supplied ZIP, or literature priority.
+
+## Previous audit: denominator groups and joint correlations
 
 **[Paper proofs; not formalized in Lean]** Exact arithmetic-jump grouping gives O(1/log D) total individual group energy. Including correlations of reduced height at most floor(log D/log log D) still gives a vanishing contribution. An independent rational certificate sharpens the constant to G<10.
 
 - [Independent new-response audit](continuation/2026-11-29_arithmetic_phase_round3_audit/AUDIT_RU.md): proofs, the exact group/projection bridge, scope and remaining correlation sum.
-- **[Current self-contained Qwen task](continuation/2026-11-29_arithmetic_phase_round3_audit/QWEN_NEXT_TASK_RU.md)**: a constant budget for the original phase-zero energy on one unbounded integer subsequence, with unchanged coefficients.
+- **[Previous self-contained Qwen task](continuation/2026-11-29_arithmetic_phase_round3_audit/QWEN_NEXT_TASK_RU.md)**: a constant budget for the original phase-zero energy on one unbounded integer subsequence, with unchanged coefficients.
 - [Code and evidence](continuation/2026-11-29_arithmetic_phase_round3_audit/README.md): exact log-vector identities, the rational G certificate and independent 160-bit outward phase certificates.
 - Groups share Fourier frequencies. Small individual energies do not bound their joint energy. The additive return from a small symmetric phase average costs less than 1/8; the large two-prime projection return costs less than 9/10. The local average, complementary projection and high-height correlations remain uncontrolled at the target scale.
 

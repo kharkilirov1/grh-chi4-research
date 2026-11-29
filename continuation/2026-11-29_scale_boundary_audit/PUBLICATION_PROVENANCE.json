@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-29",
+  "base_commit": "e6e9f5253426a945acb5d21659d2148547ce2406",
+  "input": "User-supplied scale boundary verification text; editorial record in INPUT_CLAIMS_RU.md",
+  "original_user_archive_verified": false,
+  "independent_recomputation": true,
+  "infinite_bounded_subsequence_proved": false,
+  "new_lean_declarations": false,
+  "literature_priority_assessed": false,
+  "correlation_scope": "Original fixed arithmetic coefficients and phase zero; arbitrary sparse integer subsequence remains the target. Dyadic and increment-norm criteria are sufficient routes only.",
+  "new_analytical_results": [
+    "Sharpened finite localized Fourier-test constants; direction of implication retained",
+    "Phase-average increment budget improved from 10 to 8, without phase-zero transfer",
+    "Low-height new-annulus error bounded by log(2)^3+log(2)^2 R/4",
+    "Explicit accumulated dyadic error log(2)/(4 log T_N)+2/(3 T_N)",
+    "Exact common-profile coboundary and centered telescoping without assigning V(0)",
+    "Exact bridge to denominator-group scale differences and triangular second difference",
+    "Summable first-harmonic removal from the increment sqrt-Cesaro criterion",
+    "Sufficient one-sided signed energy-drift gate with original arithmetic input still unproved",
+    "Scale-coherent auxiliary countermodel to norm-only phase transfer; prescribed coefficients changed",
+    "Optional scalar dyadic-difference reduction of the increment group diagonal with its missing input explicitly retained"
+  ],
+  "imported_independent_audit_artifacts": [
+    {
+      "source_artifact": "scale_frequency_audit/EXPECTATIONS.md",
+      "published_file": "frequency/EXPECTATIONS.md",
+      "original_sha256": "3406ca977567f28b7fd19a93a863da321b3caf245d366d57417e94cf8be5858c",
+      "published_sha256": "3406ca977567f28b7fd19a93a863da321b3caf245d366d57417e94cf8be5858c",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "scale_frequency_audit/REPORT_RU.md",
+      "published_file": "frequency/REPORT_RU.md",
+      "original_sha256": "a585b091c908afecf0d478881c016e34d17fff1b87f51ec56871190107cbdff5",
+      "published_sha256": "a585b091c908afecf0d478881c016e34d17fff1b87f51ec56871190107cbdff5",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "scale_frequency_audit/check_frequency.py",
+      "published_file": "frequency/check_frequency.py",
+      "original_sha256": "ff3f19c64ebae0c76142a4e126543bf8466adc3428cfdfa406671dbc3060b1fb",
+      "published_sha256": "ff3f19c64ebae0c76142a4e126543bf8466adc3428cfdfa406671dbc3060b1fb",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "scale_frequency_audit/frequency_checks.json",
+      "published_file": "frequency/frequency_checks.json",
+      "original_sha256": "6ef0ccd91ea7b4203e2f425ada4c6565f1b8c0e44907869b60accd3f77769a4c",
+      "published_sha256": "6ef0ccd91ea7b4203e2f425ada4c6565f1b8c0e44907869b60accd3f77769a4c",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "scale_energy_audit/EXPECTATIONS.md",
+      "published_file": "energy/EXPECTATIONS.md",
+      "original_sha256": "360b2e3427de5f8bd40e1c7c76d4d711b1cb0fe305f6d4efead1ddd0a0c4889d",
+      "published_sha256": "360b2e3427de5f8bd40e1c7c76d4d711b1cb0fe305f6d4efead1ddd0a0c4889d",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "scale_energy_audit/REPORT_RU.md",
+      "published_file": "energy/REPORT_RU.md",
+      "original_sha256": "6e9dcffe5e7ace6787294c0f08279a7f0b45b09e034adef021caf8c9c95daa3d",
+      "published_sha256": "6e9dcffe5e7ace6787294c0f08279a7f0b45b09e034adef021caf8c9c95daa3d",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "scale_energy_audit/check_energy.py",
+      "published_file": "energy/check_energy.py",
+      "original_sha256": "87233f36030f104edee90ae84ba23fbe3b29c3db5c51201895b8a60ea864ce79",
+      "published_sha256": "87233f36030f104edee90ae84ba23fbe3b29c3db5c51201895b8a60ea864ce79",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "scale_energy_audit/energy_checks.json",
+      "published_file": "energy/energy_checks.json",
+      "original_sha256": "19ab9a42299dc30cb41ab0dbcb45a3bf06b8eee951f54a60c4b73af6f0649dfa",
+      "published_sha256": "19ab9a42299dc30cb41ab0dbcb45a3bf06b8eee951f54a60c4b73af6f0649dfa",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "scale_bridge_audit/EXPECTATIONS.md",
+      "published_file": "bridge/EXPECTATIONS.md",
+      "original_sha256": "7eb80339896a0ddcff0b1839f9451b91da6c0e4c13f4aa34026c79dce31f6044",
+      "published_sha256": "7eb80339896a0ddcff0b1839f9451b91da6c0e4c13f4aa34026c79dce31f6044",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "scale_bridge_audit/REPORT_RU.md",
+      "published_file": "bridge/REPORT_RU.md",
+      "original_sha256": "dad14f7520317deb1cd808e900dd10d77c38096fa2518fd1ace9f2775ce8a78e",
+      "published_sha256": "dad14f7520317deb1cd808e900dd10d77c38096fa2518fd1ace9f2775ce8a78e",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "scale_bridge_audit/check_bridge.py",
+      "published_file": "bridge/check_bridge.py",
+      "original_sha256": "0f0d6480acab7313cc22e0a5d414a90f69b07782c63846179d4042f6834ebb5d",
+      "published_sha256": "0f0d6480acab7313cc22e0a5d414a90f69b07782c63846179d4042f6834ebb5d",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "scale_bridge_audit/bridge_checks.json",
+      "published_file": "bridge/bridge_checks.json",
+      "original_sha256": "082016acff280b3b04827475c387987e693bb12e42b07bebb53b06cd339fa7f8",
+      "published_sha256": "082016acff280b3b04827475c387987e693bb12e42b07bebb53b06cd339fa7f8",
+      "adaptations": []
+    }
+  ]
+}
