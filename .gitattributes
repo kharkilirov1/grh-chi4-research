@@ -14,3 +14,10 @@ docs/assets/research-banner.svg text eol=lf
 
 # The owner's immutable handover has one original space at EOL (line 555).
 continuation/2026-11-30_gcd_energy_audit/INPUT_CHAT_RU.md whitespace=-blank-at-eol
+
+# Frozen owner inputs: retain manifest bytes, including inherited line endings.
+continuation/2026-12-01_unmarked_classes_audit/INPUT_CHAT_RU.md whitespace=-blank-at-eol
+continuation/2026-11-30_gcd3_balanced_mobius/check_marked.py whitespace=cr-at-eol,-blank-at-eof
+continuation/2026-11-30_gcd3_balanced_mobius/MARKED_PRIMES_RU.md whitespace=cr-at-eol
+continuation/2026-11-30_gcd3_balanced_mobius/COFACTORS_RU.md whitespace=-blank-at-eof
+continuation/2026-11-30_gcd3_balanced_mobius/check_cofactors.py whitespace=-blank-at-eof

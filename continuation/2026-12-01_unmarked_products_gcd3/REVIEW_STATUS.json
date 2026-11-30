@@ -1,0 +1,78 @@
+{
+  "target_proved": false,
+  "GRH_proved": false,
+  "analytic_bounds_formalized": false,
+  "analytic_notes": [
+    "COUPLED_EULER_RU.md",
+    "ALTERNATIVE_RU.md",
+    "PARITY_RU.md",
+    "INPUT_AUDIT_RU.md"
+  ],
+  "lean_profile_kernel": {
+    "version": "4.19.0",
+    "module": "BridgeIdentities.lean",
+    "sha256": "64890b9bdbc36c403b95a9706066357f5546b0ad76fd75bd0e9e99e7481af741",
+    "checked_declarations": [
+      "covariance",
+      "finite_psd",
+      "kernel",
+      "ordered_weight",
+      "profile_split",
+      "score",
+      "score_product",
+      "score_product_integrable",
+      "step",
+      "step_integrable",
+      "step_integral",
+      "step_mul"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "warning_as_error": true,
+    "null_twin": "changing min(u,v)-u*v to min(u,v)+u*v rejected: unsolved goals"
+  },
+  "finite_checks": {
+    "check_coupled.py": {
+      "sha256": "af4f84d5213928af80601ebbf470ca488db1d30b9a496d2256aed5830390b3aa",
+      "exit": 0,
+      "stdout": [
+        "true squarefree/gcd states: 19683 integer Euler equalities: 4",
+        "incorrect individual switch: 882 incorrect uncapped switch: 112",
+        "signs with both individual scores below threshold and joint fully on: [-1, 1]",
+        "digest of exact four-transform numerator: 9ba4bb3f954250df",
+        "PASS: finite algebra and negative controls only"
+      ]
+    },
+    "check_alternative.py": {
+      "sha256": "24163d854ed24579938f519a702f78985cc6398a055aaa9cbf20986a6b046d11",
+      "exit": 0,
+      "stdout": [
+        "{\"active_nontrivial_h\": 17, \"distinct_radicals\": 15, \"exact_coprime_ordered_pairs\": 90, \"exact_sum_digest\": \"816f18c8c7c2351e\", \"excluded_not_coprime\": 135, \"mutants_rejected\": 5, \"negative_correlation_entries\": 50, \"nonzero_off_diagonal\": 50, \"primes_included\": false, \"rows\": 15}",
+        "{\"active_nontrivial_h\": 19, \"distinct_radicals\": 37, \"exact_coprime_ordered_pairs\": 240, \"exact_sum_digest\": \"de72b1fdb3e17ac7\", \"excluded_not_coprime\": 201, \"mutants_rejected\": 5, \"negative_correlation_entries\": 106, \"nonzero_off_diagonal\": 124, \"primes_included\": true, \"rows\": 21}",
+        "PASS: two radical identities, center/sign/orientation controls; finite scope only"
+      ]
+    },
+    "check_parity.py": {
+      "sha256": "b9a9353f92b6f2a3ba1bfcbe9fd28f46f8a6d0fcea41c34a5cf6ddffc8a919a2",
+      "exit": 0,
+      "stdout": [
+        "exact gcd-3 states=6561; four Euler contrasts and four inverse Walsh masses agree",
+        "negative controls rejected: illegal joint occupancy, untwisted signs, broken marked pair",
+        "PASS: finite arithmetic only"
+      ]
+    }
+  },
+  "existing_project_regressions": {
+    "latest_unmarked_products_project": {
+      "status": "PASSED",
+      "local_path": "verification/latest_unmarked_products_project/status.json"
+    },
+    "latest_unmarked_products_continuation": {
+      "status": "PASSED",
+      "local_path": "verification/latest_unmarked_products_continuation/status.json"
+    }
+  }
+}

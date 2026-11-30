@@ -15,6 +15,7 @@ verification/latest/
 verification/latest_*/
 verification/ci/
 verification/work/
+verification/20261201_unmarked_classes_publication/
 
 # Local credentials and temporary transfer payloads
 .env
