@@ -1,0 +1,42 @@
+{
+  "result": "partial_bounds_only",
+  "target_proved": false,
+  "analytic_results_formalized_in_lean": false,
+  "scope": "Exact finite arithmetic controls; no test certifies an asymptotic estimate.",
+  "input_sha256": "7dc80c459a3690febebbeead0d17f799a1b390e6ed7422fa41f06513553d97e7",
+  "checks": {
+    "check_cofactors.py": {
+      "exit_code": 0,
+      "source_sha256": "120bbadb6b733e5a73256e416e1b61292f421c41283145a3c64b8bb77d160337",
+      "stdout": [
+        "local_masks: k=3,9,15,45 triples_checked=6912",
+        "sharp_chi_intervals: checks=66048 max_abs=1",
+        "coefficient_rows: n=168 short_factorizations=414 raw_short_nonzero_rows=85",
+        "mutations: one_side_filter_short_survivors=213 unsigned_mobius_bad_rows=106",
+        "n=165: full=1 retained=1 raw_q_le_3=-2 compensated_removed=0",
+        "gcd_pairs: checked=28224 exact3_pairs=2508 omit_9_bad_pairs=323 weighted_totals=-66,-66",
+        "gcd=9 witness: (u1,u2,q)=(3,15,1) (v1,v2,q')=(3,21,1) exact=0 omit_9=1",
+        "PASS: finite arithmetic identities and negative controls only"
+      ]
+    },
+    "check_rectangles.py": {
+      "exit_code": 0,
+      "source_sha256": "a1c03458c66ec91ac2703a8340732c40da42f6bf715b5e46eb873920a1af9ceb",
+      "stdout": [
+        "{\"covered_edges\": 624, \"discard_one_corner_detected\": 156, \"eligible_edges\": 2270, \"finite_tiles\": 98, \"nondefault_cutoff_improves_tiles\": 7, \"nonzero_exact_mixed_differences\": 156, \"omitted_gcd_gate_invalid_corners\": 75, \"rectangles\": 156, \"scope\": \"true coefficients/gcd; rational kernel controls only; no infinite quantifier\", \"status\": \"PASSED\"}"
+      ]
+    },
+    "check_marked.py": {
+      "exit_code": 0,
+      "source_sha256": "ed99ca43f697b5235b954c904ffb51e54fbb3311f14c47e7149667fe45719ff1",
+      "stdout": [
+        "pairing: 5 dyads, 163 disjoint opposite-character pairs",
+        "Euler: |S|=4, 2187 exact-gcd states, rational digest=f8678f0030ec91ab",
+        "Euler: |S|=3, 2187 exact-gcd states, rational digest=0c33c89ebf2ed854",
+        "degree cutoff: 699 supported states, J=2 exact; g=3 outside fails",
+        "nulls rejected: illegal gcd, outer sign, local sign, linear-only union",
+        "PASS: finite algebra only"
+      ]
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "signed_TARGET": "open",
+  "one_sign_TARGET": "open",
+  "HP": "open",
+  "laguerre_TARGET": "open",
+  "independent_GRH_proved": false,
+  "analytic_status": {
+    "CEN_LG_ONE_HB": "see EDGE_RU.md for centered sum, actual supports and cutoffs",
+    "Gram_growth": "paper: fixed ratios with controlled profiles; no global target",
+    "gcd3_limsup": "paper: positive limsup at sigma > 0, not uniform lower bound",
+    "large_mask": "paper: K* at every fixed positive sigma, not old K",
+    "C8_triangle_N_parity": "audited on their own masks; immutable originals",
+    "CLS1_4": "paper: signed class tails for all large real d, also for G=1-V_N",
+    "polynomial_interval_count": "paper: B <= C d^(1/40) at fixed parameters",
+    "PP1": "paper: upper at sigma > 0",
+    "PP2": "paper: lower only with an attained edge, only the pure two-prime subblock",
+    "unattained_edge": "paper: little-o at PP scale, not a fixed saving",
+    "low_class_compensation": "open"
+  },
+  "formal_declarations": {
+    "ArithmeticBlocks": {
+      "UnmarkedArithmetic.coeff": "def",
+      "UnmarkedArithmetic.free_cofactor_row": "theorem",
+      "UnmarkedArithmetic.prime_shift_coefficient": "theorem",
+      "UnmarkedArithmetic.c8_profile": "theorem",
+      "UnmarkedArithmetic.c8_range": "theorem",
+      "UnmarkedArithmetic.c8_unit": "theorem",
+      "UnmarkedArithmetic.mixed_rectangle": "theorem",
+      "UnmarkedArithmetic.paired_linear_cost": "theorem",
+      "UnmarkedArithmetic.capped_no_collision": "theorem",
+      "UnmarkedArithmetic.parity_inverse": "theorem",
+      "UnmarkedArithmetic.disjoint_remainder": "theorem",
+      "UnmarkedArithmetic.signed_remainder": "theorem",
+      "UnmarkedArithmetic.cutoff_shift_bound": "theorem",
+      "UnmarkedArithmetic.large_prime_gap": "theorem",
+      "UnmarkedArithmetic.local_symbol_contracts": "theorem",
+      "UnmarkedArithmetic.finite_gcd_symbol_positive": "theorem"
+    },
+    "EdgeAudit": {
+      "Gcd3Edge.centered_derivative": "theorem",
+      "Gcd3Edge.symmetric_density_zero": "theorem",
+      "Gcd3Edge.one_divisor_inversion": "theorem",
+      "Gcd3Edge.occupied_local_coefficient": "theorem",
+      "Gcd3Edge.two_axis_local_sum": "theorem",
+      "Gcd3Edge.mobius_fourier_factor": "theorem",
+      "Gcd3Edge.positive_local_factor": "theorem",
+      "Gcd3Edge.weighted_shift_error": "theorem",
+      "Gcd3Edge.gram_interpolated_jets": "theorem",
+      "Gcd3Edge.hb_ring": "theorem",
+      "Gcd3Edge.support_square": "theorem",
+      "Gcd3Edge.hb_interval": "theorem",
+      "Gcd3Edge.nine_mask_on_third": "theorem",
+      "Gcd3Edge.gram_dual_inner": "theorem",
+      "Gcd3Edge.square_norm_error": "theorem",
+      "Gcd3Edge.nineh_divisibility": "theorem"
+    },
+    "ClassBounds": {
+      "UnmarkedClassBounds.phase": "def",
+      "UnmarkedClassBounds.phase_norm": "theorem",
+      "UnmarkedClassBounds.angularCoeff": "def",
+      "UnmarkedClassBounds.angularCoeff_bound": "theorem",
+      "UnmarkedClassBounds.bicircle_bound": "theorem",
+      "UnmarkedClassBounds.degree": "def",
+      "UnmarkedClassBounds.geometric_finite": "theorem",
+      "UnmarkedClassBounds.rankin_finite": "theorem",
+      "UnmarkedClassBounds.rankin_tsum": "theorem"
+    },
+    "PrimeBlock": {
+      "GRHChi4PrimeBlock.ordered_off_diagonal_add_diagonal": "theorem",
+      "GRHChi4PrimeBlock.ordered_gram_with_diagonal": "theorem",
+      "GRHChi4PrimeBlock.diagonal_shift_weight": "theorem",
+      "GRHChi4PrimeBlock.compact_phase_minimum": "theorem"
+    },
+    "BridgeIdentities": {
+      "Gcd3Bridge.kernel": "def",
+      "Gcd3Bridge.ordered_weight": "theorem",
+      "Gcd3Bridge.profile_split": "theorem",
+      "Gcd3Bridge.step": "def",
+      "Gcd3Bridge.score": "def",
+      "Gcd3Bridge.step_mul": "theorem",
+      "Gcd3Bridge.step_integrable": "theorem",
+      "Gcd3Bridge.step_integral": "theorem",
+      "Gcd3Bridge.score_product": "theorem",
+      "Gcd3Bridge.score_product_integrable": "theorem",
+      "Gcd3Bridge.covariance": "theorem",
+      "Gcd3Bridge.finite_psd": "theorem"
+    }
+  },
+  "finite_stdout_sha256": {
+    "check_edge.py": "02bd50e6818cf2cfb475f3d1048e71fd1d250cd5272447bbe979762962839b55",
+    "check_classes.py": "f212fae09b44580245e9f396d4357953820f32766d3451801439f26a91b9deeb",
+    "check_prime_block.py": "64a204bdd0b2d1e07ad3d9a27266bf9e8d6b45620012cc49589ff7f0ca3c0c32"
+  },
+  "previous_manifests": {
+    "2026-11-30_gcd3_balanced_mobius": "7b6a78ab7d0c894983fdbcc454f1df1807049bdabef87e165e57ece9492a6c7a",
+    "2026-12-01_unmarked_products_gcd3": "f2d9b8f8b68d2bb5176f7dd27b0802fb6f2e4e280a1091c5ea3b01d9ac4df756"
+  },
+  "zip_sha256": "cb16df18541d275d5ff42361ce259ba5772affb4cb2a83830683b84154d48f9b",
+  "unverified_historical_counts": [
+    5564,
+    86436
+  ],
+  "scope": "Analytic proofs on paper; finite exact checks and isolated Lean declarations only. No formal proof of CLS, PP or GRH."
+}
