@@ -12,12 +12,22 @@ Arithmetic candidates, numerical experiments, interval certificates, and Lean le
 
 [Русский](README.md) · [Current status](docs/RESEARCH_STATUS.md) · [Exact obligations](docs/MISSING_LINK_SPEC.md) · [Roadmap](docs/ROADMAP.md) · [Formal boundary](docs/FORMAL_BOUNDARY.md)
 
-## Latest audit: the complete low-height increment and the joint remainder
+## New result: sparse subpower prime energy is sufficient
+
+**[Paper proof; not formalized in Lean]** A right-hand zero ρ=β+iγ, of any multiplicity, forces 1+Q_pr(D)≥c_ρD^(2β−1) for every real D≥1, with an explicit positive constant. Thus subpower growth of this prime-energy block along any unbounded integer subsequence, however sparse, implies GRH(χ₄).
+
+- [Complete Cauchy/Plancherel proof](continuation/2026-11-30_sparse_prime_energy_audit/THEOREM_RU.md), with an independent check of the original three-circles argument.
+- [Scope audit](continuation/2026-11-30_sparse_prime_energy_audit/AUDIT_RU.md): the accumulated upper bounds do not yet establish the required subpower subsequence.
+- [Self-contained additional task](continuation/2026-11-30_sparse_prime_energy_audit/NEXT_TASK_RU.md) seeks the arithmetic upper bound itself. The original fixed-mollifier TARGET remains a separate open task.
+
+This verifies a sufficient implication; it proves neither its arithmetic hypothesis nor GRH. Root open tickets retain their status, and no literature-priority claim is made.
+
+## Previous audit: the complete low-height increment and the joint remainder
 
 **[Paper proofs; not formalized in Lean]** The O(R) budget now covers the complete low-reduced-height signed increment, including old/new cross terms. Its scalar summability input is established, and both constants improve by a factor of four. Very distant second increments have a preserved scalar term and a remainder <(8/5)(log 2)²D²/E; the joint near-scale sector remains open.
 
 - [Independent audit](continuation/2026-11-30_joint_energy_partial_audit/AUDIT_RU.md): exact scope, checked classical inputs and the sufficient route through a signed increment of order log D.
-- **[Current self-contained Qwen task](continuation/2026-11-30_joint_energy_partial_audit/QWEN_NEXT_TASK_RU.md)** keeps the original coefficients and the arbitrarily sparse integer-subsequence target. A cutoff R≈log D has a bounded accumulated cost, which is enough for the target.
+- **[Qwen task for the original TARGET](continuation/2026-11-30_joint_energy_partial_audit/QWEN_NEXT_TASK_RU.md)** keeps the original coefficients and the arbitrarily sparse integer-subsequence target. A cutoff R≈log D has a bounded accumulated cost, which is enough for the target.
 - [Rigorous finite interval certificate](continuation/2026-11-30_joint_energy_partial_audit/sign/REPORT_RU.md): at D=22027 the old/new cross term exceeds 3/50 and M−O exceeds 9/100. This refutes the universal automatic sign M−O≤0, not the target.
 - The original ZIP is preserved byte-for-byte. Five reproducible check programs accompany the paper proofs and [input provenance](continuation/2026-11-30_joint_energy_partial_audit/INPUT_CLAIMS_RU.md). No new Lean declaration or literature-priority claim is made. The main target and root open tickets remain open.
 

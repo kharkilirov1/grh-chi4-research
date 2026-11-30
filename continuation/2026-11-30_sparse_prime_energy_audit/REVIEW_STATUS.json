@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-30",
+  "scope": "Independent analytic audit of sparse prime-energy sufficiency",
+  "mathematical_status": {
+    "right_zero_forces_all_scale_exact_power_lower_bound": "proved",
+    "sparse_subpower_prime_energy_implies_GRH_chi4": "proved",
+    "sparse_subpower_prime_energy_upper_condition": "not_proved",
+    "original_fixed_mollifier_bounded_subsequence_TARGET": "not_proved",
+    "GRH_chi4": "not_proved"
+  },
+  "lean_status": "not_formalized",
+  "new_lean_declarations": false,
+  "numeric_status": "none",
+  "root_ticket_status_changes": false,
+  "literature_priority": "not_checked_not_claimed",
+  "methods_reviewed": [
+    "Original compact three-circles argument",
+    "Sharp Cauchy and Plancherel argument with rational normalization",
+    "Multiplicity, constants, arbitrary sparse quantifiers and boundary terms",
+    "Comparison with accumulated upper estimates and their exact scope"
+  ],
+  "independent_review_tasks": [
+    "audit_sparse_prime_criterion",
+    "audit_sharp_growth",
+    "audit_criterion_scope"
+  ],
+  "main_file": "THEOREM_RU.md",
+  "main_bound": "1 + Q_pr(D) >= c_rho D^(2 Re(rho) - 1), every real D >= 1",
+  "constant": "(2 Re(rho)-1)^(2m-1) |L^(m)(rho)|^2 / (13 (2m-2)! |rho+1|^4)",
+  "proof_inputs": [
+    "Bounded character partial sums S in {0,1}",
+    "Elementary Chebyshev bound Psi(x) <= 3x",
+    "Absolutely convergent Euler logarithmic derivative in Re(s)>1",
+    "Fourier Plancherel and Cauchy integral formula",
+    "Functional-equation symmetry for the GRH conclusion"
+  ],
+  "not_assumed": [
+    "GRH",
+    "Simplicity or separation of zeros",
+    "Bounds on inverse derivatives at zeros",
+    "Boundedness of the fixed mollifier norm",
+    "Density of the chosen subsequence"
+  ]
+}

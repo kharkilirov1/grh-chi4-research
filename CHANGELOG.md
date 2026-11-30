@@ -2,6 +2,14 @@
 
 Changes to scientific status must cite the corresponding evidence and must not be inferred from a successful build.
 
+## 2026-11-30 — Sparse prime-energy criterion and sharp zero obstruction
+
+- Independently verify the arbitrary sparse-subsequence implication, including all zero multiplicities and constants independent of the scale.
+- Strengthen the original three-circles route to the all-scale bound 1+Q_pr(D)≥c_ρD^(2 Re(ρ)−1) using rational normalization, Fourier Plancherel and a directly justified Cauchy boundary integral.
+- Publish the [complete proof](continuation/2026-11-30_sparse_prime_energy_audit/THEOREM_RU.md), [scope audit](continuation/2026-11-30_sparse_prime_energy_audit/AUDIT_RU.md) and [additional upper-bound task](continuation/2026-11-30_sparse_prime_energy_audit/NEXT_TASK_RU.md).
+- Check that the existing growing bounds, monotonicity and weighted summability do not supply the new subpower hypothesis; preserve the original fixed-mollifier TARGET as a separate open task.
+- Add an integrity-only SHA256 check for the new paper-proof package to the existing source CI job. No new numerical certificate, Lean theorem, closed root ticket or literary-priority claim is introduced.
+
 ## 2026-11-30 — Complete low-height signed-increment audit
 
 - Accept O(R) for all low-height new/new and old/new terms, close scalar summability from a weaker classical input and sharpen both constants by a factor of four.
