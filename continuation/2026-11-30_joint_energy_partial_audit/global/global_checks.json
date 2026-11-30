@@ -1,0 +1,160 @@
+{
+  "status": "PASSED_FINITE_CONTROLS",
+  "script_sha256": "67de2b7e6f86fdc41f01400ee88ea26cc317e1aa95fc1b3eb17e7bdda93cb50b",
+  "expectations_sha256": "81a300370bf148e57c8e336369b6d4f80e886193577d9e06e17b767ffadbd763",
+  "exact_counts": {
+    "A1_exact_identity": 720,
+    "B2_weighted_tail": 780,
+    "C_large_inner_block_pairs": 535706
+  },
+  "additional_exact_counts": {
+    "C_root_boundary_and_block_cardinality_cases": 396
+  },
+  "arithmetic": "Python integers and fractions.Fraction only",
+  "parameters": {
+    "A_T0": [
+      {
+        "numerator": "1",
+        "denominator": "3"
+      },
+      {
+        "numerator": "10",
+        "denominator": "1"
+      },
+      {
+        "numerator": "31",
+        "denominator": "3"
+      }
+    ],
+    "A_h": [
+      {
+        "numerator": "1",
+        "denominator": "2"
+      },
+      {
+        "numerator": "2",
+        "denominator": "3"
+      },
+      {
+        "numerator": "3",
+        "denominator": "4"
+      }
+    ],
+    "A_N_inclusive": [
+      1,
+      80
+    ],
+    "B_N_inclusive": [
+      2,
+      40
+    ],
+    "B_M_range": "0 <= M <= N-2",
+    "B_p_definition": "(-1)^m*(m^2+3m)/(m+1)+(7m+2)/5",
+    "B_p_m_inclusive": [
+      0,
+      42
+    ],
+    "C_K": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "C_N_inclusive": [
+      2,
+      100
+    ]
+  },
+  "selected_exact_certificates": {
+    "A1": {
+      "T0": {
+        "numerator": "10",
+        "denominator": "1"
+      },
+      "h": {
+        "numerator": "2",
+        "denominator": "3"
+      },
+      "N": 80,
+      "TN": {
+        "numerator": "190",
+        "denominator": "3"
+      },
+      "lhs": {
+        "numerator": "1332",
+        "denominator": "1805"
+      },
+      "upper": {
+        "numerator": "72",
+        "denominator": "95"
+      },
+      "subtracted_correction": {
+        "numerator": "36",
+        "denominator": "1805"
+      }
+    },
+    "B2": {
+      "M": 7,
+      "N": 40,
+      "lhs": {
+        "numerator": "-68968",
+        "denominator": "123"
+      },
+      "rhs": {
+        "numerator": "-68968",
+        "denominator": "123"
+      },
+      "pN_minus_pM": {
+        "numerator": "79459",
+        "denominator": "820"
+      },
+      "initial_first_difference": {
+        "numerator": "3587",
+        "denominator": "180"
+      },
+      "initial_difference_multiplier": 33
+    },
+    "C": [
+      {
+        "K": 1,
+        "N": 100,
+        "block_start": 10,
+        "block_end": 98,
+        "block_size": 89,
+        "pair_count": 3916
+      },
+      {
+        "K": 2,
+        "N": 100,
+        "block_start": 8,
+        "block_end": 98,
+        "block_size": 91,
+        "pair_count": 4095
+      },
+      {
+        "K": 3,
+        "N": 100,
+        "block_start": 6,
+        "block_end": 98,
+        "block_size": 93,
+        "pair_count": 4278
+      },
+      {
+        "K": 5,
+        "N": 100,
+        "block_start": 5,
+        "block_end": 98,
+        "block_size": 94,
+        "pair_count": 4371
+      }
+    ]
+  },
+  "floating_arithmetic_used": false,
+  "all_D_analytical_theorems_machine_verified": false,
+  "infinite_bounded_subsequence_proved": false,
+  "new_lean_theorems_verified": false,
+  "original_arithmetic_coefficients_tested": false,
+  "original_user_archive_executed": false,
+  "original_user_archive_verified": false,
+  "scope": "Exact finite algebraic and combinatorial checks of accumulation, weighted telescoping, and retained index-block geometry. No arithmetic correlation estimate or TARGET proof."
+}

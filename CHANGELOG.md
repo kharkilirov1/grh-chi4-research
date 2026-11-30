@@ -2,6 +2,16 @@
 
 Changes to scientific status must cite the corresponding evidence and must not be inferred from a successful build.
 
+## 2026-11-30 — Complete low-height signed-increment audit
+
+- Accept O(R) for all low-height new/new and old/new terms, close scalar summability from a weaker classical input and sharpen both constants by a factor of four.
+- Preserve the exact scalar trace in second increments; improve the D²/E remainder coefficient from 8 to <8/5 and clarify the large remaining near-scale block.
+- Add a rigorous independent interval certificate X(22027)>3/50 and M−O>9/100, replacing floating-point evidence for this one finite counterexample with guaranteed outward enclosures.
+- Keep positive signed drift as a viable route: R≈log D has a bounded accumulated cost; a one-sided drift bound A log D+B would suffice but remains unproved.
+- Verify the full growing energy bound and distinguish literal primary-source estimates from the derived fixed-character strengthening. Preserve the original 30,030-byte ZIP and its ten entries.
+- Publish the [audit](continuation/2026-11-30_joint_energy_partial_audit/AUDIT_RU.md), [next task](continuation/2026-11-30_joint_energy_partial_audit/QWEN_NEXT_TASK_RU.md) and five fresh check programs. Add source and full reproduction steps to the existing CI jobs without changing permissions or required checks.
+- Keep TARGET, root open tickets and new Lean declarations unchanged; no priority claim is made.
+
 ## 2026-11-29 — Scale boundary and centered-increment audit
 
 - Accept the localized frequency test only in its proved direction, bounding arithmetic sums through energy; retain the unchanged sparse integer-subsequence target.

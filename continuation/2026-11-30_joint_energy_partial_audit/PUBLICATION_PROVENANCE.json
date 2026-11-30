@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "base_commit": "7e9e4f7142389adc8de726c2c938db1819a95d65",
+  "input": "Actual user archive and supplied joint-energy text; INPUT_CLAIMS_RU.md records scope",
+  "original_user_archive_bytes_verified": true,
+  "original_user_archive_proofs_reviewed": true,
+  "original_user_cpp_executed": false,
+  "original_user_all_numeric_rows_independently_recomputed": false,
+  "independent_recomputation": true,
+  "infinite_bounded_subsequence_proved": false,
+  "infinite_bounded_subsequence_verified": false,
+  "bounded_phase_zero_subsequence_proved": false,
+  "phase_zero_increment_bound_proved": false,
+  "all_D_analytical_theorems_machine_verified": false,
+  "all_D_analytic_theorems_machine_verified": false,
+  "countermodels_refute_original_target": false,
+  "new_lean_declarations": false,
+  "new_lean_theorems_verified": false,
+  "literature_priority_assessed": false,
+  "original_user_archive": {
+    "published_file": "input/joint_energy_partial_results_2026-11-30.zip",
+    "sha256": "2234f7ce4b21aaf7187317494e201eb9fdf28a86c4d91fd875fd5ed58ebb7ff1",
+    "bytes": 30030,
+    "extracted_directory": "input/original",
+    "extracted_files": 10,
+    "internal_hashes_checked": 9
+  },
+  "correlation_scope": "Original coefficients and phase zero. Complete low height and stated very distant sector controlled; high signed and joint near-scale remainders remain open.",
+  "new_analytical_results": [
+    "Scalar dyadic-difference summability needs only ordinary M(x)=O(x/log(x)^A), A>2",
+    "Preserving oddness divides both low-height constants by four",
+    "A cutoff R_n=floor(T_(n+1)) has a bounded accumulated price sufficient for the target",
+    "Second-difference remainder constant sharpened from 8 to less than 8/5",
+    "Exact scalar telescoping retains its boundary term",
+    "Explicit finite threshold for the growing full-energy upper bound",
+    "Positive physical splitting checked without a new prime number theorem input"
+  ],
+  "rigorous_finite_sign_certificate": {
+    "D": 22027,
+    "old_new_term_strict_lower_bound": "3/50",
+    "M_minus_O_strict_lower_bound": "9/100",
+    "source": "sign/check_sign_certificate.py",
+    "output": "sign/sign_certificate.json",
+    "scope": "One finite counterexample to universal automatic sign; no proof or refutation of TARGET"
+  },
+  "imported_independent_audit_artifacts": [
+    {
+      "source_artifact": "joint_lowheight_audit/EXPECTATIONS.md",
+      "published_file": "lowheight/EXPECTATIONS.md",
+      "original_sha256": "1d6913878a9d00a841fa946b208d5716b0f51385e37bea53644c924ccdd1fb60",
+      "published_sha256": "1d6913878a9d00a841fa946b208d5716b0f51385e37bea53644c924ccdd1fb60",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "joint_lowheight_audit/REPORT_RU.md",
+      "published_file": "lowheight/REPORT_RU.md",
+      "original_sha256": "898ea6c5cf5bb2cd9447abe3f9992b352bfa9785fd80b0286f598f1a3d32afd3",
+      "published_sha256": "898ea6c5cf5bb2cd9447abe3f9992b352bfa9785fd80b0286f598f1a3d32afd3",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "joint_lowheight_audit/check_lowheight.py",
+      "published_file": "lowheight/check_lowheight.py",
+      "original_sha256": "b8d635833584ccbb0fc83368e88cca30596eb7ebb1b17d9b9ffabd8b96f98a51",
+      "published_sha256": "b8d635833584ccbb0fc83368e88cca30596eb7ebb1b17d9b9ffabd8b96f98a51",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "joint_lowheight_audit/lowheight_checks.json",
+      "published_file": "lowheight/lowheight_checks.json",
+      "original_sha256": "a8036172d44eeb8bb85fe8183ca363f64bdb868a60270fa49e4fc3e92e372baf",
+      "published_sha256": "a8036172d44eeb8bb85fe8183ca363f64bdb868a60270fa49e4fc3e92e372baf",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "joint_far_scales_audit/EXPECTATIONS.md",
+      "published_file": "far_scales/EXPECTATIONS.md",
+      "original_sha256": "23a7c3a6e78031cbc8ad82ca5a0858699b42e836415b6a0caeab23b7745c8e9c",
+      "published_sha256": "23a7c3a6e78031cbc8ad82ca5a0858699b42e836415b6a0caeab23b7745c8e9c",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "joint_far_scales_audit/REPORT_RU.md",
+      "published_file": "far_scales/REPORT_RU.md",
+      "original_sha256": "f4bc2cd970018b698bdf2dfcb0f03d4fd7813cfcc7fe948c203176a0329a37cd",
+      "published_sha256": "f4bc2cd970018b698bdf2dfcb0f03d4fd7813cfcc7fe948c203176a0329a37cd",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "joint_far_scales_audit/check_far_scales.py",
+      "published_file": "far_scales/check_far_scales.py",
+      "original_sha256": "446b62d9853621a238107e4aa139411c007659880c5ea9d74f09a6ec86d10b4c",
+      "published_sha256": "446b62d9853621a238107e4aa139411c007659880c5ea9d74f09a6ec86d10b4c",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "joint_far_scales_audit/far_scales_checks.json",
+      "published_file": "far_scales/far_scales_checks.json",
+      "original_sha256": "b798b3ea9028ffcf754be602ec43ef271ddadb882384e4e9db6f74d09b3fbb9c",
+      "published_sha256": "b798b3ea9028ffcf754be602ec43ef271ddadb882384e4e9db6f74d09b3fbb9c",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "joint_growth_audit/EXPECTATIONS.md",
+      "published_file": "growth/EXPECTATIONS.md",
+      "original_sha256": "567ef933cd0642a6861acb0aefc99f1a28b14fef21c50dea4d68cd3a95ff5f56",
+      "published_sha256": "567ef933cd0642a6861acb0aefc99f1a28b14fef21c50dea4d68cd3a95ff5f56",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "joint_growth_audit/REPORT_RU.md",
+      "published_file": "growth/REPORT_RU.md",
+      "original_sha256": "7646a5864fa47caaa6914c193106c3445e33bfee84ee3d60de96808509cc0cc7",
+      "published_sha256": "7646a5864fa47caaa6914c193106c3445e33bfee84ee3d60de96808509cc0cc7",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "joint_growth_audit/check_growth.py",
+      "published_file": "growth/check_growth.py",
+      "original_sha256": "53470a82daee795430b7e11aeea3d28cdcbe2283b1f1cdde578bdf2447e9f6b7",
+      "published_sha256": "53470a82daee795430b7e11aeea3d28cdcbe2283b1f1cdde578bdf2447e9f6b7",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "joint_growth_audit/growth_checks.json",
+      "published_file": "growth/growth_checks.json",
+      "original_sha256": "41b881719cc7becef0613dcefdbad52fa9e3dbc88b7e548501e0c212ead47c19",
+      "published_sha256": "41b881719cc7becef0613dcefdbad52fa9e3dbc88b7e548501e0c212ead47c19",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "joint_sign_audit/EXPECTATIONS.md",
+      "published_file": "sign/EXPECTATIONS.md",
+      "original_sha256": "e023de8d535d96412d0ca73b48b573e118a1d6a9c9c854c8785b066ac691df12",
+      "published_sha256": "e023de8d535d96412d0ca73b48b573e118a1d6a9c9c854c8785b066ac691df12",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "joint_sign_audit/REPORT_RU.md",
+      "published_file": "sign/REPORT_RU.md",
+      "original_sha256": "d4d8078aefa50e889dab45d9f25e28d8a2c94c7c3cd568a6f151c7a884ec2736",
+      "published_sha256": "d4d8078aefa50e889dab45d9f25e28d8a2c94c7c3cd568a6f151c7a884ec2736",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "joint_sign_audit/REVIEW_RU.md",
+      "published_file": "sign/REVIEW_RU.md",
+      "original_sha256": "9c7a972cdc046d332e8f18182c79ebb3c6396a534a4861dea99a8118aa799500",
+      "published_sha256": "9c7a972cdc046d332e8f18182c79ebb3c6396a534a4861dea99a8118aa799500",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "joint_sign_audit/check_sign_certificate.py",
+      "published_file": "sign/check_sign_certificate.py",
+      "original_sha256": "58acbb14ea663d73e06774db8b1832bab1ff4a4df8dede3f23ef107a9f62201c",
+      "published_sha256": "58acbb14ea663d73e06774db8b1832bab1ff4a4df8dede3f23ef107a9f62201c",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "joint_sign_audit/sign_certificate.json",
+      "published_file": "sign/sign_certificate.json",
+      "original_sha256": "0f6dd30e94a3c7e0d838b48e49f711424a41c5b08b27dcdd8c584bc7ff12c3c5",
+      "published_sha256": "0f6dd30e94a3c7e0d838b48e49f711424a41c5b08b27dcdd8c584bc7ff12c3c5",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "joint_far_scales_audit/GLOBAL_EXPECTATIONS.md",
+      "published_file": "global/GLOBAL_EXPECTATIONS.md",
+      "original_sha256": "81a300370bf148e57c8e336369b6d4f80e886193577d9e06e17b767ffadbd763",
+      "published_sha256": "81a300370bf148e57c8e336369b6d4f80e886193577d9e06e17b767ffadbd763",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "joint_far_scales_audit/GLOBAL_REVIEW_RU.md",
+      "published_file": "global/GLOBAL_REVIEW_RU.md",
+      "original_sha256": "9513ed64ae3ebce0e860c44522b625c1f3e92edbab497cd61654e29d0fcfe7cb",
+      "published_sha256": "9513ed64ae3ebce0e860c44522b625c1f3e92edbab497cd61654e29d0fcfe7cb",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "joint_far_scales_audit/check_global.py",
+      "published_file": "global/check_global.py",
+      "original_sha256": "67de2b7e6f86fdc41f01400ee88ea26cc317e1aa95fc1b3eb17e7bdda93cb50b",
+      "published_sha256": "67de2b7e6f86fdc41f01400ee88ea26cc317e1aa95fc1b3eb17e7bdda93cb50b",
+      "adaptations": []
+    },
+    {
+      "source_artifact": "joint_far_scales_audit/global_checks.json",
+      "published_file": "global/global_checks.json",
+      "original_sha256": "80f4ab8ce8cb421362b035771ec0f53e47a3f7a0f1fb8363ba243e92bc522261",
+      "published_sha256": "80f4ab8ce8cb421362b035771ec0f53e47a3f7a0f1fb8363ba243e92bc522261",
+      "adaptations": []
+    }
+  ]
+}

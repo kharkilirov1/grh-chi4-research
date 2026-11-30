@@ -12,12 +12,21 @@ Arithmetic candidates, numerical experiments, interval certificates, and Lean le
 
 [Русский](README.md) · [Current status](docs/RESEARCH_STATUS.md) · [Exact obligations](docs/MISSING_LINK_SPEC.md) · [Roadmap](docs/ROADMAP.md) · [Formal boundary](docs/FORMAL_BOUNDARY.md)
 
-## Latest audit: frequency boundaries and scale consistency
+## Latest audit: the complete low-height increment and the joint remainder
+
+**[Paper proofs; not formalized in Lean]** The O(R) budget now covers the complete low-reduced-height signed increment, including old/new cross terms. Its scalar summability input is established, and both constants improve by a factor of four. Very distant second increments have a preserved scalar term and a remainder <(8/5)(log 2)²D²/E; the joint near-scale sector remains open.
+
+- [Independent audit](continuation/2026-11-30_joint_energy_partial_audit/AUDIT_RU.md): exact scope, checked classical inputs and the sufficient route through a signed increment of order log D.
+- **[Current self-contained Qwen task](continuation/2026-11-30_joint_energy_partial_audit/QWEN_NEXT_TASK_RU.md)** keeps the original coefficients and the arbitrarily sparse integer-subsequence target. A cutoff R≈log D has a bounded accumulated cost, which is enough for the target.
+- [Rigorous finite interval certificate](continuation/2026-11-30_joint_energy_partial_audit/sign/REPORT_RU.md): at D=22027 the old/new cross term exceeds 3/50 and M−O exceeds 9/100. This refutes the universal automatic sign M−O≤0, not the target.
+- The original ZIP is preserved byte-for-byte. Five reproducible check programs accompany the paper proofs and [input provenance](continuation/2026-11-30_joint_energy_partial_audit/INPUT_CLAIMS_RU.md). No new Lean declaration or literature-priority claim is made. The main target and root open tickets remain open.
+
+## Previous audit: frequency boundaries and scale consistency
 
 **[Paper proofs; not formalized in Lean]** The law $H_X\to A_0$, the joint scale increment and its phase-averaged budget <8 are accepted. The frequency test bounds an arithmetic sum by the energy; it does not provide the converse energy upper bound.
 
 - [Independent audit](continuation/2026-11-29_scale_boundary_audit/AUDIT_RU.md): the exact phase-zero balance $\mathcal N+\mathcal M-\mathcal O$, the improved low-reduced-height budget $h^3+h^2R/4$ and the explicit accumulated error $h/(4\log T_N)+2/(3T_N)$, with $h=\log2$.
-- **[Current self-contained Qwen task](continuation/2026-11-29_scale_boundary_audit/QWEN_NEXT_TASK_RU.md)**: bound the unchanged joint energy on one unbounded, possibly arbitrarily sparse, integer subsequence using the original coefficients.
+- **[Previous self-contained Qwen task](continuation/2026-11-29_scale_boundary_audit/QWEN_NEXT_TASK_RU.md)**: bound the unchanged joint energy on one unbounded, possibly arbitrarily sparse, integer subsequence using the original coefficients.
 - Remainders at different scales are differences of one common $L^2$ profile. Exact centering is proved without assigning a value to $V(0)$. A one-sided signed energy-drift bound $\le AT+B$ is sufficient but unproved. A fixed doubling chain and the Cesàro mean of square roots of increment energies are sufficient routes only.
 
 The target bound and root open tickets remain open. This audit claims no new Lean declaration, verification of the originally supplied ZIP, or literature priority.

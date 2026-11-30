@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "date": "2026-11-30",
+  "expectations_sha256": "567ef933cd0642a6861acb0aefc99f1a28b14fef21c50dea4d68cd3a95ff5f56",
+  "source_script_sha256": "53470a82daee795430b7e11aeea3d28cdcbe2283b1f1cdde578bdf2447e9f6b7",
+  "exact_log_vector_tail_identity_count": 4058,
+  "abel_identity_count": 417,
+  "abel_max_abs_error": "3.622271631530684947003647716355116712273012479255655275833045955974201e-70",
+  "absolute_majorant_diagnostic_count": 800,
+  "absolute_majorant_max_ratio": "0.4988960035983902182557572389792135305936706377475817403923994647528235",
+  "logarithm_sum_majorant_checks": 1600,
+  "split_sufficient_condition_checks": 72,
+  "split_threshold_rows": [
+    {
+      "kappa": "0.01",
+      "T0": "10.0"
+    },
+    {
+      "kappa": "0.1",
+      "T0": "10.0"
+    },
+    {
+      "kappa": "0.5",
+      "T0": "10.0"
+    },
+    {
+      "kappa": "1.0",
+      "T0": "16.0"
+    },
+    {
+      "kappa": "2.0",
+      "T0": "36.0"
+    },
+    {
+      "kappa": "5.0",
+      "T0": "144.0"
+    }
+  ],
+  "inspected_original_files": [
+    {
+      "file": "joint_upper_bound.md",
+      "sha256": "a730942fca306fe54858d1f13282f8aa7cf1e0fa2ff10f835572f842de3de6b2"
+    },
+    {
+      "file": "verification_report.md",
+      "sha256": "7e4580184cbd7fba28b48344c98c4e41bb7f9e7b5651c79b6280b498c406613e"
+    },
+    {
+      "file": "verification_results.csv",
+      "sha256": "8126c6a8c1ab5e32835f74df51cfe8f1ff6821790695b3fd38888ee254a178f0"
+    },
+    {
+      "file": "check_joint_energy.cpp",
+      "sha256": "9840848e826fa77837c4a06fd0be56b87859d3a893486fd55412f38318f1a28c"
+    },
+    {
+      "file": "check_joint_energy_quad.cpp",
+      "sha256": "b7a69ba292a7782dfc5037b16fc5691674f25b9c50a775167fe62298b32ed5e4"
+    }
+  ],
+  "large_D_sign_recomputed_here": false,
+  "large_D_sign_note": "Root agent runs an independent rigorous interval certificate; not duplicated here.",
+  "original_archive_fully_verified_here": false,
+  "all_D_machine_proof": false,
+  "TARGET_proved": false,
+  "new_Lean_theorem": false,
+  "PNT_estimates_numerically_certified": false,
+  "analytic_proof_location": "REPORT_RU.md"
+}
