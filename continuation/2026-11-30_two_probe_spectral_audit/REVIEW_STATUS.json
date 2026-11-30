@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-30",
+  "scope": "Two-probe spectral bridge and one-sided sparse criterion",
+  "paper_proof": {
+    "bridge": "proved",
+    "sharp_exponent": "proved",
+    "two_probe_negative_direction_if_right_zero": "proved",
+    "sparse_one_sign_sufficient": "proved",
+    "prime_only_sparse_equivalence": "proved (converse conditional on GRH)"
+  },
+  "formalization": {
+    "module": "continuation/2026-11-30_two_probe_spectral_audit/TwoProbe.lean",
+    "declarations": [
+      "GRHChi4.probe_exp_ne_one",
+      "GRHChi4.two_probe_transform_ne_zero",
+      "GRHChi4.two_probe_lower",
+      "GRHChi4.two_probe_attains_lower",
+      "GRHChi4.two_probe_negative",
+      "GRHChi4.two_probe_difference",
+      "GRHChi4.two_probe_positive_part",
+      "GRHChi4.sparse_excludes_exponential_lower",
+      "GRHChi4.sparse_right_zero_exclusion",
+      "GRHChi4.probe_taylor_nonneg",
+      "GRHChi4.probe_taylor_le_exp",
+      "GRHChi4.weighted_sign_budget",
+      "GRHChi4.probe_taylor_term_bound",
+      "GRHChi4.probe_taylor_finite_tail",
+      "GRHChi4.probe_taylor_half_exp",
+      "GRHChi4.two_probe_growth_obstruction",
+      "GRHChi4.two_probe_growth_excludes_sparse"
+    ],
+    "analytic_inputs_not_formalized": [
+      "Weil explicit formula and L-function theory",
+      "autocorrelation integral and Poisson bridge",
+      "Plancherel and Cauchy derivative bound",
+      "three-circle propagation and integral Taylor transfer"
+    ],
+    "verification": "scripts/verify_two_probe.py; isolated Lean module with explicit premises"
+  },
+  "target_one_sign_upper": "open",
+  "original_TARGET": "open",
+  "GRH_proved": false,
+  "literary_priority": "not established"
+}

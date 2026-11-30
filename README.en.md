@@ -1,5 +1,6 @@
 # GRH(χ₄): research and reproducible verification
 
+> **30 Nov 2026 — [Two-probe spectral bridge](continuation/2026-11-30_two_probe_spectral_audit/THEOREM_RU.md).** The sharp growth exponent and sparse one-sided criterion are proved on paper. 17 new Lean theorems cover the explicit nonvanishing weight, two-dimensional algebra, Taylor bounds and conditional implications. The complete analytic bridge is not yet formalized. The arithmetic upper bound and GRH remain open. [Next task](continuation/2026-11-30_two_probe_spectral_audit/NEXT_TASK_RU.md).
 ![GRH chi4 research](docs/assets/research-banner.svg)
 
 ![Research status: open](https://img.shields.io/badge/GRH(%CF%87%E2%82%84)-open-8b5cf6)

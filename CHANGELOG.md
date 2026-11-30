@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-11-30 — Two-probe spectral bridge
+
+- Publish [analytic proof](continuation/2026-11-30_two_probe_spectral_audit/THEOREM_RU.md), [next task](continuation/2026-11-30_two_probe_spectral_audit/NEXT_TASK_RU.md), and [formal scope](continuation/2026-11-30_two_probe_spectral_audit/README.md).
+- Add 17 new Lean theorems with explicit analytic premises, verify them in an isolated continuation module, and audit all dependencies.
+- Keep the one-sign arithmetic budget, original TARGET and GRH open; no claim of literary priority.
 Changes to scientific status must cite the corresponding evidence and must not be inferred from a successful build.
 
 ## 2026-11-30 — Sparse prime-energy criterion and sharp zero obstruction
