@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-30 — Laguerre quadratic radial defect
+
+- Audit [input proof and strengthened finite bound](continuation/2026-11-30_laguerre_quadratic_defect/THEOREM_RU.md), preserve [intermediate rounds](continuation/2026-11-30_laguerre_quadratic_defect/PREVIOUS_ROUNDS_RU.md) and the full original task.
+- Add 26 isolated Lean theorems including concrete complex weight sector, Cayley symmetry, global quadratic phase estimate, exact pair square and row-sum control.
+- Independently reproduce the arithmetic/archimedean constants (diagnostic, not interval certificate); preserve all historical source receipts.
+- Keep TARGET, original joint-energy target and GRH open; no spectral coordinates are supplied as an arithmetic construction.
 ## 2026-11-30 — Two-probe spectral bridge
 
 - Publish [analytic proof](continuation/2026-11-30_two_probe_spectral_audit/THEOREM_RU.md), [next task](continuation/2026-11-30_two_probe_spectral_audit/NEXT_TASK_RU.md), and [formal scope](continuation/2026-11-30_two_probe_spectral_audit/README.md).

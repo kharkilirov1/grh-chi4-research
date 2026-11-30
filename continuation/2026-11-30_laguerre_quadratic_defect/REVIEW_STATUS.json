@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-30",
+  "scope": "Laguerre quadratic radial defect, prior-round preservation",
+  "paper": {
+    "input_equations_19_to_27": "verified analytically",
+    "row_sum_improvement_29": "proved analytically",
+    "positive_majorant_exponent_30": "proved analytically",
+    "conditional_toeplitz_negative_direction": "proved analytically",
+    "previous_rounds": "reconstructed from conversation; see scope notes",
+    "target_global_absorption_28": "open",
+    "TARGET": "open",
+    "original_joint_energy_TARGET": "open",
+    "hilbert_polya_operator": "conditional on TARGET; not fully formalized"
+  },
+  "formalization": {
+    "module": "continuation/2026-11-30_laguerre_quadratic_defect/QuadraticDefect.lean",
+    "declarations": [
+      "GRHChi4.defect_sector_numerator",
+      "GRHChi4.defect_sector_lower",
+      "GRHChi4.laguerre_weight_factor",
+      "GRHChi4.probe_exp_small",
+      "GRHChi4.probe_exp_strip_small",
+      "GRHChi4.probe_weight_numerator_bounds",
+      "GRHChi4.probe_weight_denominator_bounds",
+      "GRHChi4.laguerre_weight_sector",
+      "GRHChi4.cayley_normSq_formula",
+      "GRHChi4.cayley_radial_log_bound",
+      "GRHChi4.cayley_mirror_identity",
+      "GRHChi4.laguerre_pair_square",
+      "GRHChi4.laguerre_pair_negative",
+      "GRHChi4.radial_phase_linear_jet",
+      "GRHChi4.pair_lower_from_radial_bound",
+      "GRHChi4.finite_unitary_moment_bound",
+      "GRHChi4.finite_defect_budget",
+      "GRHChi4.toeplitz_two_minor",
+      "GRHChi4.exp_tail_term",
+      "GRHChi4.real_exp_linear_remainder",
+      "GRHChi4.complex_exp_linear_remainder",
+      "GRHChi4.radial_phase_remainders",
+      "GRHChi4.radial_phase_quadratic_bound",
+      "GRHChi4.defect_row_sum_budget",
+      "GRHChi4.sign_balance_from_positive_kernel",
+      "GRHChi4.positive_radial_term_lower"
+    ],
+    "not_formalized": [
+      "full analytic Weil formula and L-function theory",
+      "infinite Laguerre/Toeplitz spectral identities and integration",
+      "neighbor-difference derivative argument and infinite sums",
+      "full previous-round analytic proofs",
+      "construction of unbounded self-adjoint operator"
+    ],
+    "verification": "scripts/verify_quadratic_defect.py"
+  },
+  "numeric": "high precision diagnostic, not interval certificate; H=3000 inherited",
+  "GRH_proved": false,
+  "TARGET": "open",
+  "literary_priority": "not established"
+}

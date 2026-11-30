@@ -1,0 +1,25 @@
+{
+  "status": "PASSED",
+  "kind": "high_precision_diagnostic_not_interval_certificate",
+  "mpmath_version": "1.3.0",
+  "precision_decimal_digits": [
+    55,
+    75
+  ],
+  "input_height": 3000,
+  "input_height_recertified": false,
+  "zero_coordinates_used": false,
+  "results": {
+    "s0": "0.139126939886226214657779532211784671352542385",
+    "s1": "0.136333088634701451946269719221253201458776377",
+    "d0": "-0.015614154007100915065505313455526496263783503",
+    "epsilon0": "-0.0142172283813385337097504069602607613169004991",
+    "K_3000": "0.0139409464370641368673830029559674194096848083",
+    "ratio": "9.97973419626202569055292433557619879471915378",
+    "Delta_upper_n3000": "0.0000000000103108543913441605323627182271939568925977579",
+    "C_transform_1": "0.106103478756414935779415956398136377783995358"
+  },
+  "max_cross_precision_disagreement": "0.0",
+  "scope": "The Delta value is the numerical upper-envelope evaluation at n=3000, not a measured actual defect or a GRH proof.",
+  "GRH_proved": false
+}
