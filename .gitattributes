@@ -11,3 +11,6 @@
 *.so binary
 *.olean binary
 docs/assets/research-banner.svg text eol=lf
+
+# The owner's immutable handover has one original space at EOL (line 555).
+continuation/2026-11-30_gcd_energy_audit/INPUT_CHAT_RU.md whitespace=-blank-at-eol

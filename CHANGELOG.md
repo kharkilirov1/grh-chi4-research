@@ -1,5 +1,7 @@
 # Changelog
 
+> **[30.11.2026 · Энергия по НОД](continuation/2026-11-30_gcd_energy_audit/README.md).** Добавлен отдельный проверяемый пакет четырёх раундов с доказательством G6–G9 и усилением по множеству простых. Исходный запрос сохранён, строгие границы и неполные переходы перечислены в аудите. Новые тикеты GRH-023/024/025 не закрывают GRH-022.
+
 ## 2026-11-30 — Adaptive Type II and the Hankel budget
 
 - Preserve the byte-exact handover and the original compact Type-II proof and tests. Audit H1–H4 and D1–D8 with explicit endpoints and nonuniformities, including corrected H1 digits and the separation of the signed arithmetic groups.

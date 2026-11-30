@@ -1,5 +1,7 @@
 # GRH(χ₄): research and reproducible verification
 
+> **[30 Nov 2026 · GCD energy](continuation/2026-11-30_gcd_energy_audit/THEOREM_RU.md).** A growing signed block of the energy derivative is strictly negative after grouping by gcd. The cutoff can reach a small constant times d² and include an infinite thin set of primes. The complementary block must compensate at least on the D/log D scale; no upper bound for the full energy or the original one-sign target follows.
+
 > **30 Nov 2026 — [Hankel and adaptive Type II audit](continuation/2026-11-30_adaptive_type_ii_audit/README.md).** Corrected a numerical trace constant; separated paper bounds H1–H4/D1–D8 from the isolated Lean declarations and finite controls. No independent subexponential upper bound for the remaining signed sum, Laguerre TARGET, or proof of GRH. [Formal scope](continuation/2026-11-30_adaptive_type_ii_audit/REVIEW_STATUS.json).
 
 > **30 Nov 2026 — [Laguerre quadratic radial defect](continuation/2026-11-30_laguerre_quadratic_defect/THEOREM_RU.md).** Audited mirrored-mode cancellation, exact indefinite Toeplitz decomposition, and an improved finite matrix bound. 26 new isolated Lean theorems; the analytic bridge and global positivity are not fully formalized. [Prior-round results](continuation/2026-11-30_laguerre_quadratic_defect/PREVIOUS_ROUNDS_RU.md). TARGET and GRH remain open.
