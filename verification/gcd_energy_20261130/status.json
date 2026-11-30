@@ -1,0 +1,366 @@
+{
+  "status": "PASSED",
+  "formal_build": "PASSED",
+  "theorems_checked": 47,
+  "definitions_checked": 8,
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "inputs": {
+    "ARITHMETIC_WEIGHTS_RU.md": "75b324d9e447bb4b00889a91654bc9d0437594b6b258a7c65c2fb4ade35f1eff",
+    "AUDIT_RU.md": "d10248fde8fe496b3320d7a9dedcc1380b79d6cd418f4956e382b5564652205c",
+    "ArithmeticWeights.lean": "ab07154cc1cb2793078addd0fd81e3543622d74b76cf0170ecc3127219225b39",
+    "BOUNDARY_KERNEL_RU.md": "308b424311ca8812e61aca600182b9f391cb2797c9d67437212a519a83039c10",
+    "BoundaryKernel.lean": "1ee6022c3b99edd388062acd6929170d239ec5e5f8aff1fb9126c201fed9c5f2",
+    "FINITE_INVERSE_RU.md": "9cca444be377b2a7f918ab8792377ab16cffdcb7094ee6d63568435580af3804",
+    "GCD_ENERGY_RU.md": "6fb298444bcb015a99691f89f6f28fed561478edbaa26ce9d37a8409bb4b5a61",
+    "GcdEnergy.lean": "a8755f08e0110a5290b7f924f822f0c50fdc00124e4ed459e31f0bb3897db8f6",
+    "INPUT_CHAT_RU.md": "e712e89b28ee6784870b6e71da3c6b5f825d911cdac1f75aa506f185c5a89a6a",
+    "NEXT_TASK_RU.md": "883379b51737debde5d78a592dadf865a611654aa09ae7cdbc422314fe45ae4f",
+    "ProfileIntegral.lean": "db5928fe0e054b3665042941c413bb4eeb5c5b387392201be68eaa3e878038d8",
+    "README.md": "92f79cfe2260df8245bce7f6a12defe3f1d8ec7daaa007c9816d431747981400",
+    "REVIEW_STATUS.json": "34d127fa343805972fd14690ffcefe1361a918d9dc1bda33e68c7d64bdea4941",
+    "SIGNED_EXTENSION_RU.md": "e56c7ce632ac84a870d4aa77b0efd209adee2c21f84711bf70c7e0fec89c3fa7",
+    "THEOREM_RU.md": "584cf2629ca90d7dd391d68437627160cc50eb9142fbe9fe3f1f9a499ca61487",
+    "check_boundary.py": "3f4a0745928f07fed53807dc38d5e7fc7483dafea8c095d415c6bed72aa8a88f",
+    "check_extension.py": "51e92356d1e1f7d01cfe832c8b273b08fe1bda9c88bd8678441e8468c2a91335",
+    "check_gcd.py": "bfcb21b10f3ccae680e301718011377149dfe8be90f87fde97165bd886517d68",
+    "check_weights.py": "516e60aaa147757674dc5bcad1ae859b4b6aeef0e336ce3272c4101401263686"
+  },
+  "logs": {
+    "lean_version": {
+      "sha256": "ac45440c370c2409c4fda2e1693aa1f1354989a0bcf1563ee3133bb006806400",
+      "exit_code": 0
+    },
+    "ArithmeticWeights": {
+      "sha256": "154e5755033224bdd748a798fdd7d616ab819ca58161723e4dc2e0d0c540e3e6",
+      "exit_code": 0
+    },
+    "BoundaryKernel": {
+      "sha256": "b902df39708a17e441e1dda08fc291619a3a2691db5dc9544f82d2cbf4b45bc5",
+      "exit_code": 0
+    },
+    "GcdEnergy": {
+      "sha256": "a538b1b77c967307e1cc376d24cb7c452f25dbacc0efcb047a559d8e0e6833c5",
+      "exit_code": 0
+    },
+    "ProfileIntegral": {
+      "sha256": "c0522d91d92eb82682b79ef001c0d007e4ce155db5a3b8ef5b3296050ef77b4e",
+      "exit_code": 0
+    },
+    "check_weights": {
+      "sha256": "4c25d586356c1cac8a2f03ede0ba5727540141013719b38a2eb58a0c487fb85f",
+      "exit_code": 0
+    },
+    "check_boundary": {
+      "sha256": "566fdad6970b34d9e5501ab57886bd1670823dcacef1ade24beabf7ce059e7b5",
+      "exit_code": 0
+    },
+    "check_gcd": {
+      "sha256": "439e156362e07af4290889858b9e0c5ffc95eaa1494f4ad6b120019cfccb6c2b",
+      "exit_code": 0
+    },
+    "check_extension": {
+      "sha256": "552529599b211486104415ed0e754ccd006c9ee2a0abd03a3e517fd0ec76db92",
+      "exit_code": 0
+    }
+  },
+  "axioms": {
+    "ArithmeticWeights": {
+      "GRHChi4Weights.primeWeight": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Weights.primeWeightZero": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Weights.primeWeightSucc": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Weights.divisorWeight": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Weights.divisorWeightPrimePow": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Weights.primeWeightNegOne": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Weights.divisorWeightNegOnePrimePow": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Weights.divisorWeightNegOne": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Weights.linearFactorCoeff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Weights.eulerPowerCoeffs": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Weights.eulerCorrectionSquare": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Weights.iterDiffZero": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Weights.exactInterpolation": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Weights.interpolationCost": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Weights.signedElementaryNewton": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Weights.cycleWeightSum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Weights.cycleDen": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Weights.cyclePartitionMass": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Weights.convolveZeroInitial": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Weights.powerZeroInitial": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Weights.convolveAgreeInitial": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Weights.truncatedInverseIdentity": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Weights.truncatedInverseCoeffs": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Weights.chiTwist": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Weights.chiTwistMul": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Weights.chiTwistOne": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Weights.chiFourPrefix": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "BoundaryKernel": {
+      "GRHChi4Boundary.logJet": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Boundary.logJet_symbol": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Boundary.logJet_majorant": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Boundary.logJet_gevrey": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Boundary.logJet_derivative": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Boundary.logRow": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Boundary.logRow_derivative": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Boundary.logRow_iteratedDeriv": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "GcdEnergy": {
+      "GRHChi4GcdEnergy.gcd_coordinates": [
+        "propext"
+      ],
+      "GRHChi4GcdEnergy.finite_gcd_reindex": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4GcdEnergy.gcd_character_weight": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4GcdEnergy.odd_density_normalization": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4GcdEnergy.mobius_divisor_sum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4GcdEnergy.squarefree_divisor_expansion": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4GcdEnergy.density_floor_error": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4GcdEnergy.sieve_gcd_coefficient": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4GcdEnergy.disjoint_euler": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4GcdEnergy.euler_amplitude_lt_one": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4GcdEnergy.local_norm_factor": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4GcdEnergy.rankin_exponents": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4GcdEnergy.negative_budget": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4GcdEnergy.halfline_laplace_bound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4GcdEnergy.truncated35": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4GcdEnergy.truncated35_negative": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProfileIntegral": {
+      "GcdProfile.profileIntegral": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GcdProfile.profile_reflection": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GcdProfile.finite_energy_derivative": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GcdProfile.compensation": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "independent_GRH_proved": false,
+  "sparse_target": "open",
+  "scope": "Listed source bytes, finite witnesses and kernel declarations only.",
+  "runner_dependencies": {
+    "verify_gcd_energy.py": "307e7a89e56d185e9101cd8b83104d7a0161a9dff9d67bf42889c89ae98561ce",
+    "verify_adaptive_type_ii.py": "e20d4c51d5f06d7c1751ac8fcf85efc6ca2244b775d080394da5bfea7178813a",
+    "verify_project.py": "9280af4ba5ed664cc5b760899ebb38f0c76f562a2810ca5f15a97ab27b3897dd",
+    "verify_continuation.py": "5d27d559f30ba461dfc5728eb6ae799e4d818aa3e3fe9e098739a1382dc3b515"
+  },
+  "red_controls": {
+    "changed_bytes_rejected": true,
+    "omitted_G5_axiom_report_rejected": true
+  },
+  "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "finished_utc": "2026-11-30T14:30:28.621636+00:00"
+}

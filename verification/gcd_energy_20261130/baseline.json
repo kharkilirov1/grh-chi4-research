@@ -1,0 +1,16 @@
+{
+  "baseline_sha": "c2f2c4937fd94f2fad047095a667477a30980d29",
+  "baseline_branch": "main",
+  "previous_branch": "research/adaptive-type-ii-audit-20261130",
+  "previous_manifest": "93fcac36f5f6b7c7d6a4b9407c78d35389dca741fdf9052f95bdc3baf4efd058",
+  "input_sha256": "e712e89b28ee6784870b6e71da3c6b5f825d911cdac1f75aa506f185c5a89a6a",
+  "prior_main_ci": "https://github.com/kharkilirov1/grh-chi4-research/actions/runs/46431853041",
+  "prior_main_ci_observed": "success",
+  "preexisting_untracked": "Two owner's source handovers preserved; only the byte-exact new package copy is in scope.",
+  "predictions": [
+    "G5 reflection gives one, not twice a single shifted value.",
+    "G6, G8 finite products agree with independent prime assignment and physical exclusion; cutting m,n by size can fail at t=11*pi/log(3).",
+    "The arithmetic/cutoff controls must distinguish the true expressions from deleting a threshold, a divisor or one prime.",
+    "The one-sign TARGET and full energy upper bound remain open."
+  ]
+}
