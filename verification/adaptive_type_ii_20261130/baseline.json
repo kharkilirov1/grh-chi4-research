@@ -1,0 +1,30 @@
+{
+  "core": {
+    "status": "PASSED",
+    "original_receipt_sha256": "2a137b0f7f18f98ed2fd8f802823f4f1709434de6c6a830c9c4a6230debca930",
+    "theorem_count": 42
+  },
+  "isolated_rounds": {
+    "status": "PASSED",
+    "original_receipt_sha256": "f04b3fa67df7e31a262a83626e508d80e58fc2a8416e06e57b34a41bd98a3736",
+    "theorem_count": 46
+  },
+  "quadratic_defect": {
+    "status": "PASSED",
+    "original_receipt_sha256": "ec33d005455452683365884f0be5450bcd66ef11fdcb630e1c48aa3a00a5a485",
+    "theorem_count": 26
+  },
+  "two_probe": {
+    "status": "PASSED",
+    "original_receipt_sha256": "e4cd3d19856713bf644bf0ebb17e55cc9734ff7d3579dde00b5e77886329a9fc",
+    "theorem_count": 17
+  },
+  "tickets": {
+    "status": "PASSED",
+    "ticket_count": 22,
+    "grh_proved": false,
+    "errors": []
+  },
+  "zero_certificate_replayed": false,
+  "independent_GRH_proved": false
+}

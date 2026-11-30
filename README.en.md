@@ -1,5 +1,7 @@
 # GRH(χ₄): research and reproducible verification
 
+> **30 Nov 2026 — [Hankel and adaptive Type II audit](continuation/2026-11-30_adaptive_type_ii_audit/README.md).** Corrected a numerical trace constant; separated paper bounds H1–H4/D1–D8 from the isolated Lean declarations and finite controls. No independent subexponential upper bound for the remaining signed sum, Laguerre TARGET, or proof of GRH. [Formal scope](continuation/2026-11-30_adaptive_type_ii_audit/REVIEW_STATUS.json).
+
 > **30 Nov 2026 — [Laguerre quadratic radial defect](continuation/2026-11-30_laguerre_quadratic_defect/THEOREM_RU.md).** Audited mirrored-mode cancellation, exact indefinite Toeplitz decomposition, and an improved finite matrix bound. 26 new isolated Lean theorems; the analytic bridge and global positivity are not fully formalized. [Prior-round results](continuation/2026-11-30_laguerre_quadratic_defect/PREVIOUS_ROUNDS_RU.md). TARGET and GRH remain open.
 > **30 Nov 2026 — [Two-probe spectral bridge](continuation/2026-11-30_two_probe_spectral_audit/THEOREM_RU.md).** The sharp growth exponent and sparse one-sided criterion are proved on paper. 17 new Lean theorems cover the explicit nonvanishing weight, two-dimensional algebra, Taylor bounds and conditional implications. The complete analytic bridge is not yet formalized. The arithmetic upper bound and GRH remain open. [Next task](continuation/2026-11-30_two_probe_spectral_audit/NEXT_TASK_RU.md).
 ![GRH chi4 research](docs/assets/research-banner.svg)

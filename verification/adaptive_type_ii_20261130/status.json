@@ -1,0 +1,429 @@
+{
+  "status": "PASSED",
+  "formal_build": "EXECUTED",
+  "independent_GRH_proved": false,
+  "sparse_TARGET_proved": false,
+  "zero_certificate_replayed": false,
+  "steps": {
+    "lean_version": {
+      "exit_code": 0,
+      "log": "lean_version.log",
+      "sha256": "ac45440c370c2409c4fda2e1693aa1f1354989a0bcf1563ee3133bb006806400"
+    },
+    "mathlib_cache": {
+      "exit_code": 0,
+      "log": "mathlib_cache.log",
+      "sha256": "8d069f643bdfbf9f8713ec129e4d3d6e3e6ea51a3cc3d14e0995b498943731a5"
+    },
+    "AdaptiveIdentities": {
+      "exit_code": 0,
+      "log": "AdaptiveIdentities.log",
+      "sha256": "ea413b0260b54f7a0b489edbfc996f02baf22e2ddfc50c2f35e5382a59ed9b71"
+    },
+    "HankelFilter": {
+      "exit_code": 0,
+      "log": "HankelFilter.log",
+      "sha256": "e9eeffcb6ea4fa37d9b0be804c2fd7581c43075e4f25f0a87fda5eef531bd9f8"
+    },
+    "InverseMeasure": {
+      "exit_code": 0,
+      "log": "InverseMeasure.log",
+      "sha256": "91db49d5ee4de7dcc22e2703a158cbacf8cbad610fdd785329c8379e50a75631"
+    },
+    "SignBudget": {
+      "exit_code": 0,
+      "log": "SignBudget.log",
+      "sha256": "428e07e50290250a6cd2922071662c07ee360d6f3468e3284f713b0ed12446f0"
+    },
+    "check_identities": {
+      "exit_code": 0,
+      "log": "check_identities.log",
+      "sha256": "d6565eb5c6bac76c6b39f61182254debcf7d0fea33d9a1711aea73e6104c32ab"
+    },
+    "check_adaptive": {
+      "exit_code": 0,
+      "log": "check_adaptive.log",
+      "sha256": "320e6ccb3b87eb256ac50837daaaa0e24a535f08f701a572c7ab5618e34dc7e4"
+    },
+    "check_hankel": {
+      "exit_code": 0,
+      "log": "check_hankel.log",
+      "sha256": "28928afa902297186dff1b3debf81ab61c41dd05349c75b3719bcbb0852f91d3"
+    },
+    "check_inverse": {
+      "exit_code": 0,
+      "log": "check_inverse.log",
+      "sha256": "cb2b729b05ff9fe4de8897aedd43ae2ed05ef0ef3ce9a53c678cee0cb076249a"
+    }
+  },
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "runner_sha256": "e20d4c51d5f06d7c1751ac8fcf85efc6ca2244b775d080394da5bfea7178813a",
+  "scope": "Manifests, listed isolated Lean declarations, axiom lists and finite controls; not the infinite TARGET.",
+  "source_gate_negative_controls": {
+    "changed_source_rejected": true,
+    "removed_axiom_directive_rejected": true
+  },
+  "source_manifest": {
+    "ADAPTIVE_RU.md": "961bdf11728b24150f8e655e4f13cfb451621fd96b86b7dc0772bfebb492e6b6",
+    "AUDIT_RU.md": "98a593331e27b6d410ba7e791397463e3f8cb02fefce57541cbf1a6224ef47f0",
+    "AdaptiveIdentities.lean": "8c4f9126c933ec180ad36cacb04366ba9d6a494b1d00b77b41671626558c4b00",
+    "DIST_RU.md": "e917e9ecce45a35e814bc5223d7d6b31200e14dc2a7663b8487495f37a92424a",
+    "HANKEL_RU.md": "95a494ca066e6103f83ffc63d4fe5c7db25dad4b7c24b32bb9842ebb454d56aa",
+    "HankelFilter.lean": "67391a071c814e386dd855309d1f76739dfd30b9aa20293c97a3ece9196d7734",
+    "INPUT_CHAT_RU.md": "e9932049ee1007da8862899ace880433425ae1e254afc930fc9d63d730ba6f31",
+    "InverseMeasure.lean": "5c68cf529f8f386f26e00ada8f8c3dff81eb14e5a8b361487f0fba54c32a600c",
+    "NEXT_TASK_RU.md": "896d6413dd1b68bcbb85c2a5e5ef32e2e05780953f985e25e8c7d15041a6bc9d",
+    "README.md": "dd130642369c0b65ba3f2852de2584481a6d95dc5920539e75a05630be068da1",
+    "REVIEW_STATUS.json": "a7c028292876a948e35ff06409f421d762b2b0c30e66c98169b7a9145d9337c5",
+    "SignBudget.lean": "95a4d282c8ae4d1c2f7e14f3ef4632eb1e46e846de5cf250e9ca3eb9182e4848",
+    "THEOREM_RU.md": "336c23c1aeb213a3808657faaccedd9fc62c1c2979171a3b267e617c59e5d0ae",
+    "check_adaptive.py": "8ec92bd3521acf27bc408a44e6e92df6dfc0ed6058e59e464c536644ad23689e",
+    "check_hankel.py": "dabb08d4ead635dee39ae742139006d26b6e11057a333c7dba510c71fad112fc",
+    "check_inverse.py": "c8170b8808ca14bfca4e93b8fe51de99104a41b993df46f6fced398c5099080a"
+  },
+  "original_sources": {
+    "TYPE_II_RU.md": "ac6056dc11b2c362938de2090cea6b9891f89d53a2fa35121b7a202b4ca59338",
+    "check_identities.py": "12ee07d762e70b2b733f357720841f9e1aec9e32e4db738571a61daa05aecb62"
+  },
+  "theorem_count_in_source": 52,
+  "theorem_count_checked": 52,
+  "lean_version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "mathlib_revision": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "axiom_audit": {
+    "AdaptiveIdentities": {
+      "GRHChi4.adaptiveRad": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4.adaptiveHighMu": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4.adaptiveSquarefreePrimeProduct": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4.adaptiveRadSquarefree": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4.adaptiveSquarefreeDivisorDvdRad": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4.adaptiveHighMuRad": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4.adaptiveComplementMu": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4.adaptiveComplementRadical": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4.adaptiveMuDivisorSum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4.adaptiveSmallDivisorsPrime": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4.adaptivePrimeCofactorCancellation": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4.adaptiveLo": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4.adaptiveHi": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4.adaptiveHiEqSub": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4.adaptiveVaughanWeighted": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4.adaptiveVaughanTwoCutoffs": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4.adaptiveShiftedSignBudget": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4.adaptiveBoxStep": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4.adaptiveBoxStepNonzero": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4.adaptiveBoxNearOne": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4.adaptiveExpLower": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4.adaptiveBoxUniformTail": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4.adaptiveUniformBoxPoleWeight": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "HankelFilter": {
+      "AdaptiveHankel.cutCoeff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AdaptiveHankel.cutCoeff_head": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AdaptiveHankel.cutCoeff_hankel_tail": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AdaptiveHankel.hankel_residual_energy": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AdaptiveHankel.hankel_triangle_trace": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AdaptiveHankel.symStep": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AdaptiveHankel.symIter": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AdaptiveHankel.filter_iter_mode": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AdaptiveHankel.cayley_filter_symbol": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AdaptiveHankel.modelQ": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AdaptiveHankel.model_factor": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AdaptiveHankel.model_signs": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AdaptiveHankel.model_derivative": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AdaptiveHankel.model_simple_root": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AdaptiveHankel.model_radial_bracket": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AdaptiveHankel.h2_constant": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AdaptiveHankel.hankel_residual_tsum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AdaptiveHankel.filter_cayley_mode": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AdaptiveHankel.filter_site_energy": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AdaptiveHankel.model_pole_strip": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "InverseMeasure": {
+      "GRHChi4Inverse.geometricG": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Inverse.invStencil": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Inverse.geometricG_even": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Inverse.invStencil_even": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Inverse.geometricG_off_center": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Inverse.geometricG_delta": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Inverse.geometricG_hasSum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Inverse.geometricG_finite_source": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Inverse.finite_adjoint_transfer": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Inverse.finite_tensor_transfer": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Inverse.continuumGreen": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Inverse.inverseCompactProbe": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Inverse.continuum_green_stencil": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Inverse.geometricG_bounded_summable": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Inverse.geometricG_bounded_inverse": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4Inverse.continuum_green_from_probe": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "SignBudget": {
+      "GRHChi4.SignBudget.signed_clip_error": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4.SignBudget.signed_mass_l1_transfer": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4.SignBudget.shifted_balance_lower": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4.SignBudget.half_rate_absorb": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4.SignBudget.sparse_transfer": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GRHChi4.SignBudget.sparse_polynomial_transfer": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "finished_utc": "2026-11-30T12:11:51.820413+00:00"
+}

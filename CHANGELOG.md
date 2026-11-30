@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-30 — Adaptive Type II and the Hankel budget
+
+- Preserve the byte-exact handover and the original compact Type-II proof and tests. Audit H1–H4 and D1–D8 with explicit endpoints and nonuniformities, including corrected H1 digits and the separation of the signed arithmetic groups.
+- Add four isolated Lean modules, four replayable finite suites (including the original Type II), a source/build verifier and required workflow gates. [Audit](continuation/2026-11-30_adaptive_type_ii_audit/AUDIT_RU.md) · [formal scope](continuation/2026-11-30_adaptive_type_ii_audit/REVIEW_STATUS.json).
+- Keep the analytical formalization and the open one-sign upper bound in separate tickets. No promotion of the old joint TARGET, Laguerre TARGET or GRH.
+
 ## 2026-11-30 — Laguerre quadratic radial defect
 
 - Audit [input proof and strengthened finite bound](continuation/2026-11-30_laguerre_quadratic_defect/THEOREM_RU.md), preserve [intermediate rounds](continuation/2026-11-30_laguerre_quadratic_defect/PREVIOUS_ROUNDS_RU.md) and the full original task.
