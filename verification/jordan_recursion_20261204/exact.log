@@ -1,0 +1,4 @@
+stochastic columns: 128 ; signed real-scale transports: 448 ; deleting p^-3 term fails in 448
+uniform-core identity R2: 24 ; R4 full signed reconstructions: 3
+F2 coefficient identities through degree 18 ; omitted double branch first differs at 2, sign of generator at 1
+F4: 6 exact multinomial depths and 6 exact weighted l1 norms; depth-two repeated nodes nonzero

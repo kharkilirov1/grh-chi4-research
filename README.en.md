@@ -1,5 +1,7 @@
 # GRH(χ₄): research and reproducible verification
 
+> **[1–4 December 2026 · Research index](docs/CONTINUATION_20261201_04.md).** Analytic results, finite verification scripts, and the remaining obstacle for the signed Jordan sum (Russian). GRH remains open.
+
 > **[1 Dec 2026 · Unmarked prime classes](continuation/2026-12-01_unmarked_classes_audit/THEOREM_RU.md).** The signed sum over classes with many prime factors has a fixed exponent saving. The pure two-prime block has a matching lower barrier only if the zero edge is attained. Cancellation in the full signed remainder, and hence the independent target, remains open.
 
 > **[30 Nov 2026 · GCD energy](continuation/2026-11-30_gcd_energy_audit/THEOREM_RU.md).** A growing signed block of the energy derivative is strictly negative after grouping by gcd. The cutoff can reach a small constant times d² and include an infinite thin set of primes. The complementary block must compensate at least on the D/log D scale; no upper bound for the full energy or the original one-sign target follows.

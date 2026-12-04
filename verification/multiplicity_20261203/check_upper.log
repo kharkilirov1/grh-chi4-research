@@ -1,0 +1,3 @@
+4 genuine Euler inversions and 8000 local/global coefficient checks; common symmetric weight at n=31^2 is 1/62, spurious separate cuts give 1/31.
+rational profile at v=1081344: 2047 consecutive factors <=1/4 after removing the real tilt; remaining width exactly 1/12.
+Gevrey height k^4*T^3=d^4, unlike T^3=d^4 for fixed-k; near-analytic/Gevrey leading VK gain ratio strictly between 1.21 and 1.22.

@@ -1,0 +1,6 @@
+G0,G1: 9800 exact inverse/content tests.
+G2,G3: 288 Hankel determinants versus independent binomial tail; full-axis support checked.
+G4: front matrix rank=6; signed determinant, multiplicity of a square, and all unique outputs verified.
+G6: 35 exact prime-multiset exponential factorizations, rational arithmetic.
+G7: 1386 signed rotation tests including powers and composites; signed repeat bug at n=25,k=2 rejected.
+True common-cutoff plateau: every layered coefficient identical; off-plateau mean=3/4, Hankel of mean=-125/64 vs mean of determinants=-23/4.

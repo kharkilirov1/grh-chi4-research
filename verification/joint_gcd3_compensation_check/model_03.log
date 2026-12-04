@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "<checkout>\verification\joint_gcd3_compensation_check\numerical_work\arithmetic\phase_bridge.py", line 14, in <module>
+    from scipy.special import digamma
+ModuleNotFoundError: No module named 'scipy'

@@ -1,0 +1,4 @@
+exact: 60 monomial identities; reversed orientation shifts x to x-v; centered q2=-1/24, q4=7/5760
+exact: finite spline split at both ends; unpaid right-edge term=-29/24447744; complete residual=-29241598656312060457/26859081628307086290720
+exact: 5 bounded Pell walks in Z[sqrt(2)]; last 3363+2378 steps, signed=-1/101, ignoring down steps=4990441/364105
+Arb: 23 actual signed atoms log(a), M(a)/sqrt(a); direct minus integrated=[+/- 5.66e-58]; reversed=[0.00022491472 +/- 7.09e-14]; energy constant <= [0.0485808227984 +/- 6.16e-15]

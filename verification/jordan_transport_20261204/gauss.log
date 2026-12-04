@@ -1,0 +1,7 @@
+T 255 S(sqrt T) [-16.77131889 +/- 1.80e-9] sqrt(T) * error (10) [-0.050679190 +/- 4.16e-10]
+T 511 S(sqrt T) [53.02311539 +/- 3.45e-9] sqrt(T) * error (10) [0.26969090 +/- 1.77e-9]
+T 1023 S(sqrt T) [-55.16775493 +/- 2.17e-11] sqrt(T) * error (10) [-0.18593028 +/- 4.40e-9]
+Y 20 S [27.97200948 +/- 4.29e-9] actual primitive-prime deletions +,-: [6.596992594 +/- 3.65e-10] [-7.994448589 +/- 2.41e-10]
+Y 40 S [-133.1462493 +/- 2.22e-8] actual primitive-prime deletions +,-: [21.53237525 +/- 2.29e-9] [-16.37149305 +/- 3.13e-9]
+Y 80 S [89.68597925 +/- 4.77e-9] actual primitive-prime deletions +,-: [57.86630146 +/- 4.72e-10] [-91.96755996 +/- 1.90e-9]
+nearest reduced Fourier mode q=31,a=8,Y=24: physical = Poisson in certified balls, [-183595.89910119 +/- 9.36e-10] ; sign reversal rejected

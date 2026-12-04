@@ -1,0 +1,2 @@
+PASS 16 exact coefficientwise lattice panels; (N,good,bad) for wrong reflection: (15, 0, 19); wrong mu: (15, 0, -176).
+PASS 360 true-log Arb local min identities: prime powers, mixed composites, all divisor multiplicities, margin <1e-38.

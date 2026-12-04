@@ -1,0 +1,6 @@
+actual Jordan B_e from all permitted conductors vs divisors of core 1 : [99.88773492 +/- 4.36e-9]
+actual Jordan B_e from all permitted conductors vs divisors of core 7 : [-18.51270320 +/- 2.34e-9]
+actual Jordan B_e from all permitted conductors vs divisors of core 17 : [177.5578218 +/- 4.51e-8]
+actual Jordan B_e from all permitted conductors vs divisors of core 119 : [-41.77076791 +/- 3.59e-10]
+physical interval from the spec; p+,p- = 281474976710677 281474976710731 b=3; pre/post modulus ratio [2.37812150936e+11 +/- 0.144]
+K(1/2)= [-0.2971262884231 +/- 3.97e-14] scaled Fourier model coefficient at L=10000: [-0.28209478648 +/- 4.61e-12]

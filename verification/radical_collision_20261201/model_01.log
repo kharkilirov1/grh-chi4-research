@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "<checkout>\verification\radical_collision_20261201\numerical_work\spectral\verify_push.py", line 6, in <module>
+    from flint import arb, ctx
+ModuleNotFoundError: No module named 'flint'

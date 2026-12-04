@@ -1,0 +1,2 @@
+adaptive: depth 3, union 7 including 1009; 128 true-label products; leaf/direct symbol = 1729261/954450; forgetting branch changes it
+real-symbol optimum, depths 0..4: adaptive DP = inert-prime parity; k=3 gives 16/5; 35 clipping inequalities verified

@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "<checkout>\verification\joint_gcd3_compensation_check\numerical_work\verify_constructive_clearing.py", line 10, in <module>
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'

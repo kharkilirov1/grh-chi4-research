@@ -1,0 +1,77 @@
+GRHChi4.residual_weighted_sum_bound (delta gamma : ℕ → ℝ) (hdelta : ∀ (n : ℕ), 0 ≤ delta n)
+  (hgamma : ∀ (n : ℕ), 0 ≤ gamma n) (hstep : ∀ (n : ℕ), delta (n + 1) ≤ delta n * (1 - gamma n)) (n : ℕ) :
+  delta n * (1 + GRHChi4.partialGain gamma n) ≤ delta 0
+GRHChi4.residual_eventually_small_of_gain_unbounded (delta gamma : ℕ → ℝ) (hdelta : ∀ (n : ℕ), 0 ≤ delta n)
+  (hgamma : ∀ (n : ℕ), 0 ≤ gamma n) (hstep : ∀ (n : ℕ), delta (n + 1) ≤ delta n * (1 - gamma n))
+  (hunbounded : GRHChi4.GainUnbounded gamma) : GRHChi4.ResidualTendsToZero delta
+GRHChi4.projection_gain_identity.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E] (x h : E) :
+  ‖GRHChi4.oneStepRemainder x h‖ ^ 2 = ‖x‖ ^ 2 - GRHChi4.capturedGain x h
+GRHChi4.energy_step_of_admissible.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E] (x h : E)
+  (nextEnergy : ℝ) (hnext : nextEnergy ≤ ‖GRHChi4.oneStepRemainder x h‖ ^ 2) :
+  nextEnergy ≤ ‖x‖ ^ 2 * (1 - GRHChi4.relativeGain x h)
+GRHChi4.residual_decay_of_chi12_obligations.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  (x h : ℕ → E) (hadmissible : GRHChi4.Chi12AdmissibilityObligation x h)
+  (hgain : GRHChi4.Chi12RelativeGainObligation x h) : GRHChi4.ResidualTendsToZero fun k => ‖x k‖ ^ 2
+'GRHChi4.partialGain_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.partialGain_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.partialGain_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.residual_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.residual_product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.residual_weighted_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.residual_le_inverse_partial_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.residual_eventually_small_of_gain_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.residual_tendsto_zero_of_gain_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.absolute_gain_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.capturedGain_zero_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.capturedGain_zero_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.relativeGain_zero_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.relativeGain_eq_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.projection_gain_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.capturedGain_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.capturedGain_le_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.relativeGain_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.relativeGain_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.energy_mul_relativeGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.energy_step_of_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.hilbert_residuals_vanish_of_relative_gain_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.residual_decay_of_chi12_obligations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.zero_gain_satisfies_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.zero_gain_is_not_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.constant_residual_does_not_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.reciprocal_residual_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+GRHChi4.nested_projection_admissible.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  (U V : Submodule ℝ E) [CompleteSpace ↥U] [CompleteSpace ↥V] (hUV : U ≤ V) (u v : E) :
+  ‖GRHChi4.projectionResidual V u‖ ^ 2 ≤
+    ‖GRHChi4.oneStepRemainder (GRHChi4.projectionResidual U u) (GRHChi4.projectionIncrement U V v)‖ ^ 2
+GRHChi4.nested_residuals_vanish_of_gain_unbounded.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  (spaces : ℕ → Submodule ℝ E) [∀ (k : ℕ), CompleteSpace ↥(spaces k)] (hnested : ∀ (k : ℕ), spaces k ≤ spaces (k + 1))
+  (u v : E)
+  (hunbounded :
+    GRHChi4.GainUnbounded fun k =>
+      GRHChi4.relativeGain (GRHChi4.projectionResidual (spaces k) u)
+        (GRHChi4.projectionIncrement (spaces k) (spaces (k + 1)) v)) :
+  GRHChi4.ResidualTendsToZero fun k => ‖GRHChi4.projectionResidual (spaces k) u‖ ^ 2
+GRHChi4.nested_projection_tail_gain_bound_between.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  (spaces : ℕ → Submodule ℝ E) [∀ (k : ℕ), CompleteSpace ↥(spaces k)] (hnested : ∀ (k : ℕ), spaces k ≤ spaces (k + 1))
+  (u v : E) (K M : ℕ) (hKM : K ≤ M) :
+  |inner (GRHChi4.projectionResidual (spaces K) u) v - inner (GRHChi4.projectionResidual (spaces M) u) v| ^ 2 ≤
+    (‖GRHChi4.projectionResidual (spaces K) u‖ ^ 2 *
+        ∑ i ∈ Finset.range (M - K),
+          GRHChi4.relativeGain (GRHChi4.projectionResidual (spaces (K + i)) u)
+            (GRHChi4.projectionIncrement (spaces (K + i)) (spaces (K + i + 1)) v)) *
+      (‖GRHChi4.projectionResidual (spaces K) v‖ ^ 2 - ‖GRHChi4.projectionResidual (spaces M) v‖ ^ 2)
+'GRHChi4.projectionResidual_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.projectionIncrement_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.projectionIncrement_mem_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.projectionResidual_energy_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.projectionIncrement_inner_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.projectionResidual_inner_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.relativeGain_nested_projection_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.nested_projection_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.nested_projection_energy_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.nested_residuals_vanish_of_gain_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.inner_sq_eq_capturedGain_mul_norm_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.finite_relativeGain_inner_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.nested_projection_energy_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.nested_projection_tail_gain_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.nested_projection_tail_gain_bound_between' depends on axioms: [propext, Classical.choice, Quot.sound]

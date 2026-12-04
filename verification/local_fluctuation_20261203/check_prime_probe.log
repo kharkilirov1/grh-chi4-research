@@ -1,0 +1,3 @@
+prime mask: 685 disjoint real +/- pairs, max prefix discrepancy 2; 2141 residual primes; 16 actual cone coefficients agree.
+Z3: 6 true-log sensors, wrong sign fails 6; Z5: 260 exact log-prime vectors, removing prime powers changes 23.
+Z6: continuum square baseline -> exactly 1/2 within Arb on 4 intervals; wrong prime-power multiplicity rejected.

@@ -16,6 +16,8 @@ verification/latest_*/
 verification/ci/
 verification/work/
 verification/20261201_unmarked_classes_publication/
+# Copies of the historical corpus made by verify_project.py
+/verification/**/numerical_work/
 
 # Local credentials and temporary transfer payloads
 .env

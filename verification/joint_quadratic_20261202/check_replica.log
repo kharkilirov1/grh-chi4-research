@@ -1,0 +1,3 @@
+output p^2 shift: 300 exact signed identities, nonzero sector
+full tuples up to aq=300, classes=5: replica/inclusion-exclusion OK; two exact Gram routes agree
+47/100 < -cross/E < 48/100; wrong 7-sign and output mark rejected; all-positive cross > 0; no-mark cross = 0

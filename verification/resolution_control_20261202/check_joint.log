@@ -1,0 +1,3 @@
+PASS 128 aggregate mark identities; reversed prime-3 inverse rejected in 81 cases.
+PASS true two-bin counts at X=30000; tag TV=27323/27995904, uniform-label null TV=28689/48604; signed Gram sum 26225, absolute 73823441.
+PASS all 2^16 labelled graphs; exact degree budgets in units 1/225: [260, 416, 530, 576], row-only star 360 > 260.

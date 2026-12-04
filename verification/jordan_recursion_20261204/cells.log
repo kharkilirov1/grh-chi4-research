@@ -1,0 +1,2 @@
+odd primes < 65536: 6541 first pairs: 2379 additional pairs in actual surplus: 423 unpaired: 937
+complete conductor partition on the same interval; finite core threshold 100: {'all': 26565, 'small': 19543, 'newly fully covered': 1871, 'both in one pair': 150, 'tail': 7022}

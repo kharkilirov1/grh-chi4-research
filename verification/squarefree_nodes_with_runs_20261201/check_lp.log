@@ -1,0 +1,9 @@
+prime count: 137 signed total: -5 prefix discrepancy: 8
+fractional basis: ((1033, '1283337/4350809'), (1499, '282947/307560'), (1559, '240283/307710'), (2027, '434309/731016'))
+Q coefficients [1,x,x^2,x^3]: ('4615156755/121822652', '-8535507/121822652', '5085/121822652', '-1/121822652')
+primal optimum: 568171844/4350809 dual upper bound: 568171844/4350809 dual loss: 27888989/4350809
+strict reduced-cost margin: 62560/30455663
+zeros: (1511, 1523, 1531, 1543, 2039)
+rounded group size: 128 remainder: (1033, 1499, 1511, 1523, 1531, 1543, 1559, 2027, 2039) signs: (1, -1, -1, -1, -1, -1, -1, -1, -1)
+rounded group moments: (Fraction(2, 1), Fraction(3496, 1), Fraction(6091394, 1), Fraction(10680431704, 1))
+exact certificate accepted; perturbed primal rejected

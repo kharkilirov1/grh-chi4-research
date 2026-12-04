@@ -1,0 +1,4 @@
+11 exact offset optimizations, 1392 matched true atoms <= 4096; unsigned control matches 0.
+X=80.5; Arb pairs = independent window integration: V=1.8896559, V_R=0.2385502, D_B=1.3975957, Q_incident=0.2535101, Q_same_cell=0.5258297, same mask with erased signs=14.7750758.
+X=512.5; Arb pairs = independent window integration: V=0.0122376, V_R=0.0038106, D_B=0.2027160, Q_incident=-0.1942890, Q_same_cell=-0.1838564, same mask with erased signs=4.1884556.
+X=1600.5; Arb pairs = independent window integration: V=0.0395759, V_R=0.0597835, D_B=0.0885578, Q_incident=-0.1087654, Q_same_cell=-0.0822982, same mask with erased signs=1.8561351.

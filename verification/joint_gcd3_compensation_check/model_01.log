@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "<checkout>\verification\joint_gcd3_compensation_check\numerical_work\spectral\verify_push.py", line 6, in <module>
+    from flint import arb, ctx
+ModuleNotFoundError: No module named 'flint'

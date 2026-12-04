@@ -1,0 +1,4 @@
+X=12000, Y=15408, hits at 0/1/2 swaps=[1383, 166, 16], units 1e-6: signed>=90416, diag=101457, unsigned>=114841
+X=12000, Y=17089, hits at 0/1/2 swaps=[2066, 372, 32], units 1e-6: signed>=119812, diag=143531, unsigned>=171714
+PASS: 81 UFD words; signed and unsigned density polynomials, 3 phases; opposite-control deltas; prime-sharing collision when two edges are allowed.
+R5: 31 unique cores, 2511 disjoint ratios; 99 signed nonzero (core,radical) coefficients.

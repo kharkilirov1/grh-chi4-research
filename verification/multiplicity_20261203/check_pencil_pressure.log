@@ -1,0 +1,3 @@
+PASS 18 rational order pencils: exact maximal minor and next zero; dropped confluent factor rejected.
+PASS 8 signed integrals of sharp heads equal the scale-frequency Gram over exact rationals; replacing signs before squaring changes every test.
+PASS 8 tilted-profile determinants, including repeated order with zero volume; changing physical threshold 30 to 800 preserves the dephased volume.
