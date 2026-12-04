@@ -1,0 +1,6 @@
+gcd/cofactor arrays agree for n <= 240; 8 labels; 151 horizontal intervals
+all 16 local sign tables and 16 quadratic pair tables agree; 8 nonfactorable tables in each family
+wrong mu^2 replacement rejected; illegal theta=chi(a) differs already at the n=19 coefficient
+thin-bin isolation, k=3: [5681, 5719, 5735, 5797, 5863]; all (a,q)=(b,1)
+D coefficient sum on selected classes only, in units y^(-1/2)/X: unaligned=-1639, aligned=7795=l1
+single signed-coefficient corruption breaks the equality

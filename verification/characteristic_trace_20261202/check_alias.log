@@ -1,0 +1,5 @@
+period=420; odd squarefree divisors=[1, 3, 5, 7]
+signed: U1=34/105, discrepancies=0, mean_square=61/15, phase_zero=2; orthogonality=exact
+erased: U1=176/105, discrepancies=210, mean_square=1089/35, phase_zero=494/105; orthogonality=exact
+no_coprime: U1=34/105, discrepancies=210, mean_square=1372/405, phase_zero=16/9; orthogonality=exact
+PASS: inversion, two refuted controls, and grouped Parseval.

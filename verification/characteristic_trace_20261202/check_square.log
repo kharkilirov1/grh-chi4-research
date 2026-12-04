@@ -1,0 +1,2 @@
+mask inversion=1050; forced singleton zeros=923; full signed cuts=400
+two-axis identities through degree 15; signed cubic first term=1,-1; null twins=-1,2

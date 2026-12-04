@@ -1,0 +1,3 @@
+S=(3373, 3389): c(r) and pulse match direct coefficients through 27000000; 48 nonzero defect terms, 5308 nonzero formal impulse terms; 48 completed radical checks after branching at 5.
+S=(3373, 3371): c(r) and pulse match direct coefficients through 27000000; 48 nonzero defect terms, 5322 nonzero formal impulse terms; 48 completed radical checks after branching at 5.
+Real arithmetic null twin: equal-count opposite residues have |W_chi|/W < 1/6742 < 1/6000; same residues give exactly 1.

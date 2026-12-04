@@ -1,0 +1,4 @@
+all-pass: 6 exact coefficients by inverse transform and interpolation; squared norm/e^(2bd)=565031541/65536; reflected-sign mutant rejected
+tilted atoms: 12 exact jets; top/old=8.88526; seeded orthogonal defect=16186/23409
+true arithmetic: only n=11 survives near front; ratio=3.916165944e-09, flat-density control=0.02
+saddle diagnostic, true/model norm (k=20,40,80): 0.99629651 0.99820478 0.99911603

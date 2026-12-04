@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "<checkout>\verification\radical_collision_20261201\numerical_work\arithmetic\phase_bridge.py", line 14, in <module>
+    from scipy.special import digamma
+ModuleNotFoundError: No module named 'scipy'

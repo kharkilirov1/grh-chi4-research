@@ -1,0 +1,2 @@
+PASS 3 exact cardinality tilts: event reweighting, both signs of log z, marginals, covariances, score mean/variance; wrong exponent rejected.
+PASS true labels [535, 537, 543, 545], only (a,q)=(b,1) at both cutoffs; 2 fixed sensors, 4 strictly negative formal mixed coefficients, polarization exact; false moving sensors vanish.

@@ -1,0 +1,4 @@
+real Euler/one-bit identity: 1500 coefficients for 7 selected primes; wrong mu-power differs on 314
+real Euler/one-bit identity: 1500 coefficients for 4 selected primes; wrong mu-power differs on 314
+three horizontal evaluations agree with unchanged signed groups; mis-shifted cutoff rejected
+rational endpoint model: moment determinant 125/2359296 > 0; proportional null determinant 0

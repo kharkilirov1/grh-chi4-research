@@ -1,0 +1,5 @@
+PASS: 162 exact Newton/Lagrange values and low moments.
+PASS: 624 exact coefficient components of the prefix gap.
+PASS: certified local signed jump: |jump-1|<1e-24; sum of magnitudes >1e20.
+PASS: x<=1/4 gives |jump|<1e-10; x>=3/4 gives 6e-7<|jump|<7e-7.
+Null twins: reversed contour and replacing the sum by magnitudes rejected.

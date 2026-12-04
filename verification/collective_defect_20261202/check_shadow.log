@@ -1,0 +1,2 @@
+PASS 256 rules: phaseless recovery of all 2048 signs up to global sign; all propagated nonsquares match; chi4/chi8 have identical absolute cost, but signed coefficients differ in 252 tables; parity prime-only bits hide 4 and 8.
+PASS AND(3,5,7): exactly one nonconstant squarefree coefficient, 28 regenerated nonsquares on 5 primes; all absolute values 2.

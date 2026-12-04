@@ -1,0 +1,4 @@
+3 real prime swaps, 8 genuine G_q; gain by each additional dimension: [152078.1078 +/- 3.94e-5] [34380856.74 +/- 2.66e-3] [2.323644433e+9 +/- 0.466]
+total pre/post variation ratio: [1.21493506730e+22 +/- 3.09e+10]
+sharp cut that loses just the largest vertex: magnitude / raw variation [0.1250008258 +/- 4.22e-11]
+all 4 marked double-occupancy coefficients exact; L times log-model inverse at 1e5: [-1.000035300916 +/- 3.96e-13]

@@ -1,0 +1,2 @@
+exact: 3000 Euler coefficients, placebo at 3=2 vs 0; 6 rational jump ledgers; tensor projection squared tail=7673/290400; prime-only cut has 414 indices
+Arb: 252 distinct locations; 100 Gram entries within 1e-43; true 5-shift=[-0.4084135 +/- 1.75e-8], 9-shift=[+/- 2.00e-51]; orthogonality after 5-sieve: micro=[+/- 3.54e-51], UNFILTERED=[-0.058363645 +/- 2.42e-10]

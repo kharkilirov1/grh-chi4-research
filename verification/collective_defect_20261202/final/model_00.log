@@ -1,0 +1,6 @@
+{'N': 3, 'D_N': '3', 'max_absolute_entry': 3, 'log_determinant_per_cell': 0.3662040962227033}
+{'N': 6, 'D_N': '9', 'max_absolute_entry': 3, 'log_determinant_per_cell': 0.3662040962227033}
+{'N': 9, 'D_N': '45', 'max_absolute_entry': 5, 'log_determinant_per_cell': 0.42296249886336884}
+{'N': 18, 'D_N': '10395', 'max_absolute_entry': 11, 'log_determinant_per_cell': 0.5138377889051173}
+{'N': 36, 'D_N': '1003917915', 'max_absolute_entry': 23, 'log_determinant_per_cell': 0.5757548915807071}
+{'N': 60, 'D_N': '500899824099675', 'max_absolute_entry': 37, 'log_determinant_per_cell': 0.5641237874187252}

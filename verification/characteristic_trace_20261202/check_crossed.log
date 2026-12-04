@@ -1,0 +1,3 @@
+PASS: all four real 5,13 output sectors, exponents 0..6 (exact).
+Arb Gaussian U_V(log 2)-U_V(0): [-0.01267211930423696 +/- 1.67e-18]; a<=250, 8455 physical (a,q) terms, tail<1e-29; wrong-25|q deletion=[-0.0136443231 +/- 6.60e-12]
+Original kernels, p=5 mean A: [0.0058992442 +/- 6.16e-11]; c_5,13: [0.00016330975 +/- 4.30e-12]

@@ -1,0 +1,6 @@
+exact: 1089 actual additive vs shifted-beta coefficients; wrong derivative sign rejected; control roots |z|>sqrt(100/69)
+Arb: h=1/2, gamma/m=[1.97169 +/- 2.45e-6], Re D=[0.527560 +/- 3.22e-7], |true/rotated saddle-1| at m=31,63: [0.00952006 +/- 3.33e-9], [0.00463122 +/- 9.84e-10]
+Arb: h=1/8, gamma/m=[8.09456 +/- 4.26e-6], Re D=[0.412945 +/- 4.75e-7], |true/rotated saddle-1| at m=31,63: [0.00420857 +/- 1.13e-9], [0.00207117 +/- 3.37e-9]
+Arb: h=1/32, gamma/m=[32.0256 +/- 2.75e-5], Re D=[0.405752 +/- 3.58e-7], |true/rotated saddle-1| at m=31,63: [0.00279228 +/- 3.59e-9], [0.00137488 +/- 4.30e-9]
+Arb: low-height Gaussian profile errors [0.02616027 +/- 2.08e-9], [0.01812769 +/- 1.13e-9]
+Arb: normalized positive-axis jets k=2^128, j=5/33/80 in <1e-5, (0.4,0.65), >0.999 (including t>1 tail)

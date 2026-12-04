@@ -1,0 +1,2 @@
+edge: X=100, floor(Z)=26547, 543 true candidate rows, 12 changes -> exactly 12 altered output coefficients; excess=[0.22783234051901371150888052543085755262567482139726964 +/- 2.81e-54]; front control has an additional coefficient at 3*131.
+boxes: 128 nonzero true sqrt(2)-nodes; q_n B_b(xi_n)=1 in Arb, reverse orientation fails on all 128. Rational null a:b=2:3 shares the nonzero Fourier zero n=2 (analytically).

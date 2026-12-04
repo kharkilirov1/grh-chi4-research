@@ -1,0 +1,7 @@
+z=1/16 A=208 Q=169 raw=[0.01557713655952 +/- 8.53e-16]  tail<1e-53  abs_mass=[6.65228 +/- 3.03e-6]  flip_gap=[2.82316e-9 +/- 7.71e-16]
+z= 1/4 A= 52 Q=169 raw=[0.1190122408480 +/- 3.70e-14]  tail<1e-53  abs_mass=[3.33130 +/- 4.27e-6]  flip_gap=[0.440017 +/- 1.73e-7]
+z= 1/2 A= 26 Q=169 raw=[0.2905236450480 +/- 7.14e-15]  tail<1e-53  abs_mass=[2.43296 +/- 4.74e-7]  flip_gap=[0.362363 +/- 1.95e-7]
+z= 3/4 A= 18 Q=176 raw=[0.4175672893473 +/- 1.04e-14]  tail<1e-53  abs_mass=[2.33776 +/- 2.33e-6]  flip_gap=[0.0731062 +/- 1.90e-8]
+z=   1 A= 13 Q=169 raw=[0.4559381277660 +/- 3.77e-15]  tail<1e-53  abs_mass=[2.06624 +/- 2.47e-6]  flip_gap=[0.00510863 +/- 5.70e-11]
+PASS: 5 signed physical rectangles; Gaussian only, not a certificate for E(d).
+original [0,l_j] kernels: coefficient of exp(-3D/2) in U(-D) = [0.003225327 +/- 5.24e-10]

@@ -1,0 +1,2 @@
+exact: 16 signed prime powers pass; 3:1 absolute total 6 vs 2:2 total 4, coefficientwise false (0 vs 2)
+Arb: 83 signed head coefficients, 625 independent valuations; raw-minus-tilted=[+/- 6.76e-45]; sharp signed/unsigned at frequency 0=[0.2301873664 +/- 1.31e-11] vs unsigned control 1

@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "<checkout>\verification\radical_collision_20261201\numerical_work\verify_constructive_clearing.py", line 10, in <module>
+    import sympy as sp
+ModuleNotFoundError: No module named 'sympy'

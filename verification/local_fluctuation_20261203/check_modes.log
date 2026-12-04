@@ -1,0 +1,9 @@
+first gamma=[6.020948904697596654902512 +/- 7.04e-25], |beta'|=[1.3093182308772429404129 +/- 9.28e-23]
+  1 positive ordinates plus their conjugates: a=[0.962350597710719589234 +/- 3.21e-22], b=[0.7875166790743252928524 +/- 7.15e-23], sum=[1.749867276785044882086 +/- 2.46e-22]
+ 10 positive ordinates plus their conjugates: a=[1.623136017870277995301 +/- 2.14e-22], b=[1.070627465917115422367 +/- 2.98e-22], sum=[2.693763483787393417668 +/- 2.71e-22]
+ 20 positive ordinates plus their conjugates: a=[1.686638111215840805285 +/- 2.53e-22], b=[1.093447940555559757427 +/- 4.99e-22], sum=[2.780086051771400562711 +/- 5.72e-22]
+ 50 positive ordinates plus their conjugates: a=[1.725691219993170774868 +/- 1.25e-22], b=[1.1105298852341075427759 +/- 7.02e-23], sum=[2.836221105227278317644 +/- 2.95e-22]
+100 positive ordinates plus their conjugates: a=[1.745484555334297465192 +/- 4.47e-22], b=[1.1181693376128476537676 +/- 8.38e-23], sum=[2.863653892947145118959 +/- 4.03e-22]
+diagonal=[2.76745727477891686883385969042113352479998864 +/- 4.68e-45], 9/5 diagonal=[4.9814230946020503639009474427580403446399796 +/- 5.52e-44], excess=[0.096196618168228250125 +/- 5.43e-22]
+first strict crossings within the list (a,b,sum): [10, None, 17]
+100 independently sign-bracketed simple zeros; 5600 explicit box nonvanishing tests, remaining factors covered analytically.

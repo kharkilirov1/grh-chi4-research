@@ -1,0 +1,5 @@
+root [6.020948904697596654903 +/- 4.89e-22]  |Gamma beta'| [0.000256280163602690 +/- 6.0e-22]
+quadrature slope [1.4751521136754 +/- 6.51e-14] + [3.3031981223984 +/- 6.62e-14]j  tails <= [1.07991e-22 +/- 2.54e-28]
+Dirichlet slope [1.47515211368 +/- 5.21e-12] + [3.30319812240 +/- 2.29e-12]j  unsigned series tail <= [7.46290e-13 +/- 1.45e-19]
+Rouche: one zero in disk centered at rho + epsilon*slope_complex, radius |epsilon|/4, 0<|epsilon|<=10^-8; positive epsilon goes RIGHT
+fractional-clock PGF and mean n^2: n=4,7; m=1 +/- 10^-8

@@ -1,0 +1,5 @@
+PASS 16 sign tables x 4096 integers: divisor convolution, PD1 and radical cutoffs.
+Universal square floor=262153338598992026557753/234576762718813941966540; unique finite minimizers=2.
+PASS all 4 parities: exact support, polynomial and PD4/5 radical factors; tilted CDF=179/195.
+Nulls: spurious cube at m=27; dropped mu(r) fails at 9; sqrt(3) coefficient 1/2 vs 2/3.
+PD11: all tables dominated coefficientwise, 2 maximizers; PD12: 512 signed Dirichlet coefficients, split-prime factor engaged.

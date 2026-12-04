@@ -1,0 +1,3 @@
+arithmetic: full=(-1/15,1/45); diagonal=1/1125, cross=-1/1125, combined=0, sign flip on q=3 yields 2/1125
+window: four exact masses including endpoint q=1; missing ramp gives error 1/2
+algebra: four distinct nodes rank 4; collided nodes singular; order-four moment separates, real phase can erase all responses

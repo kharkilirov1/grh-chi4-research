@@ -1,0 +1,5 @@
+PASS: 4 exact rational two-axis products vs gcd(3m,3n)=3 enumeration.
+PASS: signed nodes, coprimality correction and non-indicator witness (ZZ=2).
+PASS: 120 exact prime-power tail cases; factorial kernel and sieve weights.
+PASS: 256 hot sets, independent subset enumeration vs run-wise sieve; a global-count substitution is rejected.
+Null twins rejected: both-axis prime, wrong node sign, support in place of weight, automatic threshold for p|a. No infinite estimate tested.

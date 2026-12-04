@@ -1,0 +1,2 @@
+3 partitions of order 3: 135 signed coefficients matched by exit DP vs ballot/inversion; all tables distinct; fully separated outputs nonnegative.
+true order-two merged clock at j=4001: scaled output strictly in (-7.2,-7.1); both the separated clock at 4001 and the unsigned control are positive.

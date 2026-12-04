@@ -1,0 +1,6 @@
+26 short intervals after 4096: flipped (chi=+,-)=[64, 25]; false floor-by-increment rule gives [58, 20].
+k=2, cols=(1, 2003): determinants beta/twist=-4/4
+k=2, cols=(4099, 2003): determinants beta/twist=-2/-2
+k=3, cols=(1, 2003): determinants beta/twist=-9/9
+k=3, cols=(4099, 2003): determinants beta/twist=-9/-9
+Cumulative phase, common cuts, nonmultiplicative counterexample and both signed logarithmic-derivative factors passed. No claim of a zero of a finite Euler product.

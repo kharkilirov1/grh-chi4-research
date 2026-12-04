@@ -1,0 +1,370 @@
+{
+  "started_utc": "2026-12-03T18:09:24.918088+00:00",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "mathematical_scope": "Conditional lemmas, source integrity and finite models; GRH not proved",
+  "checks": {
+    "source_integrity": {
+      "status": "passed",
+      "returncode": 0,
+      "log": "verification/compatibility_20261204/delivered/source_integrity.log"
+    },
+    "lean_source": {
+      "status": "passed",
+      "files": [
+        {
+          "path": "lean/Audit.lean",
+          "sha256": "7768e003da7d7104be88e5621f43c0b4fa13d05c1a4a86fb5f19541a0100ee66"
+        },
+        {
+          "path": "lean/GRHChi4/FiniteChecks.lean",
+          "sha256": "3e476d04ba9e158d6b807987f868ae17d63f4a065a44d5645ba3fb4c0684251b"
+        },
+        {
+          "path": "lean/GRHChi4/NestedProjection.lean",
+          "sha256": "0a0ecf87cba478f8d9076f3723a78080da1a00e0371f11b865706b1b3630e2a4"
+        },
+        {
+          "path": "lean/GRHChi4/Obligations.lean",
+          "sha256": "c3f71379abd2f787dbc80e37261c9b1fba06093810f800c317afdbf0eeeb7e09"
+        },
+        {
+          "path": "lean/GRHChi4/ProjectionGain.lean",
+          "sha256": "7b25991c4b1d6626af3a384394b5d7a7591e12c7aa682c7be4d1d68778ccb62a"
+        },
+        {
+          "path": "lean/GRHChi4/RelativeGain.lean",
+          "sha256": "3afc4bab159141b27daa9938bacea1a0139e9cab255cf5005c5e2550eb3638f4"
+        },
+        {
+          "path": "lean/GRHChi4/TailGain.lean",
+          "sha256": "df437f90963a0722a536111f28948a3d6bfb7201fc03773303a760157cd53485"
+        },
+        {
+          "path": "lean/GRHChi4.lean",
+          "sha256": "ecd009c2f71b61080a3a9b734035118710457abd7b6e9ee903e58a4f97cd7ccf"
+        }
+      ],
+      "theorem_count": 42,
+      "expected_theorems": [
+        "GRHChi4.absolute_gain_sum_le",
+        "GRHChi4.capturedGain_le_energy",
+        "GRHChi4.capturedGain_nonneg",
+        "GRHChi4.capturedGain_zero_left",
+        "GRHChi4.capturedGain_zero_right",
+        "GRHChi4.constant_residual_does_not_vanish",
+        "GRHChi4.energy_mul_relativeGain",
+        "GRHChi4.energy_step_of_admissible",
+        "GRHChi4.finite_relativeGain_inner_sum_bound",
+        "GRHChi4.hilbert_residuals_vanish_of_relative_gain_unbounded",
+        "GRHChi4.inner_sq_eq_capturedGain_mul_norm_sq",
+        "GRHChi4.nested_projection_admissible",
+        "GRHChi4.nested_projection_energy_antitone",
+        "GRHChi4.nested_projection_energy_step",
+        "GRHChi4.nested_projection_tail_gain_bound",
+        "GRHChi4.nested_projection_tail_gain_bound_between",
+        "GRHChi4.nested_residuals_vanish_of_gain_unbounded",
+        "GRHChi4.partialGain_nonneg",
+        "GRHChi4.partialGain_succ",
+        "GRHChi4.partialGain_zero",
+        "GRHChi4.projectionIncrement_inner_swap",
+        "GRHChi4.projectionIncrement_mem",
+        "GRHChi4.projectionIncrement_mem_orthogonal",
+        "GRHChi4.projectionResidual_energy_difference",
+        "GRHChi4.projectionResidual_inner_difference",
+        "GRHChi4.projectionResidual_sq_le",
+        "GRHChi4.projection_gain_identity",
+        "GRHChi4.reciprocal_residual_recurrence",
+        "GRHChi4.relativeGain_eq_fraction",
+        "GRHChi4.relativeGain_le_one",
+        "GRHChi4.relativeGain_nested_projection_formula",
+        "GRHChi4.relativeGain_nonneg",
+        "GRHChi4.relativeGain_zero_left",
+        "GRHChi4.residual_antitone",
+        "GRHChi4.residual_decay_of_chi12_obligations",
+        "GRHChi4.residual_eventually_small_of_gain_unbounded",
+        "GRHChi4.residual_le_inverse_partial_gain",
+        "GRHChi4.residual_product_bound",
+        "GRHChi4.residual_tendsto_zero_of_gain_unbounded",
+        "GRHChi4.residual_weighted_sum_bound",
+        "GRHChi4.zero_gain_is_not_unbounded",
+        "GRHChi4.zero_gain_satisfies_contraction"
+      ],
+      "failures": []
+    },
+    "ticket_consistency": {
+      "status": "passed",
+      "returncode": 0,
+      "log": "verification/compatibility_20261204/delivered/tickets.log"
+    },
+    "lean_version": {
+      "status": "passed",
+      "returncode": 0,
+      "log": "verification/compatibility_20261204/delivered/lean_version.log"
+    },
+    "lean_build": {
+      "status": "passed",
+      "returncode": 0,
+      "log": "verification/compatibility_20261204/delivered/lean_build.log"
+    },
+    "lean_audit_run": {
+      "status": "passed",
+      "returncode": 0,
+      "log": "verification/compatibility_20261204/delivered/lean_axioms.log"
+    },
+    "lean_axioms": {
+      "status": "passed",
+      "expected_theorem_count": 42,
+      "checked_theorem_count": 42,
+      "allowed_foundational_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "dependencies": {
+        "GRHChi4.partialGain_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.partialGain_succ": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.partialGain_nonneg": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.residual_antitone": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.residual_product_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.residual_weighted_sum_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.residual_le_inverse_partial_gain": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.residual_eventually_small_of_gain_unbounded": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.residual_tendsto_zero_of_gain_unbounded": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.absolute_gain_sum_le": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.capturedGain_zero_right": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.capturedGain_zero_left": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.relativeGain_zero_left": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.relativeGain_eq_fraction": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.projection_gain_identity": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.capturedGain_nonneg": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.capturedGain_le_energy": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.relativeGain_nonneg": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.relativeGain_le_one": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.energy_mul_relativeGain": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.energy_step_of_admissible": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.hilbert_residuals_vanish_of_relative_gain_unbounded": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.residual_decay_of_chi12_obligations": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.zero_gain_satisfies_contraction": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.zero_gain_is_not_unbounded": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.constant_residual_does_not_vanish": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.reciprocal_residual_recurrence": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.projectionResidual_sq_le": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.projectionIncrement_mem": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.projectionIncrement_mem_orthogonal": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.projectionResidual_energy_difference": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.projectionIncrement_inner_swap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.projectionResidual_inner_difference": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.relativeGain_nested_projection_formula": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.nested_projection_admissible": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.nested_projection_energy_step": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.nested_residuals_vanish_of_gain_unbounded": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.inner_sq_eq_capturedGain_mul_norm_sq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.finite_relativeGain_inner_sum_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.nested_projection_energy_antitone": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.nested_projection_tail_gain_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GRHChi4.nested_projection_tail_gain_bound_between": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "missing": [],
+      "forbidden": {}
+    },
+    "model_verify_constructive_clearing": {
+      "status": "passed",
+      "returncode": 0,
+      "log": "verification/compatibility_20261204/delivered/model_00.log"
+    },
+    "model_verify_push": {
+      "status": "passed",
+      "returncode": 0,
+      "log": "verification/compatibility_20261204/delivered/model_01.log"
+    },
+    "model_finite_group_rank_model": {
+      "status": "passed",
+      "returncode": 0,
+      "log": "verification/compatibility_20261204/delivered/model_02.log"
+    },
+    "model_phase_bridge": {
+      "status": "passed",
+      "returncode": 0,
+      "log": "verification/compatibility_20261204/delivered/model_03.log"
+    },
+    "model_verify_pick_failure": {
+      "status": "passed",
+      "returncode": 0,
+      "log": "verification/compatibility_20261204/delivered/model_04.log"
+    }
+  },
+  "finished_utc": "2026-12-03T18:12:21.854250+00:00",
+  "status": "PASSED",
+  "failures": [],
+  "blocked": [],
+  "skipped": []
+}

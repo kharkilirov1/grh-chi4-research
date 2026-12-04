@@ -1,0 +1,3 @@
+Euler: 512 signed squarefree coefficients, split-prime factorization exact; omitted bad-prime factor rejected
+model moments exact: [0, -2, -6]; uncompensated quadratic moment -30
+Arb: inverse Kummer minus physical convolution=[+/- 1.21e-62]; normalized second coefficient at 4096=[-1.26631032 +/- 2.93e-9], limit=[-1.26942656 +/- 2.99e-9]; original H0=[0.0669846331541 +/- 9.34e-15]

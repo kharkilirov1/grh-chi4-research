@@ -1,0 +1,4 @@
+height=6 completed beta=[0.0009709845691151414814814942430837019340576985754 +/- 8.39e-50] + [+/- 5.80e-50]j (Hurwitz agrees)
+height=7 completed beta=[-0.022245942697271478181466349966860240365744252053 +/- 6.75e-49] + [+/- 6.64e-49]j (Hurwitz agrees)
+simple-zero uniform mass lower constant: 23/868000
+odd n <= 315: jets 0..4 exact; sign flip M(3) changes 53 outputs

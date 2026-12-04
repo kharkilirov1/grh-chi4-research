@@ -1,0 +1,3 @@
+X=1/5: dual=[0.10647943 +/- 2.51e-9], direct-minus-dual=[+/- 2.42e-18]
+X=1/10: dual=0, direct-minus-dual=[+/- 4.13e-16]
+true M*H-K=[+/- 7.95e-8]; all-positive inversion error=[-0.082872 +/- 5.56e-7]

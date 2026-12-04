@@ -1,0 +1,3 @@
+C1: 5184 exact path/ballot and two-sided comparisons; 28 exact table intertwining checks; unsigned control rejected.
+(15): exact Lambert coefficients 1..72; P1: 576 phase checks in F_101; dropping signed phases rejected.
+P2 sampled at q=1000000007 prime, n=3000000021, m=11: A_{k=59049}=2330671168464009756340719784821721769769740480918683920317489737503003; A_{k=59050}=-269114464382418279500498504539095758011254417381789314853884143455863065812496997; prime q at k above threshold positive.
