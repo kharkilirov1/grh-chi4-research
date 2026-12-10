@@ -1,0 +1,5 @@
+Transition formula agrees with all degree/color cases: 35
+Ordered probability vectors checked by direct enumeration: 21854
+h(2,2), h(4,4), h(6,6): 2/9 1/324 8/531441
+Exact prime colorings checked (modulo label swap): 1024
+Signed total Q; smallest maximum energy of exhaustive mixed sectors; pure: 123 42 10

@@ -1,0 +1,9 @@
+M, hidden denominator, number removed = 20 16 44
+all observed factors and the signed residue-count vectors agree
+Q_12(+), Q_12(neutral), Q_12(-) = 4075910845188061 1570686562733 144737126231263
+floor full-circle energy ratio = 2594
+M, hidden denominator, number removed = 60 16 42
+all observed factors and the signed residue-count vectors agree
+Q_12(+), Q_12(neutral), Q_12(-) = 616706471031994 2209213532808 32586945390718
+floor full-circle energy ratio = 279
+All exact comparisons passed.

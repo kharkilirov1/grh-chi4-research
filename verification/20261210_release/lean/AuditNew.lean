@@ -1,0 +1,49 @@
+import GRHClose
+import SelectorMixed
+import SquareLayer
+
+#print axioms GRHClose.support_inversion
+#print axioms GRHClose.divisor_inversion
+#print axioms GRHClose.geom_const_mul
+#print axioms GRHClose.elem_zero
+#print axioms GRHClose.marked_eq
+#print axioms GRHClose.cascade_total_degree
+#print axioms GRHClose.encoding_barrier
+#print axioms GRHClose.cancellation_identity
+#print axioms GRHClose.square_expansion
+#print axioms GRHClose.pair_bound
+#print axioms GRHClose.exp_product_positive
+#print axioms GRHClose.gaussian_positive
+#print axioms GRHClose.gaussian_diagonal
+#print axioms GRHClose.EvenSigns.elem_one
+#print axioms GRHClose.EvenSigns.elem_above
+#print axioms GRHClose.EvenSigns.rec_elem
+#print axioms GRHClose.EvenSigns.mono_zero
+#print axioms GRHClose.EvenSigns.mono_one
+#print axioms GRHClose.EvenSigns.mono_rec
+#print axioms GRHClose.EvenSigns.elem_neg
+#print axioms GRHClose.EvenSigns.even_lower
+#print axioms GRHClose.elem_binary_rec
+#print axioms GRHClose.hom_binary_rec
+#print axioms GRHClose.cascade_error
+#print axioms GRHClose.cascade_relative
+#print axioms SignedPrimeSectors.even_mode
+#print axioms SignedPrimeSectors.odd_mode
+#print axioms SignedPrimeSectors.finite_fourier_mode
+#print axioms SignedPrimeSectors.selector_identity
+#print axioms SignedPrimeSectors.addPhase_add
+#print axioms SignedPrimeSectors.addPhase_neg_nat
+#print axioms SignedPrimeSectors.addPhase_quarter
+#print axioms SignedPrimeSectors.addPhase_neg_quarter
+#print axioms SignedPrimeSectors.chi4_sq
+#print axioms SignedPrimeSectors.addPhase_prime_quarter
+#print axioms SignedPrimeSectors.chirp_factor
+#print axioms SignedPrimeSectors.prime_selector_identity
+#print axioms SignedPrimeSectors.mixed_degrees_exhaustive
+#print axioms SignedPrimeSectors.mixed_generating_factors
+#print axioms PrimeSquareLayers.square_normal_form
+#print axioms PrimeSquareLayers.unit_mul
+#print axioms PrimeSquareLayers.digit_mul
+#print axioms PrimeSquareLayers.digit_mul_mod
+#print axioms PrimeSquareLayers.layer_identity
+#print axioms PrimeSquareLayers.layer_mod_576

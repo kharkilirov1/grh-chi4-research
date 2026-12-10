@@ -1,0 +1,6 @@
+R=262144 H=65536 N=5223 M=96 k=18 removed=45 switchable=42
+All 96 residue counts and all-degree grid factors agree. Max prefix discrepancy=1.
+a/ell=141/173. Exact integer bounds below have common denominator 1000000000.
+Full, reference, selected norm intervals: [(15020356374, 15020387713), (26310892379, 26310923448), (58972252094, 58972283163)]
+Increase in norm over full block at a/ell: (43951864381, 43951926789)
+PASS

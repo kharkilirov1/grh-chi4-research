@@ -1,0 +1,4 @@
+Exact stationary-drift and endpoint comparisons: 12285
+Exact triple sum and Eisenstein norm classes: 8150
+Exact dyadic covers: 2780
+Spectrum identities on 49 rational parameter sets: PASSED

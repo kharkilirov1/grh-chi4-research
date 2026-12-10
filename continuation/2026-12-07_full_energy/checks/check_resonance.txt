@@ -1,0 +1,8 @@
+R H N = 65536 16384 1467
+full retained 1467 normalized amplitude in [2183,2197]/100000
+one quarter removed retained 1076 normalized amplitude in [21592,21602]/100000
+two opposite eighths removed retained 1087 normalized amplitude in [1856,1866]/100000
+R H N = 16777216 2097152 125698
+full retained 125698 normalized amplitude in [402,415]/100000
+one quarter removed retained 94135 normalized amplitude in [22230,22240]/100000
+two opposite eighths removed retained 94412 normalized amplitude in [336,347]/100000

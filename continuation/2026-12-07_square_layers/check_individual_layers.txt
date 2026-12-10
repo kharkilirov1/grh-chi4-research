@@ -1,0 +1,6 @@
+empty admissible layer: R, H, m, s, maximal sum of offsets, residue mod 2R:
+1048576 65536 4 4399121301508 512 1048580
+candidate primes and subsets directly exhausted: 37 66045
+exact tilted identities for two characters, three weights, layers: 770
+unsigned energy, chi4 energy, product mod4 refinement: 11374 1894 6634
+opposite chi4 signs at s=12818, with two primes per subset: PASS

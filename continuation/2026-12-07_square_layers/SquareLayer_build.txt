@@ -1,0 +1,10 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Compiled in fresh temporary directory; project sources unchanged.
+Compiler: lean -DwarningAsError=true -o SquareLayer.olean SquareLayer.lean
+'PrimeSquareLayers.square_normal_form' depends on axioms: [propext, Quot.sound]
+'PrimeSquareLayers.digit_mul_mod' depends on axioms: [propext, Quot.sound]
+'PrimeSquareLayers.layer_identity' depends on axioms: [propext, Quot.sound]
+'PrimeSquareLayers.layer_mod_576' depends on axioms: [propext, Quot.sound]
+exit=0
+SHA-256 of compiled source: 15429d01ebc11356869ec60927611d1a53cb7662e2dbc17d64c93f9d93869c81
+SHA-256 of generated object: 88db1702ace98bdaa45f006e8b24d692ac751832899f57540ca55af1cdc23fa5

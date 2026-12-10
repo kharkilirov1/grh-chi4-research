@@ -1,0 +1,4 @@
+a=0.12 x=350 L=5: absolute difference 2.44e-15; omitted log correction 0.067707
+a=0.22 x=600 L=7: absolute difference 1.8e-15; omitted log correction 0.005128
+a=0.35 x=900 L=3: absolute difference 1.11e-16; omitted log correction 0.0033497
+a=0.44 x=1200 L=11: absolute difference 0; omitted log correction 0.014489

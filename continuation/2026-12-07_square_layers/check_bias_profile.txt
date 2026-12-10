@@ -1,0 +1,5 @@
+Exact local-maximum equalities, all 1966 reduced fractions with q<=80.
+R=65536, H=16384, N=1467. Integer enclosures times 1e-8:
+u=(204498, 204499), v=(1523718, 1523719), g''(0)/(2*pi)^2=(-42505533, -42505532)
+R=16777216, H=2097152, N=125698. Integer enclosures times 1e-8:
+u=(-47734, -47733), v=(-317, -316), g''(0)/(2*pi)^2=(-37670469, -37670468)

@@ -1,0 +1,21 @@
+'GRHClose.divisor_inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHClose.support_inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHClose.cascade_total_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHClose.EvenSigns.even_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHClose.cascade_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHClose.cascade_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHClose.encoding_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHClose.cancellation_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHClose.gaussian_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this: ring_nf
+Try this: ring_nf
+Try this: ring_nf
+'SignedPrimeSectors.prime_selector_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedPrimeSectors.selector_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedPrimeSectors.mixed_degrees_exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedPrimeSectors.mixed_generating_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeSquareLayers.square_normal_form' depends on axioms: [propext, Quot.sound]
+'PrimeSquareLayers.digit_mul_mod' depends on axioms: [propext, Quot.sound]
+'PrimeSquareLayers.layer_identity' depends on axioms: [propext, Quot.sound]
+'PrimeSquareLayers.layer_mod_576' depends on axioms: [propext, Quot.sound]
+PASSED: seven compiled modules and 45 axiom checks.

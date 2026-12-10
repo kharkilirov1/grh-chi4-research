@@ -1,0 +1,5 @@
+Unique unit-square phase verified at each modulus 1..512.
+m=16: square of normalized 48-peak factor lies in [99062494,99062495]/10^8
+m=64: square of normalized 48-peak factor lies in [99765621,99765622]/10^8
+m=256: square of normalized 48-peak factor lies in [99941405,99941406]/10^8
+m=1024: square of normalized 48-peak factor lies in [99985351,99985352]/10^8

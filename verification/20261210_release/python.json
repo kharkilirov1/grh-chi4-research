@@ -1,0 +1,192 @@
+{
+  "finite_checks_passed": true,
+  "checks": [
+    {
+      "script": "2026-12-04_jordan_sparse/check_jordan_grid.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-04_jordan_sparse/check_jordan_spectrum.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-04_jordan_sparse/check_jordan_three.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-05_jordan_upper/jordan_low_zeros.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-05_jordan_upper/jordan_sampled_peaks.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-05_jordan_upper/jordan_contour_bounds.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-05_jordan_upper/jordan_peak_envelope.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-05_square_energy/check_cube_budget.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-05_square_energy/check_jordan_constants.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-06_two_routes/check_banks_mpfi.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-06_two_routes/check_banks_oscillation.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-06_two_routes/check_bilinear.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-06_two_routes/check_residue_masks.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-06_two_routes/check_type_i.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-06_prime_windows/check_band.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-06_prime_windows/check_binomial.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-06_prime_windows/check_full_windows.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-06_prime_windows/check_large_sieve.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-06_prime_windows/check_sharp_increments.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-06_prime_windows/check_window_transform.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-07_stationary_arcs/certify_full_window.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-07_stationary_arcs/check_fixed.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-07_stationary_arcs/check_local_pairs.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-07_stationary_arcs/check_same_window.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-07_full_energy/checks/check_alias_global.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-07_full_energy/checks/check_full_layers.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-07_full_energy/checks/check_partition.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-07_full_energy/checks/check_peak_factor.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-07_full_energy/checks/check_resonance.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-07_full_energy/checks/verify_farey_scan.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-07_square_layers/check_bias_profile.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-07_square_layers/check_frequency_dimension.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-07_square_layers/check_individual_layers.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-07_square_layers/check_paired_major.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-07_square_layers/check_products_576.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-07_square_layers/check_rational_peaks.py",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "script": "2026-12-07_square_layers/check_stable_deletions.py",
+      "exit": 0,
+      "passed": true
+    }
+  ],
+  "python": "3.12.16",
+  "lean_build_in_this_runner": false
+}

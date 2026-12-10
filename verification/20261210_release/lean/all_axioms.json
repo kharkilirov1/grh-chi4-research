@@ -1,0 +1,224 @@
+{
+  "status": "PASSED",
+  "checked_theorem_count": 45,
+  "dependencies": {
+    "GRHClose.support_inversion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHClose.divisor_inversion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHClose.geom_const_mul": [
+      "propext"
+    ],
+    "GRHClose.elem_zero": [
+      "propext"
+    ],
+    "GRHClose.marked_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHClose.cascade_total_degree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHClose.encoding_barrier": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHClose.cancellation_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHClose.square_expansion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHClose.pair_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHClose.exp_product_positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHClose.gaussian_positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHClose.gaussian_diagonal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHClose.EvenSigns.elem_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHClose.EvenSigns.elem_above": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHClose.EvenSigns.rec_elem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHClose.EvenSigns.mono_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHClose.EvenSigns.mono_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHClose.EvenSigns.mono_rec": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHClose.EvenSigns.elem_neg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHClose.EvenSigns.even_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHClose.elem_binary_rec": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHClose.hom_binary_rec": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHClose.cascade_error": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GRHClose.cascade_relative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedPrimeSectors.even_mode": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedPrimeSectors.odd_mode": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedPrimeSectors.finite_fourier_mode": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedPrimeSectors.selector_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedPrimeSectors.addPhase_add": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedPrimeSectors.addPhase_neg_nat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedPrimeSectors.addPhase_quarter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedPrimeSectors.addPhase_neg_quarter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedPrimeSectors.chi4_sq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedPrimeSectors.addPhase_prime_quarter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedPrimeSectors.chirp_factor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedPrimeSectors.prime_selector_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedPrimeSectors.mixed_degrees_exhaustive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedPrimeSectors.mixed_generating_factors": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PrimeSquareLayers.square_normal_form": [
+      "Quot.sound",
+      "propext"
+    ],
+    "PrimeSquareLayers.unit_mul": [
+      "Quot.sound",
+      "propext"
+    ],
+    "PrimeSquareLayers.digit_mul": [
+      "Quot.sound",
+      "propext"
+    ],
+    "PrimeSquareLayers.digit_mul_mod": [
+      "Quot.sound",
+      "propext"
+    ],
+    "PrimeSquareLayers.layer_identity": [
+      "Quot.sound",
+      "propext"
+    ],
+    "PrimeSquareLayers.layer_mod_576": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "missing": [],
+  "unexpected": [],
+  "forbidden": {}
+}

@@ -1,0 +1,4 @@
+R=1000000, H=125000, modulus=24, primes=9021, kept=8126
+reserved_pairs=405, remaining_unpaired=85
+certified real part at sqrt(2): [-664, -456]
+integer phase bins and coefficient identities at all divisors of 24: passed

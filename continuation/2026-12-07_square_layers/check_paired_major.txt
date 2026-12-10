@@ -1,0 +1,5 @@
+R,H,W,M: 262144 65536 256 20
+Prime count, matched primes, number of 4-prime switches, retained: 5223 3884 35 3814
+All polynomials equal at all 20 grid frequencies; all are polynomials in w^2, every odd layer zero. Max prefix discrepancy=1.
+Both norms at 155/181, in units of 1000000000: [(24194520718, 24194543603), (34447970421, 34447993306)]
+PASS

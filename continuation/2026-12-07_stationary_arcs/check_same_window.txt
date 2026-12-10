@@ -1,0 +1,6 @@
+R, m, full, retained, signed residues preserved modulo: 65536 16 4069 3909 60
+ceil upper full |Theta|: 23
+floor lower retained |Theta|: 148
+floor certified lower factor for |elementary coefficient of order 16|: 113226405654194
+fixed quarter; prefix, removed, retained prime runs: 11585 284 153
+fixed quarter; floor amplitude lower, floor degree-16 factor lower: 197 43230582672393146
