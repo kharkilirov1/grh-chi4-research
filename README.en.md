@@ -1,5 +1,7 @@
 # GRH(χ₄): research and reproducible verification
 
+> **[10 December 2026 · Research summary](docs/GRH_chi4_Itog_2026-12-10_RU.md).** [Nine reports and reproducible checks](docs/CONTINUATION_20261204_10.md) in Russian. The supplement covers the Jordan sum, prime windows and signed cancellation in individual square-sum layers. The independent energy bound in [GRH‑024](tickets/GRH-024.md) remains open.
+
 > **[1–4 December 2026 · Research index](docs/CONTINUATION_20261201_04.md).** Analytic results, finite verification scripts, and the remaining obstacle for the signed Jordan sum (Russian). GRH remains open.
 
 > **[1 Dec 2026 · Unmarked prime classes](continuation/2026-12-01_unmarked_classes_audit/THEOREM_RU.md).** The signed sum over classes with many prime factors has a fixed exponent saving. The pure two-prime block has a matching lower barrier only if the zero edge is attained. Cancellation in the full signed remainder, and hence the independent target, remains open.

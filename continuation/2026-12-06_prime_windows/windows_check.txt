@@ -1,0 +1,4 @@
+Integer beginnings tested: 1901; balanced windows: 280.
+Exact mod-24 signed coefficient vectors checked: 2520.
+Control p in place of p^2 changed 2240 vectors.
+First example: R=132, N=10, I=[137, 139, 149, 151, 157, 163, 167, 173, 179, 181].

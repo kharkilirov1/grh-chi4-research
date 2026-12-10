@@ -1,0 +1,34 @@
+R H N = 65536 46340 4069 compressed span = 342500928
+groups J mass grid rounding curvature = 64 16777216 254847 14309 517 21998
+Fmax signed-amplitude upper = 19884 1129
+m=12: unsigned/X >= 69, signed/X <= 1/49
+m=14: unsigned/X >= 113, signed/X <= 1/3615
+m=16: unsigned/X >= 108, signed/X <= 1/450764
+m=18: unsigned/X >= 64, signed/X <= 1/88758010
+m=20: unsigned/X >= 25, signed/X <= 1/26166615288
+m=22: unsigned/X >= 6, signed/X <= 1/11060841931021
+continuous half_width, Bmax, N range = 256 1198 4029 4108
+  m=12: signed/X <= 1/11; unsigned/X >= 51
+  m=14: signed/X <= 1/695; unsigned/X >= 79
+  m=16: signed/X <= 1/69304; unsigned/X >= 72
+  m=18: signed/X <= 1/10945594; unsigned/X >= 41
+  m=20: signed/X <= 1/2597011055; unsigned/X >= 15
+  m=22: signed/X <= 1/886668093970; unsigned/X >= 3
+continuous half_width, Bmax, N range = 512 1251 3994 4137
+  m=12: signed/X <= 1/4; unsigned/X >= 39
+  m=14: signed/X <= 1/204; unsigned/X >= 58
+  m=16: signed/X <= 1/17268; unsigned/X >= 50
+  m=18: signed/X <= 1/2312771; unsigned/X >= 27
+  m=20: signed/X <= 1/466380252; unsigned/X >= 9
+  m=22: signed/X <= 1/135645564915; unsigned/X >= 2
+continuous half_width, Bmax, N range = 1024 1369 3921 4215
+  m=14: signed/X <= 1/15; unsigned/X >= 30
+  m=16: signed/X <= 1/944; unsigned/X >= 24
+  m=18: signed/X <= 1/89382; unsigned/X >= 12
+  m=20: signed/X <= 1/12784125; unsigned/X >= 3
+continuous half_width, Bmax, N range = 1536 1483 3847 4283
+  m=14: signed/X <= 1/1; unsigned/X >= 15
+  m=16: signed/X <= 1/69; unsigned/X >= 11
+  m=18: signed/X <= 1/4815; unsigned/X >= 5
+  m=20: signed/X <= 1/504625; unsigned/X >= 1
+Exact integer and rational certificate passed.

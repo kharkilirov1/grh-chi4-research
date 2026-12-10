@@ -1,0 +1,67 @@
+{
+  "Algebra": {
+    "sha256": "507abefa0c6443b470fe2f8ae5a7c7a952e9c76dbbd9657c0dfade6e12df014b",
+    "exit": 0,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "checks": 3
+  },
+  "SquareLayer": {
+    "sha256": "15429d01ebc11356869ec60927611d1a53cb7662e2dbc17d64c93f9d93869c81",
+    "exit": 0,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "checks": 4
+  },
+  "Energy": {
+    "sha256": "4bed024787dbfeeebc56e3b6aca199824287565d7933620fd852db3f479d3e6f",
+    "exit": 0,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "checks": 3
+  },
+  "SelectorMixed": {
+    "sha256": "d7f0ddb583f5930ff03c47792ced0bd292b0a634b622d67aa77724d7f1f299f8",
+    "exit": 0,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "checks": 4
+  },
+  "EvenSigns": {
+    "sha256": "526c35f1ac9889ed3b1b0e180313fd4a212417eaeb53a238e78740f0fdfb8114",
+    "exit": 0,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "checks": 1
+  },
+  "Recurrence": {
+    "sha256": "9fd5764caff293011efa82d3088f9e94ec7f1d9be859dd65e76a68b6fa0627cf",
+    "exit": 0,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "checks": 2
+  },
+  "GRHClose": {
+    "sha256": "65ca97df2416f9b9f553e561aa0346976d1ff68c802af7ae22fddece2ea92e8a",
+    "exit": 0,
+    "axioms": [],
+    "checks": 0
+  }
+}

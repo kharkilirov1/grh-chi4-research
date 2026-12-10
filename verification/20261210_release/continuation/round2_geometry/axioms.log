@@ -1,0 +1,19 @@
+'GRHChi4.Round2.projection_pairing_sq_le_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.Round2.projection_drop_of_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.Round2.nested_projection_drop_of_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.Round2.target_pairing_eq_residual_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.Round2.nested_projection_drop_of_target_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.Round2.projection_energy_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.Round2.coefficient_le_log_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.Round2.block_sum_le_log_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.Round2.block_sum_le_log_positive_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.Round2.block_coefficients_summable_and_tsum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.Round2.block_coefficients_summable_of_positive_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GRHChi4.Round2.nested_projection_block_log_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.Round2.nested_projection_target_block_budget_of_positive_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GRHChi4.Round2.zero_direction_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRHChi4.Round2.real_log_zero_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]

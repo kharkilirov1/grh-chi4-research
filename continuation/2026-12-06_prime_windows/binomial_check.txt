@@ -1,0 +1,2 @@
+Rational signed coefficient bounds: 10390
+Exact discrete Parseval and signed Cauchy checks: 5

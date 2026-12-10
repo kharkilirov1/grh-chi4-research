@@ -1,0 +1,3 @@
+Exact residue-variance bounds: 76
+Numerical Fourier decompositions: 2008
+Maximum reconstruction discrepancy: 1.25e-14

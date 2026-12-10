@@ -1,0 +1,2 @@
+exact finite-field identities: 240; congruence counts: 7440
+detected controls: ignored gcd 23; linear residue substituted 217

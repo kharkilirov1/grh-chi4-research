@@ -1,0 +1,6 @@
+R=1000000, H=120000, microcell=1024, M=24, primes=8668
+pool=7508, trimmed=7134, erased_pairs=187
+exact low rational cancellation at all j/24: both masks
+common arc center=14/16; max stationary modulus >= 187/sqrt(2)
+nested full-baseline deletions: 200, 400; all signed residue counts unchanged
+larger stationary modulus for nested variants >= 100/sqrt(2)

@@ -1,0 +1,7 @@
+exact counts by squared Fourier maximum: Counter({Fraction(0, 1): 144, Fraction(1, 1): 24, Fraction(1, 2): 24})
+finite window (256,384], m=7, primes: 22
+subsets: 170544 occupied layers: 12280
+roots of 1 mod 576: [1, 127, 161, 287, 289, 415, 449, 575]
+pair counts by quotient: [741722, 574648, 516758, 517018, 520884, 509240, 565132, 608530]
+unsigned energy: 4553932 chi4 energy: 135060 remaining binary component: 426132
+PASS

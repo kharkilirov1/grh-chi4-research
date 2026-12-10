@@ -1,0 +1,15 @@
+R 5 positive zeros in band 79 two-quadrature spread 2.11e-13
+exact Mellin kernels max absolute error 0.0026819468 recovered primes [5, 7]
+original Banks weights max absolute error 0.143009777 recovered primes [5, 7]
+negative control: reversed residue max absolute error 3.89211441 recovered primes []
+Numerical controls only; no interval certificate is claimed.
+R 8 positive zeros in band 150 two-quadrature spread 1.96e-13
+exact Mellin kernels max absolute error 0.00101356156 recovered primes [11, 13]
+original Banks weights max absolute error 0.271237564 recovered primes [11, 13]
+negative control: reversed residue max absolute error 5.1294637 recovered primes []
+Numerical controls only; no interval certificate is claimed.
+R 10 positive zeros in band 202 two-quadrature spread 3.38e-13
+exact Mellin kernels max absolute error 0.000266595709 recovered primes [11, 13, 17, 19]
+original Banks weights max absolute error 0.248619098 recovered primes [11, 13, 17, 19]
+negative control: reversed residue max absolute error 5.88883115 recovered primes []
+Numerical controls only; no interval certificate is claimed.

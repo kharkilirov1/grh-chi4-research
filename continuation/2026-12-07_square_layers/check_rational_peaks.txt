@@ -1,0 +1,8 @@
+Units used in exact multiplicativity and 24-character tests: 192
+All denominators 1..900 classified.
+q=3, all 3 square-column minors certified
+q=5, all 10 square-column minors certified
+q=7, all 35 square-column minors certified
+q=11, all 462 square-column minors certified
+q=13, all 1716 square-column minors certified
+Full signed layers, all 24 characters: primes=28, layers=4561, energy=15429

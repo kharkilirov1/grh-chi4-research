@@ -1,0 +1,22 @@
+Lean 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94
+mathlib4 c44e0c8ee63ca166450922a373c7409c5d26b00b
+Command: lake build
+Fresh project build directory; pinned dependencies already cached.
+
+ℹ [1855/1860] Built Algebra
+info: ././././Algebra.lean:115:0: 'GRHClose.divisor_inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Algebra.lean:116:0: 'GRHClose.support_inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Algebra.lean:117:0: 'GRHClose.cascade_total_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1856/1860] Built Energy
+info: ././././Energy.lean:101:0: 'GRHClose.encoding_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Energy.lean:102:0: 'GRHClose.cancellation_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Energy.lean:103:0: 'GRHClose.gaussian_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1857/1860] Built EvenSigns
+info: ././././EvenSigns.lean:200:0: 'GRHClose.EvenSigns.even_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1858/1860] Built Recurrence
+info: ././././Recurrence.lean:217:0: 'GRHClose.cascade_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Recurrence.lean:218:0: 'GRHClose.cascade_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [1859/1860] Built GRHClose
+Build completed successfully.
+
+Exit code 0

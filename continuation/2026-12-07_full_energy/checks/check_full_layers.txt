@@ -1,0 +1,4 @@
+full N 130 Q5 242021030 unsigned 209969656738 diagonal 286243776
+delete one quarter N 90 Q5 39777374 unsigned 5460330174 diagonal 43949268
+delete opposite eighths N 94 Q5 49387654 unsigned 8332521558 diagonal 54891018
+5 brute-force degree checks passed; all phase coefficients and signed layers checked.
